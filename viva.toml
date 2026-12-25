@@ -3,7 +3,7 @@
 #   viva package --target windows --arch amd64         # NSIS installer (not on Apple Silicon: see the ADR)
 #   viva package --target linux --arch amd64 --format tar.gz,deb
 [app]
-name = "Motty"
+name = "Terminal RU"
 id = "dev.motty.app"
 version = "0.5.8"
 executable = "motty"
@@ -37,7 +37,7 @@ NSMicrophoneUsageDescription = "Motty requests microphone access for programs ru
 background = "assets/dmg-background.png"
 
 [windows]
-publisher = "Motty"
+publisher = "Omnividente"
 
 [linux]
 category = "System"

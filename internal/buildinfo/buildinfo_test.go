@@ -3,7 +3,7 @@ package buildinfo
 import "testing"
 
 func TestProductNameMatchesTheBuildTag(t *testing.T) {
-	want, wantBadge := "Motty", ""
+	want, wantBadge := "Terminal RU", ""
 	if Development {
 		want, wantBadge = "Motty Dev", "DEV"
 	}

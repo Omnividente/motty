@@ -3,7 +3,7 @@
 package buildinfo
 
 const (
-	productName = "Motty"
+	productName = "Terminal RU"
 	dataName    = "motty"
 	development = false
 	dockBadge   = ""
