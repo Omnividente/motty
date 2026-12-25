@@ -1,0 +1,57 @@
+name: Terminal RU packages
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_sha:
+        description: Full commit SHA at the tip of ru-stable
+        required: true
+        type: string
+      tag:
+        description: Package label only (ru-v0.5.8-rN)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  packages:
+    if: github.repository == 'Omnividente/motty' && github.ref == 'refs/heads/ru-stable'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      SOURCE_SHA: ${{ inputs.source_sha }}
+      PACKAGE_TAG: ${{ inputs.tag }}
+    steps:
+      - name: Require the reviewed branch revision
+        run: test "$GITHUB_SHA" = "$SOURCE_SHA"
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          path: motty
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          repository: vivaui/viva
+          ref: 6b28f1fdb35661e81a0fc801eb8c5b393d9118d4
+          path: viva
+          persist-credentials: false
+      - uses: actions/setup-go@0a12ed9d6a96ab950c8f026ed9f722fe0da7ef32 # v5.0.2
+        with:
+          go-version: '1.26.11'
+          cache: false
+      - name: Build unsigned portable archives
+        working-directory: motty
+        run: bash tools/build-ru.sh "$SOURCE_SHA" "$PACKAGE_TAG"
+      - name: Check package digests
+        working-directory: motty/build/${{ inputs.tag }}
+        run: sha256sum --check SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: terminal-${{ inputs.tag }}-${{ github.sha }}
+          path: motty/build/${{ inputs.tag }}/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
