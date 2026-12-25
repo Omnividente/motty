@@ -262,11 +262,15 @@ func (tray *Tray) Menu() []app.MenuItem {
 	if workspaces := tray.workspaceItems(member); len(workspaces) > 0 && !terminalOnly {
 		items = append(items, app.MenuItem{ID: "workspaces", Title: messages.NavWorkspaces, Submenu: workspaces})
 	}
+	updateTitle := messages.TrayCheckUpdates
+	if distribution == "ru" {
+		updateTitle, _ = communityUpdateText(tray.members[0].state.language)
+	}
 	return append(items,
 		app.MenuItem{Separator: true},
 		app.MenuItem{ID: "new-local-terminal", Title: messages.TrayLocalTerminal, OnSelect: tray.openLocalTerminal},
 		app.MenuItem{ID: "show-window", Title: productText(messages.TrayShowWindow), OnSelect: tray.ShowWindow},
-		app.MenuItem{ID: "check-updates", Title: messages.TrayCheckUpdates, OnSelect: tray.checkForUpdates, Disabled: tray.checkingForUpdates()},
+		app.MenuItem{ID: "check-updates", Title: updateTitle, OnSelect: tray.checkForUpdates, Disabled: tray.checkingForUpdates()},
 		app.MenuItem{Separator: true},
 		app.MenuItem{ID: "quit", Title: productText(messages.TrayQuit), OnSelect: tray.quit},
 	)

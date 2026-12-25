@@ -16,6 +16,7 @@ import (
 	"github.com/vivaui/viva/components"
 	"github.com/vivaui/viva/gfx"
 	"github.com/vivaui/viva/ui"
+	"motty/internal/i18n"
 	"motty/internal/netclient"
 	"motty/internal/update"
 )
@@ -624,6 +625,25 @@ func (state *State) paintTrayIconSetting(page *settingsPage) {
 	page.toggleRow(m.GeneralTrayIcon, m.GeneralTrayIconDescription, !state.trayIconOff, hitSettingsTrayIconToggle)
 }
 
+// Set by tools/build-ru.sh. A community build must never offer to install
+// an official binary, even with an existing profile that checks on startup.
+var distribution string
+
+const communityReleases = "https://github.com/Omnividente/motty/releases/latest"
+
+func communityUpdateText(language i18n.Language) (string, string) {
+	switch language {
+	case i18n.Russian:
+		return "Открыть выпуски", "Terminal RU — неофициальная сборка на основе Motty. Скачайте новую версию с GitHub и установите её вручную."
+	case i18n.Chinese:
+		return "查看发布页", "Terminal RU 是基于 Motty 的非官方版本。请从 GitHub 下载新版本并手动安装。"
+	case i18n.TraditionalChinese:
+		return "查看發行頁面", "Terminal RU 是以 Motty 為基礎的非官方版本。請從 GitHub 下載新版本並手動安裝。"
+	default:
+		return "View releases", "Terminal RU is an unofficial build based on Motty. Download updates from GitHub and install them manually."
+	}
+}
+
 // paintUpdatesSettings paints the Updates category: the rows that choose where
 // checks go, whether they run at startup, and run one now, then the changelog.
 func (state *State) paintUpdatesSettings(page *settingsPage) {
@@ -646,6 +666,11 @@ func (state *State) paintUpdateRows(page *settingsPage) {
 		return
 	}
 	m := state.messages.Tools
+	if distribution == "ru" {
+		label, description := communityUpdateText(state.language)
+		page.actionRow("Terminal RU", description, false, components.ButtonAction{ID: hitSettingsUpdateCheck, Label: label, Variant: components.ButtonDefault})
+		return
+	}
 	settingsChoiceRow(page, m.GeneralUpdateSource, m.GeneralUpdateSourceDescription, &state.update.source, settingsUpdateSourceChoices[:], state.settingsUpdateSourceLabel, state.changeUpdateSource, nil)
 	page.toggleRow(m.GeneralUpdateStartup, m.GeneralUpdateStartupDescription, state.updateAtStart, hitSettingsUpdateStartToggle)
 	description := m.GeneralUpdateDescription
@@ -760,6 +785,9 @@ func (state *State) openUpdateOffer() {
 // user; every path stops the timer before arming another.
 func (state *State) scheduleUpdateCheck(delay time.Duration) {
 	state.stopUpdateCheck()
+	if distribution == "ru" {
+		return
+	}
 	state.update.timer = time.AfterFunc(delay, func() {
 		state.aiPost(func(state *State) {
 			if state.closed || !state.updateAtStart {
@@ -792,6 +820,12 @@ func (state *State) retryUpdateDirect() {
 }
 
 func (state *State) checkForUpdatesWithClient(asked bool, direct bool) {
+	if distribution == "ru" {
+		if asked {
+			state.openExternal(communityReleases)
+		}
+		return
+	}
 	if state.update.checking {
 		return
 	}

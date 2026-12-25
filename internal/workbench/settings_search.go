@@ -986,7 +986,10 @@ func (state *State) eachSettingsEntry(add func(settingsEntry)) {
 	tab = settingsTabNone
 
 	about := m.About
-	if !updatesManagedByServer() {
+	if distribution == "ru" {
+		_, description := communityUpdateText(state.language)
+		row(settingsUpdates, "Terminal RU", description)
+	} else if !updatesManagedByServer() {
 		row(settingsUpdates, tools.GeneralUpdateSource, tools.GeneralUpdateSourceDescription)
 		row(settingsUpdates, tools.GeneralUpdateStartup, tools.GeneralUpdateStartupDescription)
 		row(settingsUpdates, tools.GeneralUpdate, tools.GeneralUpdateDescription)
