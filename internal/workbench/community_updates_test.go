@@ -1,6 +1,7 @@
 package workbench
 
 import (
+	"strings"
 	"testing"
 	"time"
 
@@ -18,6 +19,9 @@ func TestCommunityUpdatesUseOnlyTheFork(t *testing.T) {
 	state := newTestState(t, options)
 	state.setLanguage(i18n.Russian)
 	state.updateAtStart = true
+	if !strings.Contains(state.diagnosticReport(), "automatic update check: false\n") || state.snapshot().UpdateCheck == "off" {
+		t.Fatal("diagnostics must report the effective policy without changing the saved preference")
+	}
 	state.scheduleUpdateCheck(time.Hour)
 	state.checkForUpdates(false)
 	if state.update.timer != nil || state.update.checking || len(opened) != 0 {
