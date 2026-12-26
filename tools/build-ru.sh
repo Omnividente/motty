@@ -85,7 +85,8 @@ common=$work/common
 mkdir -p "$common/licenses/"{viva,go} "$common/motty-data"
 cp LICENSE NOTICE THIRD_PARTY_NOTICES.md "$common/"
 cp ../viva/{LICENSE,NOTICE,THIRD_PARTY_NOTICES.md} "$common/licenses/viva/"
-cp "$goroot"/{LICENSE,PATENTS} "$common/licenses/go/"
+# Go's tool cache may mark the same text files executable on hosted runners.
+install -m 644 "$goroot"/{LICENSE,PATENTS} "$common/licenses/go/"
 git ls-files -z -- assets internal third_party | grep -zE '/(LICENSE|NOTICE|PATENTS|COPYING)(\..*)?$' |
     xargs -0 cp --parents -t "$common/"
 for target in windows linux; do
