@@ -113,7 +113,8 @@ type fileDocument struct {
 	endpointID              string
 	clientEpoch             uint64
 	endpointStale           bool
-	status, problem         string
+	status                  *string // Points into the owner's live catalog, never into a copy of it.
+	problem                 string
 	confirm                 string
 	allowClose, afterClosed func()
 	closeCanceled           func()
@@ -219,7 +220,7 @@ func (state *State) openFileWindow(view *sftpView, location string, local bool) 
 		name = filepath.Base(location)
 		source = state.messages.FileWindow.Local
 	}
-	d := &fileDocument{owner: state, cacheKey: key, location: location, name: name, source: source, local: local, view: view, previewMB: state.filePreviewMB, status: state.messages.FileWindow.Loading}
+	d := &fileDocument{owner: state, cacheKey: key, location: location, name: name, source: source, local: local, view: view, previewMB: state.filePreviewMB, status: &state.messages.FileWindow.Loading}
 	if !local {
 		d.hostEncoding = fileEncodingForHost(session.host.Encoding)
 	}
@@ -330,7 +331,7 @@ func (state *State) resetDocumentWorker(document *fileDocument, open func() (sft
 	if !document.ready {
 		document.reload()
 	} else if wasBusy {
-		document.status = ""
+		document.status = nil
 	}
 	if wasBusy {
 		document.resumePendingClose()
@@ -532,7 +533,7 @@ func (d *fileDocument) setText(decoded filecontent.Text, err error) {
 		d.original = ""
 		d.editor = text.Editor{}
 		d.ui.code = components.CodeEditor{}
-		d.status = d.owner.messages.FileWindow.ChooseEncoding
+		d.status = &d.owner.messages.FileWindow.ChooseEncoding
 		return
 	}
 	if err != nil {
@@ -541,9 +542,9 @@ func (d *fileDocument) setText(decoded filecontent.Text, err error) {
 	}
 	d.format, d.original = decoded.Format, decoded.Value
 	d.loadEditor(decoded.Value)
-	d.status = d.owner.messages.FileWindow.Ready
+	d.status = &d.owner.messages.FileWindow.Ready
 	if d.image != nil {
-		d.status = d.owner.messages.FileWindow.ReadOnly
+		d.status = &d.owner.messages.FileWindow.ReadOnly
 	}
 }
 
@@ -569,7 +570,7 @@ func (d *fileDocument) markEndpointStale() {
 		d.resetComparison()
 	}
 	msg := d.owner.messages.FileWindow.EndpointStale
-	d.status = msg
+	d.status = &d.owner.messages.FileWindow.EndpointStale
 	d.problem = msg
 	d.notices.show(d.name, msg, components.ToastWarning)
 	d.invalidateWindows()
@@ -707,7 +708,7 @@ func (d *fileDocument) saveDirect(closeAfter bool) {
 	d.busy = true
 	d.saveInFlight = true
 	d.closeAfter = closeAfter
-	d.status = d.owner.messages.FileWindow.Saving
+	d.status = &d.owner.messages.FileWindow.Saving
 	d.problem = ""
 	d.confirm = ""
 	d.confirmCloseAfter = false
@@ -761,8 +762,8 @@ func (d *fileDocument) apply(event fileDocumentEvent) {
 			if d.comparison.saving {
 				d.comparison.saving = false
 				d.comparison.conflict = true
-				d.status = d.owner.messages.FileWindow.CompareConflict
-				d.problem = d.status
+				d.status = &d.owner.messages.FileWindow.CompareConflict
+				d.problem = *d.status
 			} else {
 				// Keep the editor's text and let the conflict dialog be the only
 				// explanation; nothing was written to the server or local file.
@@ -778,7 +779,7 @@ func (d *fileDocument) apply(event fileDocumentEvent) {
 		d.notices.show(d.name, d.problem, components.ToastError)
 		if d.comparison.saving {
 			d.comparison.saving = false
-			d.status = d.owner.messages.FileWindow.CompareReady
+			d.status = &d.owner.messages.FileWindow.CompareReady
 		}
 		return
 	}
@@ -803,9 +804,9 @@ func (d *fileDocument) apply(event fileDocumentEvent) {
 		return
 	}
 	d.format, d.original = decoded.Format, d.pending
-	d.status = d.owner.messages.FileWindow.Saved
+	d.status = &d.owner.messages.FileWindow.Saved
 	d.problem = ""
-	d.notices.show(d.name, d.status, components.ToastSuccess)
+	d.notices.show(d.name, *d.status, components.ToastSuccess)
 	d.stopComparison()
 	if !d.local {
 		d.owner.refreshSFTPAfterRemoteSave(d.view, d.location)
@@ -825,7 +826,7 @@ func (d *fileDocument) reload() bool {
 		return false
 	}
 	d.busy = true
-	d.status = d.owner.messages.FileWindow.Loading
+	d.status = &d.owner.messages.FileWindow.Loading
 	d.problem = ""
 	if d.local {
 		d.confirm = ""
@@ -988,12 +989,12 @@ func (d *fileDocument) beginComparison() bool {
 	d.comparison.generation++
 	d.busy = true
 	d.problem = ""
-	d.status = d.owner.messages.FileWindow.Comparing
+	d.status = &d.owner.messages.FileWindow.Comparing
 	if !d.worker.ReadDocument(d.location) {
 		d.busy = false
 		d.comparison.loading = false
-		d.status = d.owner.messages.SFTPUnavailable
-		d.problem = d.status
+		d.status = &d.owner.messages.SFTPUnavailable
+		d.problem = *d.status
 		d.notices.show(d.name, d.problem, components.ToastError)
 		d.invalidateWindows()
 		d.resumePendingClose()
@@ -1020,9 +1021,9 @@ func (d *fileDocument) applyComparisonRead(event fileDocumentEvent) {
 		d.notices.show(d.name, d.problem, components.ToastError)
 		if c.active {
 			c.conflict = true
-			d.status = d.owner.messages.FileWindow.CompareConflict
+			d.status = &d.owner.messages.FileWindow.CompareConflict
 		} else {
-			d.status = d.owner.messages.FileWindow.Ready
+			d.status = &d.owner.messages.FileWindow.Ready
 		}
 		d.invalidateWindows()
 		d.resumePendingClose()
@@ -1040,9 +1041,9 @@ func (d *fileDocument) applyComparisonRead(event fileDocumentEvent) {
 		d.notices.show(d.name, d.problem, components.ToastError)
 		if c.active {
 			c.conflict = true
-			d.status = d.owner.messages.FileWindow.CompareConflict
+			d.status = &d.owner.messages.FileWindow.CompareConflict
 		} else {
-			d.status = d.owner.messages.FileWindow.Ready
+			d.status = &d.owner.messages.FileWindow.Ready
 		}
 		d.invalidateWindows()
 		d.resumePendingClose()
@@ -1065,10 +1066,10 @@ func (d *fileDocument) applyComparisonRead(event fileDocumentEvent) {
 	c.computedValue = ""
 	c.computedSet = false
 	d.problem = ""
-	d.status = d.owner.messages.FileWindow.Comparing
+	d.status = &d.owner.messages.FileWindow.Comparing
 	if err := d.openComparisonWindow(); err != nil {
 		d.resetComparison()
-		d.status = d.owner.messages.FileWindow.Ready
+		d.status = &d.owner.messages.FileWindow.Ready
 		d.problem = err.Error()
 		d.notices.show(d.name, d.problem, components.ToastError)
 		d.invalidateWindows()
@@ -1089,7 +1090,7 @@ func fileDiffWithinLimit(value string) bool {
 }
 
 func (d *fileDocument) rejectComparisonLimit() {
-	d.status = d.owner.messages.FileWindow.Ready
+	d.status = &d.owner.messages.FileWindow.Ready
 	d.problem = d.owner.messages.FileWindow.CompareLimit
 	d.notices.show(d.name, d.problem, components.ToastWarning)
 	d.invalidateWindows()
@@ -1132,7 +1133,7 @@ func (d *fileDocument) requestComparisonClose(allow func()) {
 		return
 	}
 	d.resetComparison()
-	d.status = d.owner.messages.FileWindow.Ready
+	d.status = &d.owner.messages.FileWindow.Ready
 	d.problem = ""
 	d.closeAfter = false
 	d.allowClose = nil
@@ -1252,7 +1253,7 @@ func (d *fileDocument) finishDiff(event fileDocumentEvent) {
 	c.computedSet = true
 	c.pending = false
 	c.timer = nil
-	d.status = d.owner.messages.FileWindow.CompareReady
+	d.status = &d.owner.messages.FileWindow.CompareReady
 	d.invalidateWindows()
 }
 
@@ -1307,7 +1308,7 @@ func (d *fileDocument) cancelComparison() {
 	}
 	d.stopComparison()
 	d.problem = ""
-	d.status = d.owner.messages.FileWindow.Ready
+	d.status = &d.owner.messages.FileWindow.Ready
 	d.closeAfter = false
 	d.allowClose = nil
 }
@@ -1346,7 +1347,7 @@ func (d *fileDocument) uploadComparison() {
 	d.pending = d.editor.String()
 	d.busy = true
 	d.comparison.saving = true
-	d.status = d.owner.messages.FileWindow.Uploading
+	d.status = &d.owner.messages.FileWindow.Uploading
 	d.problem = ""
 	if !d.worker.SaveDocument(d.location, data, d.comparison.revision, d.previewLimitBytes()) {
 		d.busy = false

@@ -3,6 +3,7 @@
 package workbench
 
 import (
+	"strings"
 	"testing"
 
 	"github.com/vivaui/viva/gfx"
@@ -82,6 +83,22 @@ func openSyntaxTestWindow(t *testing.T, d *fileDocument, width, height int, scal
 		t.Fatal(err)
 	}
 	return window
+}
+
+func TestOpenDocumentFollowsLanguage(t *testing.T) {
+	d := newSyntaxTestDocument(t, "config.yaml", "key: value\n")
+	d.local = true
+	d.owner.setLanguage(i18n.English)
+	d.owner.fileWindows.documents = map[string]*fileDocument{d.cacheKey: d}
+	d.owner.setLanguage(i18n.Russian)
+	if d.source != d.owner.messages.FileWindow.Local || strings.Contains(d.footerStatus(), "Ready") {
+		t.Fatalf("stale document labels: %q, %q", d.source, d.footerStatus())
+	}
+	d.setText(filecontent.Text{}, filecontent.ErrChooseEncoding)
+	d.owner.setLanguage(i18n.English)
+	if got := d.footerStatus(); got != d.owner.messages.FileWindow.ChooseEncoding {
+		t.Fatalf("encoding prompt after switch: %q", got)
+	}
 }
 
 func TestDocumentSyntaxSelectionPreservesBufferUndoAndLivesInFooter(t *testing.T) {
@@ -252,11 +269,11 @@ func TestDocumentSyntaxFooterFitsAtMinimumWidth(t *testing.T) {
 		{"config.yaml", true, "server:\n  host: localhost\n", false},
 	}
 	for _, tc := range cases {
-		for _, language := range []i18n.Language{i18n.English, i18n.Chinese} {
+		for _, language := range []i18n.Language{i18n.English, i18n.Chinese, i18n.TraditionalChinese, i18n.Russian} {
+			d := newSyntaxTestDocument(t, tc.name, tc.src)
+			d.owner.setLanguage(language)
 			for _, scale := range []float64{1, 1.5, 2} {
 				for _, size := range []gfx.Size{{Width: fileWindowMinWidth, Height: fileWindowMinHeight}, {Width: 1000, Height: 760}} {
-					d := newSyntaxTestDocument(t, tc.name, tc.src)
-					d.owner.setLanguage(language)
 					d.local = tc.local
 					d.location = "/etc/motty/" + tc.name
 					if tc.mdSrc {
