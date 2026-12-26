@@ -806,7 +806,7 @@ func (d *fileDocument) apply(event fileDocumentEvent) {
 	d.format, d.original = decoded.Format, d.pending
 	d.status = &d.owner.messages.FileWindow.Saved
 	d.problem = ""
-	d.notices.show(d.name, *d.status, components.ToastSuccess)
+	d.notices.showLabel(d.name, d.status, components.ToastSuccess)
 	d.stopComparison()
 	if !d.local {
 		d.owner.refreshSFTPAfterRemoteSave(d.view, d.location)
