@@ -203,7 +203,7 @@ func (run *updateRun) progressLine() string {
 // supportsInPlaceUpdate reports whether this installation can replace itself,
 // regardless of whether a newer release has been found yet.
 func (state *State) supportsInPlaceUpdate() bool {
-	return state.options.Updater != nil && state.options.Quit != nil &&
+	return distribution != "ru" && state.options.Updater != nil && state.options.Quit != nil &&
 		state.options.Updater.Support() == selfupdate.ReasonNone
 }
 
@@ -219,7 +219,7 @@ func (state *State) canInstallUpdate() bool {
 // is the tar.gz archive, not the AppImage file the running copy needs, so that
 // one keeps the release page.
 func (state *State) canDownloadUpdate() bool {
-	if !state.update.available || state.options.Updater == nil {
+	if distribution == "ru" || !state.update.available || state.options.Updater == nil {
 		return false
 	}
 	if state.options.Updater.Support() == selfupdate.ReasonAppImage {

@@ -19,6 +19,10 @@ func TestCommunityUpdatesUseOnlyTheFork(t *testing.T) {
 	state := newTestState(t, options)
 	state.setLanguage(i18n.Russian)
 	state.updateAtStart = true
+	state.updateAutoDownload = true
+	if !strings.Contains(state.diagnosticReport(), "automatic update download: false\n") || !state.snapshot().UpdateAutoDownload {
+		t.Fatal("packaged build should ignore but retain automatic download preference")
+	}
 	if !strings.Contains(state.diagnosticReport(), "automatic update check: false\n") || state.snapshot().UpdateCheck == "off" {
 		t.Fatal("diagnostics must report the effective policy without changing the saved preference")
 	}
@@ -33,6 +37,9 @@ func TestCommunityUpdatesUseOnlyTheFork(t *testing.T) {
 	state.Paint(canvas, gfx.Size{Width: 1200, Height: 900})
 	if _, ok := hitByID(canvas, hitSettingsUpdateStartToggle); ok {
 		t.Fatal("automatic updates offered")
+	}
+	if _, ok := hitByID(canvas, hitSettingsUpdateAutoDownloadToggle); ok {
+		t.Fatal("automatic download offered")
 	}
 	if hit, ok := hitByID(canvas, hitSettingsUpdateCheck); !ok || hit.Label != "Открыть выпуски" {
 		t.Fatalf("release action: %q, present=%v", hit.Label, ok)
