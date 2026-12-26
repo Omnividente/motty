@@ -1042,6 +1042,7 @@ type State struct {
 	// an open RDP session.
 	desktopResolution  desktopResolutionDialog
 	localStart         localStartPolicy
+	closedLocalTabs    []closedLocalTab
 	lastLocalDirectory string // where a local shell last was; a new local terminal starts there when no local tab is in front
 	localShellMenu     localShellSelect
 	// hiddenShells are the shells the pickers leave out, by their choice path.
@@ -1065,10 +1066,9 @@ type State struct {
 	workspaceMaxPanes           int
 	terminalFindPrefs           terminalFindPreferences
 	findSettingsUI              terminalFindSettingsUI
-	// terminalFindHistory is the recent find queries offered by the bar's
-	// drop-down, most recent first; findHistoryOpen is that drop-down's state.
+	// terminalFindHistory is the recent find queries the find field walks with
+	// the Up and Down keys, most recent first.
 	terminalFindHistory []string
-	findHistoryOpen     bool
 	// terminalZoomSaveTimer coalesces a primary+wheel burst into one save once the
 	// gesture settles; see scheduleTerminalZoomSave.
 	terminalZoomSaveTimer *time.Timer
@@ -1153,13 +1153,14 @@ type State struct {
 	xy             xySetup
 	// Requests from outside to connect (see launch.go), the link being asked
 	// about, and the update check.
-	launchBacklog [][]string
-	launchTarget  connection
-	update        updateState
-	updateAtStart bool
-	updateStarted bool
-	loginOn       bool
-	closeAction   closeAction
+	launchBacklog      [][]string
+	launchTarget       connection
+	update             updateState
+	updateAtStart      bool
+	updateAutoDownload bool
+	updateStarted      bool
+	loginOn            bool
+	closeAction        closeAction
 	// keepWindows is what quitting does with this window's record for the next
 	// launch: keep it, discard it, or ask first.
 	keepWindows keepWindowsPolicy
@@ -1733,9 +1734,13 @@ func (state *State) Close() {
 		x11.closeAll()
 	}
 	state.closeSFTPWindows()
-	if state.update.run.cancel != nil {
-		state.update.run.cancel()
-		state.update.run.cancel = nil
+	if run := state.currentUpdateRun(); run.cancel != nil &&
+		(state.options.Group == nil || !state.options.Group.hasOtherUpdateWindow(state)) {
+		// Another open window carries the download on; the last one stops it.
+		run.cancel()
+		run.cancel = nil
+		run.serial++
+		*run = updateRun{serial: run.serial, autoTried: run.autoTried}
 	}
 	state.closeCompletionWorkers()
 	state.stopUpdateCheck()
@@ -1872,8 +1877,11 @@ func New(options Options) *State {
 		lookupSystemProxy:     systemproxy.Lookup,
 		syncDelay:             syncDelayDefault,
 		syncRetryBase:         syncRetryBaseDefault,
-		update:                updateState{firstDelay: updateFirstDelayDefault, every: updateIntervalDefault},
+		update:                updateState{firstDelay: updateFirstDelayDefault, every: updateIntervalDefault, run: &updateRun{}},
 		winChrome:             windowChrome{remember: options.RememberWindowFrame},
+	}
+	if options.Group != nil {
+		state.update.run = options.Group.sharedUpdateRun()
 	}
 	state.hostCatalog.syncedHostKeys = state.syncedHostKeysNow
 	state.restoreGlobalToggleShortcut(nil)
@@ -3012,6 +3020,8 @@ func (state *State) click(id gfx.ID, feedback bool) {
 		state.startElevatedTerminal("")
 	case id == hitWindowLocalTerminal || id == hitHostsLocalTerminal:
 		state.openLocalTerminal()
+	case id == hitReopenLocalTab:
+		state.reopenLocalTab()
 	case id == hitGitHub:
 		state.openExternal(aboutRepoURL)
 	case id == hitTheme:
@@ -3415,6 +3425,7 @@ func (state *State) closeWorkspace(id layoutcore.WorkspaceID) {
 // closeWorkspaceNow releases a tab after the caller has handled confirmation.
 func (state *State) closeWorkspaceNow(id layoutcore.WorkspaceID) {
 	state.workspaceTabs = state.deck.Workspaces(state.workspaceTabs[:0])
+	state.rememberClosedLocalTab(id)
 	place := state.windowTabIndex(windowTab{kind: windowTabWorkspace, id: uint32(id)})
 	previousSection := state.activeSection
 	wasActive := previousSection == sectionTerminal && state.deck.ActiveWorkspace() == id
@@ -3688,11 +3699,17 @@ func (state *State) connectParsed(parsed connection) {
 
 // setLinkPassword gives host the one-time password a link carried and starts a
 // new link origin for it. The origin outlives the password, which is cleared
-// once answered, so the connection still knows it is a ticket's own.
+// once answered, so the connection still knows it is a ticket's own. The
+// credential is the login the link asked for, so an SSH connection offers the
+// password methods directly instead of probing keys or an agent first;
+// a restricted gateway may end the connection over that probe.
 func (state *State) setLinkPassword(host *Host, password string) {
 	host.linkPassword = password
 	if password == "" {
 		return
+	}
+	if host.isSSH() {
+		host.Auth = authPassword
 	}
 	state.nextLinkOrigin++
 	host.linkOrigin = state.nextLinkOrigin
@@ -3726,6 +3743,9 @@ func (state *State) connectParsedInScope(parsed connection, allowed func(Host) b
 		}
 		if parsed.interactiveOnly {
 			chosen.InteractiveOnly = true
+		}
+		if parsed.idleKeepAlive > 0 {
+			chosen.IdleKeepAlive = parsed.idleKeepAlive
 		}
 		state.selectedHostID = chosen.ID
 		state.openParsedHost(chosen, parsed.files, newTab)
@@ -3777,6 +3797,9 @@ func (state *State) connectParsedInScope(parsed connection, allowed func(Host) b
 	// on agent or X11 forwarding.
 	if adhoc.quickConnect && adhoc.Protocol == protocolSSH {
 		state.sshHostDefaults.applyTo(&adhoc)
+	}
+	if parsed.idleKeepAlive > 0 {
+		adhoc.IdleKeepAlive = parsed.idleKeepAlive
 	}
 	adhoc.finish()
 	adhoc.Label = adhoc.target

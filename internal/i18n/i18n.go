@@ -706,6 +706,7 @@ type Messages struct {
 	MenuResourceMonitor                      string
 	LocalTerminal                            string
 	LocalTerminalTitle                       string
+	ReopenLocalTab                           string
 
 	TipStatsStart                        string
 	TipStatsStop                         string
@@ -1836,8 +1837,7 @@ type Messages struct {
 	TerminalFindMatchCase    string
 	TerminalFindWholeWord    string
 	TerminalFindRegexp       string
-	TerminalFindHistory      string
-	TerminalFindHistoryEmpty string
+	TerminalFindInSelection  string
 	TerminalFindInvalidRegex string
 	TerminalFindFirstHint    string
 	TerminalFindLastHint     string
