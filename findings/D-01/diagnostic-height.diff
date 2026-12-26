@@ -1,0 +1,22 @@
+--- a/internal/workbench/remote_tools_table_page.go
++++ b/internal/workbench/remote_tools_table_page.go
+@@ -175,7 +175,7 @@
+ 						control := ui.Control(label, &view.columnResize.handlers).Fill().Draw(view.headerDraw)
+ 						control.HitWith(control.N().ID, label, gfx.HitOptions{Role: gfx.RoleGroup, SkipFocus: true})
+ 						ui.Row().Fill().Children(func() {
+-							state.declareRemoteTableHeaderHits()
++							state.declareRemoteTableHeaderHits(headerHeight)
+ 						})
+ 						ui.Slot().Fill().Draw(view.columnResize.draw)
+ 					})
+@@ -236,8 +236,8 @@
+ 
+ // declareRemoteTableHeaderHits declares one hit per sortable column over the
+ // painted header row, keeping the columns' explicit widths.
+-func (state *State) declareRemoteTableHeaderHits() {
+-	view, headerHeight := &state.remote, components.TableHeaderHeight(state.Theme())
++func (state *State) declareRemoteTableHeaderHits(headerHeight float32) {
++	view := &state.remote
+ 	for index := 0; index < view.tableCount; index++ {
+ 		cell := view.tableHeaderCells[index]
+ 		column := view.tableColumns[index]

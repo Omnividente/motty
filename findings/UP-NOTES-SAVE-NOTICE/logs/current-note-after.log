@@ -1,0 +1,91 @@
+=== RUN   TestOneTimeImportNotesTheHostKeyCheckingItLeaves
+--- PASS: TestOneTimeImportNotesTheHostKeyCheckingItLeaves (0.02s)
+=== RUN   TestBackupAutoSyncSwitchDisabledUntilSyncConfigured
+--- PASS: TestBackupAutoSyncSwitchDisabledUntilSyncConfigured (0.05s)
+=== RUN   TestNotesHostPickerCardLabelClickTogglesHost
+--- PASS: TestNotesHostPickerCardLabelClickTogglesHost (0.10s)
+=== RUN   TestDesktopInfoBarNotesToggleOpensNotesSidebar
+--- PASS: TestDesktopInfoBarNotesToggleOpensNotesSidebar (0.06s)
+=== RUN   TestDesktopNotesSidebarKeepsFocusAndWheelOffDesktop
+--- PASS: TestDesktopNotesSidebarKeepsFocusAndWheelOffDesktop (0.06s)
+=== RUN   TestDesktopNotesSidebarHiddenInFullscreen
+--- PASS: TestDesktopNotesSidebarHiddenInFullscreen (0.04s)
+=== RUN   TestHostListMasksNotesInPlaceUnderPrivacyMode
+--- PASS: TestHostListMasksNotesInPlaceUnderPrivacyMode (0.02s)
+=== RUN   TestHostListKeepsNotesInNarrowWindow
+--- PASS: TestHostListKeepsNotesInNarrowWindow (0.00s)
+=== RUN   TestDocumentAndNoteEditorDefaultWindowDragOutAndChipDockBack
+--- PASS: TestDocumentAndNoteEditorDefaultWindowDragOutAndChipDockBack (0.01s)
+=== RUN   TestNoteSaveNoticeLanguageRecovery
+=== RUN   TestNoteSaveNoticeLanguageRecovery/en
+    note_store_notice_test.go:79: first refusal en: detail="config store: load: sql: database is closed"; notice and cause painted
+    note_store_notice_test.go:114: recovered en: saved body verified; unsaved=false; old=false localized=false detail=""
+=== RUN   TestNoteSaveNoticeLanguageRecovery/zh-CN
+    note_store_notice_test.go:79: first refusal en: detail="config store: load: sql: database is closed"; notice and cause painted
+    note_store_notice_test.go:95: still refusing after language switch zh-CN: old=false localized=true localized cause=true
+    note_store_notice_test.go:114: recovered zh-CN: saved body verified; unsaved=false; old=false localized=false detail=""
+--- PASS: TestNoteSaveNoticeLanguageRecovery (0.09s)
+    --- PASS: TestNoteSaveNoticeLanguageRecovery/en (0.04s)
+    --- PASS: TestNoteSaveNoticeLanguageRecovery/zh-CN (0.05s)
+=== RUN   TestNoteSaveNoticeNoWriteIsNotRefusalOrRecovery
+--- PASS: TestNoteSaveNoticeNoWriteIsNotRefusalOrRecovery (0.04s)
+=== RUN   TestNoteSaveNoticePreservesUnrelatedErrors
+--- PASS: TestNoteSaveNoticePreservesUnrelatedErrors (0.04s)
+=== RUN   TestNotesFindReplaceBar
+--- PASS: TestNotesFindReplaceBar (0.06s)
+=== RUN   TestNotesFindBarOptionsAndStatus
+--- PASS: TestNotesFindBarOptionsAndStatus (0.05s)
+=== RUN   TestNotesSidebarFindReplace
+--- PASS: TestNotesSidebarFindReplace (0.05s)
+=== RUN   TestNotesLibraryFolderDoubleClick
+--- PASS: TestNotesLibraryFolderDoubleClick (0.04s)
+=== RUN   TestNotePreviewRendersInlineHTML
+--- PASS: TestNotePreviewRendersInlineHTML (0.04s)
+=== RUN   TestNotesSidebarPreviewKeepsScrollAcrossModal
+--- PASS: TestNotesSidebarPreviewKeepsScrollAcrossModal (0.06s)
+=== RUN   TestNotesLibraryMultiSelectDelete
+--- PASS: TestNotesLibraryMultiSelectDelete (0.06s)
+=== RUN   TestNotesSidebarMultiSelectDelete
+--- PASS: TestNotesSidebarMultiSelectDelete (0.06s)
+=== RUN   TestNotesRowMenuOnUnselectedNoteCollapsesChoice
+--- PASS: TestNotesRowMenuOnUnselectedNoteCollapsesChoice (0.05s)
+=== RUN   TestNotesSidebarKeyboardSelection
+--- PASS: TestNotesSidebarKeyboardSelection (0.04s)
+=== RUN   TestNotesSidebarMoreActionsDeletesNote
+--- PASS: TestNotesSidebarMoreActionsDeletesNote (0.06s)
+=== RUN   TestNotesSidebarRightClickDeletesNote
+--- PASS: TestNotesSidebarRightClickDeletesNote (0.04s)
+=== RUN   TestNotesSidebarFolderMenuDeletesFolder
+--- PASS: TestNotesSidebarFolderMenuDeletesFolder (0.05s)
+=== RUN   TestNotesSidebarRenameTakesKeyboard
+--- PASS: TestNotesSidebarRenameTakesKeyboard (0.05s)
+=== RUN   TestTwoWindowsSavingSideBySideBothPersist
+--- PASS: TestTwoWindowsSavingSideBySideBothPersist (0.02s)
+=== RUN   TestAStaleWindowDoesNotOverwriteTheOtherWindowsSharedEdit
+--- PASS: TestAStaleWindowDoesNotOverwriteTheOtherWindowsSharedEdit (0.03s)
+=== RUN   TestAddedHostsAndChoicesSurviveARestart
+--- PASS: TestAddedHostsAndChoicesSurviveARestart (0.06s)
+=== RUN   TestStateFromANewerBuildIsLeftAloneAndNeverSavedOver
+=== RUN   TestStateFromANewerBuildIsLeftAloneAndNeverSavedOver/payload_format
+=== RUN   TestStateFromANewerBuildIsLeftAloneAndNeverSavedOver/database_schema
+--- PASS: TestStateFromANewerBuildIsLeftAloneAndNeverSavedOver (0.02s)
+    --- PASS: TestStateFromANewerBuildIsLeftAloneAndNeverSavedOver/payload_format (0.01s)
+    --- PASS: TestStateFromANewerBuildIsLeftAloneAndNeverSavedOver/database_schema (0.01s)
+=== RUN   TestAFirstRunMakesNoBackup
+--- PASS: TestAFirstRunMakesNoBackup (0.09s)
+=== RUN   TestSavingOneSettingUsesTheIncrementalPath
+--- PASS: TestSavingOneSettingUsesTheIncrementalPath (0.16s)
+=== RUN   TestSavingOneDeviceValueUsesTheLocalShortcut
+--- PASS: TestSavingOneDeviceValueUsesTheLocalShortcut (0.07s)
+=== RUN   TestSavingSeveralFieldsAtOnceKeepsAll
+--- PASS: TestSavingSeveralFieldsAtOnceKeepsAll (0.03s)
+=== RUN   TestSessionImportCarriesNotesToHosts
+--- PASS: TestSessionImportCarriesNotesToHosts (0.02s)
+=== RUN   TestArchivePreviousKeepsTheReplacedBackup
+--- PASS: TestArchivePreviousKeepsTheReplacedBackup (0.00s)
+=== RUN   TestRestoreVersionChoicesPutTheNewestBackupFirst
+--- PASS: TestRestoreVersionChoicesPutTheNewestBackupFirst (0.02s)
+=== RUN   TestOldVersionRestoreOutranksNewerServerBackup
+--- PASS: TestOldVersionRestoreOutranksNewerServerBackup (0.03s)
+PASS
+ok  	motty/internal/workbench	1.821s

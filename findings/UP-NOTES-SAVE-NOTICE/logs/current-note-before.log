@@ -1,0 +1,22 @@
+=== RUN   TestNoteSaveNoticeLanguageRecovery
+=== RUN   TestNoteSaveNoticeLanguageRecovery/en
+    note_store_notice_test.go:79: first refusal en: detail="config store: load: sql: database is closed"; notice and cause painted
+    note_store_notice_test.go:114: recovered en: saved body verified; unsaved=false; old=false localized=false detail=""
+=== RUN   TestNoteSaveNoticeLanguageRecovery/zh-CN
+    note_store_notice_test.go:79: first refusal en: detail="config store: load: sql: database is closed"; notice and cause painted
+    note_store_notice_test.go:95: still refusing after language switch zh-CN: old=true localized=false localized cause=false
+    note_store_notice_test.go:97: notice did not follow language while preserving storage cause
+    note_store_notice_test.go:114: recovered zh-CN: saved body verified; unsaved=false; old=true localized=false detail="config store: load: sql: database is closed"
+    note_store_notice_test.go:116: successful save retained a storage refusal notice
+--- FAIL: TestNoteSaveNoticeLanguageRecovery (0.13s)
+    --- PASS: TestNoteSaveNoticeLanguageRecovery/en (0.08s)
+    --- FAIL: TestNoteSaveNoticeLanguageRecovery/zh-CN (0.05s)
+=== RUN   TestNoteSaveNoticeNoWriteIsNotRefusalOrRecovery
+    note_store_notice_test.go:160: no-write pause erased a real prior refusal
+--- FAIL: TestNoteSaveNoticeNoWriteIsNotRefusalOrRecovery (0.05s)
+=== RUN   TestNoteSaveNoticePreservesUnrelatedErrors
+    note_store_notice_test.go:196: recovery retained storage failure detail beside unrelated error
+--- FAIL: TestNoteSaveNoticePreservesUnrelatedErrors (0.04s)
+FAIL
+FAIL	motty/internal/workbench	0.239s
+FAIL

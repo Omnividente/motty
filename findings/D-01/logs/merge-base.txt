@@ -1,0 +1,85 @@
+=== RUN   TestDotD01HeadlessCoordinates
+=== RUN   TestDotD01HeadlessCoordinates/en/-2
+    zz_dot_d01_test.go:51: xy=(103.9,168.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={249 0} head={249 0} row={540 0} sort={0 0}→{0 1} selected=def123456789→def123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/en/-1
+    zz_dot_d01_test.go:51: xy=(103.9,169.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={249 0} head={249 0} row={579 0} sort={0 0}→{0 1} selected=def123456789→def123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/en/+0
+    zz_dot_d01_test.go:51: xy=(103.9,170.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={616 0} head={249 0} row={616 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/en/+1
+    zz_dot_d01_test.go:51: xy=(103.9,171.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={653 0} head={249 0} row={653 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/en/+2
+    zz_dot_d01_test.go:51: xy=(103.9,172.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={690 0} head={249 0} row={690 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/en/+3
+    zz_dot_d01_test.go:51: xy=(103.9,173.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={727 0} head={249 0} row={727 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/en/+4
+    zz_dot_d01_test.go:51: xy=(103.9,174.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={764 0} head={249 0} row={764 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/en/+5
+    zz_dot_d01_test.go:51: xy=(103.9,175.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={801 0} head={249 0} row={801 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/en/+12
+    zz_dot_d01_test.go:51: xy=(103.9,182.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={838 0} head={249 0} row={838 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-CN/-2
+    zz_dot_d01_test.go:51: xy=(103.9,168.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={249 0} head={249 0} row={875 0} sort={0 0}→{0 1} selected=def123456789→def123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-CN/-1
+    zz_dot_d01_test.go:51: xy=(103.9,169.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={249 0} head={249 0} row={912 0} sort={0 0}→{0 1} selected=def123456789→def123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-CN/+0
+    zz_dot_d01_test.go:51: xy=(103.9,170.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={949 0} head={249 0} row={949 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-CN/+1
+    zz_dot_d01_test.go:51: xy=(103.9,171.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={986 0} head={249 0} row={986 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-CN/+2
+    zz_dot_d01_test.go:51: xy=(103.9,172.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={1023 0} head={249 0} row={1023 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-CN/+3
+    zz_dot_d01_test.go:51: xy=(103.9,173.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={1060 0} head={249 0} row={1060 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-CN/+4
+    zz_dot_d01_test.go:51: xy=(103.9,174.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={1097 0} head={249 0} row={1097 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-CN/+5
+    zz_dot_d01_test.go:51: xy=(103.9,175.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={1134 0} head={249 0} row={1134 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-CN/+12
+    zz_dot_d01_test.go:51: xy=(103.9,182.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={1171 0} head={249 0} row={1171 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-TW/-2
+    zz_dot_d01_test.go:51: xy=(103.9,168.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={249 0} head={249 0} row={1208 0} sort={0 0}→{0 1} selected=def123456789→def123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-TW/-1
+    zz_dot_d01_test.go:51: xy=(103.9,169.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={249 0} head={249 0} row={1245 0} sort={0 0}→{0 1} selected=def123456789→def123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-TW/+0
+    zz_dot_d01_test.go:51: xy=(103.9,170.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={1282 0} head={249 0} row={1282 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-TW/+1
+    zz_dot_d01_test.go:51: xy=(103.9,171.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={1319 0} head={249 0} row={1319 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-TW/+2
+    zz_dot_d01_test.go:51: xy=(103.9,172.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={1356 0} head={249 0} row={1356 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-TW/+3
+    zz_dot_d01_test.go:51: xy=(103.9,173.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={1393 0} head={249 0} row={1393 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-TW/+4
+    zz_dot_d01_test.go:51: xy=(103.9,174.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={1430 0} head={249 0} row={1430 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-TW/+5
+    zz_dot_d01_test.go:51: xy=(103.9,175.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={1467 0} head={249 0} row={1467 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+=== RUN   TestDotD01HeadlessCoordinates/zh-TW/+12
+    zz_dot_d01_test.go:51: xy=(103.9,182.0) headY/H 135.0/40.0 rowY/H 170.0/38.0 hit={1504 0} head={249 0} row={1504 0} sort={0 0}→{0 0} selected=def123456789→abc123456789 first=abc123456789
+--- PASS: TestDotD01HeadlessCoordinates (1.19s)
+    --- PASS: TestDotD01HeadlessCoordinates/en/-2 (0.08s)
+    --- PASS: TestDotD01HeadlessCoordinates/en/-1 (0.04s)
+    --- PASS: TestDotD01HeadlessCoordinates/en/+0 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/en/+1 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/en/+2 (0.04s)
+    --- PASS: TestDotD01HeadlessCoordinates/en/+3 (0.04s)
+    --- PASS: TestDotD01HeadlessCoordinates/en/+4 (0.10s)
+    --- PASS: TestDotD01HeadlessCoordinates/en/+5 (0.19s)
+    --- PASS: TestDotD01HeadlessCoordinates/en/+12 (0.05s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-CN/-2 (0.04s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-CN/-1 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-CN/+0 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-CN/+1 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-CN/+2 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-CN/+3 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-CN/+4 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-CN/+5 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-CN/+12 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-TW/-2 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-TW/-1 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-TW/+0 (0.04s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-TW/+1 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-TW/+2 (0.04s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-TW/+3 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-TW/+4 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-TW/+5 (0.03s)
+    --- PASS: TestDotD01HeadlessCoordinates/zh-TW/+12 (0.03s)
+PASS
+ok  	motty/internal/workbench	1.215s

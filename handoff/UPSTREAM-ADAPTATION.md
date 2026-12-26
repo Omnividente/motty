@@ -1,0 +1,44 @@
+# UPSTREAM-ADAPTATION — перенос русификации на следующую официальную базу
+
+**ID:** UPSTREAM-ADAPTATION  
+**Приоритет:** P1 перед обновлением русской совместной ветки (новые ключи каталога и изменение смысла статуса); P2 для лингвистической и UI-адаптации.  
+**Статус:** READY_FOR_OMP — план переноса, не новый подтверждённый дефект текущей стабильной поставки.  
+**Последнее обновление:** 2026-12-26 (UTC).  
+**Исходный репозиторий:** [t8y2/motty](https://github.com/t8y2/motty). На момент проверки официальный `main` — [3a9b915463e3bfce07ccdd863c7099eaab32a1ea](https://github.com/t8y2/motty/commit/3a9b915463e3bfce07ccdd863c7099eaab32a1ea).  
+**Русские базы аудита:** [c65bef9a385e9e210c1684f76d74150c8182af9c](https://github.com/Omnividente/motty/commit/c65bef9a385e9e210c1684f76d74150c8182af9c), ветка `ru-upstream-i18n`, [PR #4212](https://github.com/t8y2/motty/pull/4212); [54e7f4ae36a1cd5e479637b33e7084a2ba69cc6c](https://github.com/Omnividente/motty/commit/54e7f4ae36a1cd5e479637b33e7084a2ba69cc6c), ветка `ru-stable` (официальная базовая версия [v0.5.9](https://github.com/t8y2/motty/releases/tag/v0.5.9), коммит `89eee9e1c6f4d63befab64857466b70a5ac6e4e2`); чистая общая база [f707faed24732484bf6bb3cb3bcfa1a675f764d3](https://github.com/t8y2/motty/commit/f707faed24732484bf6bb3cb3bcfa1a675f764d3).  
+**Закреплённые инструменты для этих проверок:** [Go 1.26.11](https://github.com/t8y2/motty/blob/3a9b915463e3bfce07ccdd863c7099eaab32a1ea/go.mod#L1-L5), [Viva 78261eeb053c2611a2fbbe61900691ad755a7dc0](https://github.com/vivaui/viva/commit/78261eeb053c2611a2fbbe61900691ad755a7dc0), [pin CI](https://github.com/t8y2/motty/blob/3a9b915463e3bfce07ccdd863c7099eaab32a1ea/.github/workflows/tests.yml#L32-L36).
+
+## 1. Новая модель сохранения редактора файлов
+
+Изменение [3a9b915](https://github.com/t8y2/motty/commit/3a9b915463e3bfce07ccdd863c7099eaab32a1ea) добавляет выбор окончаний строк, кодировки и отступов. Сравнение [старого FileWindowMessages](https://github.com/t8y2/motty/blob/f707faed24732484bf6bb3cb3bcfa1a675f764d3/internal/i18n/file_window.go#L3-L9) с [новым](https://github.com/t8y2/motty/blob/3a9b915463e3bfce07ccdd863c7099eaab32a1ea/internal/i18n/file_window.go#L3-L10) подтверждает изменения ключей. [Старый RU](https://github.com/Omnividente/motty/blob/c65bef9a385e9e210c1684f76d74150c8182af9c/internal/i18n/russian.go#L419-L450), [новый EN](https://github.com/t8y2/motty/blob/3a9b915463e3bfce07ccdd863c7099eaab32a1ea/internal/i18n/english.go#L191-L199), [новый zh-CN](https://github.com/t8y2/motty/blob/3a9b915463e3bfce07ccdd863c7099eaab32a1ea/internal/i18n/chinese.go#L191-L199).
+
+| Ключ | Предложенная RU-адаптация |
+| --- | --- |
+| `FileWindow.LineEnding` | «Окончания строк» (проверить ширину). |
+| `FileWindow.Indentation` | «Отступы». |
+| `FileWindow.MixedLineEnding` | «Смешанные». |
+| `FileWindow.EncodingDecode` | «Не удалось прочитать файл в этой кодировке. Выберите кодировку, в которой он сохранён». |
+| `FileWindow.EncodingChanged` | Удалить устаревшее поле после перехода на новую структуру. Не удалять на старой базе. |
+| `FileWindow.Saved` | «Файл сохранён». Старое обещание об отсутствии изменений кодировки, BOM и окончаний строк больше неприменимо. |
+
+Последнее важно не только для интерфейса: новый выбор [chooseLineEnding](https://github.com/t8y2/motty/blob/3a9b915463e3bfce07ccdd863c7099eaab32a1ea/internal/workbench/file_documents.go#L935-L956) меняет окончания строк при сохранении; ошибка декодирования [отличается](https://github.com/t8y2/motty/blob/3a9b915463e3bfce07ccdd863c7099eaab32a1ea/internal/workbench/file_documents.go#L534-L537) от невозможности определить исходную кодировку. Существующая русская строка корректна для старого поведения и не является основанием для исправления на старой стабильной базе.
+
+При переносе расширить новый [TestDocumentFooterFitsAcrossWidthsAndStates](https://github.com/t8y2/motty/blob/3a9b915463e3bfce07ccdd863c7099eaab32a1ea/internal/workbench/file_syntax_test.go#L316-L395) на RU, сохранить EN/zh-CN, по возможности zh-TW. Он проверяет наличие доступных элементов управления по геометрии, ширины 640–1300, масштаб 100/150/200%, локальные и удалённые файлы, Markdown и недекодированный документ. Взаимодействие проверить отдельно: выбор LF/CRLF/CR, смешанные окончания, смена кодировки и повторная загрузка, невозможность декодировать синтетический файл, сохранение без ложного обещания о формате. Существующие тесты на эти состояния: [file_documents_format_test.go](https://github.com/t8y2/motty/blob/3a9b915463e3bfce07ccdd863c7099eaab32a1ea/internal/workbench/file_documents_format_test.go). Не ограничиваться проверкой непустых сообщений или снимком экрана.
+
+## 2. Обновлённая китайская редактура и локализованные ветвления
+
+Изменение [0c3c6d48e4eec7d1414d6b8672d584e76d062237](https://github.com/t8y2/motty/commit/0c3c6d48e4eec7d1414d6b8672d584e76d062237) меняет китайский текст, пунктуацию, ряд UI-описаний и поисковые алиасы. Оно уже присутствует в проверенном новом main.
+
+- [outbound_proxy_profiles.go](https://github.com/t8y2/motty/blob/3a9b915463e3bfce07ccdd863c7099eaab32a1ea/internal/workbench/outbound_proxy_profiles.go#L459-L476): новая проверка `state.language != i18n.English` выбирает полноширинную китайскую запятую для всех неанглийских языков. При добавлении RU она ошибочно охватит русский. Узко ограничить её `i18n.Chinese` и `i18n.TraditionalChinese`; RU оставить типографику с разделителем согласно существующей [русской базе](https://github.com/Omnividente/motty/blob/c65bef9a385e9e210c1684f76d74150c8182af9c/internal/workbench/outbound_proxy_profiles.go#L458-L471). Проверить EN, обе китайские локали и RU, при нуле и положительном числе использований профиля; использовать синтетические данные. Это риск предстоящего переноса, не доказанный дефект старого релиза.
+- [ai_route_panel.go](https://github.com/t8y2/motty/blob/3a9b915463e3bfce07ccdd863c7099eaab32a1ea/internal/workbench/ai_route_panel.go#L52-L60): обновлена китайская пунктуация времени следующей проверки. Не потерять [третий, русский аргумент](https://github.com/Omnividente/motty/blob/c65bef9a385e9e210c1684f76d74150c8182af9c/internal/workbench/ai_route_panel.go#L52-L61), не менять логику проверки.
+- [settings_search.go](https://github.com/t8y2/motty/blob/3a9b915463e3bfce07ccdd863c7099eaab32a1ea/internal/workbench/settings_search.go#L629-L635) добавляет поисковые алиасы локальной оболочки, а [строки 724–733](https://github.com/t8y2/motty/blob/3a9b915463e3bfce07ccdd863c7099eaab32a1ea/internal/workbench/settings_search.go#L721-L733) — StrictHostKeyChecking/accept-new. Сохранить канонические англоязычные термины и RU-алиасы, а также существующую отдельную обработку русского keepalive ([совместная ветка](https://github.com/Omnividente/motty/blob/c65bef9a385e9e210c1684f76d74150c8182af9c/internal/workbench/settings_search.go#L681-L691)). Убрать риск регрессии поиска при конфликте, а не удалять намеренно многоязычные алиасы из общего индекса.
+- В этом же коммите ряд подсказок перестаёт выводиться отдельной строкой (локальный старт, сохранение окон, область внешнего вида, ширина вкладок, прозрачность, очистка истории, порт SSH, автозапуск, список профилей). Не восстанавливать автоматически старое описание только из-за изменения китайской формулировки; проверить видимую подпись, путь поиска и работу управляющего элемента во всех локалях. Изменения показаны в точном [diff 0c3c6d48](https://github.com/t8y2/motty/commit/0c3c6d48e4eec7d1414d6b8672d584e76d062237).
+
+## 3. Ожидаемое действие OMP
+
+1. Перед переносом заново зафиксировать официальный main, стабильный тег, точные SHA русских веток, Go и Viva; проверить открытые PR, комментарии и существующие исправления.
+2. Следовать [MAINTAINING_RU.md на проверенной стабильной базе](https://github.com/Omnividente/motty/blob/54e7f4ae36a1cd5e479637b33e7084a2ba69cc6c/MAINTAINING_RU.md). Сохранять отдельные базы совместной локализации и поставки; не подтягивать новый main в ru-stable ради этих рисков.
+3. На отдельной ветке обновить соответствующие поля, разрешить конфликты локализованных ветвлений, дополнить тесты поисковых сценариев и нового редактора. Проверить структурную полноту, форматы, appaudit, UI/доступность и предусмотренные проектом пакетные проверки на точной ревизии.
+4. Вернуть статус и результаты OMP в служебный обмен. Не открывать дубли уже выполняемой работы и не присваивать ACCEPTED/INTEGRATED/RELEASED без подтверждения.
+
+**Доказательства и ограничения:** сверены точные публичные исходники и два diff; указанные пункты требуют адаптации при переносе локализации. На новой базе с перенесённым RU текущий пакет не выполнял runtime-проверки; патча и новых логов для этой темы нет, не представлять её как доказанный дефект старого RU. Общее исправление заметок ведётся независимо в [UP-NOTES-SAVE-NOTICE](../findings/UP-NOTES-SAVE-NOTICE/README.md) и не включается в PR русификации.

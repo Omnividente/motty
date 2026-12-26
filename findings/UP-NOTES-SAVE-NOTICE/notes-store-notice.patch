@@ -1,0 +1,428 @@
+diff --git a/internal/workbench/backup_ui.go b/internal/workbench/backup_ui.go
+index 34ec58b..412f3fc 100644
+--- a/internal/workbench/backup_ui.go
++++ b/internal/workbench/backup_ui.go
+@@ -214,7 +214,11 @@ func (state *State) backupDocument() (backup.Document, error) {
+ 	}
+ 	state.save()
+ 	if state.hasUnsavedNotes() {
+-		return backup.Document{}, errors.New(state.notes.error)
++		message := state.notes.error
++		if message == "" && state.notes.saveDetail != "" {
++			message = state.noteSaveFailure()
++		}
++		return backup.Document{}, errors.New(message)
+ 	}
+ 	if state.config == nil {
+ 		return backup.Document{}, errors.New(state.messages.Tools.SyncErrNoStore)
+diff --git a/internal/workbench/note_store_notice_test.go b/internal/workbench/note_store_notice_test.go
+new file mode 100644
+index 0000000..5d3d195
+--- /dev/null
++++ b/internal/workbench/note_store_notice_test.go
+@@ -0,0 +1,202 @@
++package workbench
++
++import (
++	"strings"
++	"testing"
++
++	"github.com/vivaui/viva/app"
++	"github.com/vivaui/viva/text"
++	"motty/internal/configstore"
++	"motty/internal/i18n"
++)
++
++func noteNoticeFixture(t *testing.T) (*State, *app.Driver) {
++	t.Helper()
++	state := newTestState(t, freshOptions(t))
++	state.Click(hitNotes)
++	state.Click(hitNoteAdd)
++	if state.notes.selected == "" || len(state.notes.list) != 1 {
++		t.Fatal("fixture did not create an actual note")
++	}
++	if err := state.saveWithResult(); err != nil {
++		t.Fatalf("initial fixture save: %v", err)
++	}
++	return state, modalEventDriverSize(t, state, 1400, 900)
++}
++
++// A real SQLite handle refuses the operation. Only a spare handle on the
++// test-only database is closed; the healthy original handle is left untouched
++// to model recovery on the same connection/state snapshot.
++func noteNoticeRefusal(t *testing.T, state *State) *configstore.Store {
++	t.Helper()
++	good := state.config
++	bad, err := configstore.Open(state.options.StatePath, configFormat)
++	if err != nil {
++		t.Fatal(err)
++	}
++	if err = bad.Close(); err != nil {
++		t.Fatal(err)
++	}
++	state.config = bad
++	t.Cleanup(func() { state.config = good })
++	return good
++}
++
++func paintedNoteText(t *testing.T, driver *app.Driver) string {
++	t.Helper()
++	if err := driver.Paint(); err != nil {
++		t.Fatal(err)
++	}
++	var out strings.Builder
++	for _, text := range driver.Snapshot().Texts {
++		out.WriteString(text.Value)
++		out.WriteByte('\n')
++	}
++	return out.String()
++}
++
++func TestNoteSaveNoticeLanguageRecovery(t *testing.T) {
++	targets := []i18n.Language{i18n.English, i18n.Chinese}
++	for _, language := range settingsLanguageChoices {
++		if language.String() == "ru" {
++			targets = append(targets, language)
++		}
++	}
++	for _, target := range targets {
++		t.Run(target.String(), func(t *testing.T) {
++			state, driver := noteNoticeFixture(t)
++			good := noteNoticeRefusal(t, state)
++			state.notes.body.Insert("synthetic unsaved note body")
++			if err := state.saveWithResult(); err == nil {
++				t.Fatal("controlled refusal not reached")
++			}
++			originalNotice := state.noteSaveFailure()
++			detail := state.notes.saveDetail
++			before := paintedNoteText(t, driver)
++			if !state.hasUnsavedNotes() || detail == "" || !strings.Contains(before, originalNotice) || !strings.Contains(before, "Cause: ") || !strings.Contains(before, detail) {
++				t.Fatalf("first refusal not visibly established: detail=%q unsaved=%v", detail, state.hasUnsavedNotes())
++			}
++			t.Logf("first refusal en: detail=%q; notice and cause painted", detail)
++			if target != i18n.English {
++				state.Click(hitSettings)
++				clickSettingsChoice(t, state, state.settingsLanguageLabel(target))
++				if state.language != target {
++					t.Fatalf("settings language click failed: %v", state.language)
++				}
++				state.Click(hitNotes)
++				if state.activeSection != sectionNotes || !state.hasUnsavedNotes() {
++					t.Fatal("note view or pending edit lost on switching")
++				}
++				localizedCause := map[string]string{"zh-CN": "原因：", "ru": "Причина: "}[target.String()]
++				after := paintedNoteText(t, driver)
++				old := strings.Contains(after, originalNotice)
++				localized := strings.Contains(after, state.noteSaveFailure())
++				cause := strings.Contains(after, localizedCause) && strings.Contains(after, detail)
++				t.Logf("still refusing after language switch %s: old=%v localized=%v localized cause=%v", target, old, localized, cause)
++				if old || !localized || !cause {
++					t.Errorf("notice did not follow language while preserving storage cause")
++				}
++			}
++			state.config = good
++			if err := state.saveWithResult(); err != nil {
++				t.Fatalf("recovery write failed: %v", err)
++			}
++			if state.hasUnsavedNotes() {
++				t.Fatal("recovery did not clear pending edit")
++			}
++			saved, _, err := loadState(state.options.StatePath)
++			if err != nil || len(saved.Notes) != 1 || saved.Notes[0].Body != "synthetic unsaved note body" {
++				t.Fatalf("saved body not recovered: err=%v notes=%d", err, len(saved.Notes))
++			}
++			after := paintedNoteText(t, driver)
++			old := strings.Contains(after, originalNotice)
++			localized := strings.Contains(after, state.noteSaveFailure())
++			t.Logf("recovered %s: saved body verified; unsaved=false; old=%v localized=%v detail=%q", target, old, localized, state.notes.saveDetail)
++			if old || localized || state.notes.saveDetail != "" {
++				t.Error("successful save retained a storage refusal notice")
++			}
++		})
++	}
++}
++
++func TestNoteSaveNoticeNoWriteIsNotRefusalOrRecovery(t *testing.T) {
++	state, driver := noteNoticeFixture(t)
++	state.pauseSave++
++	state.notes.body.Insert("paused edit")
++	if err := state.saveWithResult(); err == nil {
++		t.Fatal("paused save unexpectedly reached store")
++	}
++	if state.notes.saveDetail != "" || strings.Contains(paintedNoteText(t, driver), state.noteSaveFailure()) {
++		state.pauseSave--
++		t.Fatal("pause invented storage refusal")
++	}
++	state.pauseSave--
++	if err := state.saveWithResult(); err != nil {
++		t.Fatal(err)
++	}
++	state.notes.body.SetMarkedText("composing", text.Range{})
++	if _, ok := state.notes.body.Composition(); !ok {
++		t.Fatal("IME fixture not composing")
++	}
++	_ = state.saveWithResult()
++	if state.notes.saveDetail != "" || strings.Contains(paintedNoteText(t, driver), state.noteSaveFailure()) {
++		t.Fatal("unflushed IME invented storage refusal")
++	}
++	state.notes.body.CancelComposition()
++	if err := state.saveWithResult(); err != nil {
++		t.Fatal(err)
++	}
++	good := noteNoticeRefusal(t, state)
++	state.notes.body.Insert("refused edit")
++	if err := state.saveWithResult(); err == nil || state.notes.saveDetail == "" {
++		t.Fatal("real refusal not reached")
++	}
++	state.config = good
++	state.pauseSave++
++	if err := state.saveWithResult(); err == nil {
++		t.Fatal("paused retry unexpectedly reached store")
++	}
++	if state.notes.saveDetail == "" || !strings.Contains(paintedNoteText(t, driver), state.noteSaveFailure()) {
++		t.Error("no-write pause erased a real prior refusal")
++	}
++	state.pauseSave--
++	if err := state.saveWithResult(); err != nil {
++		t.Fatal(err)
++	}
++	if state.notes.saveDetail != "" || strings.Contains(paintedNoteText(t, driver), state.noteSaveFailure()) {
++		t.Error("successful write did not remove prior refusal")
++	}
++}
++
++func TestNoteSaveNoticePreservesUnrelatedErrors(t *testing.T) {
++	state, driver := noteNoticeFixture(t)
++	good := noteNoticeRefusal(t, state)
++	state.notes.body.Insert("refused edit")
++	if err := state.saveWithResult(); err == nil || state.notes.saveDetail == "" {
++		t.Fatal("real refusal not reached")
++	}
++	const viewError = "synthetic unrelated view error"
++	const draftError = "synthetic unrelated draft validation"
++	state.notes.error = viewError
++	state.notes.problem = draftError
++	if err := state.saveWithResult(); err == nil {
++		t.Fatal("controlled refusal not reached on retry")
++	}
++	if state.notes.error != viewError || state.notes.problem != draftError || !strings.Contains(paintedNoteText(t, driver), draftError) {
++		t.Fatal("storage failure overwrote or displaced unrelated error")
++	}
++	state.config = good
++	if err := state.saveWithResult(); err != nil {
++		t.Fatal(err)
++	}
++	if state.notes.error != viewError || state.notes.problem != draftError || !strings.Contains(paintedNoteText(t, driver), draftError) {
++		t.Fatal("recovery removed or displaced unrelated error")
++	}
++	if state.notes.saveDetail != "" || strings.Contains(paintedNoteText(t, driver), state.noteSaveFailure()) {
++		t.Error("recovery retained storage failure detail beside unrelated error")
++	}
++	state.notes.problem = ""
++	if !strings.Contains(paintedNoteText(t, driver), viewError) {
++		t.Error("unrelated view error no longer available")
++	}
++}
+diff --git a/internal/workbench/notes.go b/internal/workbench/notes.go
+index cd654d5..95f9687 100644
+--- a/internal/workbench/notes.go
++++ b/internal/workbench/notes.go
+@@ -169,13 +169,41 @@ func (s *State) noteText(en, zh string) string {
+ 	return en
+ }
+ 
+-// noteSaveFailure is the one wording for a note change that did not reach the
+-// store. The paths that set the notice and the path that clears it compare
+-// against this, so they cannot drift apart and leave a stale warning behind.
++// noteSaveFailure describes a storage refusal in the current interface language.
+ func (s *State) noteSaveFailure() string {
+ 	return s.noteText("Unable to save notes; changes retained in this window.", "无法保存笔记，更改已保留在此窗口中。")
+ }
+ 
++// noteNotice resolves a storage refusal at paint time. A draft's own
++// validation problem still takes precedence, and storage failures do not
++// overwrite unrelated view errors.
++func (s *State) noteNotice(n *notesUI) (message, detail string) {
++	if d := n.noteDraft; d != nil {
++		if d.problem != "" {
++			return d.problem, ""
++		}
++		if d.saveRefused {
++			return s.noteSaveFailure(), s.notes.saveDetail
++		}
++	}
++	if n.error != "" {
++		return n.error, ""
++	}
++	if n.saveDetail != "" {
++		return s.noteSaveFailure(), n.saveDetail
++	}
++	return "", ""
++}
++
++// clearNoteSaveRefusal is called when note storage has recovered; unrelated
++// draft and view errors belong to their own operations.
++func (s *State) clearNoteSaveRefusal() {
++	for _, d := range s.noteDrafts() {
++		d.saveRefused = false
++	}
++	s.notes.saveDetail = ""
++}
++
+ // logNoteSaveFailure puts the store's refusal in the diagnostics log. The
+ // notice names the cause on screen, but a report that arrives after the window
+ // is gone can only be traced through the log.
+diff --git a/internal/workbench/notes_commit.go b/internal/workbench/notes_commit.go
+index c78a84a..eee27f6 100644
+--- a/internal/workbench/notes_commit.go
++++ b/internal/workbench/notes_commit.go
+@@ -336,6 +336,7 @@ func (s *State) acceptNoteCommit(n savedNote, payload, local []byte) {
+ 		replaceNoteEditorValue(&d.tags, strings.Join(n.Tags, ", "))
+ 		d.draft = n
+ 		d.problem = ""
++		d.saveRefused = false
+ 	}
+ 	if n.Link == nil {
+ 		key := configstore.Key{Kind: "note", ID: n.ID}
+@@ -353,6 +354,9 @@ func (s *State) acceptNoteCommit(n savedNote, payload, local []byte) {
+ 	} else {
+ 		s.lastSaved.Notes[i] = n
+ 	}
++	if s.notes.saveDetail != "" && !s.hasUnsavedNotes() {
++		s.clearNoteSaveRefusal()
++	}
+ }
+ func (s *State) acceptLinkedLocal(raw []byte, id string) {
+ 	// Advance only this note's raw baseline, preserving unrelated local baselines.
+diff --git a/internal/workbench/notes_drafts.go b/internal/workbench/notes_drafts.go
+index 8faddd9..afa1f6b 100644
+--- a/internal/workbench/notes_drafts.go
++++ b/internal/workbench/notes_drafts.go
+@@ -18,6 +18,7 @@ type noteDraft struct {
+ 	observed          string
+ 	lastChange        time.Duration
+ 	problem           string
++	saveRefused       bool
+ 	owner             *notesUI
+ }
+ 
+diff --git a/internal/workbench/notes_page.go b/internal/workbench/notes_page.go
+index 0c463c4..f34192f 100644
+--- a/internal/workbench/notes_page.go
++++ b/internal/workbench/notes_page.go
+@@ -862,12 +862,9 @@ func (s *State) declareNoteEditorBody(n *notesUI, width float32, window bool) {
+ 	if mode != notePreview {
+ 		s.declareNoteFormatting(n, width, window)
+ 	}
+-	if message := n.error; message != "" || n.problem != "" {
+-		if n.problem != "" {
+-			message = n.problem
+-		}
++	if message, detail := s.noteNotice(n); message != "" {
+ 		ui.Text(message).FontSize(12).Color(s.pal.danger).MarginSides(0, 16, 0, 16)
+-		if detail := n.saveDetail; detail != "" && message == s.noteSaveFailure() {
++		if detail != "" {
+ 			ui.Text(s.noteText("Cause: ", "原因：")+detail).FontSize(11).Color(s.pal.muted).MarginSides(0, 16, 0, 16)
+ 		}
+ 	}
+diff --git a/internal/workbench/notes_sidebar_page.go b/internal/workbench/notes_sidebar_page.go
+index e96febc..00d6794 100644
+--- a/internal/workbench/notes_sidebar_page.go
++++ b/internal/workbench/notes_sidebar_page.go
+@@ -140,11 +140,7 @@ func (s *State) declareNoteSidebarEditor(n *notesUI, width float32) {
+ 		if mode != notePreview {
+ 			s.declareNoteFormattingFlow(n)
+ 		}
+-		if n.error != "" || n.problem != "" {
+-			message := n.error
+-			if n.problem != "" {
+-				message = n.problem
+-			}
++		if message, _ := s.noteNotice(n); message != "" {
+ 			ui.TextSelectionArea(&n.errorSelection).Children(func() {
+ 				ui.Text(message).FontSize(11).Color(s.pal.danger).MarginSides(4, 0, 0, 0)
+ 			})
+diff --git a/internal/workbench/notes_view.go b/internal/workbench/notes_view.go
+index 9fdbc38..9cf8f47 100644
+--- a/internal/workbench/notes_view.go
++++ b/internal/workbench/notes_view.go
+@@ -217,7 +217,6 @@ func (s *State) commitNoteInline(n *notesUI) bool {
+ 	v.inlineID = ""
+ 	v.inlineNew = false
+ 	n.error = ""
+-	n.saveDetail = ""
+ 	s.noteTokens()
+ 	s.save()
+ 	return true
+diff --git a/internal/workbench/notes_window.go b/internal/workbench/notes_window.go
+index 322cea0..8be17e2 100644
+--- a/internal/workbench/notes_window.go
++++ b/internal/workbench/notes_window.go
+@@ -230,10 +230,7 @@ func (s *State) declareNoteWindowBody(n *notesUI, width float32) {
+ 	if mode != notePreview {
+ 		s.declareNoteFormatting(n, width, true)
+ 	}
+-	if message := n.error; message != "" || n.problem != "" {
+-		if n.problem != "" {
+-			message = n.problem
+-		}
++	if message, _ := s.noteNotice(n); message != "" {
+ 		ui.Text(message).FontSize(12).Color(s.pal.danger)
+ 	}
+ 	s.declareNoteLinkNotice(n, width, 0, 0)
+diff --git a/internal/workbench/persist.go b/internal/workbench/persist.go
+index 9b78b4a..c91d40c 100644
+--- a/internal/workbench/persist.go
++++ b/internal/workbench/persist.go
+@@ -1230,36 +1230,26 @@ func (state *State) saveWithResultModeRecovery(flushSync, refreshConflict, notif
+ 		return errAppLocked
+ 	}
+ 	defer func() {
+-		message := state.noteSaveFailure()
+ 		// Pending note text is not by itself a failure: a draft inside an IME
+ 		// composition is deliberately left unflushed by flushNoteBuffer, and a
+-		// save made through pauseSave never reached the store. Only a write the
+-		// store actually refused may claim the notes could not be saved.
+-		failed := saveErr != nil && state.config != nil && state.pauseSave == 0 && state.hasUnsavedNotes()
+-		for id, d := range state.noteDrafts() {
+-			if state.noteIndex(id) < 0 {
+-				continue
+-			}
+-			if !failed && d.problem == message {
+-				d.problem = ""
++		// save made through pauseSave never reached the store. Only an operation
++		// the store actually refused may claim the notes could not be saved.
++		available := state.config != nil && state.pauseSave == 0
++		if !available {
++			return
++		}
++		if saveErr != nil && state.hasUnsavedNotes() {
++			for id, d := range state.noteDrafts() {
++				if state.noteIndex(id) >= 0 && d.problem == "" {
++					d.saveRefused = true
++				}
+ 			}
+-			if failed && d.problem == "" {
+-				d.problem = message
++			if state.notes.saveDetail == "" {
++				state.logNoteSaveFailure(saveErr)
+ 			}
+-		}
+-		// The store's own words go beside the notice, so the user and a report
+-		// can tell a full disk from a locked or read-only database. They are
+-		// cleared with the notice they belong to.
+-		switch {
+-		case failed && state.notes.error == "":
+-			state.notes.error = message
+-			state.notes.saveDetail = saveErr.Error()
+-			state.logNoteSaveFailure(saveErr)
+-		case failed && state.notes.error == message:
+ 			state.notes.saveDetail = saveErr.Error()
+-		case !failed && state.notes.error == message:
+-			state.notes.error = ""
+-			state.notes.saveDetail = ""
++		} else if saveErr == nil && state.notes.saveDetail != "" && !state.hasUnsavedNotes() {
++			state.clearNoteSaveRefusal()
+ 		}
+ 	}()
+ 	defer func() {

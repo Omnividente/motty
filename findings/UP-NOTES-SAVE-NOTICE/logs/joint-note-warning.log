@@ -1,0 +1,23 @@
+=== RUN   TestDotNoteSaveNoticeAfterLanguageRecovery
+=== RUN   TestDotNoteSaveNoticeAfterLanguageRecovery/en
+    zz_dot_note_switch_test.go:65: first refusal: language=en, notice="Unable to save notes; changes retained in this window.", detail="config store: load: sql: database is closed", cause painted=true
+    zz_dot_note_switch_test.go:101: recovered: language=en, unsaved=false, saved body confirmed, error="", detail="", stale notice painted=false
+=== RUN   TestDotNoteSaveNoticeAfterLanguageRecovery/zh-CN
+    zz_dot_note_switch_test.go:65: first refusal: language=en, notice="Unable to save notes; changes retained in this window.", detail="config store: load: sql: database is closed", cause painted=true
+    zz_dot_note_switch_test.go:85: while refusing after language switch: language=zh-CN, message="Unable to save notes; changes retained in this window.", expected="无法保存笔记，更改已保留在此窗口中。", old notice painted=true, localized cause painted=false
+    zz_dot_note_switch_test.go:87: save refusal cause vanished after language switch from English to zh-CN
+    zz_dot_note_switch_test.go:101: recovered: language=zh-CN, unsaved=false, saved body confirmed, error="Unable to save notes; changes retained in this window.", detail="config store: load: sql: database is closed", stale notice painted=true
+    zz_dot_note_switch_test.go:103: successful recovery retained stale old-language save refusal
+=== RUN   TestDotNoteSaveNoticeAfterLanguageRecovery/ru
+    zz_dot_note_switch_test.go:65: first refusal: language=en, notice="Unable to save notes; changes retained in this window.", detail="config store: load: sql: database is closed", cause painted=true
+    zz_dot_note_switch_test.go:85: while refusing after language switch: language=ru, message="Unable to save notes; changes retained in this window.", expected="Не удалось сохранить заметки. Изменения остались в этом окне.", old notice painted=true, localized cause painted=false
+    zz_dot_note_switch_test.go:87: save refusal cause vanished after language switch from English to ru
+    zz_dot_note_switch_test.go:101: recovered: language=ru, unsaved=false, saved body confirmed, error="Unable to save notes; changes retained in this window.", detail="config store: load: sql: database is closed", stale notice painted=true
+    zz_dot_note_switch_test.go:103: successful recovery retained stale old-language save refusal
+--- FAIL: TestDotNoteSaveNoticeAfterLanguageRecovery (0.21s)
+    --- PASS: TestDotNoteSaveNoticeAfterLanguageRecovery/en (0.08s)
+    --- FAIL: TestDotNoteSaveNoticeAfterLanguageRecovery/zh-CN (0.07s)
+    --- FAIL: TestDotNoteSaveNoticeAfterLanguageRecovery/ru (0.06s)
+FAIL
+FAIL	motty/internal/workbench	0.233s
+FAIL
