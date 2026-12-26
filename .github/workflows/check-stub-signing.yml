@@ -1,0 +1,18 @@
+name: Native macOS development helper check
+on:
+  push:
+    branches: [ci/check-macos-dev-signing]
+permissions:
+  contents: read
+jobs:
+  stubs:
+    runs-on: macos-15
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check the development helper with stub identities only
+        run: |
+          sw_vers
+          /bin/bash tools/macos_dev_signing_test.sh
