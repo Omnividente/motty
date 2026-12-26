@@ -4,20 +4,20 @@
 
 Неофициальная сборка [Motty](https://github.com/t8y2/motty) с русским интерфейсом для Windows и Linux. В одном окне можно открыть терминал, подключиться по SSH, передать файлы по SFTP, настроить проброс портов и работать с удалённым рабочим столом по RDP или VNC.
 
-[Выпуски и загрузка](https://github.com/Omnividente/motty/releases) · [Сообщить об ошибке перевода](https://github.com/Omnividente/motty/issues/new?template=translation.md) · [PR № 4212 в Motty](https://github.com/t8y2/motty/pull/4212) · [Original README](https://github.com/t8y2/motty/blob/v0.5.8/README.md)
+[Выпуски и загрузка](https://github.com/Omnividente/motty/releases) · [Сообщить об ошибке перевода](https://github.com/Omnividente/motty/issues/new?template=translation.md) · [PR № 4212 в Motty](https://github.com/t8y2/motty/pull/4212) · [Original README](https://github.com/t8y2/motty/blob/v0.5.9/README.md)
 
 ![Хосты по группам, фильтры и быстрые действия](docs/ru/hosts.png)
 
 ## Как запустить
 
-Ветка `ru-stable` основана на [Motty v0.5.8](https://github.com/t8y2/motty/releases/tag/v0.5.8). Архивы появляются на странице выпусков только после проверки. Пока полная проверка `go test -race ./...` выявляет гонки данных, в том числе на исходной версии Motty, архивы остаются в закрытом черновике. Кнопки **Source code** на GitHub скачивают исходники, а не готовую программу.
+Ветка `ru-stable` основана на [Motty v0.5.9](https://github.com/t8y2/motty/releases/tag/v0.5.9). Архивы появляются на странице выпусков только после проверки. Пока полная проверка `go test -race ./...` выявляет гонки данных, в том числе на исходной версии Motty, архивы остаются в закрытом черновике. Кнопки **Source code** на GitHub скачивают исходники, а не готовую программу.
 
 | Платформа | Архив | Запуск |
 | --- | --- | --- |
-| Windows 10/11 x64 | `terminal-ru-v0.5.8-r1-windows-amd64-portable.zip` | Распакуйте весь ZIP в отдельную папку и откройте `motty.exe`. |
-| Linux x86-64 | `terminal-ru-v0.5.8-r1-linux-amd64.tar.gz` | Распакуйте архив командой `tar -xzf terminal-ru-v0.5.8-r1-linux-amd64.tar.gz`, перейдите в созданную папку и запустите `./motty`. Нужен X11 или Wayland с GTK 3. |
+| Windows 10/11 x64 | `terminal-ru-v0.5.9-r1-windows-amd64-portable.zip` | Распакуйте весь ZIP в отдельную папку и откройте `motty.exe`. |
+| Linux x86-64 | `terminal-ru-v0.5.9-r1-linux-amd64.tar.gz` | Распакуйте архив командой `tar -xzf terminal-ru-v0.5.9-r1-linux-amd64.tar.gz`, перейдите в созданную папку и запустите `./motty`. Нужен X11 или Wayland с GTK 3. |
 
-Сборки не подписаны. Перед запуском сравните SHA-256 архива со строкой в `SHA256SUMS` из того же выпуска. В PowerShell используйте `Get-FileHash .\terminal-ru-v0.5.8-r1-windows-amd64-portable.zip -Algorithm SHA256`, в Linux — `sha256sum terminal-ru-v0.5.8-r1-linux-amd64.tar.gz`. Если значения расходятся, не запускайте программу. Контрольная сумма помогает обнаружить повреждение файла, но не заменяет подпись издателя. В `build-info.json` указаны коммиты исходников и версии инструментов.
+Сборки не подписаны. Перед запуском сравните SHA-256 архива со строкой в `SHA256SUMS` из того же выпуска. В PowerShell используйте `Get-FileHash .\terminal-ru-v0.5.9-r1-windows-amd64-portable.zip -Algorithm SHA256`, в Linux — `sha256sum terminal-ru-v0.5.9-r1-linux-amd64.tar.gz`. Если значения расходятся, не запускайте программу. Контрольная сумма помогает обнаружить повреждение файла, но не заменяет подпись издателя. В `build-info.json` указаны коммиты исходников и версии инструментов.
 
 ## Как выбрать язык
 
@@ -57,8 +57,8 @@
 
 - [`ru-upstream-i18n`](https://github.com/Omnividente/motty/tree/ru-upstream-i18n) — перевод и тесты для основной ветки Motty, без оформления и механизма выпуска форка. Предлагайте правки к переводу в [PR № 4212](https://github.com/t8y2/motty/pull/4212).
 - [`ru-stable`](https://github.com/Omnividente/motty/tree/ru-stable) — перевод для стабильной версии, собственные значки и ручное обновление. [Как собрать и проверить](MAINTAINING_RU.md).
-- [`main`](https://github.com/Omnividente/motty/tree/main) — исходный код без изменений форка. [Документация Motty](https://github.com/t8y2/motty/tree/v0.5.8/docs).
+- [`main`](https://github.com/Omnividente/motty/tree/main) — исходный код без изменений форка. [Документация Motty](https://github.com/t8y2/motty/tree/v0.5.9/docs).
 
-Русский каталог подготовлен по английским и китайским текстам Motty. [@vsnetkov проверил перевод и предложил 18 правок](https://github.com/t8y2/motty/issues/4184#issuecomment-8085851368). Они вошли в обе ветки после редактуры. Он также нашёл обрезанные подписи на панели контейнеров. Для своего прототипа @vsnetkov использовал перевод из [PR № 90 от @Ezreal-byte](https://github.com/t8y2/motty/pull/90) ([версия каталога](https://github.com/t8y2/motty/tree/b3362fd5b1635da17e2401310d015400649a581c)).
+Русский каталог подготовлен по английским и китайским текстам Motty. [@vsnetkov проверил перевод и предложил 18 правок](https://github.com/t8y2/motty/issues/4184#issuecomment-8085851368). Они вошли в обе ветки после редактуры. Он также [предложил исправить вёрстку панели контейнеров](https://github.com/t8y2/motty/pull/4212#issuecomment-8086093461) и сократить подписи двух кнопок. Для своего прототипа @vsnetkov использовал перевод из [PR № 90 от @Ezreal-byte](https://github.com/t8y2/motty/pull/90) ([версия каталога](https://github.com/t8y2/motty/tree/b3362fd5b1635da17e2401310d015400649a581c)).
 
-Авторы исходной программы — [разработчики Motty](https://github.com/t8y2/motty/graphs/contributors). Код распространяется по [Apache License 2.0](LICENSE). Название и логотип Motty не входят в лицензию на код. Terminal RU не является официальным выпуском проекта. См. [NOTICE](NOTICE), [лицензии сторонних компонентов](THIRD_PARTY_NOTICES.md) и [лицензию Viva](https://github.com/vivaui/viva/blob/6b28f1fdb35661e81a0fc801eb8c5b393d9118d4/LICENSE).
+Авторы исходной программы — [разработчики Motty](https://github.com/t8y2/motty/graphs/contributors). Код распространяется по [Apache License 2.0](LICENSE). Название и логотип Motty не входят в лицензию на код. Terminal RU не является официальным выпуском проекта. См. [NOTICE](NOTICE), [лицензии сторонних компонентов](THIRD_PARTY_NOTICES.md) и [лицензию Viva](https://github.com/vivaui/viva/blob/78261eeb053c2611a2fbbe61900691ad755a7dc0/LICENSE).
