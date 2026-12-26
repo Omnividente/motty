@@ -36,7 +36,7 @@ func pack(dir, output string) error {
 	if err != nil {
 		return err
 	}
-	if m.App.Name != "Terminal RU" || m.App.Executable != "motty" || m.App.Version != "0.5.8" ||
+	if m.App.Name != "Terminal RU" || m.App.Executable != "motty" || m.App.Version != "0.5.9" ||
 		m.App.Icon != "assets/icon.png" || m.Windows.Publisher != "Omnividente" {
 		return fmt.Errorf("unexpected distribution metadata in viva.toml")
 	}

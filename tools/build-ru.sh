@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # From a clean ru-stable checkout with the pinned ../viva alongside it:
-#   bash tools/build-ru.sh FULL_COMMIT_SHA ru-v0.5.8-r1
+#   bash tools/build-ru.sh FULL_COMMIT_SHA ru-v0.5.9-r1
 # No tags, signatures, update feeds or releases are created here.
 set -euo pipefail
 umask 022
@@ -10,13 +10,13 @@ export GIT_CONFIG_GLOBAL=/dev/null GIT_CONFIG_NOSYSTEM=1 GIT_ATTR_NOSYSTEM=1
 export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=core.attributesFile GIT_CONFIG_VALUE_0=/dev/null
 cd "$(dirname "$0")/.."
 root=$PWD
-base=5a97d2da8883d665dd636a6cc6f4930c5cfa9f24
-viva=6b28f1fdb35661e81a0fc801eb8c5b393d9118d4
+base=89eee9e1c6f4d63befab64857466b70a5ac6e4e2
+viva=78261eeb053c2611a2fbbe61900691ad755a7dc0
 source_sha=${1:-}
 tag=${2:-}
 fail() { echo "build-ru: $*" >&2; exit 1; }
-[[ $# == 2 && $source_sha =~ ^[0-9a-f]{40}$ && $tag =~ ^ru-v0\.5\.8-r[1-9][0-9]*$ ]] ||
-    fail 'usage: bash tools/build-ru.sh FULL_COMMIT_SHA ru-v0.5.8-rN'
+[[ $# == 2 && $source_sha =~ ^[0-9a-f]{40}$ && $tag =~ ^ru-v0\.5\.9-r[1-9][0-9]*$ ]] ||
+    fail 'usage: bash tools/build-ru.sh FULL_COMMIT_SHA ru-v0.5.9-rN'
 out=$root/build/$tag
 [[ ! -e $out ]] || fail "output already exists: $out"
 
@@ -28,9 +28,9 @@ check_source() {
 }
 check_source . "$source_sha"
 check_source ../viva "$viva"
-git merge-base --is-ancestor "$base" HEAD || fail 'not based on Motty v0.5.8'
+git merge-base --is-ancestor "$base" HEAD || fail 'not based on Motty v0.5.9'
 git diff --quiet "$base" HEAD -- go.mod go.sum third_party internal/localshell/conpty ||
-    fail 'dependencies differ from Motty v0.5.8'
+    fail 'dependencies differ from Motty v0.5.9'
 for icon in assets/{icon,icon-tile,lockup-dark,lockup-light}.png; do
     [[ $(git rev-parse "HEAD:$icon") != "$(git rev-parse "$base:$icon")" ]] || fail "upstream artwork: $icon"
 done
@@ -133,7 +133,7 @@ cat > build-info.json <<EOF
   "tag": "$tag",
   "source_sha": "$source_sha",
   "source_date_epoch": $SOURCE_DATE_EPOCH,
-  "upstream": {"tag": "v0.5.8", "sha": "$base"},
+  "upstream": {"tag": "v0.5.9", "sha": "$base"},
   "viva_sha": "$viva",
   "go": "go1.26.11",
   "go_sum_sha256": "$(sha ../motty/go.sum)",
