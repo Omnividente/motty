@@ -1,0 +1,37 @@
+=== RUN   TestActiveComparisonLimitNoticeFollowsLanguage
+=== RUN   TestActiveComparisonLimitNoticeFollowsLanguage/en
+    file_comparison_notice_test.go:147: language=en persistent comparison=true editor=true old comparison=true old editor=true
+    file_comparison_notice_test.go:158: recovery language=en oversized=false pending=false old comparison=false old editor=false footer ready=true
+=== RUN   TestActiveComparisonLimitNoticeFollowsLanguage/zh-CN
+    file_comparison_notice_test.go:147: language=zh-CN persistent comparison=false editor=false old comparison=true old editor=true
+    file_comparison_notice_test.go:150: persistent size warning does not follow current language in both views
+    file_comparison_notice_test.go:158: recovery language=zh-CN oversized=false pending=false old comparison=true old editor=true footer ready=true
+    file_comparison_notice_test.go:163: persistent size warning survived size recovery
+=== RUN   TestActiveComparisonLimitNoticeFollowsLanguage/ru
+    file_comparison_notice_test.go:147: language=ru persistent comparison=false editor=false old comparison=true old editor=true
+    file_comparison_notice_test.go:150: persistent size warning does not follow current language in both views
+    file_comparison_notice_test.go:158: recovery language=ru oversized=false pending=false old comparison=true old editor=true footer ready=true
+    file_comparison_notice_test.go:163: persistent size warning survived size recovery
+--- FAIL: TestActiveComparisonLimitNoticeFollowsLanguage (0.16s)
+    --- PASS: TestActiveComparisonLimitNoticeFollowsLanguage/en (0.08s)
+    --- FAIL: TestActiveComparisonLimitNoticeFollowsLanguage/zh-CN (0.05s)
+    --- FAIL: TestActiveComparisonLimitNoticeFollowsLanguage/ru (0.03s)
+=== RUN   TestActiveComparisonLimitPreservesOtherProblem
+=== RUN   TestActiveComparisonLimitPreservesOtherProblem/before_limit
+    file_comparison_notice_test.go:195: oversized comparison/retry overwrote unrelated problem
+    file_comparison_notice_test.go:201: size recovery did not preserve unrelated problem/current footer
+=== RUN   TestActiveComparisonLimitPreservesOtherProblem/after_limit
+    file_comparison_notice_test.go:195: oversized comparison/retry overwrote unrelated problem
+    file_comparison_notice_test.go:201: size recovery did not preserve unrelated problem/current footer
+--- FAIL: TestActiveComparisonLimitPreservesOtherProblem (0.05s)
+    --- FAIL: TestActiveComparisonLimitPreservesOtherProblem/before_limit (0.02s)
+    --- FAIL: TestActiveComparisonLimitPreservesOtherProblem/after_limit (0.02s)
+=== RUN   TestActiveComparisonLimitClearsOnCloseOrCancel
+=== RUN   TestActiveComparisonLimitClearsOnCloseOrCancel/close
+=== RUN   TestActiveComparisonLimitClearsOnCloseOrCancel/cancel
+--- PASS: TestActiveComparisonLimitClearsOnCloseOrCancel (0.04s)
+    --- PASS: TestActiveComparisonLimitClearsOnCloseOrCancel/close (0.02s)
+    --- PASS: TestActiveComparisonLimitClearsOnCloseOrCancel/cancel (0.02s)
+FAIL
+FAIL	motty/internal/workbench	0.272s
+FAIL

@@ -1,0 +1,3 @@
+motty/internal/workbench: [REDACTED_PATH]/compile: signal: killed
+FAIL	motty/internal/workbench [build failed]
+FAIL

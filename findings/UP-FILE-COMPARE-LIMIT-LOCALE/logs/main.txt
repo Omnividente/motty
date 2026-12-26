@@ -1,0 +1,74 @@
+go: downloading github.com/google/uuid v1.6.0
+go: downloading github.com/pkg/sftp v1.13.11
+go: downloading github.com/zkrebbekx/go-mermaid v0.4.3
+go: downloading golang.org/x/image v0.49.0
+go: downloading golang.org/x/sys v0.51.0
+go: downloading golang.org/x/text v0.45.0
+go: downloading github.com/kr/fs v0.1.0
+go: downloading github.com/srwiley/oksvg v0.1.0
+go: downloading github.com/srwiley/rasterx v0.0.0-20261128041338-3ef3aeed05cd
+go: downloading filippo.io/mldsa v1.0.0
+go: downloading modernc.org/sqlite v1.62.0
+go: downloading golang.org/x/net v0.62.0
+go: downloading gopkg.in/yaml.v3 v3.0.1
+go: downloading github.com/pelletier/go-toml/v2 v2.4.3
+go: downloading github.com/creack/pty v1.1.24
+go: downloading github.com/makiuchi-d/gozxing v0.1.1
+go: downloading github.com/ebitengine/purego v0.11.1
+go: downloading modernc.org/libc v1.80.1
+go: downloading golang.org/x/xerrors v0.0.0-20200804184101-5ec99f83aff1
+go: downloading aead.dev/minisign v0.3.0
+go: downloading github.com/andybalholm/brotli v1.0.6
+go: downloading github.com/klauspost/compress v1.17.4
+go: downloading github.com/hajimehoshi/go-mp3 v0.3.4
+go: downloading github.com/dustin/go-humanize v1.1.0
+go: downloading modernc.org/mathutil v1.7.1
+go: downloading modernc.org/memory v1.12.1
+go: downloading github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec
+=== RUN   TestProbeComparisonLimitLanguageRecovery
+=== RUN   TestProbeComparisonLimitLanguageRecovery/en
+=== RUN   TestProbeComparisonLimitLanguageRecovery/en/limit_recovery
+    zz_probe_compare_limit_language_test.go:85: before language=en active persistent notice="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." painted=true
+    zz_probe_compare_limit_language_test.go:95: after switch language=en expected="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." stored="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." expectedPainted=true oldPainted=true currentControls=true
+    zz_probe_compare_limit_language_test.go:107: recovery language=en oversized=false pending=false problem="" oldPainted=false newPainted=false
+=== RUN   TestProbeComparisonLimitLanguageRecovery/en/unrelated_notice_preserved
+    zz_probe_compare_limit_language_test.go:85: before language=en active persistent notice="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." painted=true
+    zz_probe_compare_limit_language_test.go:95: after switch language=en expected="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." stored="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." expectedPainted=true oldPainted=true currentControls=true
+    zz_probe_compare_limit_language_test.go:107: recovery language=en oversized=false pending=false problem="synthetic unrelated refusal" oldPainted=false newPainted=false
+=== RUN   TestProbeComparisonLimitLanguageRecovery/zh-CN
+=== RUN   TestProbeComparisonLimitLanguageRecovery/zh-CN/limit_recovery
+    zz_probe_compare_limit_language_test.go:85: before language=en active persistent notice="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." painted=true
+    zz_probe_compare_limit_language_test.go:95: after switch language=zh-CN expected="文本超过对比上限（512 KiB 或 20,000 行），仍可查看和编辑，但无法进入文本对比。" stored="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." expectedPainted=true oldPainted=true currentControls=true
+    zz_probe_compare_limit_language_test.go:100: active comparison warning retained previous locale
+    zz_probe_compare_limit_language_test.go:107: recovery language=zh-CN oversized=false pending=false problem="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." oldPainted=true newPainted=false
+    zz_probe_compare_limit_language_test.go:116: persistent size warning survived size recovery
+=== RUN   TestProbeComparisonLimitLanguageRecovery/zh-CN/unrelated_notice_preserved
+    zz_probe_compare_limit_language_test.go:85: before language=en active persistent notice="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." painted=true
+    zz_probe_compare_limit_language_test.go:95: after switch language=zh-CN expected="文本超过对比上限（512 KiB 或 20,000 行），仍可查看和编辑，但无法进入文本对比。" stored="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." expectedPainted=true oldPainted=true currentControls=true
+    zz_probe_compare_limit_language_test.go:100: active comparison warning retained previous locale
+    zz_probe_compare_limit_language_test.go:107: recovery language=zh-CN oversized=false pending=false problem="synthetic unrelated refusal" oldPainted=false newPainted=false
+=== RUN   TestProbeComparisonLimitLanguageRecovery/ru
+=== RUN   TestProbeComparisonLimitLanguageRecovery/ru/limit_recovery
+    zz_probe_compare_limit_language_test.go:85: before language=en active persistent notice="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." painted=true
+    zz_probe_compare_limit_language_test.go:95: after switch language=ru expected="Текст превышает лимит для сравнения (512 KiB или 20 000 строк). Его можно просматривать и редактировать, но нельзя сравнивать." stored="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." expectedPainted=true oldPainted=true currentControls=true
+    zz_probe_compare_limit_language_test.go:100: active comparison warning retained previous locale
+    zz_probe_compare_limit_language_test.go:107: recovery language=ru oversized=false pending=false problem="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." oldPainted=true newPainted=false
+    zz_probe_compare_limit_language_test.go:116: persistent size warning survived size recovery
+=== RUN   TestProbeComparisonLimitLanguageRecovery/ru/unrelated_notice_preserved
+    zz_probe_compare_limit_language_test.go:85: before language=en active persistent notice="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." painted=true
+    zz_probe_compare_limit_language_test.go:95: after switch language=ru expected="Текст превышает лимит для сравнения (512 KiB или 20 000 строк). Его можно просматривать и редактировать, но нельзя сравнивать." stored="This text exceeds the compare limit (512 KiB or 20,000 lines). It remains available for viewing and editing, but cannot be compared." expectedPainted=true oldPainted=true currentControls=true
+    zz_probe_compare_limit_language_test.go:100: active comparison warning retained previous locale
+    zz_probe_compare_limit_language_test.go:107: recovery language=ru oversized=false pending=false problem="synthetic unrelated refusal" oldPainted=false newPainted=false
+--- FAIL: TestProbeComparisonLimitLanguageRecovery (0.79s)
+    --- PASS: TestProbeComparisonLimitLanguageRecovery/en (0.70s)
+        --- PASS: TestProbeComparisonLimitLanguageRecovery/en/limit_recovery (0.69s)
+        --- PASS: TestProbeComparisonLimitLanguageRecovery/en/unrelated_notice_preserved (0.01s)
+    --- FAIL: TestProbeComparisonLimitLanguageRecovery/zh-CN (0.05s)
+        --- FAIL: TestProbeComparisonLimitLanguageRecovery/zh-CN/limit_recovery (0.03s)
+        --- FAIL: TestProbeComparisonLimitLanguageRecovery/zh-CN/unrelated_notice_preserved (0.02s)
+    --- FAIL: TestProbeComparisonLimitLanguageRecovery/ru (0.03s)
+        --- FAIL: TestProbeComparisonLimitLanguageRecovery/ru/limit_recovery (0.02s)
+        --- FAIL: TestProbeComparisonLimitLanguageRecovery/ru/unrelated_notice_preserved (0.02s)
+FAIL
+FAIL	motty/internal/workbench	0.805s
+FAIL

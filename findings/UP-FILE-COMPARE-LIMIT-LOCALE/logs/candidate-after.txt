@@ -1,0 +1,44 @@
+=== RUN   TestActiveComparisonLimitNoticeFollowsLanguage
+=== RUN   TestActiveComparisonLimitNoticeFollowsLanguage/en
+    file_comparison_notice_test.go:147: language=en persistent comparison=true editor=true old comparison=true old editor=true
+    file_comparison_notice_test.go:158: recovery language=en oversized=false pending=false old comparison=false old editor=false footer ready=true
+=== RUN   TestActiveComparisonLimitNoticeFollowsLanguage/zh-CN
+    file_comparison_notice_test.go:147: language=zh-CN persistent comparison=true editor=true old comparison=false old editor=false
+    file_comparison_notice_test.go:158: recovery language=zh-CN oversized=false pending=false old comparison=false old editor=false footer ready=true
+=== RUN   TestActiveComparisonLimitNoticeFollowsLanguage/ru
+    file_comparison_notice_test.go:147: language=ru persistent comparison=true editor=true old comparison=false old editor=false
+    file_comparison_notice_test.go:158: recovery language=ru oversized=false pending=false old comparison=false old editor=false footer ready=true
+--- PASS: TestActiveComparisonLimitNoticeFollowsLanguage (0.33s)
+    --- PASS: TestActiveComparisonLimitNoticeFollowsLanguage/en (0.24s)
+    --- PASS: TestActiveComparisonLimitNoticeFollowsLanguage/zh-CN (0.06s)
+    --- PASS: TestActiveComparisonLimitNoticeFollowsLanguage/ru (0.03s)
+=== RUN   TestActiveComparisonLimitPreservesOtherProblem
+=== RUN   TestActiveComparisonLimitPreservesOtherProblem/before_limit
+=== RUN   TestActiveComparisonLimitPreservesOtherProblem/after_limit
+--- PASS: TestActiveComparisonLimitPreservesOtherProblem (0.06s)
+    --- PASS: TestActiveComparisonLimitPreservesOtherProblem/before_limit (0.03s)
+    --- PASS: TestActiveComparisonLimitPreservesOtherProblem/after_limit (0.03s)
+=== RUN   TestActiveComparisonLimitClearsOnCloseOrCancel
+=== RUN   TestActiveComparisonLimitClearsOnCloseOrCancel/close
+=== RUN   TestActiveComparisonLimitClearsOnCloseOrCancel/cancel
+--- PASS: TestActiveComparisonLimitClearsOnCloseOrCancel (0.04s)
+    --- PASS: TestActiveComparisonLimitClearsOnCloseOrCancel/close (0.02s)
+    --- PASS: TestActiveComparisonLimitClearsOnCloseOrCancel/cancel (0.02s)
+=== RUN   TestLocalFileSaveConflictKeepsDiskAndOffersActions
+--- PASS: TestLocalFileSaveConflictKeepsDiskAndOffersActions (0.01s)
+=== RUN   TestRemoteFileSaveConflictUsesLocalizedDialog
+--- PASS: TestRemoteFileSaveConflictUsesLocalizedDialog (0.01s)
+=== RUN   TestConflictDialogStaysWhenReloadOrCompareCannotStart
+--- PASS: TestConflictDialogStaysWhenReloadOrCompareCannotStart (0.01s)
+=== RUN   TestConflictDialogStaysWhenCompareWorkerGone
+--- PASS: TestConflictDialogStaysWhenCompareWorkerGone (0.01s)
+=== RUN   TestInactiveFileNoticesUseSystemNotification
+--- PASS: TestInactiveFileNoticesUseSystemNotification (0.01s)
+=== RUN   TestBackgroundFileSaveConflictsNotify
+--- PASS: TestBackgroundFileSaveConflictsNotify (0.01s)
+=== RUN   TestOpenDocumentFollowsLanguage
+--- PASS: TestOpenDocumentFollowsLanguage (0.03s)
+=== RUN   TestEndpointWarningFollowsLanguage
+--- PASS: TestEndpointWarningFollowsLanguage (0.02s)
+PASS
+ok  	motty/internal/workbench	0.538s
