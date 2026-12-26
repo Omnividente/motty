@@ -4,7 +4,7 @@
 
 Неофициальная сборка [Motty](https://github.com/t8y2/motty) с русским интерфейсом для Windows и Linux. В одном окне можно открыть терминал, подключиться по SSH, передать файлы по SFTP, настроить проброс портов и работать с удалённым рабочим столом по RDP или VNC.
 
-[Выпуски и загрузка](https://github.com/Omnividente/motty/releases) · [Сообщить об ошибке перевода](https://github.com/Omnividente/motty/issues/new?template=translation.md) · [Обсуждение в Motty](https://github.com/t8y2/motty/issues/4184) · [Original README](https://github.com/t8y2/motty/blob/v0.5.8/README.md)
+[Выпуски и загрузка](https://github.com/Omnividente/motty/releases) · [Сообщить об ошибке перевода](https://github.com/Omnividente/motty/issues/new?template=translation.md) · [PR № 4212 в Motty](https://github.com/t8y2/motty/pull/4212) · [Original README](https://github.com/t8y2/motty/blob/v0.5.8/README.md)
 
 ![Хосты по группам, фильтры и быстрые действия](docs/ru/hosts.png)
 
@@ -55,7 +55,7 @@
 
 ## Перевод и исходный проект
 
-- [`ru-upstream-i18n`](https://github.com/Omnividente/motty/tree/ru-upstream-i18n) — перевод и тесты для основной ветки Motty, без оформления и механизма выпуска форка.
+- [`ru-upstream-i18n`](https://github.com/Omnividente/motty/tree/ru-upstream-i18n) — перевод и тесты для основной ветки Motty, без оформления и механизма выпуска форка. Предлагайте правки к переводу в [PR № 4212](https://github.com/t8y2/motty/pull/4212).
 - [`ru-stable`](https://github.com/Omnividente/motty/tree/ru-stable) — перевод для стабильной версии, собственные значки и ручное обновление. [Как собрать и проверить](MAINTAINING_RU.md).
 - [`main`](https://github.com/Omnividente/motty/tree/main) — исходный код без изменений форка. [Документация Motty](https://github.com/t8y2/motty/tree/v0.5.8/docs).
 
