@@ -101,17 +101,14 @@ func TestOpenDocumentFollowsLanguage(t *testing.T) {
 	old := d.owner.messages.FileWindow.Saved
 	d.owner.setLanguage(i18n.Russian)
 	view.refresh(t)
-	saved := false
+	// The longer v0.5.9 save notification wraps across multiple lines.
+	var lines []string
 	for _, line := range view.Snapshot().Texts {
-		if line.Value == old {
-			t.Fatalf("stale save notification: %q", old)
-		}
-		if line.Value == d.owner.messages.FileWindow.Saved {
-			saved = true
-		}
+		lines = append(lines, strings.TrimSpace(line.Value))
 	}
-	if !saved {
-		t.Fatal("missing translated save notification")
+	painted := strings.Join(lines, " ")
+	if !strings.Contains(painted, d.owner.messages.FileWindow.Saved) || strings.Contains(painted, old) {
+		t.Fatalf("save notification after language switch: %q", painted)
 	}
 	if d.source != d.owner.messages.FileWindow.Local || strings.Contains(d.footerStatus(), "Ready") {
 		t.Fatalf("stale document labels: %q, %q", d.source, d.footerStatus())
