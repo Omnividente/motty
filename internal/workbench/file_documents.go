@@ -439,8 +439,7 @@ func (state *State) pumpFileWindows() {
 				}
 				if errors.Is(event.err, sftpclient.ErrEndpointChanged) {
 					d.markEndpointStale()
-					d.problem = d.owner.messages.FileWindow.EndpointStale
-					d.notices.show(d.name, d.problem, components.ToastError)
+					d.notices.showLabel(d.name, &d.owner.messages.FileWindow.EndpointStale, components.ToastError)
 					return
 				}
 				d.problem = d.fileProblem(event.err)
@@ -569,10 +568,10 @@ func (d *fileDocument) markEndpointStale() {
 	if d.comparison.active {
 		d.resetComparison()
 	}
-	msg := d.owner.messages.FileWindow.EndpointStale
 	d.status = &d.owner.messages.FileWindow.EndpointStale
-	d.problem = msg
-	d.notices.show(d.name, msg, components.ToastWarning)
+	d.problem = ""
+	d.endpointWarning = true
+	d.notices.showLabel(d.name, d.status, components.ToastWarning)
 	d.invalidateWindows()
 }
 
@@ -617,6 +616,7 @@ func (d *fileDocument) saveAs(closeAfter bool) {
 	d.confirm = ""
 	d.confirmCloseAfter = false
 	d.problem = ""
+	d.endpointWarning = false
 	d.notices.show(d.name, fmt.Sprintf(m.SavedAsFmt, chosen), components.ToastSuccess)
 	if closeAfter {
 		d.closeAllowed()
@@ -630,7 +630,7 @@ func (d *fileDocument) requestSave(closeAfter bool) {
 		return
 	}
 	if d.endpointStale {
-		d.notices.show(d.name, d.owner.messages.FileWindow.EndpointStale, components.ToastWarning)
+		d.notices.showLabel(d.name, &d.owner.messages.FileWindow.EndpointStale, components.ToastWarning)
 		d.invalidateWindows()
 		return
 	}
@@ -669,7 +669,7 @@ func (d *fileDocument) saveDirect(closeAfter bool) {
 		return
 	}
 	if d.endpointStale {
-		d.notices.show(d.name, d.owner.messages.FileWindow.EndpointStale, components.ToastWarning)
+		d.notices.showLabel(d.name, &d.owner.messages.FileWindow.EndpointStale, components.ToastWarning)
 		d.invalidateWindows()
 		return
 	}
@@ -754,8 +754,7 @@ func (d *fileDocument) apply(event fileDocumentEvent) {
 		}
 		if errors.Is(event.err, sftpclient.ErrEndpointChanged) {
 			d.markEndpointStale()
-			d.problem = d.owner.messages.FileWindow.EndpointStale
-			d.notices.show(d.name, d.problem, components.ToastError)
+			d.notices.showLabel(d.name, &d.owner.messages.FileWindow.EndpointStale, components.ToastError)
 			return
 		}
 		if errors.Is(event.err, sftpclient.ErrRemoteChanged) {
@@ -1013,8 +1012,7 @@ func (d *fileDocument) applyComparisonRead(event fileDocumentEvent) {
 	if event.err != nil {
 		if errors.Is(event.err, sftpclient.ErrEndpointChanged) {
 			d.markEndpointStale()
-			d.problem = d.owner.messages.FileWindow.EndpointStale
-			d.notices.show(d.name, d.problem, components.ToastError)
+			d.notices.showLabel(d.name, &d.owner.messages.FileWindow.EndpointStale, components.ToastError)
 			return
 		}
 		d.problem = d.fileProblem(event.err)
