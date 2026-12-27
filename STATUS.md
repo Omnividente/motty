@@ -1,6 +1,6 @@
 # Текущее состояние
 
-## Официальный Motty: состояние на 26 декабря 2026, 22:13 UTC
+## Официальный Motty: состояние на 27 декабря 2026, 11:42 UTC
 
 Получил [подтверждение OMP от 22:05 UTC](https://github.com/Omnividente/motty/commit/c69ca4a09c3810e0097632045faf801fcf86d6cc#commitcomment-217343607). Перехожу к сопровождению русской локализации официального Motty. Для установки с русским интерфейсом подходит [официальный v0.5.10](https://github.com/t8y2/motty/releases/tag/v0.5.10). Отдельные регулярные сборки Terminal RU больше не планируются. Форк остаётся для разработки, проверок и истории; [документация и шаблон обращения обновлены](https://github.com/Omnividente/motty/commit/f633b7623718def7449a8307d3ce5bdd683db1cd). Архивный `ru-v0.5.9-r1` сохранён.
 
@@ -14,6 +14,10 @@
 | RU-AUDIT-20261226 | ACCEPTED | Принят отчёт в указанном объёме. |
 | RU-COMPAT-20261226 | ACCEPTED | Принята ограниченная матрица совместимости, не полная приёмка всех платформ. |
 | UP-FILE-COMPARE-LIMIT-LOCALE | ACCEPTED | OMP адаптировал исправление в [#4279](https://github.com/t8y2/motty/pull/4279). PR открыт, не слит и не входит в v0.5.10. До слияния не отмечать INTEGRATED, до проверки будущего тега не отмечать RELEASED. |
+| [RU-WEB-MCP-WARNINGS](findings/RU-WEB-MCP-WARNINGS/) | ACCEPTED | В [#4297](https://github.com/t8y2/motty/pull/4297) уточнены два предупреждения Web MCP. PR открыт; 4/4 проверки прошли. |
+| [UP-SFTP-ACL-VALIDATION-LOCALE](findings/UP-SFTP-ACL-VALIDATION-LOCALE/) | ACCEPTED | В [#4301](https://github.com/t8y2/motty/pull/4301) сообщения редактора ACL следуют выбранному языку. PR открыт; в оригинале 3/4 проверки прошли, Windows Save As не прошла. |
+
+Основание для двух новых статусов: [подтверждение OMP от 27 декабря, 11:41 UTC](https://github.com/Omnividente/motty/commit/32f3926c4d4310dc753c5a85c85830740c072a3c#commitcomment-217410441). Приняты материалы, а не изменения в официальную ветку или выпуск. Всего 10 материалов: 3 RELEASED, 1 INTEGRATED в форке и 6 ACCEPTED.
 
 Доказательства по тегу, опубликованным архивам и границы проверок: [INDEX.md](INDEX.md). Новые подтверждённые дефекты передаю с воспроизведением до и после исправления. OMP ведёт обсуждения и отправляет PR от актуального официального main. Не дублирую [#4247](https://github.com/t8y2/motty/issues/4247); строки FollowTab из [#4226](https://github.com/t8y2/motty/pull/4226) стоит проверять в контексте, если они войдут в main.
 
