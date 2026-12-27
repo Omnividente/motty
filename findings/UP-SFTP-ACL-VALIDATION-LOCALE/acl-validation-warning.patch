@@ -1,0 +1,472 @@
+diff --git a/internal/workbench/sftp_acl.go b/internal/workbench/sftp_acl.go
+index 4f37d687636ace1cfa6c33065c2f75ee93257996..c20e7a402e52188895cadf788a17d60b2e7e8846 100644
+--- a/internal/workbench/sftp_acl.go
++++ b/internal/workbench/sftp_acl.go
+@@ -13,6 +13,7 @@ import (
+ 
+ 	"github.com/vivaui/viva/text"
+ 	"github.com/vivaui/viva/ui"
++	"motty/internal/i18n"
+ 	"motty/internal/sshconn"
+ )
+ 
+@@ -137,13 +138,25 @@ func nfsACLCommand(target string, directory bool, revision, data string) string
+ 	return cmd
+ }
+ 
++// Validation warnings describe the live rule draft. Keep their meaning, not
++// a translation that can outlive a language change.
++type nfsACLValidationProblem uint8
++
++const (
++	nfsACLValidationNone nfsACLValidationProblem = iota
++	nfsACLBadName
++	nfsACLBadRights
++	nfsACLBadFlags
++)
++
+ type nfsACLDialog struct {
+ 	target            string
+ 	directory         bool
+ 	revision          string
+ 	entries, original []nfsACE
+ 	edit              *nfsACEEditor
+-	problem           string
++	problem           string // operation errors, including opaque server detail
++	validationProblem nfsACLValidationProblem
+ 	saved             bool
+ 	applied           bool
+ 	list              ui.ListState
+@@ -152,6 +165,27 @@ type nfsACLDialog struct {
+ 	cancel  context.CancelFunc
+ }
+ 
++func (a *nfsACLDialog) setProblem(problem string) {
++	a.problem, a.validationProblem = problem, nfsACLValidationNone
++}
++
++func (a *nfsACLDialog) setValidationProblem(problem nfsACLValidationProblem) {
++	a.problem, a.validationProblem = "", problem
++}
++
++func (a *nfsACLDialog) visibleProblem(m i18n.ACLMessages) string {
++	switch a.validationProblem {
++	case nfsACLBadName:
++		return m.BadName
++	case nfsACLBadRights:
++		return m.BadRights
++	case nfsACLBadFlags:
++		return m.BadFlags
++	default:
++		return a.problem
++	}
++}
++
+ func (view *sftpView) resetACL() {
+ 	if view.acl != nil && view.acl.cancel != nil {
+ 		view.acl.cancel()
+@@ -180,7 +214,7 @@ func (state *State) runACL(view *sftpView, save bool) {
+ 	}
+ 	session, ok := state.sftpSession(view)
+ 	if !ok || !state.canOpenACL(view) || path.Join(view.path, view.dialogEntry.Name) != a.target {
+-		a.problem = state.messages.SFTPUnavailable
++		a.setProblem(state.messages.SFTPUnavailable)
+ 		return
+ 	}
+ 	var data, revision string
+@@ -190,7 +224,7 @@ func (state *State) runACL(view *sftpView, save bool) {
+ 		}
+ 		data, revision = encodeNFSACL(a.entries), a.revision
+ 		if data == "" || len(data) > nfsACLMaxBytes {
+-			a.problem = state.messages.ACL.Invalid
++			a.setProblem(state.messages.ACL.Invalid)
+ 			return
+ 		}
+ 	}
+@@ -198,7 +232,8 @@ func (state *State) runACL(view *sftpView, save bool) {
+ 	commands := state.sftpCommands(session, view)
+ 	results, notify := make(chan nfsACLResult, 1), state.notifyForView(session, view)
+ 	ctx, cancel := context.WithTimeout(context.Background(), 20*time.Second)
+-	a.pending, a.cancel, a.problem, a.saved = results, cancel, "", false
++	a.pending, a.cancel, a.saved = results, cancel, false
++	a.setProblem("")
+ 	go func() {
+ 		defer cancel()
+ 		var out []byte
+@@ -247,23 +282,24 @@ func (state *State) pumpACL(view *sftpView) {
+ 				state.refreshSFTPDirectory(view, view.path)
+ 			}
+ 		case "error:tools":
+-			a.problem = m.Tools
++			a.setProblem(m.Tools)
+ 		case "error:read":
+-			a.problem = m.Read
++			a.setProblem(m.Read)
+ 		case "error:stale":
+-			a.problem = m.Stale
++			a.setProblem(m.Stale)
+ 		case "invalid":
+-			a.problem = m.Invalid
++			a.setProblem(m.Invalid)
+ 			if a.revision != "" {
+-				a.problem = m.Verify
++				a.setProblem(m.Verify)
+ 			}
+ 		case "error:verify", "error:input":
+-			a.problem = m.Verify
++			a.setProblem(m.Verify)
+ 		default:
+-			a.problem = strings.TrimPrefix(r.problem, "error:write:")
+-			if a.problem == "" {
+-				a.problem = m.Verify
++			problem := strings.TrimPrefix(r.problem, "error:write:")
++			if problem == "" {
++				problem = m.Verify
+ 			}
++			a.setProblem(problem)
+ 		}
+ 	default:
+ 	}
+@@ -325,7 +361,8 @@ func (view *sftpView) editACE(index int) {
+ 		edit.rights[i] = strings.ContainsRune(e.rights, c)
+ 	}
+ 	a.edit = edit
+-	a.problem, a.saved = "", false
++	a.setProblem("")
++	a.saved = false
+ }
+ 
+ func (edit *nfsACEEditor) entry(name string) nfsACE {
+diff --git a/internal/workbench/sftp_acl_language_test.go b/internal/workbench/sftp_acl_language_test.go
+new file mode 100644
+index 0000000000000000000000000000000000000000..ad510ee1f95dc0e252d08b7215d9508957a58dad
+--- /dev/null
++++ b/internal/workbench/sftp_acl_language_test.go
+@@ -0,0 +1,232 @@
++package workbench
++
++import (
++	"context"
++	"errors"
++	"slices"
++	"strings"
++	"sync/atomic"
++	"testing"
++
++	"github.com/vivaui/viva/app"
++	"github.com/vivaui/viva/gfx"
++	"motty/internal/i18n"
++	"motty/internal/sshconn"
++)
++
++type aclLanguageFixture struct {
++	first, second *State
++	session       *Session
++	view          *sftpView
++	driver        *app.Driver
++	conn          *aclTestConn
++	reads         *atomic.Int32
++}
++
++// Use the fake connection from TestSFTPNFSACLDialog and a shared test
++// profile/Group, as in TestLanguageSwitchPropagatesToOpenAndNewWindows.
++func newACLLanguageFixture(t *testing.T, file string, readError error) aclLanguageFixture {
++	t.Helper()
++	world, options := newWorld(t)
++	options = withSystemLanguages(options, "en")
++	options.Group = NewGroup()
++	options.Invalidate = func() {}
++	first := newTestState(t, options)
++	options.WindowID = 2
++	second := newTestState(t, options)
++	if first.language != i18n.English || second.language != i18n.English {
++		t.Fatal("fresh shared profile is not English")
++	}
++	fake := connect(t, first, world)
++	fake.set(func(s *sshconn.Status) {
++		s.Phase = sshconn.PhaseConnected
++		s.ServerVersion = "SSH-2.0-Test"
++		s.Method = "password"
++	})
++	first.Wake()
++	fake.shell(t).say("\x1b[0m")
++	first.Wake()
++	fake.mu.Lock()
++	fake.sftp = testSFTPRemote()
++	fake.mu.Unlock()
++	first.Click(hitSFTPOpen)
++	session, ok := first.sessionByIDPointer(first.activeSessionID)
++	if !ok {
++		t.Fatal("fake session missing")
++	}
++	waitSFTP(t, first, session, func(view *sftpView) bool { return !view.busy && len(view.rows) == 2 })
++	t.Cleanup(func() { first.closeSFTP(session) })
++
++	conn := &aclTestConn{fakeConn: fake, writes: make(chan string, 2)}
++	session.conn = conn
++	reads := new(atomic.Int32)
++	fake.mu.Lock()
++	fake.runCommand = func(context.Context, string, int) ([]byte, error) {
++		reads.Add(1)
++		if readError != nil {
++			return nil, readError
++		}
++		return []byte("motty-acl:1:2:3\nA::OWNER@:rwatcy\n"), nil
++	}
++	fake.mu.Unlock()
++	view := session.files
++	clickSFTPRow(t, first, view, file)
++	first.Click(hitSFTPChmod)
++	driver := modalEventDriverSize(t, first, 1400, 900)
++	clickPaintedHit(t, driver, hitSFTPACL)
++	waitSFTP(t, first, session, func(v *sftpView) bool { return v.acl != nil && v.acl.pending == nil })
++	return aclLanguageFixture{first: first, second: second, session: session, view: view, driver: driver, conn: conn, reads: reads}
++}
++
++func aclTextContains(painted, label string) bool {
++	normalize := func(s string) string { return strings.Join(strings.Fields(s), "") }
++	return strings.Contains(normalize(painted), normalize(label))
++}
++
++func (f aclLanguageFixture) painted(t *testing.T) string {
++	t.Helper()
++	if err := f.driver.Paint(); err != nil {
++		t.Fatal(err)
++	}
++	var b strings.Builder
++	for _, run := range f.driver.Snapshot().Texts {
++		b.WriteString(run.Value)
++	}
++	return b.String()
++}
++
++func (f aclLanguageFixture) click(t *testing.T, id gfx.ID) {
++	t.Helper()
++	if err := f.driver.Paint(); err != nil {
++		t.Fatal(err)
++	}
++	clickPaintedHit(t, f.driver, id)
++}
++
++func (f aclLanguageFixture) switchLanguage(t *testing.T, target i18n.Language) {
++	t.Helper()
++	// A real Settings route and Choice click in the second window update the
++	// saved profile and trigger normal cross-window settings reload.
++	f.second.Click(hitSettings)
++	if f.second.activeSection != sectionSettings {
++		t.Fatal("could not enter Settings in second window")
++	}
++	clickSettingsChoice(t, f.second, f.second.settingsLanguageLabel(target))
++	if f.first.language != target || f.second.language != target || f.first.savedLanguage() != target.String() || f.second.savedLanguage() != target.String() {
++		t.Fatalf("cross-window Settings propagation failed: first %s/%s second %s/%s", f.first.language, f.first.savedLanguage(), f.second.language, f.second.savedLanguage())
++	}
++}
++
++func (f aclLanguageFixture) noWrite(t *testing.T) {
++	t.Helper()
++	if f.reads.Load() != 1 || len(f.conn.writes) != 0 {
++		t.Fatalf("unexpected mock operations: reads=%d writes=%d", f.reads.Load(), len(f.conn.writes))
++	}
++}
++
++func TestACLValidationWarningFollowsWindowLanguage(t *testing.T) {
++	for _, tc := range []struct {
++		name, file string
++		prepare    func(*sftpView)
++		warning    func(i18n.ACLMessages) string
++	}{
++		{"name", "notes.txt", func(*sftpView) {}, func(m i18n.ACLMessages) string { return m.BadName }},
++		{"rights", "notes.txt", func(v *sftpView) { v.dialogEditor2.Insert("1000") }, func(m i18n.ACLMessages) string { return m.BadRights }},
++		{"flags", "docs", func(v *sftpView) {
++			v.dialogEditor2.Insert("1000")
++			v.acl.edit.rights[0] = true
++			v.acl.edit.flags[2] = true // "one level" without file/directory inheritance
++		}, func(m i18n.ACLMessages) string { return m.BadFlags }},
++	} {
++		for _, target := range []i18n.Language{i18n.English, i18n.Chinese, i18n.Russian} {
++			t.Run(tc.name+"/"+target.String(), func(t *testing.T) {
++				f := newACLLanguageFixture(t, tc.file, nil)
++				f.click(t, hitACLAdd)
++				tc.prepare(f.view)
++				f.click(t, hitSFTPDialogSubmit)
++				a := f.view.acl
++				en := i18n.For(i18n.English).ACL
++				before := f.painted(t)
++				if a == nil || a.edit == nil || !aclTextContains(before, tc.warning(en)) || !aclTextContains(before, en.Add) || !aclTextContains(before, en.Done) {
++					t.Fatal("English validation warning and edit controls not visibly established")
++				}
++				f.noWrite(t)
++				draft := a.edit
++				draftCopy := *draft
++				name := f.view.dialogEditor2.String()
++				entries, original := slices.Clone(a.entries), slices.Clone(a.original)
++				revision, fileTarget, dialog := a.revision, a.target, f.view.dialog
++
++				f.switchLanguage(t, target)
++				after := f.painted(t)
++				m := i18n.For(target).ACL
++				live, found := f.first.sessionByIDPointer(f.session.ID)
++				sameDraft := found && live.files == f.view && f.view.acl == a && a.edit == draft && *draft == draftCopy &&
++					slices.Equal(a.entries, entries) && slices.Equal(a.original, original) &&
++					a.revision == revision && a.target == fileTarget && f.view.dialog == dialog &&
++					f.view.dialogEditor2.String() == name && a.pending == nil && !a.saved && !a.applied
++				current := aclTextContains(after, tc.warning(m))
++				old := aclTextContains(after, tc.warning(en))
++				add, done := aclTextContains(after, m.Add), aclTextContains(after, m.Done)
++				t.Logf("language=%s currentWarning=%t oldWarning=%t currentAdd=%t currentDone=%t sameDraft=%t mockReads=%d mockWrites=%d", target, current, old, add, done, sameDraft, f.reads.Load(), len(f.conn.writes))
++				if !sameDraft || !add || !done {
++					t.Fatal("draft or translated edit controls were lost")
++				}
++				f.noWrite(t)
++				if !current || (target != i18n.English && old) {
++					t.Errorf("persistent validation warning did not follow actual Settings choice: want %q; old warning still visible=%t", tc.warning(m), old)
++				}
++
++				// Repair the draft, accept it into the in-memory ACL list, but
++				// never submit that list to the mock server.
++				if name == "" {
++					f.view.dialogEditor2.Insert("1000")
++				}
++				draft.rights[0] = true
++				draft.flags = [len(nfsInheritance)]bool{}
++				f.click(t, hitSFTPDialogSubmit)
++				recovered := f.painted(t)
++				if a.edit != nil || len(a.entries) != len(entries)+1 || !slices.Equal(a.original, original) || aclTextContains(recovered, tc.warning(m)) || aclTextContains(recovered, tc.warning(en)) {
++					t.Fatal("valid draft did not clear the warning without a server submission")
++				}
++				f.noWrite(t)
++
++				// A new invalid edit replaces the warning, and cancel/reopen
++				// clears it without losing the previously accepted in-memory draft.
++				accepted := slices.Clone(a.entries)
++				f.click(t, hitACLAdd)
++				f.click(t, hitSFTPDialogSubmit)
++				if !aclTextContains(f.painted(t), m.BadName) {
++					t.Fatal("new validation warning missing")
++				}
++				f.click(t, hitSFTPDialogCancel)
++				if a.edit != nil || !slices.Equal(a.entries, accepted) || aclTextContains(f.painted(t), m.BadName) {
++					t.Fatal("cancel retained a warning or lost the in-memory list")
++				}
++				f.click(t, hitACLAdd)
++				if a.edit == nil || aclTextContains(f.painted(t), m.BadName) {
++					t.Fatal("reopened draft retained the old warning")
++				}
++				f.click(t, hitSFTPDialogCancel)
++				if !slices.Equal(a.entries, accepted) || !slices.Equal(a.original, original) {
++					t.Fatal("cancel changed the in-memory list")
++				}
++				f.noWrite(t)
++			})
++		}
++	}
++}
++
++func TestACLRawReadProblemSurvivesWindowLanguage(t *testing.T) {
++	const detail = "synthetic ACL read failure"
++	f := newACLLanguageFixture(t, "notes.txt", errors.New(detail))
++	a := f.view.acl
++	if a == nil || a.problem != detail || !aclTextContains(f.painted(t), detail) {
++		t.Fatal("raw read error not visibly established")
++	}
++	f.switchLanguage(t, i18n.Russian)
++	if f.view.acl != a || a.problem != detail || !aclTextContains(f.painted(t), detail) {
++		t.Fatal("language change replaced the raw read error")
++	}
++	f.noWrite(t)
++}
+diff --git a/internal/workbench/sftp_acl_test.go b/internal/workbench/sftp_acl_test.go
+index 59b923683e9f933e5eb4695a0a4f7eb0e97387b8..a32871b133657a5fd50a6c053ce23c3f41eca248 100644
+--- a/internal/workbench/sftp_acl_test.go
++++ b/internal/workbench/sftp_acl_test.go
+@@ -103,7 +103,7 @@ func TestSFTPNFSACLDialog(t *testing.T) {
+ 	}
+ 	clickPaintedHit(t, driver, hitACLAdd)
+ 	state.submitSFTPDialog(view)
+-	if view.acl.problem == "" || view.acl.edit == nil {
++	if view.acl.visibleProblem(state.messages.ACL) != state.messages.ACL.BadName || view.acl.edit == nil {
+ 		t.Fatal("empty principal was accepted")
+ 	}
+ 	view.dialogEditor2.Insert("1000")
+diff --git a/internal/workbench/sftp_acl_ui.go b/internal/workbench/sftp_acl_ui.go
+index ab4108791d214b4b8538817a5aac7170b55a471e..64c149f803d21e38f84b6a9f759e385b22fc378d 100644
+--- a/internal/workbench/sftp_acl_ui.go
++++ b/internal/workbench/sftp_acl_ui.go
+@@ -30,7 +30,7 @@ func (state *State) clickACL(view *sftpView, id gfx.ID) {
+ 	if id == hitSFTPDialogCancel {
+ 		if a.edit != nil {
+ 			a.edit = nil
+-			a.problem = ""
++			a.setProblem("")
+ 			return
+ 		}
+ 		if a.applied {
+@@ -51,16 +51,15 @@ func (state *State) clickACL(view *sftpView, id gfx.ID) {
+ 			return
+ 		}
+ 		e := a.edit.entry(view.dialogEditor2.String())
+-		m := state.messages.ACL
+ 		switch {
+ 		case !validNFSName(e.who):
+-			a.problem = m.BadName
++			a.setValidationProblem(nfsACLBadName)
+ 			return
+ 		case e.rights == "":
+-			a.problem = m.BadRights
++			a.setValidationProblem(nfsACLBadRights)
+ 			return
+ 		case !e.valid():
+-			a.problem = m.BadFlags
++			a.setValidationProblem(nfsACLBadFlags)
+ 			return
+ 		}
+ 		index := a.edit.index
+@@ -72,7 +71,7 @@ func (state *State) clickACL(view *sftpView, id gfx.ID) {
+ 		a.list.Select(index)
+ 		a.list.ScrollIntoView(index)
+ 		a.edit = nil
+-		a.problem = ""
++		a.setProblem("")
+ 		return
+ 	}
+ 	switch id {
+@@ -112,14 +111,16 @@ func (state *State) clickACL(view *sftpView, id gfx.ID) {
+ 	}
+ 	a.list.Select(i)
+ 	a.list.ScrollIntoView(i)
+-	a.saved, a.problem = false, ""
++	a.saved = false
++	a.setProblem("")
+ }
+ 
+ func (state *State) declareACL(view *sftpView) {
+ 	a, m := view.acl, state.messages.ACL
++	problem := a.visibleProblem(m)
+ 	title := "NFSv4 ACL"
+ 	body := float32(80 + min(len(a.entries), 9)*36)
+-	if a.problem != "" || a.saved {
++	if problem != "" || a.saved {
+ 		body += 42
+ 	}
+ 	focus := hitSFTPDialogCancel
+@@ -138,7 +139,7 @@ func (state *State) declareACL(view *sftpView) {
+ 		if a.directory {
+ 			body += 94
+ 		}
+-		if a.problem != "" {
++		if problem != "" {
+ 			body += 36
+ 		}
+ 	} else if a.revision == "" || a.pending != nil {
+@@ -160,9 +161,9 @@ func (state *State) declareACL(view *sftpView) {
+ 			case len(a.entries) > 0:
+ 				state.declareACLList(view)
+ 			}
+-			if a.problem != "" {
++			if problem != "" {
+ 				ui.TextSelectionArea(&view.dialogErrorSelection).Children(func() {
+-					ui.Wrap(a.problem).FillWidth().Color(state.pal.danger).FontSize(ui.PageTheme().Metrics.FontSizeS).LineHeight(18)
++					ui.Wrap(problem).FillWidth().Color(state.pal.danger).FontSize(ui.PageTheme().Metrics.FontSizeS).LineHeight(18)
+ 				})
+ 			} else if a.saved {
+ 				ui.Text(m.Saved).FillWidth().Color(state.pal.muted).FontSize(ui.PageTheme().Metrics.FontSizeS)

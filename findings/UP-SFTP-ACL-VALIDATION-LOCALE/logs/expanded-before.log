@@ -1,0 +1,40 @@
+=== RUN   TestACLValidationWarningFollowsWindowLanguage
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/name/en
+    sftp_acl_language_test.go:171: language=en currentWarning=true oldWarning=true currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/name/zh-CN
+    sftp_acl_language_test.go:171: language=zh-CN currentWarning=false oldWarning=true currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+    sftp_acl_language_test.go:177: persistent validation warning did not follow actual Settings choice: want "请输入有效的用户或组名，例如 alice@example.org 或数字 ID。"; old warning still visible=true
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/name/ru
+    sftp_acl_language_test.go:171: language=ru currentWarning=false oldWarning=true currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+    sftp_acl_language_test.go:177: persistent validation warning did not follow actual Settings choice: want "Укажите имя пользователя или группы, например alice@example.org, или числовой ID."; old warning still visible=true
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/rights/en
+    sftp_acl_language_test.go:171: language=en currentWarning=true oldWarning=true currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/rights/zh-CN
+    sftp_acl_language_test.go:171: language=zh-CN currentWarning=false oldWarning=true currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+    sftp_acl_language_test.go:177: persistent validation warning did not follow actual Settings choice: want "请至少选择一项权限。"; old warning still visible=true
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/rights/ru
+    sftp_acl_language_test.go:171: language=ru currentWarning=false oldWarning=true currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+    sftp_acl_language_test.go:177: persistent validation warning did not follow actual Settings choice: want "Выберите хотя бы одно право."; old warning still visible=true
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/flags/en
+    sftp_acl_language_test.go:171: language=en currentWarning=true oldWarning=true currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/flags/zh-CN
+    sftp_acl_language_test.go:171: language=zh-CN currentWarning=false oldWarning=true currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+    sftp_acl_language_test.go:177: persistent validation warning did not follow actual Settings choice: want "请先选择由文件或子目录继承。"; old warning still visible=true
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/flags/ru
+    sftp_acl_language_test.go:171: language=ru currentWarning=false oldWarning=true currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+    sftp_acl_language_test.go:177: persistent validation warning did not follow actual Settings choice: want "Сначала включите наследование для файлов или папок."; old warning still visible=true
+--- FAIL: TestACLValidationWarningFollowsWindowLanguage (4.44s)
+    --- PASS: TestACLValidationWarningFollowsWindowLanguage/name/en (0.85s)
+    --- FAIL: TestACLValidationWarningFollowsWindowLanguage/name/zh-CN (0.36s)
+    --- FAIL: TestACLValidationWarningFollowsWindowLanguage/name/ru (0.33s)
+    --- PASS: TestACLValidationWarningFollowsWindowLanguage/rights/en (0.30s)
+    --- FAIL: TestACLValidationWarningFollowsWindowLanguage/rights/zh-CN (0.41s)
+    --- FAIL: TestACLValidationWarningFollowsWindowLanguage/rights/ru (0.84s)
+    --- PASS: TestACLValidationWarningFollowsWindowLanguage/flags/en (0.50s)
+    --- FAIL: TestACLValidationWarningFollowsWindowLanguage/flags/zh-CN (0.39s)
+    --- FAIL: TestACLValidationWarningFollowsWindowLanguage/flags/ru (0.46s)
+=== RUN   TestACLRawReadProblemSurvivesWindowLanguage
+--- PASS: TestACLRawReadProblemSurvivesWindowLanguage (0.21s)
+FAIL
+FAIL	motty/internal/workbench	4.679s
+FAIL

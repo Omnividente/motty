@@ -1,0 +1,8 @@
+=== RUN   TestNFSACLOrderedRoundTrip
+--- PASS: TestNFSACLOrderedRoundTrip (0.00s)
+=== RUN   TestSFTPNFSACLDialog
+--- PASS: TestSFTPNFSACLDialog (0.61s)
+=== RUN   TestSFTPNFSACLFailurePreservesChmod
+--- PASS: TestSFTPNFSACLFailurePreservesChmod (0.09s)
+PASS
+ok  	motty/internal/workbench	0.772s

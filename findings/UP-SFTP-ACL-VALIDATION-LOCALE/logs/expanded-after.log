@@ -1,0 +1,33 @@
+=== RUN   TestACLValidationWarningFollowsWindowLanguage
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/name/en
+    sftp_acl_language_test.go:171: language=en currentWarning=true oldWarning=true currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/name/zh-CN
+    sftp_acl_language_test.go:171: language=zh-CN currentWarning=true oldWarning=false currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/name/ru
+    sftp_acl_language_test.go:171: language=ru currentWarning=true oldWarning=false currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/rights/en
+    sftp_acl_language_test.go:171: language=en currentWarning=true oldWarning=true currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/rights/zh-CN
+    sftp_acl_language_test.go:171: language=zh-CN currentWarning=true oldWarning=false currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/rights/ru
+    sftp_acl_language_test.go:171: language=ru currentWarning=true oldWarning=false currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/flags/en
+    sftp_acl_language_test.go:171: language=en currentWarning=true oldWarning=true currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/flags/zh-CN
+    sftp_acl_language_test.go:171: language=zh-CN currentWarning=true oldWarning=false currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+=== RUN   TestACLValidationWarningFollowsWindowLanguage/flags/ru
+    sftp_acl_language_test.go:171: language=ru currentWarning=true oldWarning=false currentAdd=true currentDone=true sameDraft=true mockReads=1 mockWrites=0
+--- PASS: TestACLValidationWarningFollowsWindowLanguage (9.18s)
+    --- PASS: TestACLValidationWarningFollowsWindowLanguage/name/en (1.73s)
+    --- PASS: TestACLValidationWarningFollowsWindowLanguage/name/zh-CN (0.76s)
+    --- PASS: TestACLValidationWarningFollowsWindowLanguage/name/ru (1.67s)
+    --- PASS: TestACLValidationWarningFollowsWindowLanguage/rights/en (0.56s)
+    --- PASS: TestACLValidationWarningFollowsWindowLanguage/rights/zh-CN (0.58s)
+    --- PASS: TestACLValidationWarningFollowsWindowLanguage/rights/ru (1.33s)
+    --- PASS: TestACLValidationWarningFollowsWindowLanguage/flags/en (0.56s)
+    --- PASS: TestACLValidationWarningFollowsWindowLanguage/flags/zh-CN (0.59s)
+    --- PASS: TestACLValidationWarningFollowsWindowLanguage/flags/ru (1.39s)
+=== RUN   TestACLRawReadProblemSurvivesWindowLanguage
+--- PASS: TestACLRawReadProblemSurvivesWindowLanguage (0.28s)
+PASS
+ok  	motty/internal/workbench	9.549s
