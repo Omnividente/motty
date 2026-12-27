@@ -1,0 +1,4 @@
+=== RUN   TestRussianWebMCPWarnings
+--- PASS: TestRussianWebMCPWarnings (0.00s)
+PASS
+ok  	motty/internal/i18n	0.112s

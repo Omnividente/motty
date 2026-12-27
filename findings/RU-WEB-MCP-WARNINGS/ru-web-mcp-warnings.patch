@@ -1,0 +1,46 @@
+diff --git a/internal/i18n/web_mcp.go b/internal/i18n/web_mcp.go
+index e11647df9cc041afd560ae2b87e5b127d6b04b96..f8577621783bdb0a1ee4ea530178aabad551cae7 100644
+--- a/internal/i18n/web_mcp.go
++++ b/internal/i18n/web_mcp.go
+@@ -17,8 +17,8 @@ func (m *AISettingsMessages) webMCP(language Language) {
+ 	case Russian:
+ 		m.MCPEnableDesc = "Клиенты подключаются к разрешённым SSH-хостам даже после закрытия страницы. Без открытой страницы запросы на подтверждение отклоняются."
+ 		m.MCPSecScope = "Доступные хосты"
+-		m.MCPAllowAllBody = "Клиенты смогут выполнять опасные команды, читать, менять и удалять файлы на разрешённых SSH-хостах без подтверждения даже после закрытия страницы. Возможна потеря данных."
+-		m.MCPAllowAllWarning = "Опасные команды, изменение и удаление файлов не требуют подтверждения. После перезапуска уровень доступа сохранится."
++		m.MCPAllowAllBody = "Клиенты смогут выполнять опасные команды, читать, менять и удалять файлы на разрешённых SSH-хостах без подтверждения даже после закрытия страницы. Это может привести к потере данных или повреждению системы."
++		m.MCPAllowAllWarning = "Опасные команды, изменение и удаление файлов не требуют подтверждения. При повторном включении службы этот уровень доступа сохранится."
+ 	default:
+ 		m.MCPEnableDesc = "Clients can connect to authorized SSH hosts even after you close the page. Actions that require approval are denied when no page is connected."
+ 		m.MCPSecScope = "Host access"
+diff --git a/internal/i18n/web_mcp_test.go b/internal/i18n/web_mcp_test.go
+new file mode 100644
+index 0000000000000000000000000000000000000000..5bd790aeac90c2c65689b65eaecc3b1a4755dd7c
+--- /dev/null
++++ b/internal/i18n/web_mcp_test.go
+@@ -0,0 +1,25 @@
++package i18n
++
++import (
++	"runtime"
++	"strings"
++	"testing"
++)
++
++func TestRussianWebMCPWarnings(t *testing.T) {
++	m := For(Russian).AISettings
++	// Go tests on JS use the same catalog entry point as the web UI.
++	// Native tests exercise the web-specific overlay directly.
++	if runtime.GOOS != "js" {
++		m.webMCP(Russian)
++	}
++	if m.MCPHTTPTitle != "Web MCP" {
++		t.Fatal("web MCP catalog overlay was not applied")
++	}
++	if !strings.Contains(m.MCPAllowAllBody, "потере данных или повреждению системы") {
++		t.Errorf("full-access confirmation must warn about both data loss and system damage: %q", m.MCPAllowAllBody)
++	}
++	if !strings.Contains(m.MCPAllowAllWarning, "При повторном включении службы этот уровень доступа сохранится.") {
++		t.Errorf("full-access warning must state that this access level applies after re-enabling the service: %q", m.MCPAllowAllWarning)
++	}
++}

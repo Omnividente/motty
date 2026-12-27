@@ -1,0 +1,7 @@
+=== RUN   TestRussianWebMCPWarnings
+    web_mcp_test.go:20: full-access confirmation must warn about both data loss and system damage: "Клиенты смогут выполнять опасные команды, читать, менять и удалять файлы на разрешённых SSH-хостах без подтверждения даже после закрытия страницы. Возможна потеря данных."
+    web_mcp_test.go:23: full-access warning must state that this access level applies after re-enabling the service: "Опасные команды, изменение и удаление файлов не требуют подтверждения. После перезапуска уровень доступа сохранится."
+--- FAIL: TestRussianWebMCPWarnings (0.00s)
+FAIL
+FAIL	motty/internal/i18n	0.138s
+FAIL

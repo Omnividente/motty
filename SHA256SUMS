@@ -9,6 +9,16 @@ e561d92e00861eb43b1a84f9dad3f8f3f50777df07c0a86e02b15a047038357b  findings/D-01/
 aef253cbe06f232153f035cf63811ba2c0345e39d2013a0f59a58d5dca52b0cb  findings/D-01/logs/merge-base.txt
 0c7fe0aeb7b967bcd12cdc7dccc914745976e66512ccac947323775211c434fa  findings/D-01/test/head/zz_dot_d01_test.go
 94ef1712e06385c8c24f4cb03aef10edb92e50aac4922f27ef2321f6bd164bba  findings/D-01/test/merge-base/zz_dot_d01_test.go
+7492560ba61cdb6a5c3c094dcd99b5297eebcc2b5fba492ca701b5d1dc8f9ee0  findings/RU-WEB-MCP-WARNINGS/README.md
+184e3f03475502542a6060be603bd56ea04b0019b70c1d6e2b3437747375e17c  findings/RU-WEB-MCP-WARNINGS/SHA256SUMS
+643e4b951f5ed2f07605914fb39ac35caa72995f563f1d1330d6a355a55874f0  findings/RU-WEB-MCP-WARNINGS/logs/after-native.log
+930333edb42f7c1f22d58bec33943b346deb697945e6683c37fbade03fbb5609  findings/RU-WEB-MCP-WARNINGS/logs/after-wasm-full.log
+3867f93633f94a6ff9b1fb0cc7c9f8bc28100921b1b131444b99a6baae92ec01  findings/RU-WEB-MCP-WARNINGS/logs/after-wasm-targeted.log
+9d522ac4feb561331ea0e379c22956db292f62f7a56a136d1e35ae493e2011a7  findings/RU-WEB-MCP-WARNINGS/logs/before-native.log
+1f4994bc0bb3dcd8ce1a75a70050708dc76c44f049bfe1721e2391a24bb70fa6  findings/RU-WEB-MCP-WARNINGS/logs/before-wasm-single.log
+9e95ccb825e5781e6428b3b12d5839c0349a956b80adb5b3b99b2e1d4d4c5b09  findings/RU-WEB-MCP-WARNINGS/logs/before-wasm-targeted.log
+72839e1f71266f19257421a13cc1cae6f561f2e1ae35c1f74fbfa310691a18e9  findings/RU-WEB-MCP-WARNINGS/ru-web-mcp-warnings.patch
+4613d7dd7966ef9ca12e73ab12b8fe65184950d86f79d1b2d839f50d47398b7e  findings/RU-WEB-MCP-WARNINGS/verification.md
 166165bdd4b59e6fe3214185dc3fe0533fc050aae1fb59d577861675a74c988d  findings/UP-FILE-COMPARE-LIMIT-LOCALE/README.md
 3d740860b2e78e0f687e81689272045dcf527aefeaf48434f46f51c22d773a1e  findings/UP-FILE-COMPARE-LIMIT-LOCALE/SHA256SUMS
 b587d4650855e344f8c4d7b1211066eb52ae20246f803e853b28f45454102142  findings/UP-FILE-COMPARE-LIMIT-LOCALE/active-comparison-limit-notice.patch

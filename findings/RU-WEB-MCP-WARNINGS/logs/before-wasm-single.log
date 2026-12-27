@@ -1,0 +1,33 @@
+=== RUN   TestAISettingsCatalogIsCompleteInBothLanguages
+    ai_settings_test.go:28: MCPHTTPTitle: "Web MCP" has no Chinese text
+--- FAIL: TestAISettingsCatalogIsCompleteInBothLanguages (0.01s)
+=== RUN   TestEveryLanguageFillsEveryMessage
+--- PASS: TestEveryLanguageFillsEveryMessage (0.03s)
+=== RUN   TestTraditionalCatalogIsTranslated
+--- PASS: TestTraditionalCatalogIsTranslated (0.01s)
+=== RUN   TestTraditionalCatalogHasNoSimplifiedCharacters
+--- PASS: TestTraditionalCatalogHasNoSimplifiedCharacters (0.01s)
+=== RUN   TestChineseVariantFollowsScriptThenRegion
+--- PASS: TestChineseVariantFollowsScriptThenRegion (0.00s)
+=== RUN   TestChineseCatalogIsTranslated
+--- PASS: TestChineseCatalogIsTranslated (0.00s)
+=== RUN   TestChineseCatalogsAvoidMiddleDotSeparator
+--- PASS: TestChineseCatalogsAvoidMiddleDotSeparator (0.01s)
+=== RUN   TestSessionLogUserClosedUsesNaturalChinese
+--- PASS: TestSessionLogUserClosedUsesNaturalChinese (0.00s)
+=== RUN   TestRussianCatalog
+    russian_test.go:46: AISettings.MCPHTTPTitle: review untranslated text "Web MCP"
+--- FAIL: TestRussianCatalog (0.03s)
+=== RUN   TestRussianNavigationLabels
+--- PASS: TestRussianNavigationLabels (0.00s)
+=== RUN   TestToolsCatalogIsCompleteInBothLanguages
+--- PASS: TestToolsCatalogIsCompleteInBothLanguages (0.00s)
+=== RUN   TestDesktopCatalogIsCompleteInBothLanguages
+--- PASS: TestDesktopCatalogIsCompleteInBothLanguages (0.00s)
+=== RUN   TestRussianWebMCPWarnings
+    web_mcp_test.go:20: full-access confirmation must warn about both data loss and system damage: "Клиенты смогут выполнять опасные команды, читать, менять и удалять файлы на разрешённых SSH-хостах без подтверждения даже после закрытия страницы. Возможна потеря данных."
+    web_mcp_test.go:23: full-access warning must state that this access level applies after re-enabling the service: "Опасные команды, изменение и удаление файлов не требуют подтверждения. После перезапуска уровень доступа сохранится."
+--- FAIL: TestRussianWebMCPWarnings (0.00s)
+FAIL
+FAIL	motty/internal/i18n	0.265s
+FAIL
