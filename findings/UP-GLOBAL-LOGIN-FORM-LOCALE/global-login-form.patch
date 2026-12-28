@@ -1,0 +1,160 @@
+diff --git a/internal/workbench/form_dialog.go b/internal/workbench/form_dialog.go
+index ddfca939c27b6229af8623406978e1f534c26a18..b56ddb90fc288e9b454ddf7bd436190103a986dc 100644
+--- a/internal/workbench/form_dialog.go
++++ b/internal/workbench/form_dialog.go
+@@ -78,6 +78,9 @@ type formField struct {
+ // the text of an error to show (the form stays open) or "" when the work is done
+ // or started, which closes the form.
+ type formDialog struct {
++	// refreshLabels resolves catalog-owned text at paint time without reopening
++	// the form or replacing the editor. Nil leaves caller-provided text alone.
++	refreshLabels      func(*formDialog)
+ 	title, description string
+ 	submit             string
+ 	submitLabel        func(*formDialog) string
+@@ -353,6 +356,9 @@ func (state *State) problemWrapC(problem string) {
+ // declareFormDialog declares the open form as a dialog of the page.
+ func (state *State) declareFormDialog() {
+ 	form := &state.form
++	if form.refreshLabels != nil {
++		form.refreshLabels(form)
++	}
+ 	initial := hitFormSubmit
+ 	if form.count > 0 {
+ 		initial = hitFormFieldList.At(0)
+diff --git a/internal/workbench/global_login.go b/internal/workbench/global_login.go
+index 3d0776859f836f1bd74a3beeb045910eeb13c2a4..72d710df63850a5ad351fc2c02cd02a9ec12f4db 100644
+--- a/internal/workbench/global_login.go
++++ b/internal/workbench/global_login.go
+@@ -3,13 +3,23 @@ package workbench
+ var hitSettingsGlobalLogin = tree.ID(settingsHits, "global-login-command")
+ 
+ func (state *State) openGlobalLoginForm() {
+-	m := state.messages.Tools
++	var validationMessage string
+ 	form := state.openForm(formDialog{
+-		title: m.GlobalLoginCommand, description: m.GlobalLoginDescription, submit: state.messages.KeySavePassphraseSubmit,
++		refreshLabels: func(form *formDialog) {
++			m := &state.messages.Tools
++			form.title, form.description, form.submit = m.GlobalLoginCommand, m.GlobalLoginDescription, state.messages.KeySavePassphraseSubmit
++			form.fields[0].label, form.fields[0].placeholder = m.LoginCommandField, m.LoginCommandPlaceholder
++			// Only retranslate the validation result this form actually emitted.
++			if validationMessage != "" && form.dialogError == validationMessage {
++				validationMessage = m.ErrLoginCommand
++				form.dialogError = validationMessage
++			}
++		},
+ 		run: func(state *State, form *formDialog) string {
+ 			value := normalizeLoginCommand(form.value(0))
+ 			if !validLoginCommand(value) {
+-				return state.messages.Tools.ErrLoginCommand
++				validationMessage = state.messages.Tools.ErrLoginCommand
++				return validationMessage
+ 			}
+ 			if value != state.globalLoginCommand {
+ 				state.globalLoginCommand = value
+@@ -17,7 +27,8 @@ func (state *State) openGlobalLoginForm() {
+ 			}
+ 			return ""
+ 		},
+-	}, formField{label: m.LoginCommandField, placeholder: m.LoginCommandPlaceholder, multiline: true})
++	}, formField{multiline: true})
++	form.refreshLabels(form)
+ 	form.set(0, state.globalLoginCommand)
+ }
+ 
+diff --git a/internal/workbench/global_login_locale_test.go b/internal/workbench/global_login_locale_test.go
+new file mode 100644
+index 0000000000000000000000000000000000000000..2087c52548244000dec81089beae97ade3e55518
+--- /dev/null
++++ b/internal/workbench/global_login_locale_test.go
+@@ -0,0 +1,89 @@
++package workbench
++
++import (
++	"strings"
++	"testing"
++
++	"github.com/vivaui/viva/text"
++	"motty/internal/i18n"
++)
++
++// Language is shared between windows, but the form's draft and editor belong
++// to the window in which the user is editing them.
++func TestGlobalLoginFormFollowsLanguage(t *testing.T) {
++	for _, tc := range []struct {
++		start, choice string
++		target        i18n.Language
++	}{
++		{"en", "Русский", i18n.Russian}, {"ru", "English", i18n.English}, {"en", "简体中文", i18n.Chinese}, {"en", "繁體中文", i18n.TraditionalChinese},
++	} {
++		t.Run(tc.start+"-"+tc.target.String(), func(t *testing.T) {
++			o := withSystemLanguages(freshOptions(t), tc.start)
++			o.Group = NewGroup()
++			a := newTestState(t, o)
++			o.WindowID = 2
++			b := newTestState(t, o)
++			a.Click(hitSettings)
++			a.selectSettingsCategory(settingsConnection)
++			a.Click(hitSettingsGlobalLogin)
++			v := modalEventDriverSize(t, a, 1400, 900)
++			flat := func(s string) string { return strings.Join(strings.Fields(s), "") }
++			paint := func() string {
++				t.Helper()
++				if err := v.Paint(); err != nil {
++					t.Fatal(err)
++				}
++				var s strings.Builder
++				for _, r := range v.Snapshot().Texts {
++					s.WriteString(r.Value)
++				}
++				return flat(s.String())
++			}
++			draft := strings.Repeat("x", maxLoginCommand+1)
++			a.form.set(0, draft)
++			a.Click(hitFormSubmit)
++			painted := paint()
++			if a.modal != modalForm || a.form.dialogError != a.messages.Tools.ErrLoginCommand || !strings.Contains(painted, flat(a.form.dialogError)) {
++				t.Fatal("the validation error was not shown")
++			}
++			field := hitFormFieldList.At(0)
++			clickPaintedHit(t, v, field)
++			edit := &a.form.fields[0].editor
++			edit.SetSelection(text.Range{Start: 19, End: 3})
++			paint()
++			focus, serial, selection, caret := v.Snapshot().Focused, a.formSerial, edit.Selection(), edit.Caret()
++			if focus != field || selection != (text.Range{Start: 3, End: 19}) || caret != 3 {
++				t.Fatalf("field/selection control: %v %v %v", focus, selection, caret)
++			}
++			b.Click(hitSettings)
++			clickSettingsChoice(t, b, tc.choice)
++			painted = paint()
++			m := i18n.For(tc.target)
++			if a.language != tc.target || a.modal != modalForm || a.formSerial != serial || a.form.value(0) != draft || v.Snapshot().Focused != focus || edit.Selection() != selection || edit.Caret() != caret {
++				t.Fatal("switch replaced the dialog or changed input/focus/selection")
++			}
++			for _, label := range []string{m.Tools.GlobalLoginCommand, m.Tools.LoginCommandField, m.KeySavePassphraseSubmit, m.Cancel, m.Tools.ErrLoginCommand} {
++				if !strings.Contains(painted, flat(label)) {
++					t.Errorf("dialog missing %q in %s", label, tc.target.String())
++				}
++			}
++			if a.form.title != m.Tools.GlobalLoginCommand || a.form.description != m.Tools.GlobalLoginDescription || a.form.fields[0].placeholder != m.Tools.LoginCommandPlaceholder || a.form.dialogError != m.Tools.ErrLoginCommand {
++				t.Error("form text does not follow active catalog")
++			}
++			a.Click(hitFormCancel)
++			if a.globalLoginCommand != "" || a.modal != modalNone {
++				t.Fatal("cancel saved the draft or kept the dialog")
++			}
++			a.Click(hitSettingsGlobalLogin)
++			paint()
++			if a.form.value(0) != "" || a.form.dialogError != "" || a.form.title != m.Tools.GlobalLoginCommand {
++				t.Fatal("reopen did not restore the clean, localized form")
++			}
++			a.form.set(0, "# offline fixture")
++			a.Click(hitFormSubmit)
++			if a.globalLoginCommand != "# offline fixture" || a.modal != modalNone {
++				t.Fatal("valid submit did not save and close")
++			}
++		})
++	}
++}

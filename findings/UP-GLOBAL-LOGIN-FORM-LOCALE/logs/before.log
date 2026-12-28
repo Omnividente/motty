@@ -1,0 +1,93 @@
+=== RUN   TestGlobalLoginFormFollowsLanguage
+=== RUN   TestGlobalLoginFormFollowsLanguage/en-ru
+    global_login_locale_test.go:67: dialog missing "Общие команды после входа" in ru
+    global_login_locale_test.go:67: dialog missing "Команда после входа" in ru
+    global_login_locale_test.go:67: dialog missing "Сохранить" in ru
+    global_login_locale_test.go:67: dialog missing "Команда после входа не должна содержать управляющих символов. Максимальная длина — 1000 символов" in ru
+    global_login_locale_test.go:71: form text does not follow active catalog
+=== RUN   TestGlobalLoginFormFollowsLanguage/ru-en
+    global_login_locale_test.go:67: dialog missing "Global commands after login" in en
+    global_login_locale_test.go:67: dialog missing "Command after login" in en
+    global_login_locale_test.go:67: dialog missing "Save" in en
+    global_login_locale_test.go:67: dialog missing "The login command must be at most 1000 characters without control characters" in en
+    global_login_locale_test.go:71: form text does not follow active catalog
+=== RUN   TestGlobalLoginFormFollowsLanguage/en-zh-CN
+    global_login_locale_test.go:67: dialog missing "全局登录后命令" in zh-CN
+    global_login_locale_test.go:67: dialog missing "登录后命令" in zh-CN
+    global_login_locale_test.go:67: dialog missing "登录后命令最多 1000 个字符，且不能包含控制字符" in zh-CN
+    global_login_locale_test.go:71: form text does not follow active catalog
+=== RUN   TestGlobalLoginFormFollowsLanguage/en-zh-TW
+    global_login_locale_test.go:67: dialog missing "全域登入後指令" in zh-TW
+    global_login_locale_test.go:67: dialog missing "登入後指令" in zh-TW
+    global_login_locale_test.go:67: dialog missing "登入後指令最多 1000 個字元，且不能包含控制字元" in zh-TW
+    global_login_locale_test.go:71: form text does not follow active catalog
+--- FAIL: TestGlobalLoginFormFollowsLanguage (0.17s)
+    --- FAIL: TestGlobalLoginFormFollowsLanguage/en-ru (0.06s)
+    --- FAIL: TestGlobalLoginFormFollowsLanguage/ru-en (0.04s)
+    --- FAIL: TestGlobalLoginFormFollowsLanguage/en-zh-CN (0.04s)
+    --- FAIL: TestGlobalLoginFormFollowsLanguage/en-zh-TW (0.04s)
+=== RUN   TestGlobalLoginAndSnippetBindingPersist
+--- PASS: TestGlobalLoginAndSnippetBindingPersist (0.01s)
+=== RUN   TestGlobalLoginOnlySavedShell
+--- PASS: TestGlobalLoginOnlySavedShell (0.03s)
+=== RUN   TestGlobalLoginBeforeHostAndWorkspace
+--- PASS: TestGlobalLoginBeforeHostAndWorkspace (0.01s)
+=== RUN   TestBoundSnippetDedicatedShellWithoutBroadcast
+--- PASS: TestBoundSnippetDedicatedShellWithoutBroadcast (0.01s)
+=== RUN   TestBoundSnippetNoFallbackOrReplay
+=== RUN   TestBoundSnippetNoFallbackOrReplay/missing
+=== RUN   TestBoundSnippetNoFallbackOrReplay/edited
+=== RUN   TestBoundSnippetNoFallbackOrReplay/redirected
+=== RUN   TestBoundSnippetNoFallbackOrReplay/typed
+=== RUN   TestBoundSnippetNoFallbackOrReplay/menu
+=== RUN   TestBoundSnippetNoFallbackOrReplay/password
+=== RUN   TestBoundSnippetNoFallbackOrReplay/failure
+=== RUN   TestBoundSnippetNoFallbackOrReplay/disconnect
+=== RUN   TestBoundSnippetNoFallbackOrReplay/variables
+--- PASS: TestBoundSnippetNoFallbackOrReplay (0.06s)
+    --- PASS: TestBoundSnippetNoFallbackOrReplay/missing (0.01s)
+    --- PASS: TestBoundSnippetNoFallbackOrReplay/edited (0.01s)
+    --- PASS: TestBoundSnippetNoFallbackOrReplay/redirected (0.01s)
+    --- PASS: TestBoundSnippetNoFallbackOrReplay/typed (0.01s)
+    --- PASS: TestBoundSnippetNoFallbackOrReplay/menu (0.01s)
+    --- PASS: TestBoundSnippetNoFallbackOrReplay/password (0.01s)
+    --- PASS: TestBoundSnippetNoFallbackOrReplay/failure (0.01s)
+    --- PASS: TestBoundSnippetNoFallbackOrReplay/disconnect (0.01s)
+    --- PASS: TestBoundSnippetNoFallbackOrReplay/variables (0.01s)
+=== RUN   TestGlobalLoginCustomPromptAndOptOut
+--- PASS: TestGlobalLoginCustomPromptAndOptOut (0.01s)
+=== RUN   TestGlobalLoginDoesNotUseHostPassword
+--- PASS: TestGlobalLoginDoesNotUseHostPassword (0.01s)
+=== RUN   TestLanguageSwitchPropagatesToOpenAndNewWindows
+--- PASS: TestLanguageSwitchPropagatesToOpenAndNewWindows (0.07s)
+=== RUN   TestExportTruncatedTerminalOutput
+=== RUN   TestExportTruncatedTerminalOutput/text
+2026/12/28 01:54:15 motty: Save terminal output: permission denied
+=== RUN   TestExportTruncatedTerminalOutput/connection_log
+--- PASS: TestExportTruncatedTerminalOutput (0.00s)
+    --- PASS: TestExportTruncatedTerminalOutput/text (0.00s)
+    --- PASS: TestExportTruncatedTerminalOutput/connection_log (0.00s)
+=== RUN   TestLocalAuditGlobalLoginLiveLocale
+=== RUN   TestLocalAuditGlobalLoginLiveLocale/English-to-Russian
+    zz_locale_preflight_test.go:66: live: form title="Global commands after login" field="Command after login" submit="Save" cancel(catalog)="Отмена"; painted old title/field/save=true/true/true, new cancel=true; draft preserved=true
+    zz_locale_preflight_test.go:74: reopen control: title="Общие команды после входа" submit="Сохранить" cancel="Отмена"; correct
+    zz_locale_preflight_test.go:76: reproduced: open modal kept source title, field and Save with target Cancel
+=== RUN   TestLocalAuditGlobalLoginLiveLocale/Russian-to-English
+    zz_locale_preflight_test.go:66: live: form title="Общие команды после входа" field="Команда после входа" submit="Сохранить" cancel(catalog)="Cancel"; painted old title/field/save=true/true/true, new cancel=true; draft preserved=true
+    zz_locale_preflight_test.go:74: reopen control: title="Global commands after login" submit="Save" cancel="Cancel"; correct
+    zz_locale_preflight_test.go:76: reproduced: open modal kept source title, field and Save with target Cancel
+--- FAIL: TestLocalAuditGlobalLoginLiveLocale (0.07s)
+    --- FAIL: TestLocalAuditGlobalLoginLiveLocale/English-to-Russian (0.04s)
+    --- FAIL: TestLocalAuditGlobalLoginLiveLocale/Russian-to-English (0.03s)
+=== RUN   TestLocalAuditTerminalExportInRU
+=== RUN   TestLocalAuditTerminalExportInRU/text
+    zz_locale_preflight_test.go:122: RU truncation warning: "Сохранить вывод терминала" "Из-за ограничения буфера прокрутки начало вывода не попало в файл. В следующий раз заранее включите «Не ограничивать буфер прокрутки» в настройках."
+2026/12/28 01:54:15 motty: Сохранить вывод терминала: permission denied
+=== RUN   TestLocalAuditTerminalExportInRU/connection_log
+    zz_locale_preflight_test.go:122: RU truncation warning: "Экспортировать журнал" "Из-за ограничения буфера прокрутки начало вывода не попало в файл. В следующий раз заранее включите «Не ограничивать буфер прокрутки» в настройках."
+--- PASS: TestLocalAuditTerminalExportInRU (0.00s)
+    --- PASS: TestLocalAuditTerminalExportInRU/text (0.00s)
+    --- PASS: TestLocalAuditTerminalExportInRU/connection_log (0.00s)
+FAIL
+FAIL	motty/internal/workbench	0.480s
+FAIL

@@ -1,0 +1,10 @@
+=== RUN   TestExtraLocaleOpaqueAndVisible
+=== RUN   TestExtraLocaleOpaqueAndVisible/global-drawn
+=== RUN   TestExtraLocaleOpaqueAndVisible/unrelated-form
+=== RUN   TestExtraLocaleOpaqueAndVisible/global-opaque-after-validation
+--- PASS: TestExtraLocaleOpaqueAndVisible (0.20s)
+    --- PASS: TestExtraLocaleOpaqueAndVisible/global-drawn (0.08s)
+    --- PASS: TestExtraLocaleOpaqueAndVisible/unrelated-form (0.06s)
+    --- PASS: TestExtraLocaleOpaqueAndVisible/global-opaque-after-validation (0.07s)
+PASS
+ok  	motty/internal/workbench	0.225s
