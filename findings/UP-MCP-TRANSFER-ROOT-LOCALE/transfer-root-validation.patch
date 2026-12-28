@@ -1,0 +1,316 @@
+diff --git a/internal/i18n/ai_settings.go b/internal/i18n/ai_settings.go
+index 38218c07fb9a3f54a69553410685ef66623c58d9..8e76eeb72a02675b6f9d08bedd33b59b379f68fa 100644
+--- a/internal/i18n/ai_settings.go
++++ b/internal/i18n/ai_settings.go
+@@ -354,6 +354,8 @@
+ 	MCPTransferDirectoryChoose string
+ 	TransferPathEnter          string
+ 	TransferPathDesc           string
++	TransferPathAbsoluteFmt    string
++	TransferPathNotDirFmt      string
+ 	TransferPathChanged        string
+ 	TransferPathDuplicate      string
+ 
+diff --git a/internal/i18n/chinese.go b/internal/i18n/chinese.go
+index 50b8eccdf6d7134df3c81e607004657a0f35416f..30d002fad09c45e146df94a55747910fffd0baa8 100644
+--- a/internal/i18n/chinese.go
++++ b/internal/i18n/chinese.go
+@@ -2596,6 +2596,8 @@
+ 	MCPTransferDirectoryChoose: "选择文件夹",
+ 	TransferPathEnter:          "输入路径",
+ 	TransferPathDesc:           "请输入绝对路径，或输入主目录下的路径，例如 ~/Downloads。",
++	TransferPathAbsoluteFmt:    "传输文件夹必须使用绝对路径：%s",
++	TransferPathNotDirFmt:      "传输路径不是文件夹：%s",
+ 	TransferPathChanged:        "传输目录在编辑期间发生变化，请重试。",
+ 	TransferPathDuplicate:      "此文件夹已在列表中，请选择其他文件夹。",
+ }
+diff --git a/internal/i18n/english.go b/internal/i18n/english.go
+index 09d2275b34671bc47c01d68601501bd47ebc6f28..d688a5ac8a0b0d09e24f62b26adfdfe018c7b4f0 100644
+--- a/internal/i18n/english.go
++++ b/internal/i18n/english.go
+@@ -2596,6 +2596,8 @@
+ 	MCPTransferDirectoryChoose: "Choose folder",
+ 	TransferPathEnter:          "Enter path",
+ 	TransferPathDesc:           "Enter an absolute path or use ~ for home, as in ~/Downloads.",
++	TransferPathAbsoluteFmt:    "transfer root must be absolute: %s",
++	TransferPathNotDirFmt:      "transfer root is not a directory: %s",
+ 	TransferPathChanged:        "The transfer directory changed while it was being edited. Try again.",
+ 	TransferPathDuplicate:      "This folder is already in the list. Choose a different folder.",
+ }
+diff --git a/internal/i18n/russian.go b/internal/i18n/russian.go
+index c3f48d7abd254c5146ac7f12b3d5a0c4cd126c1a..5997d4a002a22d2a2fe11855a67d8593cdb25db5 100644
+--- a/internal/i18n/russian.go
++++ b/internal/i18n/russian.go
+@@ -1469,6 +1469,8 @@
+ 		MCPTransferDirectoryChoose:      "Выбрать папку",
+ 		TransferPathEnter:               "Ввести путь",
+ 		TransferPathDesc:                "Введите абсолютный путь или путь относительно домашней папки, например ~/Downloads.",
++		TransferPathAbsoluteFmt:         "Путь к папке для передачи файлов должен быть абсолютным: %s",
++		TransferPathNotDirFmt:           "Указанный путь ведёт не к папке: %s",
+ 		TransferPathChanged:             "Папка для передачи изменилась во время редактирования. Повторите попытку.",
+ 		TransferPathDuplicate:           "Эта папка уже есть в списке. Выберите другую папку.",
+ 		MCPModeAllowAll:                 "Разрешить всё",
+diff --git a/internal/i18n/traditional.go b/internal/i18n/traditional.go
+index 07d5b79efcce5d27a99acced540c6a43cb7b6c93..927106dcc9b68f8dfbd28f10d616c9aaaf8318eb 100644
+--- a/internal/i18n/traditional.go
++++ b/internal/i18n/traditional.go
+@@ -2596,6 +2596,8 @@
+ 	MCPTransferDirectoryChoose: "選擇資料夾",
+ 	TransferPathEnter:          "輸入路徑",
+ 	TransferPathDesc:           "請輸入絕對路徑，或輸入主目錄下的路徑，例如 ~/Downloads。",
++	TransferPathAbsoluteFmt:    "傳輸資料夾必須使用絕對路徑：%s",
++	TransferPathNotDirFmt:      "傳輸路徑不是資料夾：%s",
+ 	TransferPathChanged:        "傳輸目錄在編輯期間發生變化，請重試。",
+ 	TransferPathDuplicate:      "此資料夾已在清單中，請選擇其他資料夾。",
+ }
+diff --git a/internal/workbench/agent_transfers.go b/internal/workbench/agent_transfers.go
+index b298d605c1c3e070f6a4abbf4a4d4b156db7d8d2..70d88660f848f8c37d8d25a1c058cc657655c77d 100644
+--- a/internal/workbench/agent_transfers.go
++++ b/internal/workbench/agent_transfers.go
+@@ -61,6 +61,24 @@
+ 	resolved   string
+ }
+ 
++// Keep the backend and CLI error text stable. The settings form can render
++// these two application-defined validation reasons in its selected language.
++type transferRootProblem string
++
++const (
++	transferRootNotAbsolute  transferRootProblem = "transfer root must be absolute"
++	transferRootNotDirectory transferRootProblem = "transfer root is not a directory"
++)
++
++type transferRootValidationError struct {
++	reason transferRootProblem
++	path   string
++}
++
++func (err *transferRootValidationError) Error() string {
++	return fmt.Sprintf("%s: %s", err.reason, err.path)
++}
++
+ // expandTransferRoot gives settings and the running services the same local
+ // path, without changing the spelling stored in the settings database.
+ func expandTransferRoot(root string) (string, error) {
+@@ -72,7 +90,7 @@
+ 		root = filepath.Join(home, root[1:])
+ 	}
+ 	if !filepath.IsAbs(root) {
+-		return "", fmt.Errorf("transfer root must be absolute: %s", root)
++		return "", &transferRootValidationError{reason: transferRootNotAbsolute, path: root}
+ 	}
+ 	return root, nil
+ }
+@@ -93,7 +111,7 @@
+ 			return nil, err
+ 		}
+ 		if !info.IsDir() {
+-			return nil, fmt.Errorf("transfer root is not a directory: %s", root)
++			return nil, &transferRootValidationError{reason: transferRootNotDirectory, path: root}
+ 		}
+ 		validated = append(validated, agentTransferRoot{configured: filepath.Clean(root), resolved: filepath.Clean(resolved)})
+ 	}
+diff --git a/internal/workbench/ai_mcp_sftp_settings.go b/internal/workbench/ai_mcp_sftp_settings.go
+index a5881f40718762bb3817b3dcd1e8cb295aa9e380..5994688561075ef50a23e295943b941d63af1a30 100644
+--- a/internal/workbench/ai_mcp_sftp_settings.go
++++ b/internal/workbench/ai_mcp_sftp_settings.go
+@@ -1,6 +1,8 @@
+ package workbench
+ 
+ import (
++	"errors"
++	"fmt"
+ 	"strings"
+ 
+ 	"github.com/vivaui/viva/app"
+@@ -13,6 +15,23 @@
+ 	hitAISetMCPTransferEdit   = tree.ID(aiSettingsHits, "ai-set-mcp-transfer-edit")
+ )
+ 
++// transferRootFormErrorText localizes only application-defined validation
++// errors. Keep diagnostics from the OS unchanged and scrub the displayed text.
++func (state *State) transferRootFormErrorText(err error) string {
++	message := err.Error()
++	var validation *transferRootValidationError
++	if errors.As(err, &validation) {
++		m := state.messages.AISettings
++		switch validation.reason {
++		case transferRootNotAbsolute:
++			message = fmt.Sprintf(m.TransferPathAbsoluteFmt, validation.path)
++		case transferRootNotDirectory:
++			message = fmt.Sprintf(m.TransferPathNotDirFmt, validation.path)
++		}
++	}
++	return state.aiScrub(message, "")
++}
++
+ // openMCPTransferRootForm keeps the spelling the user enters in settings. Only
+ // validation and the running services expand ~ on this computer.
+ func (state *State) openMCPTransferRootForm(title, value string, save func(*State, string) bool) {
+@@ -22,7 +41,7 @@
+ 		run: func(state *State, form *formDialog) string {
+ 			directory := strings.TrimSpace(form.value(0))
+ 			if _, err := validateTransferRoots([]string{directory}); err != nil {
+-				return state.aiScrub(err.Error(), "")
++				return state.transferRootFormErrorText(err)
+ 			}
+ 			if !save(state, directory) {
+ 				// The form owns this error. A corrected entry or cancellation
+diff --git a/internal/workbench/ai_mcp_transfer_validation_locale_test.go b/internal/workbench/ai_mcp_transfer_validation_locale_test.go
+new file mode 100644
+index 0000000000000000000000000000000000000000..604bb758f53498e936987ad54f6e7802e2ea613c
+--- /dev/null
++++ b/internal/workbench/ai_mcp_transfer_validation_locale_test.go
+@@ -0,0 +1,152 @@
++package workbench
++
++import (
++	"encoding/json"
++	"errors"
++	"fmt"
++	"os"
++	"path/filepath"
++	"strings"
++	"testing"
++
++	"motty/internal/i18n"
++)
++
++func TestTransferRootValidationErrorUsesSelectedLanguage(t *testing.T) {
++	reasons := map[i18n.Language][2]string{
++		i18n.English:            {"transfer root must be absolute: ", "transfer root is not a directory: "},
++		i18n.Russian:            {"Путь к папке для передачи файлов должен быть абсолютным: ", "Указанный путь ведёт не к папке: "},
++		i18n.Chinese:            {"传输文件夹必须使用绝对路径：", "传输路径不是文件夹："},
++		i18n.TraditionalChinese: {"傳輸資料夾必須使用絕對路徑：", "傳輸路徑不是資料夾："},
++	}
++	for _, loc := range []i18n.Language{i18n.English, i18n.Russian, i18n.Chinese, i18n.TraditionalChinese} {
++		for _, desktop := range []bool{true, false} {
++			kind := "stdio"
++			if desktop {
++				kind = "http"
++			}
++			t.Run(loc.String()+"/"+kind, func(t *testing.T) {
++				downloads := transferTestDownloads(t)
++				world, options := newWorld(t)
++				state := newTestState(t, options)
++				state.Click(hitSettings)
++				state.selectSettingsCategory(settingsGeneral)
++				// Select a different locale first for the English control; every target
++				// uses the same real Settings Choice event pass as the built-in tests.
++				if loc == state.language {
++					clickSettingsChoiceInRow(t, state, state.messages.SettingsLanguage, state.settingsLanguageLabel(i18n.Chinese))
++					if state.language != i18n.Chinese {
++						t.Fatal("intermediate Settings language choice was not applied")
++					}
++				}
++				clickSettingsChoiceInRow(t, state, state.messages.SettingsLanguage, state.settingsLanguageLabel(loc))
++				if state.language != loc || !state.languageChosen {
++					t.Fatalf("language choice not applied: %s", state.language)
++				}
++				state.selectSettingsCategory(settingsMCP)
++				original := filepath.Join(t.TempDir(), "A&B")
++				if err := os.Mkdir(original, 0o755); err != nil {
++					t.Fatal(err)
++				}
++				key, hit := agentTransferRootsSetting, hitAISetAgentTransferEdit[0]
++				savedValue := func(path string) string {
++					if desktop {
++						return path
++					}
++					encoded, err := json.Marshal([]string{path})
++					if err != nil {
++						t.Fatal(err)
++					}
++					return string(encoded)
++				}
++				if desktop {
++					key, hit = desktopTransferRootSetting, hitAISetMCPTransferEdit
++					if !state.aiPut(key, original) {
++						t.Fatal(state.ai.cfg.notice)
++					}
++				} else if !state.putAgentTransferRoots([]string{original}) {
++					t.Fatal(state.ai.cfg.notice)
++				}
++				requireMCPTransferSetting(t, state, key, savedValue(original))
++				file := filepath.Join(downloads, "synthetic-%s.txt")
++				if err := os.WriteFile(file, []byte("synthetic"), 0600); err != nil {
++					t.Fatal(err)
++				}
++				missing := filepath.Join(downloads, "does-not-exist")
++				_, osErr := filepath.EvalSymlinks(missing)
++				if osErr == nil || !errors.Is(osErr, os.ErrNotExist) {
++					t.Fatalf("expected synthetic missing-path control: %v", osErr)
++				}
++				rawMessage := fmt.Errorf("resolve transfer root %s: %w", missing, osErr).Error()
++				state.Click(hit)
++				if state.modal != modalForm || state.form.description != i18n.For(loc).AISettings.TransferPathDesc {
++					t.Fatalf("wrong transfer form: modal=%v description=%q", state.modal, state.form.description)
++				}
++				t.Logf("language=%s; description=%q; field=%q", state.language, state.form.description, state.form.fields[0].placeholder)
++				for _, tc := range []struct {
++					caseName, path, backendMessage, uiMessage string
++					raw                                       bool
++				}{
++					{"relative", "Downloads", reasons[i18n.English][0] + "Downloads", reasons[loc][0] + "Downloads", false},
++					{"not-directory", file, reasons[i18n.English][1] + file, reasons[loc][1] + file, false},
++					{"missing-raw-os", missing, rawMessage, rawMessage, true},
++				} {
++					t.Run(tc.caseName, func(t *testing.T) {
++						// The backend deliberately retains its original English Error contract.
++						_, backendErr := validateTransferRoots([]string{tc.path})
++						if backendErr == nil || backendErr.Error() != tc.backendMessage {
++							t.Fatalf("backend error = %v; want %q", backendErr, tc.backendMessage)
++						}
++						if tc.raw && !errors.Is(backendErr, os.ErrNotExist) {
++							t.Fatalf("wrapped OS cause lost: %v", backendErr)
++						}
++						state.form.set(0, tc.path)
++						state.Click(hitFormSubmit)
++						if state.modal != modalForm {
++							t.Fatal("invalid input unexpectedly closed the form")
++						}
++						got := state.form.dialogError
++						requireMCPTransferSetting(t, state, key, savedValue(original))
++						if state.form.value(0) != tc.path {
++							t.Fatal("rejected draft was not preserved")
++						}
++						_, texts := paintedTexts(state)
++						compact := func(s string) string { return strings.Join(strings.Fields(s), "") }
++						painted := compact(strings.Join(texts, " "))
++						if got == "" || !strings.Contains(painted, compact(got)) {
++							t.Fatalf("validation error not present in painted output: err=%q, canvas=%q", got, strings.Join(texts, " | "))
++						}
++						if !strings.Contains(got, tc.path) {
++							t.Fatalf("error does not preserve path: %q, want %q", got, tc.path)
++						}
++						t.Logf("PAINTED SELECTED %s: %q", loc, got)
++						if got != tc.uiMessage {
++							t.Errorf("error in selected %s: got %q; want %q", loc, got, tc.uiMessage)
++						}
++					})
++				}
++				// Both supported path syntaxes save successfully after rejected input,
++				// with the original input spelling and no SSH connection.
++				state.form.set(0, downloads)
++				state.Click(hitFormSubmit)
++				if state.modal != modalNone {
++					t.Fatalf("valid absolute control rejected: %q", state.form.dialogError)
++				}
++				requireMCPTransferSetting(t, state, key, savedValue(downloads))
++				state.Click(hit)
++				if state.modal != modalForm {
++					t.Fatal("editing the saved absolute path did not reopen form")
++				}
++				state.form.set(0, "~/Downloads")
++				state.Click(hitFormSubmit)
++				if state.modal != modalNone {
++					t.Fatalf("valid tilde control rejected: %q", state.form.dialogError)
++				}
++				requireMCPTransferSetting(t, state, key, savedValue("~/Downloads"))
++				if len(world.conns) != 0 {
++					t.Fatal("unexpected SSH fake dial")
++				}
++			})
++		}
++	}
++}

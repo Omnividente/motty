@@ -1,0 +1,10 @@
+=== RUN   TestValidateTransferRootsKeepsSymlinkContainment
+--- PASS: TestValidateTransferRootsKeepsSymlinkContainment (0.00s)
+=== RUN   TestMCPAgentTransferDuplicateEditRetainsFormAndSetting
+--- PASS: TestMCPAgentTransferDuplicateEditRetainsFormAndSetting (0.02s)
+=== RUN   TestMCPAgentTransferAliasesAcrossEntryAndPicker
+--- PASS: TestMCPAgentTransferAliasesAcrossEntryAndPicker (0.01s)
+=== RUN   TestMCPAgentTransferRemoveRevokesSavedAliases
+--- PASS: TestMCPAgentTransferRemoveRevokesSavedAliases (0.01s)
+PASS
+ok  	motty/internal/workbench	0.056s

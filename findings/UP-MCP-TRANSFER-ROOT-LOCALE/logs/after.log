@@ -1,0 +1,114 @@
+=== RUN   TestValidateTransferRootsExpandsHomeRelativePath
+=== RUN   TestValidateTransferRootsExpandsHomeRelativePath/~
+=== RUN   TestValidateTransferRootsExpandsHomeRelativePath/~/Downloads
+--- PASS: TestValidateTransferRootsExpandsHomeRelativePath (0.00s)
+    --- PASS: TestValidateTransferRootsExpandsHomeRelativePath/~ (0.00s)
+    --- PASS: TestValidateTransferRootsExpandsHomeRelativePath/~/Downloads (0.00s)
+=== RUN   TestValidateTransferRootsRejectsRelativeAndUnknownHomePaths
+--- PASS: TestValidateTransferRootsRejectsRelativeAndUnknownHomePaths (0.00s)
+=== RUN   TestMCPTransferPathFormsPreserveHomeRelativeSettings
+=== RUN   TestMCPTransferPathFormsPreserveHomeRelativeSettings/http
+=== RUN   TestMCPTransferPathFormsPreserveHomeRelativeSettings/stdio
+--- PASS: TestMCPTransferPathFormsPreserveHomeRelativeSettings (0.02s)
+    --- PASS: TestMCPTransferPathFormsPreserveHomeRelativeSettings/http (0.01s)
+    --- PASS: TestMCPTransferPathFormsPreserveHomeRelativeSettings/stdio (0.01s)
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/en/http
+    ai_mcp_transfer_validation_locale_test.go:85: language=en; description="Enter an absolute path or use ~ for home, as in ~/Downloads."; field="~/Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/en/http/relative
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED en: "transfer root must be absolute: Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/en/http/not-directory
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED en: "transfer root is not a directory: /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguageenhttp1096086847/001/Downloads/synthetic-%s.txt"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/en/http/missing-raw-os
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED en: "resolve transfer root /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguageenhttp1096086847/001/Downloads/does-not-exist: lstat /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguageenhttp1096086847/001/Downloads/does-not-exist: no such file or directory"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/en/stdio
+    ai_mcp_transfer_validation_locale_test.go:85: language=en; description="Enter an absolute path or use ~ for home, as in ~/Downloads."; field="~/Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/en/stdio/relative
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED en: "transfer root must be absolute: Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/en/stdio/not-directory
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED en: "transfer root is not a directory: /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguageenstdio752285612/001/Downloads/synthetic-%s.txt"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/en/stdio/missing-raw-os
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED en: "resolve transfer root /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguageenstdio752285612/001/Downloads/does-not-exist: lstat /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguageenstdio752285612/001/Downloads/does-not-exist: no such file or directory"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/ru/http
+    ai_mcp_transfer_validation_locale_test.go:85: language=ru; description="Введите абсолютный путь или путь относительно домашней папки, например ~/Downloads."; field="~/Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/ru/http/relative
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED ru: "Путь к папке для передачи файлов должен быть абсолютным: Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/ru/http/not-directory
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED ru: "Указанный путь ведёт не к папке: /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguageruhttp2094636534/001/Downloads/synthetic-%s.txt"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/ru/http/missing-raw-os
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED ru: "resolve transfer root /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguageruhttp2094636534/001/Downloads/does-not-exist: lstat /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguageruhttp2094636534/001/Downloads/does-not-exist: no such file or directory"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/ru/stdio
+    ai_mcp_transfer_validation_locale_test.go:85: language=ru; description="Введите абсолютный путь или путь относительно домашней папки, например ~/Downloads."; field="~/Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/ru/stdio/relative
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED ru: "Путь к папке для передачи файлов должен быть абсолютным: Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/ru/stdio/not-directory
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED ru: "Указанный путь ведёт не к папке: /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagerustdio3338866667/001/Downloads/synthetic-%s.txt"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/ru/stdio/missing-raw-os
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED ru: "resolve transfer root /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagerustdio3338866667/001/Downloads/does-not-exist: lstat /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagerustdio3338866667/001/Downloads/does-not-exist: no such file or directory"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/http
+    ai_mcp_transfer_validation_locale_test.go:85: language=zh-CN; description="请输入绝对路径，或输入主目录下的路径，例如 ~/Downloads。"; field="~/Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/http/relative
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED zh-CN: "传输文件夹必须使用绝对路径：Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/http/not-directory
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED zh-CN: "传输路径不是文件夹：/synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagezh-CNhttp67453820/001/Downloads/synthetic-%s.txt"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/http/missing-raw-os
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED zh-CN: "resolve transfer root /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagezh-CNhttp67453820/001/Downloads/does-not-exist: lstat /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagezh-CNhttp67453820/001/Downloads/does-not-exist: no such file or directory"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/stdio
+    ai_mcp_transfer_validation_locale_test.go:85: language=zh-CN; description="请输入绝对路径，或输入主目录下的路径，例如 ~/Downloads。"; field="~/Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/stdio/relative
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED zh-CN: "传输文件夹必须使用绝对路径：Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/stdio/not-directory
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED zh-CN: "传输路径不是文件夹：/synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagezh-CNstdio2184362299/001/Downloads/synthetic-%s.txt"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/stdio/missing-raw-os
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED zh-CN: "resolve transfer root /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagezh-CNstdio2184362299/001/Downloads/does-not-exist: lstat /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagezh-CNstdio2184362299/001/Downloads/does-not-exist: no such file or directory"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/http
+    ai_mcp_transfer_validation_locale_test.go:85: language=zh-TW; description="請輸入絕對路徑，或輸入主目錄下的路徑，例如 ~/Downloads。"; field="~/Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/http/relative
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED zh-TW: "傳輸資料夾必須使用絕對路徑：Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/http/not-directory
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED zh-TW: "傳輸路徑不是資料夾：/synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagezh-TWhttp3186998728/001/Downloads/synthetic-%s.txt"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/http/missing-raw-os
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED zh-TW: "resolve transfer root /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagezh-TWhttp3186998728/001/Downloads/does-not-exist: lstat /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagezh-TWhttp3186998728/001/Downloads/does-not-exist: no such file or directory"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/stdio
+    ai_mcp_transfer_validation_locale_test.go:85: language=zh-TW; description="請輸入絕對路徑，或輸入主目錄下的路徑，例如 ~/Downloads。"; field="~/Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/stdio/relative
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED zh-TW: "傳輸資料夾必須使用絕對路徑：Downloads"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/stdio/not-directory
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED zh-TW: "傳輸路徑不是資料夾：/synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagezh-TWstdio2591298343/001/Downloads/synthetic-%s.txt"
+=== RUN   TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/stdio/missing-raw-os
+    ai_mcp_transfer_validation_locale_test.go:122: PAINTED SELECTED zh-TW: "resolve transfer root /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagezh-TWstdio2591298343/001/Downloads/does-not-exist: lstat /synthetic-test-root/TestTransferRootValidationErrorUsesSelectedLanguagezh-TWstdio2591298343/001/Downloads/does-not-exist: no such file or directory"
+--- PASS: TestTransferRootValidationErrorUsesSelectedLanguage (0.42s)
+    --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/en/http (0.05s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/en/http/relative (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/en/http/not-directory (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/en/http/missing-raw-os (0.00s)
+    --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/en/stdio (0.05s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/en/stdio/relative (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/en/stdio/not-directory (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/en/stdio/missing-raw-os (0.00s)
+    --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/ru/http (0.04s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/ru/http/relative (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/ru/http/not-directory (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/ru/http/missing-raw-os (0.00s)
+    --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/ru/stdio (0.05s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/ru/stdio/relative (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/ru/stdio/not-directory (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/ru/stdio/missing-raw-os (0.00s)
+    --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/http (0.06s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/http/relative (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/http/not-directory (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/http/missing-raw-os (0.00s)
+    --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/stdio (0.05s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/stdio/relative (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/stdio/not-directory (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-CN/stdio/missing-raw-os (0.00s)
+    --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/http (0.04s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/http/relative (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/http/not-directory (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/http/missing-raw-os (0.00s)
+    --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/stdio (0.07s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/stdio/relative (0.01s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/stdio/not-directory (0.00s)
+        --- PASS: TestTransferRootValidationErrorUsesSelectedLanguage/zh-TW/stdio/missing-raw-os (0.01s)
+PASS
+ok  	motty/internal/workbench	0.463s
