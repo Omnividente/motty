@@ -1,0 +1,119 @@
+=== RUN   TestRDPDriveSelection
+--- PASS: TestRDPDriveSelection (0.18s)
+=== RUN   TestRDPDriveLetters
+--- PASS: TestRDPDriveLetters (0.00s)
+=== RUN   TestRDPDriveFolderOverlap
+--- PASS: TestRDPDriveFolderOverlap (0.00s)
+=== RUN   TestRDPSharedDriveWarningLocale
+=== RUN   TestRDPSharedDriveWarningLocale/en/1400
+    zz_rdp_drive_warning_locale_test.go:135: viewport 1400x900 form={498 81 598 723} caption="Share drives (remote read and write access to the entire drive)" lines=1; separate folder field="Local folder shared as a drive" drawn-complete=false
+    zz_rdp_drive_warning_locale_test.go:145: drive C: checked=false hit={498 239 32 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive D: checked=false hit={556 239 38 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive E: checked=false hit={620 239 38 30}
+=== RUN   TestRDPSharedDriveWarningLocale/en/1400/copy
+=== RUN   TestRDPSharedDriveWarningLocale/en/1400/fit
+    zz_rdp_drive_warning_locale_test.go:163: run "Share drives (remote read and write access to the entire drive)" natural=407.70 allocated=578.00 bounds={502 220 578 20} clip={498 81 598 723} full=true
+=== RUN   TestRDPSharedDriveWarningLocale/en/1400/selection
+=== RUN   TestRDPSharedDriveWarningLocale/en/760
+    zz_rdp_drive_warning_locale_test.go:135: viewport 760x900 form={64 81 632 723} caption="Share drives (remote read and write access to the entire drive)" lines=1; separate folder field="Local folder shared as a drive" drawn-complete=false
+    zz_rdp_drive_warning_locale_test.go:145: drive C: checked=false hit={64 239 32 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive D: checked=false hit={122 239 38 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive E: checked=false hit={186 239 38 30}
+=== RUN   TestRDPSharedDriveWarningLocale/en/760/copy
+=== RUN   TestRDPSharedDriveWarningLocale/en/760/fit
+    zz_rdp_drive_warning_locale_test.go:163: run "Share drives (remote read and write access to the entire drive)" natural=407.70 allocated=612.00 bounds={68 220 612 20} clip={64 81 632 723} full=true
+=== RUN   TestRDPSharedDriveWarningLocale/en/760/selection
+=== RUN   TestRDPSharedDriveWarningLocale/ru/1400
+    zz_rdp_drive_warning_locale_test.go:135: viewport 1400x900 form={498 81 598 723} caption="Общие диски (чтение и запись на всём диске)" lines=1; separate folder field="Локальная папка, доступная в удалённом сеансе как диск" drawn-complete=false
+    zz_rdp_drive_warning_locale_test.go:145: drive C: checked=false hit={498 239 32 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive D: checked=false hit={556 239 38 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive E: checked=false hit={620 239 38 30}
+=== RUN   TestRDPSharedDriveWarningLocale/ru/1400/copy
+    zz_rdp_drive_warning_locale_test.go:154: painted copy "Общие диски (чтение и запись на всём диске)" want "Общие диски (удалённое чтение и запись на всём диске)"
+    zz_rdp_drive_warning_locale_test.go:157: expected complete caption not painted
+=== RUN   TestRDPSharedDriveWarningLocale/ru/1400/fit
+    zz_rdp_drive_warning_locale_test.go:163: run "Общие диски (чтение и запись на всём диске)" natural=317.13 allocated=578.00 bounds={502 220 578 20} clip={498 81 598 723} full=true
+=== RUN   TestRDPSharedDriveWarningLocale/ru/1400/selection
+=== RUN   TestRDPSharedDriveWarningLocale/ru/760
+    zz_rdp_drive_warning_locale_test.go:135: viewport 760x900 form={64 81 632 723} caption="Общие диски (чтение и запись на всём диске)" lines=1; separate folder field="Локальная папка, доступная в удалённом сеансе как диск" drawn-complete=false
+    zz_rdp_drive_warning_locale_test.go:145: drive C: checked=false hit={64 239 32 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive D: checked=false hit={122 239 38 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive E: checked=false hit={186 239 38 30}
+=== RUN   TestRDPSharedDriveWarningLocale/ru/760/copy
+    zz_rdp_drive_warning_locale_test.go:154: painted copy "Общие диски (чтение и запись на всём диске)" want "Общие диски (удалённое чтение и запись на всём диске)"
+    zz_rdp_drive_warning_locale_test.go:157: expected complete caption not painted
+=== RUN   TestRDPSharedDriveWarningLocale/ru/760/fit
+    zz_rdp_drive_warning_locale_test.go:163: run "Общие диски (чтение и запись на всём диске)" natural=317.13 allocated=612.00 bounds={68 220 612 20} clip={64 81 632 723} full=true
+=== RUN   TestRDPSharedDriveWarningLocale/ru/760/selection
+=== RUN   TestRDPSharedDriveWarningLocale/zh-CN/1400
+    zz_rdp_drive_warning_locale_test.go:135: viewport 1400x900 form={498 81 598 723} caption="共享本地驱动器（远端可读写整盘）" lines=1; separate folder field="作为驱动器共享的本地文件夹" drawn-complete=true
+    zz_rdp_drive_warning_locale_test.go:145: drive C: checked=false hit={498 239 32 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive D: checked=false hit={556 239 38 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive E: checked=false hit={620 239 38 30}
+=== RUN   TestRDPSharedDriveWarningLocale/zh-CN/1400/copy
+=== RUN   TestRDPSharedDriveWarningLocale/zh-CN/1400/fit
+    zz_rdp_drive_warning_locale_test.go:163: run "共享本地驱动器（远端可读写整盘）" natural=224.00 allocated=578.00 bounds={502 220 578 20} clip={498 81 598 723} full=true
+=== RUN   TestRDPSharedDriveWarningLocale/zh-CN/1400/selection
+=== RUN   TestRDPSharedDriveWarningLocale/zh-CN/760
+    zz_rdp_drive_warning_locale_test.go:135: viewport 760x900 form={64 81 632 723} caption="共享本地驱动器（远端可读写整盘）" lines=1; separate folder field="作为驱动器共享的本地文件夹" drawn-complete=true
+    zz_rdp_drive_warning_locale_test.go:145: drive C: checked=false hit={64 239 32 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive D: checked=false hit={122 239 38 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive E: checked=false hit={186 239 38 30}
+=== RUN   TestRDPSharedDriveWarningLocale/zh-CN/760/copy
+=== RUN   TestRDPSharedDriveWarningLocale/zh-CN/760/fit
+    zz_rdp_drive_warning_locale_test.go:163: run "共享本地驱动器（远端可读写整盘）" natural=224.00 allocated=612.00 bounds={68 220 612 20} clip={64 81 632 723} full=true
+=== RUN   TestRDPSharedDriveWarningLocale/zh-CN/760/selection
+=== RUN   TestRDPSharedDriveWarningLocale/zh-TW/1400
+    zz_rdp_drive_warning_locale_test.go:135: viewport 1400x900 form={498 81 598 723} caption="共用本機磁碟機（遠端可讀寫整個磁碟）" lines=1; separate folder field="作為磁碟機共用的本機資料夾" drawn-complete=true
+    zz_rdp_drive_warning_locale_test.go:145: drive C: checked=false hit={498 239 32 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive D: checked=false hit={556 239 38 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive E: checked=false hit={620 239 38 30}
+=== RUN   TestRDPSharedDriveWarningLocale/zh-TW/1400/copy
+=== RUN   TestRDPSharedDriveWarningLocale/zh-TW/1400/fit
+    zz_rdp_drive_warning_locale_test.go:163: run "共用本機磁碟機（遠端可讀寫整個磁碟）" natural=252.00 allocated=578.00 bounds={502 220 578 20} clip={498 81 598 723} full=true
+=== RUN   TestRDPSharedDriveWarningLocale/zh-TW/1400/selection
+=== RUN   TestRDPSharedDriveWarningLocale/zh-TW/760
+    zz_rdp_drive_warning_locale_test.go:135: viewport 760x900 form={64 81 632 723} caption="共用本機磁碟機（遠端可讀寫整個磁碟）" lines=1; separate folder field="作為磁碟機共用的本機資料夾" drawn-complete=true
+    zz_rdp_drive_warning_locale_test.go:145: drive C: checked=false hit={64 239 32 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive D: checked=false hit={122 239 38 30}
+    zz_rdp_drive_warning_locale_test.go:145: drive E: checked=false hit={186 239 38 30}
+=== RUN   TestRDPSharedDriveWarningLocale/zh-TW/760/copy
+=== RUN   TestRDPSharedDriveWarningLocale/zh-TW/760/fit
+    zz_rdp_drive_warning_locale_test.go:163: run "共用本機磁碟機（遠端可讀寫整個磁碟）" natural=252.00 allocated=612.00 bounds={68 220 612 20} clip={64 81 632 723} full=true
+=== RUN   TestRDPSharedDriveWarningLocale/zh-TW/760/selection
+--- FAIL: TestRDPSharedDriveWarningLocale (1.31s)
+    --- PASS: TestRDPSharedDriveWarningLocale/en/1400 (0.29s)
+        --- PASS: TestRDPSharedDriveWarningLocale/en/1400/copy (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/en/1400/fit (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/en/1400/selection (0.01s)
+    --- PASS: TestRDPSharedDriveWarningLocale/en/760 (0.17s)
+        --- PASS: TestRDPSharedDriveWarningLocale/en/760/copy (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/en/760/fit (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/en/760/selection (0.01s)
+    --- FAIL: TestRDPSharedDriveWarningLocale/ru/1400 (0.14s)
+        --- FAIL: TestRDPSharedDriveWarningLocale/ru/1400/copy (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/ru/1400/fit (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/ru/1400/selection (0.01s)
+    --- FAIL: TestRDPSharedDriveWarningLocale/ru/760 (0.11s)
+        --- FAIL: TestRDPSharedDriveWarningLocale/ru/760/copy (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/ru/760/fit (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/ru/760/selection (0.00s)
+    --- PASS: TestRDPSharedDriveWarningLocale/zh-CN/1400 (0.19s)
+        --- PASS: TestRDPSharedDriveWarningLocale/zh-CN/1400/copy (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/zh-CN/1400/fit (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/zh-CN/1400/selection (0.01s)
+    --- PASS: TestRDPSharedDriveWarningLocale/zh-CN/760 (0.14s)
+        --- PASS: TestRDPSharedDriveWarningLocale/zh-CN/760/copy (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/zh-CN/760/fit (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/zh-CN/760/selection (0.01s)
+    --- PASS: TestRDPSharedDriveWarningLocale/zh-TW/1400 (0.13s)
+        --- PASS: TestRDPSharedDriveWarningLocale/zh-TW/1400/copy (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/zh-TW/1400/fit (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/zh-TW/1400/selection (0.00s)
+    --- PASS: TestRDPSharedDriveWarningLocale/zh-TW/760 (0.13s)
+        --- PASS: TestRDPSharedDriveWarningLocale/zh-TW/760/copy (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/zh-TW/760/fit (0.00s)
+        --- PASS: TestRDPSharedDriveWarningLocale/zh-TW/760/selection (0.01s)
+FAIL
+FAIL	motty/internal/workbench	1.521s
+FAIL
