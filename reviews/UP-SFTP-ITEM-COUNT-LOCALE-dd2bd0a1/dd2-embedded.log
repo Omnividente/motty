@@ -1,0 +1,22 @@
+=== RUN   TestSFTPItemsLocaleObservation
+=== RUN   TestSFTPItemsLocaleObservation/embedded-list
+    sftp_items_locale_observation_test.go:64: Files action label="Files: browse remote files" disabled=false section=1 connected=true hasServer=true
+    sftp_items_locale_observation_test.go:149: before language=en fresh-text="1 items" driver-text=["1 items"] column="Name ↑" entries=1 selected=0 listID=1 navigationID=1 format="%d items"
+    sftp_items_locale_observation_test.go:157: immediate language=ru fresh-text="1 items" driver-text=["1 items"] column="Имя ↑" entries=1 selected=0 listID=1 navigationID=1 format="Элементов: %d"
+    sftp_items_locale_observation_test.go:185: refresh via painted More item "Обновить"
+    sftp_items_locale_observation_test.go:190: refreshed language=ru fresh-text="Элементов: 1" driver-text=["Элементов: 1"] column="Имя ↑" entries=1 selected=0 listID=2 navigationID=2 format="Элементов: %d"
+    sftp_items_locale_observation_test.go:192: real loopback SSH connections before/after language and refresh: 1/1
+    sftp_items_locale_observation_test.go:200: server temp root unchanged; no filesystem writes or ACL actions requested
+=== RUN   TestSFTPItemsLocaleObservation/embedded-selected
+    sftp_items_locale_observation_test.go:64: Files action label="Files: browse remote files" disabled=false section=1 connected=true hasServer=true
+    sftp_items_locale_observation_test.go:149: before language=en fresh-text="1 items" driver-text=["1 items"] column="Name ↑" entries=1 selected=1 listID=1 navigationID=1 format="%d items"
+    sftp_items_locale_observation_test.go:157: immediate language=ru fresh-text="1 items" driver-text=["1 items"] column="Имя ↑" entries=1 selected=1 listID=1 navigationID=1 format="Элементов: %d"
+    sftp_items_locale_observation_test.go:185: refresh via painted More item "Обновить"
+    sftp_items_locale_observation_test.go:190: refreshed language=ru fresh-text="Элементов: 1" driver-text=["Элементов: 1"] column="Имя ↑" entries=1 selected=0 listID=2 navigationID=2 format="Элементов: %d"
+    sftp_items_locale_observation_test.go:192: real loopback SSH connections before/after language and refresh: 1/1
+    sftp_items_locale_observation_test.go:200: server temp root unchanged; no filesystem writes or ACL actions requested
+--- PASS: TestSFTPItemsLocaleObservation (0.42s)
+    --- PASS: TestSFTPItemsLocaleObservation/embedded-list (0.22s)
+    --- PASS: TestSFTPItemsLocaleObservation/embedded-selected (0.20s)
+PASS
+ok  	motty/internal/workbench	0.453s
