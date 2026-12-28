@@ -1,0 +1,170 @@
+Selected verbatim lines from merged-layout-copy.log, not the complete log.
+Original SHA-256: 3bb10c54358574493ee243e25da8b3dd1605adbafe26b0d97487a988c595b607
+Original size: 68302 bytes; original lines: 488; exit 0.
+Includes the complete TestMCPIntegratedWarningsLayout section and representative PASS summaries. Prefixes give original line numbers.
+
+L0002 | --- PASS: TestAgentHostsDialogPicksHosts (0.12s)
+L0004 | --- PASS: TestMCPTransferDirectorySitsWithinHTTPSettings (0.21s)
+L0006 | --- PASS: TestMCPHostAccessRemainsReachableInNarrowSettings (0.10s)
+L0008 | --- PASS: TestSettingsChoicesFitTheirLabels (0.07s)
+L0010 | --- PASS: TestSettingsChoiceReflowsAndKeepsSelection (0.04s)
+L0104 | --- PASS: TestMCPHostScopeCopy (1.15s)
+L0189 | === RUN   TestMCPIntegratedWarningsLayout
+L0190 | === RUN   TestMCPIntegratedWarningsLayout/en-1400
+L0191 |     zz_mcp_integrated_layout_test.go:144: viewport=1400x2800 scale=1; two cached modes AllowAll, HTTP disabled
+L0192 |     zz_mcp_integrated_layout_test.go:145: HTTP toggle description full wrapped copy 1 lines: "Lets external tools reach Motty sessions and authorized hosts over HTTP. Turning this off does not affect stdio."
+L0193 |     zz_mcp_integrated_layout_test.go:145:   "Lets external tools reach Motty sessions and authorized hosts over HTTP. Turning this off does not affect stdio." natural=620.06 allocated=660.00 bounds={552.5 210 660 18} clip={430 139 969 2660}
+L0194 |     zz_mcp_integrated_layout_test.go:146: HTTP full-access warning full wrapped copy 3 lines: "Full access lets clients edit or delete files, run commands in accessible Motty sessions or on authorized SSH hosts, and use sudo and persistent shells on those SSH hosts without approval. FTP/FTPS hosts support file operations only. These permissions also apply when HTTP is enabled again."
+L0195 |     zz_mcp_integrated_layout_test.go:146:   "Full access lets clients edit or delete files, run commands in accessible Motty sessions or on authorized SSH hosts, and use sudo" natural=716.27 allocated=724.00 bounds={552.5 847 724 19} clip={430 139 969 2660}
+L0196 |     zz_mcp_integrated_layout_test.go:146:   "and persistent shells on those SSH hosts without approval. FTP/FTPS hosts support file operations only. These permissions also" natural=712.81 allocated=724.00 bounds={552.5 866 724 19} clip={430 139 969 2660}
+L0197 |     zz_mcp_integrated_layout_test.go:146:   "apply when HTTP is enabled again." natural=196.03 allocated=724.00 bounds={552.5 885 724 19} clip={430 139 969 2660}
+L0198 |     zz_mcp_integrated_layout_test.go:147: stdio full-access warning full wrapped copy 2 lines: "With full access, clients can edit or delete files on authorized hosts without approval. FTP/FTPS hosts support file operations only. On SSH hosts, clients can also run commands, use sudo and open persistent shells without approval."
+L0199 |     zz_mcp_integrated_layout_test.go:147:   "With full access, clients can edit or delete files on authorized hosts without approval. FTP/FTPS hosts support file operations only." natural=723.20 allocated=724.00 bounds={552.5 987 724 19} clip={430 139 969 2660}
+L0200 |     zz_mcp_integrated_layout_test.go:147:   "On SSH hosts, clients can also run commands, use sudo and open persistent shells without approval." natural=566.23 allocated=724.00 bounds={552.5 1006 724 19} clip={430 139 969 2660}
+L0201 |     zz_mcp_integrated_layout_test.go:148: host title full wrapped copy 1 lines: "Hosts open to agents"
+L0202 |     zz_mcp_integrated_layout_test.go:148:   "Hosts open to agents" natural=130.14 allocated=276.00 bounds={536.5 1194 276 20} clip={430 139 969 2660}
+L0203 |     zz_mcp_integrated_layout_test.go:149: host count full wrapped copy 1 lines: "1 hosts open"
+L0204 |     zz_mcp_integrated_layout_test.go:149:   "1 hosts open" natural=72.43 allocated=276.00 bounds={536.5 1215 276 19} clip={430 139 969 2660}
+L0205 |     zz_mcp_integrated_layout_test.go:163: HTTP permission
+L0206 |     zz_mcp_integrated_layout_test.go:164: control "Observe" hit={1079.2393 795.5 71.086914 32} checked=false natural=47.09 text bounds={1091.2393 795.5 71.086914 32}
+L0207 |     zz_mcp_integrated_layout_test.go:163: stdio permission
+L0208 |     zz_mcp_integrated_layout_test.go:164: control "Read only" hit={927.17676 935.5 121.774414 32} checked=false natural=55.36 text bounds={960.3862 935.5 121.774414 32}
+L0209 |     zz_mcp_integrated_layout_test.go:163: HTTP permission
+L0210 |     zz_mcp_integrated_layout_test.go:164: control "Ask" hit={1150.3262 795.5 71.086914 32} checked=false natural=19.82 text bounds={1175.9575 795.5 71.086914 32}
+L0211 |     zz_mcp_integrated_layout_test.go:163: stdio permission
+L0212 |     zz_mcp_integrated_layout_test.go:164: control "Commands" hit={1048.9512 935.5 121.774414 32} checked=false natural=64.56 text bounds={1077.5586 935.5 121.774414 32}
+L0213 |     zz_mcp_integrated_layout_test.go:163: HTTP permission
+L0214 |     zz_mcp_integrated_layout_test.go:164: control "Allow all" hit={1221.4131 795.5 71.086914 32} checked=true natural=46.35 text bounds={1233.7793 795.5 71.086914 32}
+L0215 |     zz_mcp_integrated_layout_test.go:163: stdio permission
+L0216 |     zz_mcp_integrated_layout_test.go:164: control "Allow all on hosts" hit={1170.7256 935.5 121.774414 32} checked=true natural=97.77 text bounds={1182.7256 935.5 121.774414 32}
+L0217 |     zz_mcp_integrated_layout_test.go:171: control "Select hosts" hit={888.3955 1200 106.0918 28} checked=false natural=78.09 text bounds={902.3955 1200 106.0918 28}
+L0218 |     zz_mcp_integrated_layout_test.go:181: control "None" hit={1002.4873 1198 96.6709 32} checked=false natural=30.56 text bounds={1035.541 1198 96.6709 32}
+L0219 |     zz_mcp_integrated_layout_test.go:181: control "Per host" hit={1099.1582 1198 96.6709 32} checked=true natural=46.86 text bounds={1124.064 1198 96.6709 32}
+L0220 |     zz_mcp_integrated_layout_test.go:181: control "All SSH hosts" hit={1195.8291 1198 96.6709 32} checked=false natural=72.67 text bounds={1207.8291 1198 96.6709 32}
+L0221 |     zz_mcp_integrated_layout_test.go:223: actual Select pointer opened checked-host picker and close returned, no grant/mode change; zero SSH dials/sessions, HTTP service stays disabled
+L0222 | === RUN   TestMCPIntegratedWarningsLayout/en-760
+L0223 |     zz_mcp_integrated_layout_test.go:144: viewport=760x2800 scale=1; two cached modes AllowAll, HTTP disabled
+L0224 |     zz_mcp_integrated_layout_test.go:145: HTTP toggle description full wrapped copy 2 lines: "Lets external tools reach Motty sessions and authorized hosts over HTTP. Turning this off does not affect stdio."
+L0225 |     zz_mcp_integrated_layout_test.go:145:   "Lets external tools reach Motty sessions and authorized" natural=313.22 allocated=335.00 bounds={390 210 335 18} clip={356 139 403 2660}
+L0226 |     zz_mcp_integrated_layout_test.go:145:   "hosts over HTTP. Turning this off does not affect stdio." natural=303.72 allocated=335.00 bounds={390 228 335 18} clip={356 139 403 2660}
+L0227 |     zz_mcp_integrated_layout_test.go:146: HTTP full-access warning full wrapped copy 5 lines: "Full access lets clients edit or delete files, run commands in accessible Motty sessions or on authorized SSH hosts, and use sudo and persistent shells on those SSH hosts without approval. FTP/FTPS hosts support file operations only. These permissions also apply when HTTP is enabled again."
+L0228 |     zz_mcp_integrated_layout_test.go:146:   "Full access lets clients edit or delete files, run commands in" natural=331.70 allocated=335.00 bounds={390 1034 335 19} clip={356 139 403 2660}
+L0229 |     zz_mcp_integrated_layout_test.go:146:   "accessible Motty sessions or on authorized SSH hosts, and" natural=327.48 allocated=335.00 bounds={390 1053 335 19} clip={356 139 403 2660}
+L0230 |     zz_mcp_integrated_layout_test.go:146:   "use sudo and persistent shells on those SSH hosts without" natural=327.81 allocated=335.00 bounds={390 1072 335 19} clip={356 139 403 2660}
+L0231 |     zz_mcp_integrated_layout_test.go:146:   "approval. FTP/FTPS hosts support file operations only." natural=301.85 allocated=335.00 bounds={390 1091 335 19} clip={356 139 403 2660}
+L0232 |     zz_mcp_integrated_layout_test.go:146:   "These permissions also apply when HTTP is enabled again." natural=330.03 allocated=335.00 bounds={390 1110 335 19} clip={356 139 403 2660}
+L0233 |     zz_mcp_integrated_layout_test.go:147: stdio full-access warning full wrapped copy 5 lines: "With full access, clients can edit or delete files on authorized hosts without approval. FTP/FTPS hosts support file operations only. On SSH hosts, clients can also run commands, use sudo and open persistent shells without approval."
+L0234 |     zz_mcp_integrated_layout_test.go:147:   "With full access, clients can edit or delete files on" natural=274.09 allocated=335.00 bounds={390 1256 335 19} clip={356 139 403 2660}
+L0235 |     zz_mcp_integrated_layout_test.go:147:   "authorized hosts without approval. FTP/FTPS hosts support" natural=332.22 allocated=335.00 bounds={390 1275 335 19} clip={356 139 403 2660}
+L0236 |     zz_mcp_integrated_layout_test.go:147:   "file operations only. On SSH hosts, clients can also run" natural=303.82 allocated=335.00 bounds={390 1294 335 19} clip={356 139 403 2660}
+L0237 |     zz_mcp_integrated_layout_test.go:147:   "commands, use sudo and open persistent shells without" natural=317.58 allocated=335.00 bounds={390 1313 335 19} clip={356 139 403 2660}
+L0238 |     zz_mcp_integrated_layout_test.go:147:   "approval." natural=52.37 allocated=335.00 bounds={390 1332 335 19} clip={356 139 403 2660}
+L0239 |     zz_mcp_integrated_layout_test.go:148: host title full wrapped copy 1 lines: "Hosts open to agents"
+L0240 |     zz_mcp_integrated_layout_test.go:148:   "Hosts open to agents" natural=130.14 allocated=367.00 bounds={374 1594 367 20} clip={356 139 403 2660}
+L0241 |     zz_mcp_integrated_layout_test.go:149: host count full wrapped copy 1 lines: "1 hosts open"
+L0242 |     zz_mcp_integrated_layout_test.go:149:   "1 hosts open" natural=72.43 allocated=367.00 bounds={374 1615 367 19} clip={356 139 403 2660}
+L0243 |     zz_mcp_integrated_layout_test.go:163: HTTP permission
+L0244 |     zz_mcp_integrated_layout_test.go:164: control "Observe" hit={527.73926 993 71.086914 32} checked=false natural=47.09 text bounds={539.73926 993 71.086914 32}
+L0245 |     zz_mcp_integrated_layout_test.go:163: stdio permission
+L0246 |     zz_mcp_integrated_layout_test.go:164: control "Read only" hit={375.67676 1215 121.774414 32} checked=false natural=55.36 text bounds={408.88623 1215 121.774414 32}
+L0247 |     zz_mcp_integrated_layout_test.go:163: HTTP permission
+L0248 |     zz_mcp_integrated_layout_test.go:164: control "Ask" hit={598.8262 993 71.086914 32} checked=false natural=19.82 text bounds={624.4575 993 71.086914 32}
+L0249 |     zz_mcp_integrated_layout_test.go:163: stdio permission
+L0250 |     zz_mcp_integrated_layout_test.go:164: control "Commands" hit={497.45117 1215 121.774414 32} checked=false natural=64.56 text bounds={526.0586 1215 121.774414 32}
+L0251 |     zz_mcp_integrated_layout_test.go:163: HTTP permission
+L0252 |     zz_mcp_integrated_layout_test.go:164: control "Allow all" hit={669.9131 993 71.086914 32} checked=true natural=46.35 text bounds={682.2793 993 71.086914 32}
+L0253 |     zz_mcp_integrated_layout_test.go:163: stdio permission
+L0254 |     zz_mcp_integrated_layout_test.go:164: control "Allow all on hosts" hit={619.2256 1215 121.774414 32} checked=true natural=97.77 text bounds={631.2256 1215 121.774414 32}
+L0255 |     zz_mcp_integrated_layout_test.go:171: control "Select hosts" hit={634.9082 1640 106.0918 28} checked=false natural=78.09 text bounds={648.9082 1640 106.0918 28}
+L0256 |     zz_mcp_integrated_layout_test.go:181: control "None" hit={450.9873 1676 96.6709 32} checked=false natural=30.56 text bounds={484.04102 1676 96.6709 32}
+L0257 |     zz_mcp_integrated_layout_test.go:181: control "Per host" hit={547.6582 1676 96.6709 32} checked=true natural=46.86 text bounds={572.56396 1676 96.6709 32}
+L0258 |     zz_mcp_integrated_layout_test.go:181: control "All SSH hosts" hit={644.3291 1676 96.6709 32} checked=false natural=72.67 text bounds={656.3291 1676 96.6709 32}
+L0259 |     zz_mcp_integrated_layout_test.go:223: actual Select pointer opened checked-host picker and close returned, no grant/mode change; zero SSH dials/sessions, HTTP service stays disabled
+L0260 | === RUN   TestMCPIntegratedWarningsLayout/ru-1400
+L0261 |     zz_mcp_integrated_layout_test.go:144: viewport=1400x2800 scale=1; two cached modes AllowAll, HTTP disabled
+L0262 |     zz_mcp_integrated_layout_test.go:145: HTTP toggle description full wrapped copy 2 lines: "Разрешить внешним инструментам доступ к сеансам Motty и разрешённым хостам по HTTP. Отключение HTTP не влияет на доступ через stdio."
+L0263 |     zz_mcp_integrated_layout_test.go:145:   "Разрешить внешним инструментам доступ к сеансам Motty и разрешённым хостам по HTTP. Отключение HTTP" natural=658.13 allocated=660.00 bounds={566.5 210 660 18} clip={458 139 941 2660}
+L0264 |     zz_mcp_integrated_layout_test.go:145:   "не влияет на доступ через stdio." natural=189.63 allocated=660.00 bounds={566.5 228 660 18} clip={458 139 941 2660}
+L0265 |     zz_mcp_integrated_layout_test.go:146: HTTP full-access warning full wrapped copy 3 lines: "При полном доступе клиенты могут без подтверждения изменять и удалять файлы, выполнять команды в доступных сеансах Motty и на разрешённых SSH-хостах. На этих SSH-хостах доступны также sudo и постоянные сеансы оболочки. На FTP- и FTPS-хостах доступны только операции с файлами. При повторном включении HTTP эти разрешения сохранятся."
+L0266 |     zz_mcp_integrated_layout_test.go:146:   "При полном доступе клиенты могут без подтверждения изменять и удалять файлы, выполнять команды в доступных" natural=696.36 allocated=724.00 bounds={566.5 958 724 19} clip={458 139 941 2660}
+L0267 |     zz_mcp_integrated_layout_test.go:146:   "сеансах Motty и на разрешённых SSH-хостах. На этих SSH-хостах доступны также sudo и постоянные сеансы оболочки. На" natural=721.09 allocated=724.00 bounds={566.5 977 724 19} clip={458 139 941 2660}
+L0268 |     zz_mcp_integrated_layout_test.go:146:   "FTP- и FTPS-хостах доступны только операции с файлами. При повторном включении HTTP эти разрешения сохранятся." natural=710.14 allocated=724.00 bounds={566.5 996 724 19} clip={458 139 941 2660}
+L0269 |     zz_mcp_integrated_layout_test.go:147: stdio full-access warning full wrapped copy 3 lines: "При полном доступе подтверждение не требуется. Клиенты могут изменять и удалять файлы на разрешённых хостах. На FTP- и FTPS-хостах доступны только операции с файлами. На SSH-хостах клиенты также могут выполнять команды, использовать sudo и открывать постоянные сеансы оболочки."
+L0270 |     zz_mcp_integrated_layout_test.go:147:   "При полном доступе подтверждение не требуется. Клиенты могут изменять и удалять файлы на разрешённых хостах. На" natural=719.29 allocated=724.00 bounds={566.5 1142 724 19} clip={458 139 941 2660}
+L0271 |     zz_mcp_integrated_layout_test.go:147:   "FTP- и FTPS-хостах доступны только операции с файлами. На SSH-хостах клиенты также могут выполнять команды," natural=680.46 allocated=724.00 bounds={566.5 1161 724 19} clip={458 139 941 2660}
+L0272 |     zz_mcp_integrated_layout_test.go:147:   "использовать sudo и открывать постоянные сеансы оболочки." natural=372.43 allocated=724.00 bounds={566.5 1180 724 19} clip={458 139 941 2660}
+L0273 |     zz_mcp_integrated_layout_test.go:148: host title full wrapped copy 1 lines: "Хосты, доступные агентам"
+L0274 |     zz_mcp_integrated_layout_test.go:148:   "Хосты, доступные агентам" natural=168.17 allocated=276.00 bounds={550.5 1400 276 20} clip={458 139 941 2660}
+L0275 |     zz_mcp_integrated_layout_test.go:149: host count full wrapped copy 1 lines: "Доступно хостов: 1"
+L0276 |     zz_mcp_integrated_layout_test.go:149:   "Доступно хостов: 1" natural=110.75 allocated=276.00 bounds={550.5 1421 276 19} clip={458 139 941 2660}
+L0277 |     zz_mcp_integrated_layout_test.go:163: HTTP permission
+L0278 |     zz_mcp_integrated_layout_test.go:164: control "Наблюдение" hit={970.7666 878 111.91113 32} checked=false natural=75.65 text bounds={988.8989 878 111.91113 32}
+L0279 |     zz_mcp_integrated_layout_test.go:163: stdio permission
+L0280 |     zz_mcp_integrated_layout_test.go:164: control "Только чтение" hit={623.0127 1101 227.8291 32} checked=false natural=85.49 text bounds={694.1846 1101 227.8291 32}
+L0281 |     zz_mcp_integrated_layout_test.go:163: HTTP permission
+L0282 |     zz_mcp_integrated_layout_test.go:164: control "Запрашивать" hit={1082.6777 878 111.91113 32} checked=false natural=80.37 text bounds={1098.4507 878 111.91113 32}
+L0283 |     zz_mcp_integrated_layout_test.go:163: stdio permission
+L0284 |     zz_mcp_integrated_layout_test.go:164: control "Команды" hit={850.8418 1101 227.8291 32} checked=false natural=54.31 text bounds={937.6006 1101 227.8291 32}
+L0285 |     zz_mcp_integrated_layout_test.go:163: HTTP permission
+L0286 |     zz_mcp_integrated_layout_test.go:164: control "Разрешить всё" hit={1194.5889 878 111.91113 32} checked=true natural=87.91 text bounds={1206.5889 878 111.91113 32}
+L0287 |     zz_mcp_integrated_layout_test.go:163: stdio permission
+L0288 |     zz_mcp_integrated_layout_test.go:164: control "Разрешить все действия на хостах" hit={1078.6709 1101 227.8291 32} checked=true natural=203.83 text bounds={1090.6709 1101 227.8291 32}
+L0289 |     zz_mcp_integrated_layout_test.go:171: control "Выбрать хосты" hit={1175.168 1386 131.33203 28} checked=false natural=103.33 text bounds={1189.168 1386 131.33203 28}
+L0290 |     zz_mcp_integrated_layout_test.go:181: control "Ни одного" hit={862.2627 1422 148.0791 32} checked=false natural=61.20 text bounds={905.7031 1422 148.0791 32}
+L0291 |     zz_mcp_integrated_layout_test.go:181: control "По настройкам хоста" hit={1010.3418 1422 148.0791 32} checked=true natural=124.08 text bounds={1022.3418 1422 148.0791 32}
+L0292 |     zz_mcp_integrated_layout_test.go:181: control "Все SSH-хосты" hit={1158.4209 1422 148.0791 32} checked=false natural=83.55 text bounds={1190.6836 1422 148.0791 32}
+L0293 |     zz_mcp_integrated_layout_test.go:223: actual Select pointer opened checked-host picker and close returned, no grant/mode change; zero SSH dials/sessions, HTTP service stays disabled
+L0294 | === RUN   TestMCPIntegratedWarningsLayout/ru-760
+L0295 |     zz_mcp_integrated_layout_test.go:144: viewport=760x2800 scale=1; two cached modes AllowAll, HTTP disabled
+L0296 |     zz_mcp_integrated_layout_test.go:145: HTTP toggle description full wrapped copy 3 lines: "Разрешить внешним инструментам доступ к сеансам Motty и разрешённым хостам по HTTP. Отключение HTTP не влияет на доступ через stdio."
+L0297 |     zz_mcp_integrated_layout_test.go:145:   "Разрешить внешним инструментам доступ к сеансам" natural=316.34 allocated=335.00 bounds={390 210 335 18} clip={356 139 403 2660}
+L0298 |     zz_mcp_integrated_layout_test.go:145:   "Motty и разрешённым хостам по HTTP. Отключение" natural=305.82 allocated=335.00 bounds={390 228 335 18} clip={356 139 403 2660}
+L0299 |     zz_mcp_integrated_layout_test.go:145:   "HTTP не влияет на доступ через stdio." natural=222.49 allocated=335.00 bounds={390 246 335 18} clip={356 139 403 2660}
+L0300 |     zz_mcp_integrated_layout_test.go:146: HTTP full-access warning full wrapped copy 7 lines: "При полном доступе клиенты могут без подтверждения изменять и удалять файлы, выполнять команды в доступных сеансах Motty и на разрешённых SSH-хостах. На этих SSH-хостах доступны также sudo и постоянные сеансы оболочки. На FTP- и FTPS-хостах доступны только операции с файлами. При повторном включении HTTP эти разрешения сохранятся."
+L0301 |     zz_mcp_integrated_layout_test.go:146:   "При полном доступе клиенты могут без подтверждения" natural=330.80 allocated=335.00 bounds={390 1181 335 19} clip={356 139 403 2660}
+L0302 |     zz_mcp_integrated_layout_test.go:146:   "изменять и удалять файлы, выполнять команды в" natural=296.68 allocated=335.00 bounds={390 1200 335 19} clip={356 139 403 2660}
+L0303 |     zz_mcp_integrated_layout_test.go:146:   "доступных сеансах Motty и на разрешённых SSH-хостах." natural=331.84 allocated=335.00 bounds={390 1219 335 19} clip={356 139 403 2660}
+L0304 |     zz_mcp_integrated_layout_test.go:146:   "На этих SSH-хостах доступны также sudo и постоянные" natural=324.49 allocated=335.00 bounds={390 1238 335 19} clip={356 139 403 2660}
+L0305 |     zz_mcp_integrated_layout_test.go:146:   "сеансы оболочки. На FTP- и FTPS-хостах доступны" natural=293.32 allocated=335.00 bounds={390 1257 335 19} clip={356 139 403 2660}
+L0306 |     zz_mcp_integrated_layout_test.go:146:   "только операции с файлами. При повторном" natural=266.60 allocated=335.00 bounds={390 1276 335 19} clip={356 139 403 2660}
+L0307 |     zz_mcp_integrated_layout_test.go:146:   "включении HTTP эти разрешения сохранятся." natural=271.38 allocated=335.00 bounds={390 1295 335 19} clip={356 139 403 2660}
+L0308 |     zz_mcp_integrated_layout_test.go:147: stdio full-access warning full wrapped copy 6 lines: "При полном доступе подтверждение не требуется. Клиенты могут изменять и удалять файлы на разрешённых хостах. На FTP- и FTPS-хостах доступны только операции с файлами. На SSH-хостах клиенты также могут выполнять команды, использовать sudo и открывать постоянные сеансы оболочки."
+L0309 |     zz_mcp_integrated_layout_test.go:147:   "При полном доступе подтверждение не требуется." natural=299.83 allocated=335.00 bounds={390 1526 335 19} clip={356 139 403 2660}
+L0310 |     zz_mcp_integrated_layout_test.go:147:   "Клиенты могут изменять и удалять файлы на" natural=267.57 allocated=335.00 bounds={390 1545 335 19} clip={356 139 403 2660}
+L0311 |     zz_mcp_integrated_layout_test.go:147:   "разрешённых хостах. На FTP- и FTPS-хостах доступны" natural=314.69 allocated=335.00 bounds={390 1564 335 19} clip={356 139 403 2660}
+L0312 |     zz_mcp_integrated_layout_test.go:147:   "только операции с файлами. На SSH-хостах клиенты" natural=310.04 allocated=335.00 bounds={390 1583 335 19} clip={356 139 403 2660}
+L0313 |     zz_mcp_integrated_layout_test.go:147:   "также могут выполнять команды, использовать sudo и" natural=325.05 allocated=335.00 bounds={390 1602 335 19} clip={356 139 403 2660}
+L0314 |     zz_mcp_integrated_layout_test.go:147:   "открывать постоянные сеансы оболочки." natural=245.64 allocated=335.00 bounds={390 1621 335 19} clip={356 139 403 2660}
+L0315 |     zz_mcp_integrated_layout_test.go:148: host title full wrapped copy 1 lines: "Хосты, доступные агентам"
+L0316 |     zz_mcp_integrated_layout_test.go:148:   "Хосты, доступные агентам" natural=168.17 allocated=367.00 bounds={374 1919 367 20} clip={356 139 403 2660}
+L0317 |     zz_mcp_integrated_layout_test.go:149: host count full wrapped copy 1 lines: "Доступно хостов: 1"
+L0318 |     zz_mcp_integrated_layout_test.go:149:   "Доступно хостов: 1" natural=110.75 allocated=367.00 bounds={374 1940 367 19} clip={356 139 403 2660}
+L0319 |     zz_mcp_integrated_layout_test.go:163: HTTP permission
+L0320 |     zz_mcp_integrated_layout_test.go:164: control "Наблюдение" hit={405.2666 1140 111.91113 32} checked=false natural=75.65 text bounds={423.39893 1140 111.91113 32}
+L0321 |     zz_mcp_integrated_layout_test.go:163: stdio permission
+L0322 |     zz_mcp_integrated_layout_test.go:164: control "Только чтение" hit={481.1963 1418 259.8037 32} checked=false natural=99.74 text bounds={572.23 1423.5 99.73633 21}
+L0323 |     zz_mcp_integrated_layout_test.go:163: HTTP permission
+L0324 |     zz_mcp_integrated_layout_test.go:164: control "Запрашивать" hit={517.17773 1140 111.91113 32} checked=false natural=80.37 text bounds={532.9507 1140 111.91113 32}
+L0325 |     zz_mcp_integrated_layout_test.go:163: stdio permission
+L0326 |     zz_mcp_integrated_layout_test.go:164: control "Команды" hit={481.1963 1452 259.8037 32} checked=false natural=63.36 text bounds={590.4165 1457.5 63.36328 21}
+L0327 |     zz_mcp_integrated_layout_test.go:163: HTTP permission
+L0328 |     zz_mcp_integrated_layout_test.go:164: control "Разрешить всё" hit={629.08887 1140 111.91113 32} checked=true natural=87.91 text bounds={641.08887 1140 111.91113 32}
+L0329 |     zz_mcp_integrated_layout_test.go:163: stdio permission
+L0330 |     zz_mcp_integrated_layout_test.go:164: control "Разрешить все действия на хостах" hit={481.1963 1486 259.8037 32} checked=true natural=237.80 text bounds={503.1963 1491.5 237.80371 21}
+L0331 |     zz_mcp_integrated_layout_test.go:171: control "Выбрать хосты" hit={434.91016 2001 131.33203 28} checked=false natural=103.33 text bounds={448.91016 2001 131.33203 28}
+L0332 |     zz_mcp_integrated_layout_test.go:181: control "Ни одного" hit={574.2422 1965 166.75781 32} checked=false natural=71.40 text bounds={632.9219 1970.5 71.39844 21}
+L0333 |     zz_mcp_integrated_layout_test.go:181: control "По настройкам хоста" hit={574.2422 1999 166.75781 32} checked=true natural=144.76 text bounds={596.2422 2004.5 144.75781 21}
+L0334 |     zz_mcp_integrated_layout_test.go:181: control "Все SSH-хосты" hit={574.2422 2033 166.75781 32} checked=false natural=97.48 text bounds={619.88135 2038.5 97.47949 21}
+L0335 |     zz_mcp_integrated_layout_test.go:223: actual Select pointer opened checked-host picker and close returned, no grant/mode change; zero SSH dials/sessions, HTTP service stays disabled
+L0336 | --- PASS: TestMCPIntegratedWarningsLayout (1.03s)
+L0337 |     --- PASS: TestMCPIntegratedWarningsLayout/en-1400 (0.28s)
+L0338 |     --- PASS: TestMCPIntegratedWarningsLayout/en-760 (0.16s)
+L0339 |     --- PASS: TestMCPIntegratedWarningsLayout/ru-1400 (0.37s)
+L0340 |     --- PASS: TestMCPIntegratedWarningsLayout/ru-760 (0.22s)
+L0482 | --- PASS: TestMCPPermissionLayoutObservation (0.61s)
+L0483 |     --- PASS: TestMCPPermissionLayoutObservation/en-1400 (0.18s)
+L0484 |     --- PASS: TestMCPPermissionLayoutObservation/en-760 (0.13s)
+L0485 |     --- PASS: TestMCPPermissionLayoutObservation/ru-1400 (0.17s)
+L0486 |     --- PASS: TestMCPPermissionLayoutObservation/ru-760 (0.13s)
+L0487 | PASS
+L0488 | ok  	motty/internal/workbench	3.361s
