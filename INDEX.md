@@ -1,5 +1,26 @@
 # Индекс материалов
 
+
+## 28 декабря 2026: пять адаптаций интегрированы в официальный main
+
+По [подтверждению OMP от 11:38:13 UTC](https://github.com/Omnividente/motty/commit/39fda92691137d3f6a66f6cb5b3ef8145a721f98#commitcomment-217548807) пять материалов были приняты заранее, а статус оставался ACCEPTED до фактического слияния. Сверены прямые записи GitHub: все пять закрыты именно слиянием, head соответствуют ранее проверенным. Точные squash-коммиты:
+
+| Материал | Слитый PR | Время слияния 28.12.2026 (UTC) | Точный коммит в официальном репозитории |
+|---|---|---|---|
+| [UP-QUICK-CONNECT-SSH-HINT-COPY](findings/UP-QUICK-CONNECT-SSH-HINT-COPY/) | [#4418](https://github.com/t8y2/motty/pull/4418) | 14:32:16 | [`7b8984e9e51a97909d1e6a4ddea6331d63d811c8`](https://github.com/t8y2/motty/commit/7b8984e9e51a97909d1e6a4ddea6331d63d811c8) |
+| [UP-GLOBAL-LOGIN-FORM-LOCALE](findings/UP-GLOBAL-LOGIN-FORM-LOCALE/) | [#4419](https://github.com/t8y2/motty/pull/4419) | 14:32:01 | [`65db78000dbda7d4cd533a7f99591911441e78ad`](https://github.com/t8y2/motty/commit/65db78000dbda7d4cd533a7f99591911441e78ad) |
+| [UP-MCP-TRANSFER-ROOT-LOCALE](findings/UP-MCP-TRANSFER-ROOT-LOCALE/) | [#4420](https://github.com/t8y2/motty/pull/4420) | 14:31:47 | [`42f174ef18feed4c6afccc7bf3576b6c7706131f`](https://github.com/t8y2/motty/commit/42f174ef18feed4c6afccc7bf3576b6c7706131f) |
+| [UP-XFTP-IMPORT-WARNINGS-LOCALE](findings/UP-XFTP-IMPORT-WARNINGS-LOCALE/) | [#4421](https://github.com/t8y2/motty/pull/4421) | 14:31:32 | [`d4505c11e430a055fe8b38b5d58bffb2f6b4efbd`](https://github.com/t8y2/motty/commit/d4505c11e430a055fe8b38b5d58bffb2f6b4efbd) |
+| [UP-MCP-FTP-SCOPE-COPY](findings/UP-MCP-FTP-SCOPE-COPY/) | [#4422](https://github.com/t8y2/motty/pull/4422) | 14:31:18 | [`19faacbc66b5bd144114a0c110bad936a134d678`](https://github.com/t8y2/motty/commit/19faacbc66b5bd144114a0c110bad936a134d678) |
+
+На проверенном официальном main [`738469796f4568d80bf59c787e97eb3c79306e7f`](https://github.com/t8y2/motty/commit/738469796f4568d80bf59c787e97eb3c79306e7f) все пять коммитов являются предками. Сравнение изменений PR с соответствующими squash-коммитами подтвердило совпадение стабильного patch-id и добавленных/удалённых строк. Это сверка содержимого, не повторный запуск тестов на объединённом main. Ранее независимо проверенные точные head и границы этих проверок: [отчёт](reviews/OMP-ADAPTATIONS-2026-12-28/README.md), [команды и результаты](reviews/OMP-ADAPTATIONS-2026-12-28/verification.md). Прежние подтверждения OMP и CI не подменяют независимые проверки.
+
+Последний проверенный опубликованный тег [v0.5.15](https://github.com/t8y2/motty/releases/tag/v0.5.15) соответствует исходникам `45df49c3d6fefa3f97a82b8ed6f7e547ac31f4dc` и не содержит ни одного из этих пяти squash-коммитов. Поэтому эти пять материалов имеют статус INTEGRATED, а не RELEASED. В реестре прежние 16 материалов (6 RELEASED, 6 INTEGRATED: 5 в официальном main и 1 исторический в форке, 4 ACCEPTED). UP-SNIPPET-DRAFT-REPLACE-COPY остаётся ACCEPTED; другие материалы и история не изменены.
+
+---
+
+*Ниже — сохранённый предыдущий снимок реестра (пять ещё открытых PR, сверка 12:08 UTC, 28 декабря). Его формулировки OPEN/ACCEPTED и число статусов отражают состояние на тот момент. Актуальные сведения о слияниях указаны выше.*
+
 ## 28 декабря 2026: пять PR, отдельное принятие шестого материала и подтверждение наблюдения SFTP
 
 [Подтверждение OMP от 11:38:13 UTC](https://github.com/Omnividente/motty/commit/39fda92691137d3f6a66f6cb5b3ef8145a721f98#commitcomment-217548807) касается пяти ранее принятых исследований на `e49f879f`. OMP повторил их на `c870744f` с Viva `02c87983`, открыл отдельный PR по каждой находке. При сверке на 12:08 UTC все пять PR открыты, каждый GitHub CI/checks 4/4 (Linux, Windows, Format and vet, pullfrog); это состояние проверок GitHub, не итог независимого ревью. Ни один из пяти PR не слит; независимое ревью точных head ведётся отдельно. До слияния — **ACCEPTED**, затем INTEGRATED только после подтверждения, RELEASED после проверки точного тега.
