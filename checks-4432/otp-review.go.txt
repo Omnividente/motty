@@ -1,0 +1,102 @@
+package workbench
+
+import (
+	"fmt"
+	"github.com/vivaui/viva/gfx"
+	"motty/internal/i18n"
+	"os"
+	"path/filepath"
+	"testing"
+)
+
+func TestOTPReview(t *testing.T) {
+	for _, locale := range []i18n.Language{i18n.Russian, i18n.English, i18n.Chinese, i18n.TraditionalChinese} {
+		for _, proto := range []string{"ssh", "rdp"} {
+			for _, w := range []int{1000, 760, 1400} {
+				for _, size := range []interfaceTextSize{interfaceTextSizeMax, interfaceTextSizeDefault} {
+					name := fmt.Sprintf("%s-%s-%d-%d", locale.String(), proto, w, size)
+					t.Run(name, func(t *testing.T) {
+						state := newTestState(t, testOptions(t))
+						state.setLanguage(locale)
+						defer state.setInterfaceTextSize(state.interfaceTextSize)
+						state.setInterfaceTextSize(size)
+						state.openHostDialog()
+						if proto == "rdp" {
+							state.chooseHostConnection(connectionRDP)
+						}
+						state.editor.otpSaved = true
+						if proto == "ssh" {
+							state.Click(hitDialogOTPSection)
+						} else {
+							state.Click(hitDialogAppendTOTP)
+						}
+						view := openWorkbenchHeadless(t, state)
+						must := func(err error) {
+							t.Helper()
+							if err != nil {
+								t.Fatal(err)
+							}
+						}
+						height := 900
+						if w == 1000 {
+							height = 1200
+						}
+						must(view.Resize(w, height))
+						must(view.Rest())
+						driver := view.Driver()
+						e := &state.editor
+						v := e.form.viewport
+						row := e.form.body.otp.remove.Rect()
+						if row.Height == 0 {
+							t.Fatal("missing remove row")
+						}
+						if dy := row.Y + row.Height - (v.Y + v.Height - 36); dy > 0 {
+							must(view.Scroll(gfx.ScrollEvent{X: v.X + 20, Y: v.Y + 20, DeltaY: dy, Precise: true}))
+							must(view.Rest())
+						}
+						check := func(suffix, label string) {
+							t.Helper()
+							must(view.Rest())
+							h := paintedHit(t, driver, hitDialogOTPRemove)
+							if h.Label != label || h.Role != gfx.RoleButton || h.Disabled {
+								t.Fatalf("unexpected action: %+v expected %q", h, label)
+							}
+							if _, ok := view.AccessByRole(gfx.RoleButton, label); !ok {
+								t.Errorf("no accessible button %q", label)
+							}
+							if locale == i18n.Russian {
+								must(view.Screenshot(filepath.Join(os.Getenv("SNAPS"), name+"-"+suffix+".png")))
+							}
+							t.Logf("label=%q viewport=%v button=%v pending=%t", h.Label, e.form.viewport, h.Bounds, e.otpRemove)
+							checkButtonLabels(t, driver, e.form.viewport, paintedHit(t, driver, hitDialogOTPScan), paintedHit(t, driver, hitDialogOTPPaste), h)
+						}
+						check("remove", state.messages.Tools.OTPRemove)
+						if os.Getenv("ORIGINAL") == "1" {
+							e.otpRemove = true
+							must(view.Frame())
+							check("keep", state.messages.Tools.OTPKeep)
+							return
+						}
+						clickPaintedHit(t, driver, hitDialogOTPRemove)
+						must(view.Rest())
+						if !e.otpRemove {
+							t.Fatal("click did not mark removal")
+						}
+						check("keep", state.messages.Tools.OTPKeep)
+						tabTo(t, view, hitDialogOTPRemove)
+						must(view.Keys("space"))
+						must(view.Rest())
+						if e.otpRemove {
+							t.Fatal("keyboard did not restore keep")
+						}
+						must(view.Keys("escape"))
+						must(view.Rest())
+						if state.modal != modalNone {
+							t.Fatalf("escape left modal %v", state.modal)
+						}
+					})
+				}
+			}
+		}
+	}
+}

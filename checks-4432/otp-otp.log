@@ -1,0 +1,206 @@
+=== RUN   TestLocalizedDialogButtons
+=== RUN   TestLocalizedDialogButtons/en
+=== RUN   TestLocalizedDialogButtons/zh-CN
+=== RUN   TestLocalizedDialogButtons/zh-TW
+=== RUN   TestLocalizedDialogButtons/ru
+--- PASS: TestLocalizedDialogButtons (0.82s)
+    --- PASS: TestLocalizedDialogButtons/en (0.21s)
+    --- PASS: TestLocalizedDialogButtons/zh-CN (0.19s)
+    --- PASS: TestLocalizedDialogButtons/zh-TW (0.19s)
+    --- PASS: TestLocalizedDialogButtons/ru (0.24s)
+=== RUN   TestOTPReview
+=== RUN   TestOTPReview/ru-ssh-1000-18
+    zz_otp_review_test.go:73: label="Удалить" viewport={298 284.5 598 620} button={302 740.5 106.74121 30} pending=false
+    zz_otp_review_test.go:85: label="Оставить" viewport={298 284.5 598 620} button={302 740.5 116.98047 30} pending=true
+=== RUN   TestOTPReview/ru-ssh-1000-14
+    zz_otp_review_test.go:73: label="Удалить" viewport={298 282.5 598 620} button={302 738.5 89.243164 30} pending=false
+    zz_otp_review_test.go:85: label="Оставить" viewport={298 282.5 598 620} button={302 738.5 97.20703 30} pending=true
+=== RUN   TestOTPReview/ru-ssh-760-18
+    zz_otp_review_test.go:73: label="Удалить" viewport={64 112.5 632 664} button={68 612.5 106.74121 30} pending=false
+    zz_otp_review_test.go:85: label="Оставить" viewport={64 112.5 632 664} button={68 612.5 116.98047 30} pending=true
+=== RUN   TestOTPReview/ru-ssh-760-14
+    zz_otp_review_test.go:73: label="Удалить" viewport={64 110.5 632 664} button={68 610.5 89.243164 30} pending=false
+    zz_otp_review_test.go:85: label="Оставить" viewport={64 110.5 632 664} button={68 610.5 97.20703 30} pending=true
+=== RUN   TestOTPReview/ru-ssh-1400-18
+    zz_otp_review_test.go:73: label="Удалить" viewport={498 134.5 598 620} button={502 590.5 106.74121 30} pending=false
+    zz_otp_review_test.go:85: label="Оставить" viewport={498 134.5 598 620} button={502 590.5 116.98047 30} pending=true
+=== RUN   TestOTPReview/ru-ssh-1400-14
+    zz_otp_review_test.go:73: label="Удалить" viewport={498 132.5 598 620} button={502 588.5 89.243164 30} pending=false
+    zz_otp_review_test.go:85: label="Оставить" viewport={498 132.5 598 620} button={502 588.5 97.20703 30} pending=true
+=== RUN   TestOTPReview/ru-rdp-1000-18
+    zz_otp_review_test.go:73: label="Удалить" viewport={298 85 598 1019} button={302 423 106.74121 30} pending=false
+    zz_otp_review_test.go:85: label="Оставить" viewport={298 85 598 1019} button={302 423 116.98047 30} pending=true
+=== RUN   TestOTPReview/ru-rdp-1000-14
+    zz_otp_review_test.go:73: label="Удалить" viewport={298 81 598 1023} button={302 419 89.243164 30} pending=false
+    zz_otp_review_test.go:85: label="Оставить" viewport={298 81 598 1023} button={302 419 97.20703 30} pending=true
+=== RUN   TestOTPReview/ru-rdp-760-18
+    zz_otp_review_test.go:73: label="Удалить" viewport={64 85 632 719} button={68 467 106.74121 30} pending=false
+    zz_otp_review_test.go:85: label="Оставить" viewport={64 85 632 719} button={68 467 116.98047 30} pending=true
+=== RUN   TestOTPReview/ru-rdp-760-14
+    zz_otp_review_test.go:73: label="Удалить" viewport={64 81 632 723} button={68 463 89.243164 30} pending=false
+    zz_otp_review_test.go:85: label="Оставить" viewport={64 81 632 723} button={68 463 97.20703 30} pending=true
+=== RUN   TestOTPReview/ru-rdp-1400-18
+    zz_otp_review_test.go:73: label="Удалить" viewport={498 85 598 719} button={502 423 106.74121 30} pending=false
+    zz_otp_review_test.go:85: label="Оставить" viewport={498 85 598 719} button={502 423 116.98047 30} pending=true
+=== RUN   TestOTPReview/ru-rdp-1400-14
+    zz_otp_review_test.go:73: label="Удалить" viewport={498 81 598 723} button={502 419 89.243164 30} pending=false
+    zz_otp_review_test.go:85: label="Оставить" viewport={498 81 598 723} button={502 419 97.20703 30} pending=true
+=== RUN   TestOTPReview/en-ssh-1000-18
+    zz_otp_review_test.go:73: label="Remove" viewport={298 284.5 598 620} button={302 740.5 101.0459 30} pending=false
+    zz_otp_review_test.go:85: label="Keep" viewport={298 284.5 598 620} button={302 740.5 84 30} pending=true
+=== RUN   TestOTPReview/en-ssh-1000-14
+    zz_otp_review_test.go:73: label="Remove" viewport={298 282.5 598 620} button={302 738.5 84.81348 30} pending=false
+    zz_otp_review_test.go:85: label="Keep" viewport={298 282.5 598 620} button={302 738.5 84 30} pending=true
+=== RUN   TestOTPReview/en-ssh-760-18
+    zz_otp_review_test.go:73: label="Remove" viewport={64 112.5 632 664} button={68 612.5 101.0459 30} pending=false
+    zz_otp_review_test.go:85: label="Keep" viewport={64 112.5 632 664} button={68 612.5 84 30} pending=true
+=== RUN   TestOTPReview/en-ssh-760-14
+    zz_otp_review_test.go:73: label="Remove" viewport={64 110.5 632 664} button={68 610.5 84.81348 30} pending=false
+    zz_otp_review_test.go:85: label="Keep" viewport={64 110.5 632 664} button={68 610.5 84 30} pending=true
+=== RUN   TestOTPReview/en-ssh-1400-18
+    zz_otp_review_test.go:73: label="Remove" viewport={498 134.5 598 620} button={502 590.5 101.0459 30} pending=false
+    zz_otp_review_test.go:85: label="Keep" viewport={498 134.5 598 620} button={502 590.5 84 30} pending=true
+=== RUN   TestOTPReview/en-ssh-1400-14
+    zz_otp_review_test.go:73: label="Remove" viewport={498 132.5 598 620} button={502 588.5 84.81348 30} pending=false
+    zz_otp_review_test.go:85: label="Keep" viewport={498 132.5 598 620} button={502 588.5 84 30} pending=true
+=== RUN   TestOTPReview/en-rdp-1000-18
+    zz_otp_review_test.go:73: label="Remove" viewport={298 85 598 1019} button={302 423 101.0459 30} pending=false
+    zz_otp_review_test.go:85: label="Keep" viewport={298 85 598 1019} button={302 423 84 30} pending=true
+=== RUN   TestOTPReview/en-rdp-1000-14
+    zz_otp_review_test.go:73: label="Remove" viewport={298 81 598 1023} button={302 419 84.81348 30} pending=false
+    zz_otp_review_test.go:85: label="Keep" viewport={298 81 598 1023} button={302 419 84 30} pending=true
+=== RUN   TestOTPReview/en-rdp-760-18
+    zz_otp_review_test.go:73: label="Remove" viewport={64 85 632 719} button={68 467 101.0459 30} pending=false
+    zz_otp_review_test.go:85: label="Keep" viewport={64 85 632 719} button={68 467 84 30} pending=true
+=== RUN   TestOTPReview/en-rdp-760-14
+    zz_otp_review_test.go:73: label="Remove" viewport={64 81 632 723} button={68 463 84.81348 30} pending=false
+    zz_otp_review_test.go:85: label="Keep" viewport={64 81 632 723} button={68 463 84 30} pending=true
+=== RUN   TestOTPReview/en-rdp-1400-18
+    zz_otp_review_test.go:73: label="Remove" viewport={498 85 598 719} button={502 423 101.0459 30} pending=false
+    zz_otp_review_test.go:85: label="Keep" viewport={498 85 598 719} button={502 423 84 30} pending=true
+=== RUN   TestOTPReview/en-rdp-1400-14
+    zz_otp_review_test.go:73: label="Remove" viewport={498 81 598 723} button={502 419 84.81348 30} pending=false
+    zz_otp_review_test.go:85: label="Keep" viewport={498 81 598 723} button={502 419 84 30} pending=true
+=== RUN   TestOTPReview/zh-CN-ssh-1000-18
+    zz_otp_review_test.go:73: label="删除" viewport={298 284.5 598 620} button={302 740.5 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={298 284.5 598 620} button={302 740.5 84 30} pending=true
+=== RUN   TestOTPReview/zh-CN-ssh-1000-14
+    zz_otp_review_test.go:73: label="删除" viewport={298 282.5 598 620} button={302 738.5 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={298 282.5 598 620} button={302 738.5 84 30} pending=true
+=== RUN   TestOTPReview/zh-CN-ssh-760-18
+    zz_otp_review_test.go:73: label="删除" viewport={64 112.5 632 664} button={68 612.5 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={64 112.5 632 664} button={68 612.5 84 30} pending=true
+=== RUN   TestOTPReview/zh-CN-ssh-760-14
+    zz_otp_review_test.go:73: label="删除" viewport={64 110.5 632 664} button={68 610.5 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={64 110.5 632 664} button={68 610.5 84 30} pending=true
+=== RUN   TestOTPReview/zh-CN-ssh-1400-18
+    zz_otp_review_test.go:73: label="删除" viewport={498 134.5 598 620} button={502 590.5 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={498 134.5 598 620} button={502 590.5 84 30} pending=true
+=== RUN   TestOTPReview/zh-CN-ssh-1400-14
+    zz_otp_review_test.go:73: label="删除" viewport={498 132.5 598 620} button={502 588.5 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={498 132.5 598 620} button={502 588.5 84 30} pending=true
+=== RUN   TestOTPReview/zh-CN-rdp-1000-18
+    zz_otp_review_test.go:73: label="删除" viewport={298 85 598 1019} button={302 423 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={298 85 598 1019} button={302 423 84 30} pending=true
+=== RUN   TestOTPReview/zh-CN-rdp-1000-14
+    zz_otp_review_test.go:73: label="删除" viewport={298 81 598 1023} button={302 419 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={298 81 598 1023} button={302 419 84 30} pending=true
+=== RUN   TestOTPReview/zh-CN-rdp-760-18
+    zz_otp_review_test.go:73: label="删除" viewport={64 85 632 719} button={68 467 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={64 85 632 719} button={68 467 84 30} pending=true
+=== RUN   TestOTPReview/zh-CN-rdp-760-14
+    zz_otp_review_test.go:73: label="删除" viewport={64 81 632 723} button={68 463 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={64 81 632 723} button={68 463 84 30} pending=true
+=== RUN   TestOTPReview/zh-CN-rdp-1400-18
+    zz_otp_review_test.go:73: label="删除" viewport={498 85 598 719} button={502 423 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={498 85 598 719} button={502 423 84 30} pending=true
+=== RUN   TestOTPReview/zh-CN-rdp-1400-14
+    zz_otp_review_test.go:73: label="删除" viewport={498 81 598 723} button={502 419 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={498 81 598 723} button={502 419 84 30} pending=true
+=== RUN   TestOTPReview/zh-TW-ssh-1000-18
+    zz_otp_review_test.go:73: label="刪除" viewport={298 284.5 598 620} button={302 740.5 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={298 284.5 598 620} button={302 740.5 84 30} pending=true
+=== RUN   TestOTPReview/zh-TW-ssh-1000-14
+    zz_otp_review_test.go:73: label="刪除" viewport={298 282.5 598 620} button={302 738.5 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={298 282.5 598 620} button={302 738.5 84 30} pending=true
+=== RUN   TestOTPReview/zh-TW-ssh-760-18
+    zz_otp_review_test.go:73: label="刪除" viewport={64 112.5 632 664} button={68 612.5 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={64 112.5 632 664} button={68 612.5 84 30} pending=true
+=== RUN   TestOTPReview/zh-TW-ssh-760-14
+    zz_otp_review_test.go:73: label="刪除" viewport={64 110.5 632 664} button={68 610.5 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={64 110.5 632 664} button={68 610.5 84 30} pending=true
+=== RUN   TestOTPReview/zh-TW-ssh-1400-18
+    zz_otp_review_test.go:73: label="刪除" viewport={498 134.5 598 620} button={502 590.5 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={498 134.5 598 620} button={502 590.5 84 30} pending=true
+=== RUN   TestOTPReview/zh-TW-ssh-1400-14
+    zz_otp_review_test.go:73: label="刪除" viewport={498 132.5 598 620} button={502 588.5 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={498 132.5 598 620} button={502 588.5 84 30} pending=true
+=== RUN   TestOTPReview/zh-TW-rdp-1000-18
+    zz_otp_review_test.go:73: label="刪除" viewport={298 85 598 1019} button={302 423 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={298 85 598 1019} button={302 423 84 30} pending=true
+=== RUN   TestOTPReview/zh-TW-rdp-1000-14
+    zz_otp_review_test.go:73: label="刪除" viewport={298 81 598 1023} button={302 419 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={298 81 598 1023} button={302 419 84 30} pending=true
+=== RUN   TestOTPReview/zh-TW-rdp-760-18
+    zz_otp_review_test.go:73: label="刪除" viewport={64 85 632 719} button={68 467 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={64 85 632 719} button={68 467 84 30} pending=true
+=== RUN   TestOTPReview/zh-TW-rdp-760-14
+    zz_otp_review_test.go:73: label="刪除" viewport={64 81 632 723} button={68 463 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={64 81 632 723} button={68 463 84 30} pending=true
+=== RUN   TestOTPReview/zh-TW-rdp-1400-18
+    zz_otp_review_test.go:73: label="刪除" viewport={498 85 598 719} button={502 423 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={498 85 598 719} button={502 423 84 30} pending=true
+=== RUN   TestOTPReview/zh-TW-rdp-1400-14
+    zz_otp_review_test.go:73: label="刪除" viewport={498 81 598 723} button={502 419 84 30} pending=false
+    zz_otp_review_test.go:85: label="保留" viewport={498 81 598 723} button={502 419 84 30} pending=true
+--- PASS: TestOTPReview (9.99s)
+    --- PASS: TestOTPReview/ru-ssh-1000-18 (1.00s)
+    --- PASS: TestOTPReview/ru-ssh-1000-14 (0.31s)
+    --- PASS: TestOTPReview/ru-ssh-760-18 (0.31s)
+    --- PASS: TestOTPReview/ru-ssh-760-14 (0.22s)
+    --- PASS: TestOTPReview/ru-ssh-1400-18 (0.32s)
+    --- PASS: TestOTPReview/ru-ssh-1400-14 (0.30s)
+    --- PASS: TestOTPReview/ru-rdp-1000-18 (0.36s)
+    --- PASS: TestOTPReview/ru-rdp-1000-14 (0.31s)
+    --- PASS: TestOTPReview/ru-rdp-760-18 (0.30s)
+    --- PASS: TestOTPReview/ru-rdp-760-14 (0.25s)
+    --- PASS: TestOTPReview/ru-rdp-1400-18 (0.30s)
+    --- PASS: TestOTPReview/ru-rdp-1400-14 (0.30s)
+    --- PASS: TestOTPReview/en-ssh-1000-18 (0.13s)
+    --- PASS: TestOTPReview/en-ssh-1000-14 (0.14s)
+    --- PASS: TestOTPReview/en-ssh-760-18 (0.15s)
+    --- PASS: TestOTPReview/en-ssh-760-14 (0.13s)
+    --- PASS: TestOTPReview/en-ssh-1400-18 (0.16s)
+    --- PASS: TestOTPReview/en-ssh-1400-14 (0.15s)
+    --- PASS: TestOTPReview/en-rdp-1000-18 (0.17s)
+    --- PASS: TestOTPReview/en-rdp-1000-14 (0.17s)
+    --- PASS: TestOTPReview/en-rdp-760-18 (0.16s)
+    --- PASS: TestOTPReview/en-rdp-760-14 (0.16s)
+    --- PASS: TestOTPReview/en-rdp-1400-18 (0.16s)
+    --- PASS: TestOTPReview/en-rdp-1400-14 (0.19s)
+    --- PASS: TestOTPReview/zh-CN-ssh-1000-18 (0.15s)
+    --- PASS: TestOTPReview/zh-CN-ssh-1000-14 (0.13s)
+    --- PASS: TestOTPReview/zh-CN-ssh-760-18 (0.13s)
+    --- PASS: TestOTPReview/zh-CN-ssh-760-14 (0.16s)
+    --- PASS: TestOTPReview/zh-CN-ssh-1400-18 (0.15s)
+    --- PASS: TestOTPReview/zh-CN-ssh-1400-14 (0.13s)
+    --- PASS: TestOTPReview/zh-CN-rdp-1000-18 (0.17s)
+    --- PASS: TestOTPReview/zh-CN-rdp-1000-14 (0.18s)
+    --- PASS: TestOTPReview/zh-CN-rdp-760-18 (0.20s)
+    --- PASS: TestOTPReview/zh-CN-rdp-760-14 (0.17s)
+    --- PASS: TestOTPReview/zh-CN-rdp-1400-18 (0.17s)
+    --- PASS: TestOTPReview/zh-CN-rdp-1400-14 (0.16s)
+    --- PASS: TestOTPReview/zh-TW-ssh-1000-18 (0.14s)
+    --- PASS: TestOTPReview/zh-TW-ssh-1000-14 (0.13s)
+    --- PASS: TestOTPReview/zh-TW-ssh-760-18 (0.13s)
+    --- PASS: TestOTPReview/zh-TW-ssh-760-14 (0.13s)
+    --- PASS: TestOTPReview/zh-TW-ssh-1400-18 (0.14s)
+    --- PASS: TestOTPReview/zh-TW-ssh-1400-14 (0.14s)
+    --- PASS: TestOTPReview/zh-TW-rdp-1000-18 (0.17s)
+    --- PASS: TestOTPReview/zh-TW-rdp-1000-14 (0.18s)
+    --- PASS: TestOTPReview/zh-TW-rdp-760-18 (0.17s)
+    --- PASS: TestOTPReview/zh-TW-rdp-760-14 (0.22s)
+    --- PASS: TestOTPReview/zh-TW-rdp-1400-18 (0.18s)
+    --- PASS: TestOTPReview/zh-TW-rdp-1400-14 (0.18s)
+PASS
+ok  	motty/internal/workbench	10.839s

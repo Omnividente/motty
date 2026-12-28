@@ -1,0 +1,28 @@
+=== RUN   TestDownloadsAndAListingOpenBesideEachOther
+=== RUN   TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time
+    subsystem_test.go:371: download 2: connection lost, saved 0 bytes of 524288, open <temp> no such file or directory
+--- FAIL: TestDownloadsAndAListingOpenBesideEachOther (0.05s)
+    --- FAIL: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.05s)
+=== RUN   TestDownloadsAndAListingOpenBesideEachOther
+=== RUN   TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time
+    subsystem_test.go:371: download 2: connection lost, saved 0 bytes of 524288, open <temp> no such file or directory
+--- FAIL: TestDownloadsAndAListingOpenBesideEachOther (0.03s)
+    --- FAIL: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.03s)
+=== RUN   TestDownloadsAndAListingOpenBesideEachOther
+=== RUN   TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time
+    subsystem_test.go:371: download 2: connection lost, saved 0 bytes of 524288, open <temp> no such file or directory
+--- FAIL: TestDownloadsAndAListingOpenBesideEachOther (0.03s)
+    --- FAIL: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.02s)
+=== RUN   TestDownloadsAndAListingOpenBesideEachOther
+=== RUN   TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time
+    subsystem_test.go:371: download 2: connection lost, saved 0 bytes of 524288, open <temp> no such file or directory
+--- FAIL: TestDownloadsAndAListingOpenBesideEachOther (0.02s)
+    --- FAIL: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.02s)
+=== RUN   TestDownloadsAndAListingOpenBesideEachOther
+=== RUN   TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time
+    subsystem_test.go:371: download 2: connection lost, saved 0 bytes of 524288, open <temp> no such file or directory
+--- FAIL: TestDownloadsAndAListingOpenBesideEachOther (0.03s)
+    --- FAIL: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.02s)
+FAIL
+FAIL	motty/internal/sftpclient	0.161s
+FAIL

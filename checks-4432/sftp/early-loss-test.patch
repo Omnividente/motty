@@ -1,0 +1,36 @@
+--- a/internal/sftpclient/subsystem_test.go
++++ b/internal/sftpclient/subsystem_test.go
+@@ -308,6 +308,33 @@
+ 	}
+ }
+ 
++// A channel can end while a download is waiting for its file handle or
++// while another download on the same channel is still asking for metadata.
++func TestDownloadLosesSubsystemBeforeReading(t *testing.T) {
++	root, content := fileTree(t)
++	for _, request := range []string{"read 131072", "openfile big.bin"} {
++		t.Run(request, func(t *testing.T) {
++			saved := t.TempDir()
++			synctest.Test(t, func(t *testing.T) {
++				var held *heldRequest
++				peer, client := newScriptedPeer(t, root, func(peer *scriptedPeer) {
++					peer.maxChannels = 1
++					held = peer.holdFirst(request)
++				})
++				panel := openFilePanel(t, client, openRecoverable)
++				panel.queueBig(saved, 1)
++				<-held.reached
++				// The server processes requests in order, so this stat cannot finish.
++				panel.QueueDownload("big.bin", filepath.Join(saved, "second"), false, ExistingFail)
++				synctest.Wait()
++				peer.channel(1).close()
++				panel.requireBig(content, 2, 0)
++				peer.requireCounts(t, 2, 1)
++			})
++		})
++	}
++}
++
+ // Downloads wait for one channel together and a listing asks for its own, so an
+ // open that the server does not answer holds up neither. What comes first serves
+ // them all.

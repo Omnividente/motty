@@ -1,0 +1,7096 @@
+{
+ "source": "https://api.github.com/repos/t8y2/motty/actions/workflows/tests.yml/runs?status=completed&per_page=50",
+ "workflow": "https://github.com/t8y2/motty/blob/08eef994207ea9307c5feb6c993b1b65d669d705/.github/workflows/tests.yml",
+ "selection": "First 50 completed runs in API order, 2026-12-28 UTC. Group by run, count latest attempt only. All returned job records included; reruns may carry earlier successful jobs. Empty jobs means none returned, including attempt 1.",
+ "step_columns": [
+  "name",
+  "conclusion",
+  "seconds"
+ ],
+ "step_filter": "Test*, Restore the Go*, Post Restore*, failed/cancelled steps. Seconds from completed_at minus started_at. Failed test names extracted from --- FAIL: lines. Annotations requested for all failed and cancelled jobs.",
+ "runs": [
+  {
+   "run": 6724,
+   "created": "2026-12-28T18:04:28Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52353999003",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52353999003/job/161928629380",
+     "start": "2026-12-28T18:04:31Z",
+     "seconds": 344,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       0
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       311
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161928629380/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52353999003/job/161928629594",
+     "start": "2026-12-28T18:04:31Z",
+     "seconds": 171,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52353999003/job/161928629620",
+     "start": "2026-12-28T18:04:30Z",
+     "seconds": 774,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       1
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       117
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       93
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       62
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       6
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       416
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       41
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6723,
+   "created": "2026-12-28T18:01:15Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52353431443",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52353431443/job/161926743156",
+     "start": "2026-12-28T18:01:24Z",
+     "seconds": 259,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       0
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       235
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161926743156/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52353431443/job/161926743856",
+     "start": "2026-12-28T18:01:25Z",
+     "seconds": 875,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       1
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       110
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       87
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       78
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       5
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       4
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       9
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       485
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       58
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52353431443/job/161926744098",
+     "start": "2026-12-28T18:01:25Z",
+     "seconds": 88,
+     "steps": []
+    }
+   ],
+   "pr": 4438
+  },
+  {
+   "run": 6722,
+   "created": "2026-12-28T17:56:36Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52352626127",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52352626127/job/161923916379",
+     "start": "2026-12-28T17:56:39Z",
+     "seconds": 378,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       1
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       348
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161923916379/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "cancelled",
+     "url": "https://github.com/t8y2/motty/actions/runs/52352626127/job/161923916699",
+     "start": "2026-12-28T17:56:39Z",
+     "seconds": 909,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       1
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       131
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       88
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       72
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       7
+      ],
+      [
+       "Post Restore the Go build cache",
+       "cancelled",
+       572
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161923916699/annotations",
+     "annotations": [
+      "The job has exceeded the maximum execution time of 15m0s",
+      "The operation was canceled."
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52352626127/job/161923916724",
+     "start": "2026-12-28T17:56:39Z",
+     "seconds": 123,
+     "steps": []
+    }
+   ],
+   "pr": 4439
+  },
+  {
+   "run": 6721,
+   "created": "2026-12-28T17:54:30Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52352258479",
+   "result": "cancelled",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "cancelled",
+     "url": "https://github.com/t8y2/motty/actions/runs/52352258479/job/161922651133",
+     "start": "2026-12-28T17:54:32Z",
+     "seconds": 410,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       1
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       141
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       89
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       60
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "cancelled",
+       83
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161922651133/annotations",
+     "annotations": [
+      "Canceling since a higher priority waiting request for go-tests-refs/pull/4438/merge exists",
+      "The operation was canceled."
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52352258479/job/161922651678",
+     "start": "2026-12-28T17:54:32Z",
+     "seconds": 131,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52352258479/job/161922651773",
+     "start": "2026-12-28T17:54:32Z",
+     "seconds": 286,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       1
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       255
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161922651773/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6720,
+   "created": "2026-12-28T17:54:26Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52352249300",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52352249300/job/161922620538",
+     "start": "2026-12-28T17:54:30Z",
+     "seconds": 590,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       0
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       108
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       78
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       54
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       246
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       69
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52352249300/job/161922620982",
+     "start": "2026-12-28T17:54:29Z",
+     "seconds": 184,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52352249300/job/161922621005",
+     "start": "2026-12-28T17:54:29Z",
+     "seconds": 315,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       1
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       287
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161922621005/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestDownloadsAndAListingOpenBesideEachOther",
+      "TestLocalizedDialogButtons"
+     ]
+    }
+   ],
+   "pr": 4437
+  },
+  {
+   "run": 6719,
+   "created": "2026-12-28T17:54:23Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52352240436",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52352240436/job/161922588700",
+     "start": "2026-12-28T17:54:27Z",
+     "seconds": 664,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       0
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       119
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       75
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       60
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       340
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       33
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52352240436/job/161922589110",
+     "start": "2026-12-28T17:54:26Z",
+     "seconds": 287,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       0
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       244
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161922589110/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52352240436/job/161922589297",
+     "start": "2026-12-28T17:54:26Z",
+     "seconds": 120,
+     "steps": []
+    }
+   ],
+   "pr": 4436
+  },
+  {
+   "run": 6718,
+   "created": "2026-12-28T17:40:49Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52349877619",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52349877619/job/161914489854",
+     "start": "2026-12-28T17:40:51Z",
+     "seconds": 379,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       1
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       348
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161914489854/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52349877619/job/161914490180",
+     "start": "2026-12-28T17:40:51Z",
+     "seconds": 804,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       1
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       137
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       77
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       63
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       451
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       40
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52349877619/job/161914490504",
+     "start": "2026-12-28T17:40:51Z",
+     "seconds": 125,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6717,
+   "created": "2026-12-28T17:25:26Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52347181561",
+   "result": "action_required",
+   "latest_attempt": 1,
+   "jobs": []
+  },
+  {
+   "run": 6716,
+   "created": "2026-12-28T16:20:28Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52335523419",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52335523419/job/161865219612",
+     "start": "2026-12-28T16:20:30Z",
+     "seconds": 139,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "cancelled",
+     "url": "https://github.com/t8y2/motty/actions/runs/52335523419/job/161865220154",
+     "start": "2026-12-28T16:20:30Z",
+     "seconds": 907,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       0
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       144
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       93
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       66
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       6
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       526
+      ],
+      [
+       "Post Restore the Go module cache",
+       "cancelled",
+       34
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161865220154/annotations",
+     "annotations": [
+      "The job has exceeded the maximum execution time of 15m0s",
+      "The operation was canceled."
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52335523419/job/161865220678",
+     "start": "2026-12-28T16:20:31Z",
+     "seconds": 360,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       1
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       330
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161865220678/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6715,
+   "created": "2026-12-28T16:00:30Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52331858536",
+   "result": "cancelled",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "cancelled",
+     "url": "https://github.com/t8y2/motty/actions/runs/52331858536/job/161852735835",
+     "start": "2026-12-28T16:01:34Z",
+     "seconds": 921,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       13
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       15
+      ],
+      [
+       "Test release build",
+       "cancelled",
+       774
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161852735835/annotations",
+     "annotations": [
+      "The job has exceeded the maximum execution time of 15m0s",
+      "The operation was canceled."
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52331858536/job/161852736483",
+     "start": "2026-12-28T16:02:07Z",
+     "seconds": 750,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       16
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       109
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       84
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       75
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       7
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       8
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       422
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52331858536/job/161852736641",
+     "start": "2026-12-28T16:01:58Z",
+     "seconds": 88,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6714,
+   "created": "2026-12-28T15:56:35Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52331179671",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52331179671/job/161850379116",
+     "start": "2026-12-28T15:58:28Z",
+     "seconds": 486,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       11
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       109
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       67
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       49
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       5
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       4
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       217
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52331179671/job/161850379539",
+     "start": "2026-12-28T16:01:13Z",
+     "seconds": 239,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       3
+      ],
+      [
+       "Test release build",
+       "failure",
+       204
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161850379539/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52331179671/job/161850379552",
+     "start": "2026-12-28T16:00:54Z",
+     "seconds": 72,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6713,
+   "created": "2026-12-28T15:56:11Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52331110636",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": []
+  },
+  {
+   "run": 6712,
+   "created": "2026-12-28T15:53:25Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52330616340",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52330616340/job/161848441376",
+     "start": "2026-12-28T15:55:16Z",
+     "seconds": 810,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       15
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       108
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       75
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       63
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       6
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       8
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       498
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52330616340/job/161848442032",
+     "start": "2026-12-28T16:00:20Z",
+     "seconds": 303,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       4
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       3
+      ],
+      [
+       "Test release build",
+       "failure",
+       267
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161848442032/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52330616340/job/161848442139",
+     "start": "2026-12-28T16:00:49Z",
+     "seconds": 99,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6711,
+   "created": "2026-12-28T15:52:37Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52330475471",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52330475471/job/161847954342",
+     "start": "2026-12-28T15:53:32Z",
+     "seconds": 85,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52330475471/job/161847954752",
+     "start": "2026-12-28T15:54:09Z",
+     "seconds": 557,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       12
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       123
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       74
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       52
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       265
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52330475471/job/161847954854",
+     "start": "2026-12-28T15:53:48Z",
+     "seconds": 301,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       8
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       245
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161847954854/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6710,
+   "created": "2026-12-28T15:50:29Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52330100590",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52330100590/job/161846657190",
+     "start": "2026-12-28T15:50:31Z",
+     "seconds": 80,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52330100590/job/161846657761",
+     "start": "2026-12-28T15:50:44Z",
+     "seconds": 296,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       254
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161846657761/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "cancelled",
+     "url": "https://github.com/t8y2/motty/actions/runs/52330100590/job/161846657950",
+     "start": "2026-12-28T15:50:51Z",
+     "seconds": 909,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       20
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       131
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       97
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       65
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       7
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       12
+      ],
+      [
+       "Post Restore the Go build cache",
+       "cancelled",
+       540
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161846657950/annotations",
+     "annotations": [
+      "The job has exceeded the maximum execution time of 15m0s",
+      "The operation was canceled."
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6709,
+   "created": "2026-12-28T15:49:04Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52329850512",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329850512/job/161845796957",
+     "start": "2026-12-28T15:49:07Z",
+     "seconds": 82,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329850512/job/161845797625",
+     "start": "2026-12-28T15:49:06Z",
+     "seconds": 264,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       2
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       236
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161845797625/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestARecoveredDownloadUsesTheNextSubsystem",
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329850512/job/161845797752",
+     "start": "2026-12-28T15:49:06Z",
+     "seconds": 724,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       15
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       104
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       86
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       77
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       7
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       400
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6708,
+   "created": "2026-12-28T15:48:53Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52329817353",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329817353/job/161845679909",
+     "start": "2026-12-28T15:48:55Z",
+     "seconds": 711,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       14
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       112
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       78
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       68
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       404
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329817353/job/161845680308",
+     "start": "2026-12-28T15:48:55Z",
+     "seconds": 73,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329817353/job/161845680445",
+     "start": "2026-12-28T15:48:55Z",
+     "seconds": 291,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       5
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       250
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161845680445/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6706,
+   "created": "2026-12-28T15:48:17Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52329710852",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329710852/job/161845310107",
+     "start": "2026-12-28T15:48:19Z",
+     "seconds": 414,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329710852/job/161845310383",
+     "start": "2026-12-28T15:48:20Z",
+     "seconds": 373,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       6
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       335
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161845310383/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329710852/job/161845310482",
+     "start": "2026-12-28T15:48:19Z",
+     "seconds": 608,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       14
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       102
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       65
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       45
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       0
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       11
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       347
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6707,
+   "created": "2026-12-28T15:48:17Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52329710997",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329710997/job/161845310181",
+     "start": "2026-12-28T15:48:20Z",
+     "seconds": 283,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       6
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       234
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161845310181/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329710997/job/161845310594",
+     "start": "2026-12-28T15:48:19Z",
+     "seconds": 708,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       19
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       102
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       84
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       73
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       389
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329710997/job/161845310621",
+     "start": "2026-12-28T15:48:20Z",
+     "seconds": 88,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6705,
+   "created": "2026-12-28T15:47:31Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52329578746",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329578746/job/161844852171",
+     "start": "2026-12-28T15:47:34Z",
+     "seconds": 287,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       2
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       238
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161844852171/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329578746/job/161844852537",
+     "start": "2026-12-28T15:47:34Z",
+     "seconds": 684,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       15
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       119
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       70
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       51
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       396
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329578746/job/161844852714",
+     "start": "2026-12-28T15:47:34Z",
+     "seconds": 85,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6704,
+   "created": "2026-12-28T15:45:31Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52329213116",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329213116/job/161843606046",
+     "start": "2026-12-28T15:45:33Z",
+     "seconds": 100,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329213116/job/161843606569",
+     "start": "2026-12-28T15:45:33Z",
+     "seconds": 390,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       350
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161843606569/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52329213116/job/161843606698",
+     "start": "2026-12-28T15:45:33Z",
+     "seconds": 838,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       27
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       118
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       84
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       58
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       8
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       504
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6703,
+   "created": "2026-12-28T15:27:27Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52325963857",
+   "result": "action_required",
+   "latest_attempt": 1,
+   "jobs": []
+  },
+  {
+   "run": 6702,
+   "created": "2026-12-28T15:17:59Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52324237616",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52324237616/job/161826465379",
+     "start": "2026-12-28T15:18:02Z",
+     "seconds": 103,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52324237616/job/161826465702",
+     "start": "2026-12-28T15:18:01Z",
+     "seconds": 367,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       4
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       333
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161826465702/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52324237616/job/161826465967",
+     "start": "2026-12-28T15:18:01Z",
+     "seconds": 697,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       16
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       139
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       67
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       58
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       382
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6701,
+   "created": "2026-12-28T15:16:24Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52323955191",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52323955191/job/161836529318",
+     "start": "2026-12-28T15:34:07Z",
+     "seconds": 90,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52323955191/job/161836529958",
+     "start": "2026-12-28T15:34:07Z",
+     "seconds": 669,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       14
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       149
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       67
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       58
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       345
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52323955191/job/161836530164",
+     "start": "2026-12-28T15:34:07Z",
+     "seconds": 286,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       4
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       253
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161836530164/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6700,
+   "created": "2026-12-28T15:09:35Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52322677212",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": []
+  },
+  {
+   "run": 6699,
+   "created": "2026-12-28T15:09:12Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52322606309",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52322606309/job/161820902611",
+     "start": "2026-12-28T15:09:14Z",
+     "seconds": 490,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       14
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       99
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       88
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       57
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       6
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       194
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52322606309/job/161820902618",
+     "start": "2026-12-28T15:09:14Z",
+     "seconds": 78,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52322606309/job/161820903182",
+     "start": "2026-12-28T15:09:15Z",
+     "seconds": 375,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       341
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161820903182/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52322606309/job/161848008465",
+     "start": "2026-12-28T16:00:09Z",
+     "seconds": 263,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       232
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161848008465/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52322606309/job/161848011332",
+     "start": "2026-12-28T15:09:14Z",
+     "seconds": 78,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52322606309/job/161848107244",
+     "start": "2026-12-28T15:09:14Z",
+     "seconds": 490,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       14
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       99
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       88
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       57
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       6
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       194
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6698,
+   "created": "2026-12-28T14:56:39Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52320331015",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52320331015/job/161813150085",
+     "start": "2026-12-28T14:56:42Z",
+     "seconds": 471,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       4
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       322
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161813150085/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52320331015/job/161813150962",
+     "start": "2026-12-28T14:56:41Z",
+     "seconds": 89,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52320331015/job/161813151416",
+     "start": "2026-12-28T14:56:42Z",
+     "seconds": 643,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       14
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       119
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       65
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       54
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       355
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52320331015/job/161847991855",
+     "start": "2026-12-28T15:59:18Z",
+     "seconds": 375,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       286
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161847991855/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons",
+      "TestOpenShellLangLocale"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52320331015/job/161847995326",
+     "start": "2026-12-28T14:56:42Z",
+     "seconds": 643,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       14
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       119
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       65
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       54
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       355
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52320331015/job/161848077848",
+     "start": "2026-12-28T14:56:41Z",
+     "seconds": 89,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6697,
+   "created": "2026-12-28T14:51:38Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52319446765",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": []
+  },
+  {
+   "run": 6696,
+   "created": "2026-12-28T14:50:04Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52319165780",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52319165780/job/161809162941",
+     "start": "2026-12-28T14:50:06Z",
+     "seconds": 601,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       14
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       99
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       69
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       58
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       327
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52319165780/job/161809163317",
+     "start": "2026-12-28T14:50:06Z",
+     "seconds": 360,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       2
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       313
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161809163317/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52319165780/job/161809163465",
+     "start": "2026-12-28T14:50:07Z",
+     "seconds": 80,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6695,
+   "created": "2026-12-28T14:45:23Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52318348311",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52318348311/job/161806366533",
+     "start": "2026-12-28T14:45:27Z",
+     "seconds": 290,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       7
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       239
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161806366533/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52318348311/job/161806366894",
+     "start": "2026-12-28T14:45:26Z",
+     "seconds": 92,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52318348311/job/161806367071",
+     "start": "2026-12-28T14:45:26Z",
+     "seconds": 758,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       25
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       123
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       80
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       66
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       413
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52318348311/job/161847989181",
+     "start": "2026-12-28T15:59:16Z",
+     "seconds": 370,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       5
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       334
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161847989181/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52318348311/job/161847991537",
+     "start": "2026-12-28T14:45:26Z",
+     "seconds": 92,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52318348311/job/161847992802",
+     "start": "2026-12-28T14:45:26Z",
+     "seconds": 758,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       25
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       123
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       80
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       66
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       413
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6694,
+   "created": "2026-12-28T14:38:35Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52317164530",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52317164530/job/161802293536",
+     "start": "2026-12-28T14:38:38Z",
+     "seconds": 75,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52317164530/job/161802294137",
+     "start": "2026-12-28T14:38:38Z",
+     "seconds": 394,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       5
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       354
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161802294137/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52317164530/job/161802294235",
+     "start": "2026-12-28T14:38:38Z",
+     "seconds": 625,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       20
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       119
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       85
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       66
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       7
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       293
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52317164530/job/161847995513",
+     "start": "2026-12-28T15:59:33Z",
+     "seconds": 381,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       346
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161847995513/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52317164530/job/161847998105",
+     "start": "2026-12-28T14:38:38Z",
+     "seconds": 75,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52317164530/job/161847999731",
+     "start": "2026-12-28T14:38:38Z",
+     "seconds": 625,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       20
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       119
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       85
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       66
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       7
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       293
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6693,
+   "created": "2026-12-28T14:32:49Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52316144451",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316144451/job/161836517263",
+     "start": "2026-12-28T15:34:05Z",
+     "seconds": 758,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       18
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       129
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       79
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       73
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       7
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       417
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316144451/job/161836517555",
+     "start": "2026-12-28T15:34:06Z",
+     "seconds": 397,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       6
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       348
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161836517555/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316144451/job/161836517879",
+     "start": "2026-12-28T15:34:06Z",
+     "seconds": 86,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6692,
+   "created": "2026-12-28T14:32:19Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52316052970",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316052970/job/161798481583",
+     "start": "2026-12-28T14:32:55Z",
+     "seconds": 497,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       4
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       291
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161798481583/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316052970/job/161798481825",
+     "start": "2026-12-28T14:32:57Z",
+     "seconds": 698,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       15
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       91
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       92
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       74
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       7
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       385
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316052970/job/161798482006",
+     "start": "2026-12-28T14:32:59Z",
+     "seconds": 95,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316052970/job/161847984179",
+     "start": "2026-12-28T15:59:10Z",
+     "seconds": 309,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       4
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       273
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161847984179/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316052970/job/161847986556",
+     "start": "2026-12-28T14:32:57Z",
+     "seconds": 698,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       15
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       91
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       92
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       74
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       7
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       385
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316052970/job/161847987736",
+     "start": "2026-12-28T14:32:59Z",
+     "seconds": 95,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6691,
+   "created": "2026-12-28T14:32:04Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52316009612",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316009612/job/161798335597",
+     "start": "2026-12-28T14:32:06Z",
+     "seconds": 707,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       26
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       124
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       92
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       71
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       4
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       352
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316009612/job/161798336207",
+     "start": "2026-12-28T14:32:47Z",
+     "seconds": 379,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       346
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161798336207/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316009612/job/161798336238",
+     "start": "2026-12-28T14:32:45Z",
+     "seconds": 72,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316009612/job/161847977876",
+     "start": "2026-12-28T15:57:15Z",
+     "seconds": 346,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       5
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       309
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161847977876/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316009612/job/161847981172",
+     "start": "2026-12-28T14:32:06Z",
+     "seconds": 707,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       26
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       124
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       92
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       71
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       4
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       352
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52316009612/job/161848055260",
+     "start": "2026-12-28T14:32:45Z",
+     "seconds": 72,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6690,
+   "created": "2026-12-28T14:31:50Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52315969068",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315969068/job/161798198352",
+     "start": "2026-12-28T14:31:52Z",
+     "seconds": 354,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       322
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161798198352/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestARecoveredDownloadUsesTheNextSubsystem",
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315969068/job/161798198756",
+     "start": "2026-12-28T14:31:53Z",
+     "seconds": 82,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315969068/job/161798198848",
+     "start": "2026-12-28T14:31:52Z",
+     "seconds": 479,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       10
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       86
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       68
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       50
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       234
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315969068/job/161847979830",
+     "start": "2026-12-28T15:58:04Z",
+     "seconds": 446,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       6
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       403
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161847979830/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315969068/job/161847983294",
+     "start": "2026-12-28T14:31:53Z",
+     "seconds": 82,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315969068/job/161848057340",
+     "start": "2026-12-28T14:31:52Z",
+     "seconds": 479,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       10
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       86
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       68
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       50
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       234
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6689,
+   "created": "2026-12-28T14:31:35Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52315925488",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315925488/job/161798047781",
+     "start": "2026-12-28T14:31:37Z",
+     "seconds": 647,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       14
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       104
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       88
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       61
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       345
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315925488/job/161798048241",
+     "start": "2026-12-28T14:31:38Z",
+     "seconds": 79,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315925488/job/161798048453",
+     "start": "2026-12-28T14:31:38Z",
+     "seconds": 533,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       2
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       239
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161798048453/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315925488/job/161847980432",
+     "start": "2026-12-28T15:58:51Z",
+     "seconds": 278,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       6
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       228
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161847980432/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestDownloadsAndAListingOpenBesideEachOther",
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315925488/job/161847983949",
+     "start": "2026-12-28T14:31:38Z",
+     "seconds": 79,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315925488/job/161848034535",
+     "start": "2026-12-28T14:31:37Z",
+     "seconds": 647,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       14
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       104
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       88
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       61
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       345
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6688,
+   "created": "2026-12-28T14:31:21Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52315882583",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315882583/job/161797896742",
+     "start": "2026-12-28T14:31:23Z",
+     "seconds": 379,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       4
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       342
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161797896742/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315882583/job/161797897353",
+     "start": "2026-12-28T14:31:23Z",
+     "seconds": 97,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315882583/job/161797897484",
+     "start": "2026-12-28T14:31:23Z",
+     "seconds": 601,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       15
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       109
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       69
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       49
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       326
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315882583/job/161847966070",
+     "start": "2026-12-28T15:55:25Z",
+     "seconds": 358,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       2
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       326
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161847966070/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315882583/job/161847968435",
+     "start": "2026-12-28T14:31:23Z",
+     "seconds": 601,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       15
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       109
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       69
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       49
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       326
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315882583/job/161847969665",
+     "start": "2026-12-28T14:31:23Z",
+     "seconds": 97,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6687,
+   "created": "2026-12-28T14:31:09Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52315845375",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315845375/job/161797772216",
+     "start": "2026-12-28T14:31:11Z",
+     "seconds": 102,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315845375/job/161797772888",
+     "start": "2026-12-28T14:31:11Z",
+     "seconds": 382,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       4
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       334
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161797772888/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315845375/job/161797773007",
+     "start": "2026-12-28T14:31:11Z",
+     "seconds": 530,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       14
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       119
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       84
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       58
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       7
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       218
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315845375/job/161847967405",
+     "start": "2026-12-28T15:57:08Z",
+     "seconds": 298,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       6
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       239
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161847967405/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315845375/job/161847969560",
+     "start": "2026-12-28T14:31:11Z",
+     "seconds": 102,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315845375/job/161847971022",
+     "start": "2026-12-28T14:31:11Z",
+     "seconds": 530,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       14
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       119
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       84
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       58
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       7
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       218
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6686,
+   "created": "2026-12-28T14:26:43Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52315051050",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315051050/job/161795041963",
+     "start": "2026-12-28T14:26:46Z",
+     "seconds": 369,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       337
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161795041963/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315051050/job/161795042566",
+     "start": "2026-12-28T14:26:46Z",
+     "seconds": 461,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       12
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       93
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       74
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       66
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       164
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       6
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52315051050/job/161795042713",
+     "start": "2026-12-28T14:26:46Z",
+     "seconds": 72,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6685,
+   "created": "2026-12-28T14:08:13Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52311697211",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52311697211/job/161783646987",
+     "start": "2026-12-28T14:08:15Z",
+     "seconds": 464,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       4
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       426
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161783646987/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52311697211/job/161783647388",
+     "start": "2026-12-28T14:08:16Z",
+     "seconds": 811,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       24
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       108
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       76
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       57
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       504
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52311697211/job/161783647446",
+     "start": "2026-12-28T14:08:15Z",
+     "seconds": 97,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6684,
+   "created": "2026-12-28T13:54:34Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52309346777",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52309346777/job/161775706222",
+     "start": "2026-12-28T13:54:36Z",
+     "seconds": 670,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       17
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       107
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       86
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       72
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       7
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       341
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52309346777/job/161775706403",
+     "start": "2026-12-28T13:54:37Z",
+     "seconds": 365,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       5
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       329
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161775706403/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52309346777/job/161775706564",
+     "start": "2026-12-28T13:54:36Z",
+     "seconds": 75,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "run": 6683,
+   "created": "2026-12-28T13:33:22Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52305768951",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52305768951/job/161763607048",
+     "start": "2026-12-28T13:33:24Z",
+     "seconds": 83,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52305768951/job/161763607526",
+     "start": "2026-12-28T13:33:24Z",
+     "seconds": 607,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       15
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       128
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       75
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       83
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       264
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52305768951/job/161763607568",
+     "start": "2026-12-28T13:33:24Z",
+     "seconds": 308,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       277
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161763607568/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52305768951/job/161847967182",
+     "start": "2026-12-28T15:56:02Z",
+     "seconds": 286,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       6
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       238
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161847967182/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52305768951/job/161847969526",
+     "start": "2026-12-28T13:33:24Z",
+     "seconds": 83,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52305768951/job/161847970616",
+     "start": "2026-12-28T13:33:24Z",
+     "seconds": 607,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       15
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       128
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       75
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       83
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       264
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6682,
+   "created": "2026-12-28T13:25:59Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52304529520",
+   "result": "failure",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52304529520/job/161759405285",
+     "start": "2026-12-28T13:26:02Z",
+     "seconds": 358,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       325
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161759405285/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52304529520/job/161759405816",
+     "start": "2026-12-28T13:26:02Z",
+     "seconds": 92,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52304529520/job/161759406007",
+     "start": "2026-12-28T13:26:02Z",
+     "seconds": 392,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       15
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       93
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       70
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       67
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       98
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6681,
+   "created": "2026-12-28T13:16:53Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52302983381",
+   "result": "failure",
+   "latest_attempt": 2,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52302983381/job/161754197600",
+     "start": "2026-12-28T13:16:55Z",
+     "seconds": 618,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       19
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       89
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       85
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       70
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       7
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       313
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52302983381/job/161754197890",
+     "start": "2026-12-28T13:16:56Z",
+     "seconds": 92,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52302983381/job/161754198087",
+     "start": "2026-12-28T13:16:56Z",
+     "seconds": 286,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       5
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       1
+      ],
+      [
+       "Test release build",
+       "failure",
+       236
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161754198087/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestDownloadsAndAListingOpenBesideEachOther",
+      "TestLocalizedDialogButtons"
+     ]
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 2,
+     "result": "failure",
+     "url": "https://github.com/t8y2/motty/actions/runs/52302983381/job/161847956345",
+     "start": "2026-12-28T15:54:59Z",
+     "seconds": 353,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       2
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       0
+      ],
+      [
+       "Test release build",
+       "failure",
+       316
+      ],
+      [
+       "Test the patched x/crypto",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "skipped",
+       0
+      ],
+      [
+       "Post Restore the Go module cache",
+       "skipped",
+       0
+      ]
+     ],
+     "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/161847956345/annotations",
+     "annotations": [
+      "Process completed with exit code 1."
+     ],
+     "failed_test_names": [
+      "TestLocalizedDialogButtons",
+      "TestProbeEndingConnectionIsReported"
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52302983381/job/161847960066",
+     "start": "2026-12-28T13:16:56Z",
+     "seconds": 92,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 2,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52302983381/job/161848053809",
+     "start": "2026-12-28T13:16:55Z",
+     "seconds": 618,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       19
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       89
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       85
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       70
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       7
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       313
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6680,
+   "created": "2026-12-28T13:00:44Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52300229073",
+   "result": "success",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52300229073/job/161745012618",
+     "start": "2026-12-28T13:00:46Z",
+     "seconds": 450,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       13
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       88
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       75
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       55
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       184
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52300229073/job/161745012906",
+     "start": "2026-12-28T13:00:46Z",
+     "seconds": 77,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52300229073/job/161745013128",
+     "start": "2026-12-28T13:00:46Z",
+     "seconds": 319,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       48
+      ],
+      [
+       "Test release build",
+       "success",
+       218
+      ],
+      [
+       "Test the patched x/crypto",
+       "success",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       20
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6679,
+   "created": "2026-12-28T12:50:06Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52298528999",
+   "result": "success",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52298528999/job/161739306517",
+     "start": "2026-12-28T12:50:08Z",
+     "seconds": 471,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       23
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       89
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       71
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       72
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       170
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       2
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52298528999/job/161739306797",
+     "start": "2026-12-28T12:50:08Z",
+     "seconds": 69,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52298528999/job/161739307009",
+     "start": "2026-12-28T12:50:08Z",
+     "seconds": 340,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       3
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       24
+      ],
+      [
+       "Test release build",
+       "success",
+       256
+      ],
+      [
+       "Test the patched x/crypto",
+       "success",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       23
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6678,
+   "created": "2026-12-28T12:38:44Z",
+   "event": "main",
+   "url": "https://github.com/t8y2/motty/actions/runs/52296694537",
+   "result": "success",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52296694537/job/161733159310",
+     "start": "2026-12-28T12:38:46Z",
+     "seconds": 73,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52296694537/job/161733159750",
+     "start": "2026-12-28T12:38:48Z",
+     "seconds": 394,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       5
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       48
+      ],
+      [
+       "Test release build",
+       "success",
+       289
+      ],
+      [
+       "Test the patched x/crypto",
+       "success",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       19
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52296694537/job/161733159776",
+     "start": "2026-12-28T12:38:46Z",
+     "seconds": 415,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       21
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       108
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       64
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       62
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       3
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       5
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       122
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6677,
+   "created": "2026-12-28T12:38:24Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52296642561",
+   "result": "success",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52296642561/job/161732986207",
+     "start": "2026-12-28T12:38:27Z",
+     "seconds": 469,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       13
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       100
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       63
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       59
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       0
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       1
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       6
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       199
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52296642561/job/161732986609",
+     "start": "2026-12-28T12:38:27Z",
+     "seconds": 66,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52296642561/job/161732986745",
+     "start": "2026-12-28T12:38:28Z",
+     "seconds": 304,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       6
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       50
+      ],
+      [
+       "Test release build",
+       "success",
+       179
+      ],
+      [
+       "Test the patched x/crypto",
+       "success",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       20
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6676,
+   "created": "2026-12-28T12:27:48Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52294902033",
+   "result": "action_required",
+   "latest_attempt": 1,
+   "jobs": []
+  },
+  {
+   "run": 6675,
+   "created": "2026-12-28T12:11:29Z",
+   "event": "pull_request",
+   "url": "https://github.com/t8y2/motty/actions/runs/52292213351",
+   "result": "success",
+   "latest_attempt": 1,
+   "jobs": [
+    {
+     "name": "Format and vet",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52292213351/job/161718283538",
+     "start": "2026-12-28T12:11:31Z",
+     "seconds": 67,
+     "steps": []
+    },
+    {
+     "name": "Go tests (Linux)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52292213351/job/161718284002",
+     "start": "2026-12-28T12:11:32Z",
+     "seconds": 311,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       4
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       42
+      ],
+      [
+       "Test release build",
+       "success",
+       217
+      ],
+      [
+       "Test the patched x/crypto",
+       "success",
+       0
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       17
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Go tests (Windows)",
+     "attempt": 1,
+     "result": "success",
+     "url": "https://github.com/t8y2/motty/actions/runs/52292213351/job/161718284008",
+     "start": "2026-12-28T12:11:32Z",
+     "seconds": 745,
+     "steps": [
+      [
+       "Restore the Go module cache",
+       "success",
+       20
+      ],
+      [
+       "Restore the Go build cache",
+       "success",
+       98
+      ],
+      [
+       "Test Windows desktop icon resources and owned shortcuts",
+       "success",
+       78
+      ],
+      [
+       "Test Windows Save As downloads and overwrite decisions",
+       "success",
+       81
+      ],
+      [
+       "Test remote tools platform handling",
+       "success",
+       1
+      ],
+      [
+       "Test the packages that read checked-out data",
+       "success",
+       2
+      ],
+      [
+       "Test the Windows Pi launcher resolution",
+       "success",
+       4
+      ],
+      [
+       "Test the Windows local terminal's ConPTY and portable update",
+       "success",
+       15
+      ],
+      [
+       "Post Restore the Go build cache",
+       "success",
+       412
+      ],
+      [
+       "Post Restore the Go module cache",
+       "success",
+       1
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "outside_sample": {
+  "name": "Go tests (Windows)",
+  "attempt": 1,
+  "result": "cancelled",
+  "url": "https://github.com/t8y2/motty/actions/runs/51691827825/job/159791856791",
+  "start": "2026-12-25T00:10:58Z",
+  "seconds": 913,
+  "steps": [
+   [
+    "Restore the Go module cache",
+    "success",
+    17
+   ],
+   [
+    "Restore the Go build cache",
+    "success",
+    149
+   ],
+   [
+    "Test Windows desktop icon resources and owned shortcuts",
+    "success",
+    76
+   ],
+   [
+    "Test Windows Save As downloads and overwrite decisions",
+    "success",
+    71
+   ],
+   [
+    "Test remote tools platform handling",
+    "success",
+    1
+   ],
+   [
+    "Test the packages that read checked-out data",
+    "success",
+    3
+   ],
+   [
+    "Test the Windows Pi launcher resolution",
+    "success",
+    2
+   ],
+   [
+    "Test the Windows local terminal's ConPTY and portable update",
+    "success",
+    7
+   ],
+   [
+    "Post Restore the Go build cache",
+    "cancelled",
+    533
+   ],
+   [
+    "Post Restore the Go module cache",
+    "skipped",
+    0
+   ]
+  ],
+  "annotation_url": "https://api.github.com/repos/t8y2/motty/check-runs/159791856791/annotations",
+  "annotations": [
+   "The job has exceeded the maximum execution time of 15m0s",
+   "The operation was canceled."
+  ]
+ },
+ "review": {
+  "cache_change": "https://github.com/t8y2/motty/commit/e9147213c6583f61ba580532e608db0f433a5ed2",
+  "contributing": "https://github.com/t8y2/motty/blob/08eef994207ea9307c5feb6c993b1b65d669d705/README.md#contributing",
+  "open_prs_scanned": 86,
+  "open_prs_touching_tests_yml": [
+   "https://github.com/t8y2/motty/pull/4215",
+   "https://github.com/t8y2/motty/pull/2902",
+   "https://github.com/t8y2/motty/pull/2035",
+   "https://github.com/t8y2/motty/pull/1972",
+   "https://github.com/t8y2/motty/pull/1007"
+  ],
+  "queries": [
+   "\"tests.yml\"",
+   "\"timeout-minutes\"",
+   "\"Go tests\" \"Windows\" \"cache\"",
+   "\"15m0s\"",
+   "\"ci\" \"cache\" in:title",
+   "\"Windows\" \"timeout\" in:title",
+   "\"Go build cache\"",
+   "\"CI\" \"timeout\" in:title",
+   "\"TestLocalizedDialogButtons\"",
+   "\"post restore\" \"cache\"",
+   "\"cache\" \"15 minutes\"",
+   "\"Go tests\" \"timeout\" is:open",
+   "ci in:title"
+  ],
+  "related_prs": [
+   "https://github.com/t8y2/motty/pull/3273",
+   "https://github.com/t8y2/motty/pull/373",
+   "https://github.com/t8y2/motty/pull/77",
+   "https://github.com/t8y2/motty/pull/4047",
+   "https://github.com/t8y2/motty/pull/4439"
+  ]
+ }
+}
