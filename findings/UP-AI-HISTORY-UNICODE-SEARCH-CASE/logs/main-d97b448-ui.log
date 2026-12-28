@@ -1,0 +1,121 @@
+=== RUN   TestAIHistorySearchFindsOlderMessagesAndLiveConversations
+--- PASS: TestAIHistorySearchFindsOlderMessagesAndLiveConversations (0.22s)
+=== RUN   TestAIFindNavigatesRenderedTextAndLongReplies
+--- PASS: TestAIFindNavigatesRenderedTextAndLongReplies (0.14s)
+=== RUN   TestAIFindInDetachedAssistant
+--- PASS: TestAIFindInDetachedAssistant (0.08s)
+=== RUN   TestAIHistoryCaseParitySynthetic
+=== RUN   TestAIHistoryCaseParitySynthetic/exact_cyrillic
+    zz_history_case_parity_test.go:143: query="Проверка" backend IDs=[2 1] rendered names=map[live_body:true live_title:true stored_body_outside_limit:true stored_title:true]
+=== RUN   TestAIHistoryCaseParitySynthetic/exact_cyrillic/stored_title
+=== RUN   TestAIHistoryCaseParitySynthetic/exact_cyrillic/stored_body_outside_limit
+=== RUN   TestAIHistoryCaseParitySynthetic/exact_cyrillic/live_title
+=== RUN   TestAIHistoryCaseParitySynthetic/exact_cyrillic/live_body
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_ascii
+    zz_history_case_parity_test.go:143: query="ascii" backend IDs=[2 1] rendered names=map[live_body:true live_title:true stored_body_outside_limit:true stored_title:true]
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_ascii/stored_title
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_ascii/stored_body_outside_limit
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_ascii/live_title
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_ascii/live_body
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_cyrillic
+    zz_history_case_parity_test.go:143: query="проверка" backend IDs=[] rendered names=map[live_body:true live_title:true]
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_cyrillic/stored_title
+    zz_history_case_parity_test.go:153: saved stored_title not found by search
+    zz_history_case_parity_test.go:156: matching stored_title missing from painted global history
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_cyrillic/stored_body_outside_limit
+    zz_history_case_parity_test.go:153: saved stored_body_outside_limit not found by search
+    zz_history_case_parity_test.go:156: matching stored_body_outside_limit missing from painted global history
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_cyrillic/live_title
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_cyrillic/live_body
+=== RUN   TestAIHistoryCaseParitySynthetic/exact_yo
+    zz_history_case_parity_test.go:143: query="Ё" backend IDs=[2 1] rendered names=map[live_body:true live_title:true stored_body_outside_limit:true stored_title:true]
+=== RUN   TestAIHistoryCaseParitySynthetic/exact_yo/stored_title
+=== RUN   TestAIHistoryCaseParitySynthetic/exact_yo/stored_body_outside_limit
+=== RUN   TestAIHistoryCaseParitySynthetic/exact_yo/live_title
+=== RUN   TestAIHistoryCaseParitySynthetic/exact_yo/live_body
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_yo
+    zz_history_case_parity_test.go:143: query="ё" backend IDs=[] rendered names=map[live_body:true live_title:true]
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_yo/stored_title
+    zz_history_case_parity_test.go:153: saved stored_title not found by search
+    zz_history_case_parity_test.go:156: matching stored_title missing from painted global history
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_yo/stored_body_outside_limit
+    zz_history_case_parity_test.go:153: saved stored_body_outside_limit not found by search
+    zz_history_case_parity_test.go:156: matching stored_body_outside_limit missing from painted global history
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_yo/live_title
+=== RUN   TestAIHistoryCaseParitySynthetic/folded_yo/live_body
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_percent
+    zz_history_case_parity_test.go:143: query="%" backend IDs=[2 1] rendered names=map[live_body:true live_title:true stored_body_outside_limit:true stored_title:true]
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_percent/stored_title
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_percent/stored_body_outside_limit
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_percent/live_title
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_percent/live_body
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_underscore
+    zz_history_case_parity_test.go:143: query="_" backend IDs=[2 1] rendered names=map[live_body:true live_title:true stored_body_outside_limit:true stored_title:true]
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_underscore/stored_title
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_underscore/stored_body_outside_limit
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_underscore/live_title
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_underscore/live_body
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_backslash
+    zz_history_case_parity_test.go:143: query="\\" backend IDs=[2 1] rendered names=map[live_body:true live_title:true stored_body_outside_limit:true stored_title:true]
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_backslash/stored_title
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_backslash/stored_body_outside_limit
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_backslash/live_title
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_backslash/live_body
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_combination
+    zz_history_case_parity_test.go:143: query="1%_\\" backend IDs=[2 1] rendered names=map[live_body:true live_title:true stored_body_outside_limit:true stored_title:true]
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_combination/stored_title
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_combination/stored_body_outside_limit
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_combination/live_title
+=== RUN   TestAIHistoryCaseParitySynthetic/literal_combination/live_body
+=== RUN   TestAIHistoryCaseParitySynthetic/no_match
+    zz_history_case_parity_test.go:143: query="zz-no-such-fixture" backend IDs=[] rendered names=map[]
+--- FAIL: TestAIHistoryCaseParitySynthetic (0.26s)
+    --- PASS: TestAIHistoryCaseParitySynthetic/exact_cyrillic (0.01s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/exact_cyrillic/stored_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/exact_cyrillic/stored_body_outside_limit (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/exact_cyrillic/live_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/exact_cyrillic/live_body (0.00s)
+    --- PASS: TestAIHistoryCaseParitySynthetic/folded_ascii (0.01s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/folded_ascii/stored_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/folded_ascii/stored_body_outside_limit (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/folded_ascii/live_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/folded_ascii/live_body (0.00s)
+    --- FAIL: TestAIHistoryCaseParitySynthetic/folded_cyrillic (0.01s)
+        --- FAIL: TestAIHistoryCaseParitySynthetic/folded_cyrillic/stored_title (0.00s)
+        --- FAIL: TestAIHistoryCaseParitySynthetic/folded_cyrillic/stored_body_outside_limit (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/folded_cyrillic/live_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/folded_cyrillic/live_body (0.00s)
+    --- PASS: TestAIHistoryCaseParitySynthetic/exact_yo (0.01s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/exact_yo/stored_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/exact_yo/stored_body_outside_limit (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/exact_yo/live_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/exact_yo/live_body (0.00s)
+    --- FAIL: TestAIHistoryCaseParitySynthetic/folded_yo (0.01s)
+        --- FAIL: TestAIHistoryCaseParitySynthetic/folded_yo/stored_title (0.00s)
+        --- FAIL: TestAIHistoryCaseParitySynthetic/folded_yo/stored_body_outside_limit (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/folded_yo/live_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/folded_yo/live_body (0.00s)
+    --- PASS: TestAIHistoryCaseParitySynthetic/literal_percent (0.01s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_percent/stored_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_percent/stored_body_outside_limit (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_percent/live_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_percent/live_body (0.00s)
+    --- PASS: TestAIHistoryCaseParitySynthetic/literal_underscore (0.01s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_underscore/stored_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_underscore/stored_body_outside_limit (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_underscore/live_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_underscore/live_body (0.00s)
+    --- PASS: TestAIHistoryCaseParitySynthetic/literal_backslash (0.01s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_backslash/stored_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_backslash/stored_body_outside_limit (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_backslash/live_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_backslash/live_body (0.00s)
+    --- PASS: TestAIHistoryCaseParitySynthetic/literal_combination (0.01s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_combination/stored_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_combination/stored_body_outside_limit (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_combination/live_title (0.00s)
+        --- PASS: TestAIHistoryCaseParitySynthetic/literal_combination/live_body (0.00s)
+    --- PASS: TestAIHistoryCaseParitySynthetic/no_match (0.01s)
+FAIL
+FAIL	motty/internal/workbench	0.735s
+FAIL

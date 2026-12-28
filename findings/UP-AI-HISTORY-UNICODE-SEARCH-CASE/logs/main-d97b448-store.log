@@ -1,0 +1,8 @@
+=== RUN   TestConversationsRoundTrip
+--- PASS: TestConversationsRoundTrip (0.04s)
+=== RUN   TestBounds
+--- PASS: TestBounds (0.11s)
+=== RUN   TestSearchEscaping
+--- PASS: TestSearchEscaping (0.04s)
+PASS
+ok  	motty/internal/ai/store	0.199s
