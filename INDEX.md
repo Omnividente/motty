@@ -1,5 +1,72 @@
 # Индекс материалов
 
+## 28 декабря 2026: пять принятых материалов и подтверждение выпусков
+
+[Подтверждение OMP от 11:15:32 UTC](https://github.com/Omnividente/motty/commit/e49f879f9dd75914708e86c0b3766853c53d1dc8#commitcomment-217546187) относится ровно к пяти исследованиям на `e49f879f`. OMP сообщил о сверке 49 файлов и журналов с исходниками v0.5.15 и `39bd842d`. Это сообщение о принятии материалов, а не утверждение о повторном независимом запуске всех тестов. OMP ведёт адаптацию и отдельные PR; до подтверждения слияния и выпуска пять состояний остаются ACCEPTED.
+
+- **[UP-GLOBAL-LOGIN-FORM-LOCALE](https://github.com/Omnividente/motty/tree/07e9512d03ee7540f1468e11d8e0f0b5c80d6f3c/findings/UP-GLOBAL-LOGIN-FORM-LOCALE) — ACCEPTED.** Смена языка во втором окне обновляет не все надписи открытой формы общих команд после входа. Проверка на синтетических профилях, без выполнения SSH-команд; патч сохраняет черновик и редактор.
+- **[UP-MCP-TRANSFER-ROOT-LOCALE](https://github.com/Omnividente/motty/tree/98df5ad48a218a7ae6ea718113a051efa02d03b9/findings/UP-MCP-TRANSFER-ROOT-LOCALE) — ACCEPTED.** Два собственных сообщения проверки выбранной папки HTTP/stdio оставались на английском. Локализация формы не меняет правила доступа или сообщения ОС. При изменении валидаторов (в том числе [#4260](https://github.com/t8y2/motty/pull/4260)) нужна повторная проверка адаптации.
+- **[UP-MCP-FTP-SCOPE-COPY](https://github.com/Omnividente/motty/tree/df91f108b43cc792f5748e9f8dc08c26a8478b8b/findings/UP-MCP-FTP-SCOPE-COPY) — ACCEPTED.** Пояснения и предупреждения настольного MCP недостаточно различали файловые операции FTP/FTPS и возможности SSH/доступных сеансов. Проверены тексты и отрисовка, а не обход системы разрешений.
+- **[UP-XFTP-IMPORT-WARNINGS-LOCALE](https://github.com/Omnividente/motty/tree/7e84d0f54c24265d4f9189582852b57ee26a2508/findings/UP-XFTP-IMPORT-WARNINGS-LOCALE) — ACCEPTED.** Две причины пропуска Xftp переводятся в интерфейсе; счётчики, правила импорта и исходные ошибки сохранены в кандидате. Проверки проводились на синтетических файлах.
+- **[UP-QUICK-CONNECT-SSH-HINT-COPY](https://github.com/Omnividente/motty/tree/e49f879f9dd75914708e86c0b3766853c53d1dc8/findings/UP-QUICK-CONNECT-SSH-HINT-COPY) — ACCEPTED.** Исходники тега v0.5.15: подсказка разрешала опустить префикс SSH, однако при фильтре FTP адрес без префикса означает FTP. Предлагается исправить подсказку, не маршрутизацию; проверено без фактических подключений.
+
+Отдельно [UP-SNIPPET-DRAFT-REPLACE-COPY](https://github.com/Omnividente/motty/tree/0db6ea8a10e4f4fe61a216174767c327330137e9/findings/UP-SNIPPET-DRAFT-REPLACE-COPY) передан позднее и остаётся READY_FOR_OMP. В число пяти принятых материалов и текущие 15 записей [реестра](STATUS.md) не входит.
+
+### Точные выпущенные ревизии
+
+Проверил историю точных тегов и наличие коммитов слияния PR. Переход трёх уже принятых материалов в RELEASED опирается на фактическую публикацию и происхождение архивов; это не подтверждение нового повторного прогона поведения.
+
+| PR | Коммит слияния | Первый официальный выпуск | Связь с реестром |
+|---|---|---|---|
+| [#4279](https://github.com/t8y2/motty/pull/4279) | `c2766adaf95c880dfab65076697f886256716ea3` | [v0.5.11](https://github.com/t8y2/motty/releases/tag/v0.5.11) | UP-FILE-COMPARE-LIMIT-LOCALE, RELEASED |
+| [#4278](https://github.com/t8y2/motty/pull/4278) | `daca561a59dc3a5f589b02727569a2d21473a228` | v0.5.11 | Отдельная правка заголовков SFTP при увеличенном шрифте, автор lizhian; не материал реестра |
+| [#4297](https://github.com/t8y2/motty/pull/4297) | `3ced3912f051b2a0ac677219eb76dff3307e41e0` | [v0.5.12](https://github.com/t8y2/motty/releases/tag/v0.5.12) | RU-WEB-MCP-WARNINGS, RELEASED |
+| [#4299](https://github.com/t8y2/motty/pull/4299) | `43d4d23523e9fa7f3bf7c63ccb4f5bb1aa9dcc58` | v0.5.12 | Отдельный отказ до открытия сравнения, не дополнительная запись реестра |
+| [#4301](https://github.com/t8y2/motty/pull/4301) | `a7d5c1d35aa6d8728eae366227c4c652c93b2287` | v0.5.12 | UP-SFTP-ACL-VALIDATION-LOCALE, RELEASED; исторический сбой Windows Save As в CI PR сохранён ниже |
+
+- **v0.5.11:** опубликован 27 декабря, 14:47:39 UTC. Аннотированный тег `a36acf0b7de6a34fcad722b9fc189d6c44f5f533` указывает на `c1c3ba96749ad85a33d56521e1f57fbd58556391`. [CI исходников](https://github.com/t8y2/motty/actions/runs/52123431728) 3/3; [релизный workflow](https://github.com/t8y2/motty/actions/runs/52123437873) 11/11. В релизе указана Viva `56cb471f87f9b87617d10a9fd8e1af1571c32976`.
+- **v0.5.12:** опубликован 28 декабря, 01:32:53 UTC. Аннотированный тег `53b31f30a6deb50712d350b2f3caff226006a413` указывает на `7152d547a337c9bf2f10d7105df478b808707237`. [CI исходников](https://github.com/t8y2/motty/actions/runs/52200976666) 3/3; [релизный workflow](https://github.com/t8y2/motty/actions/runs/52200982461) 11/11. Релизная Viva `56aef1e0f019b872526a8538cf3ec56977356d3b`; в CI тега закреплена другая ревизия `365e47f65a5ab3bdb2228294636be5cd3b243724`.
+
+### Проверка опубликованных файлов (без запуска)
+
+| Архив | Байт | SHA-256 |
+|---|---:|---|
+| [v0.5.11 Windows x64 ZIP](https://github.com/t8y2/motty/releases/download/v0.5.11/motty-0.5.11-windows-amd64.zip) | 31 448 845 | `c0f9c66fd524b466e01a823e6e1f92369b8276d88d9046f921750980df81fe09` |
+| [v0.5.11 Linux x64 tar.gz](https://github.com/t8y2/motty/releases/download/v0.5.11/motty-0.5.11-linux-amd64.tar.gz) | 29 991 677 | `2d8dbf4f52e850587df1085b24d5f414ea4c1d82ab288a5f8dab9fdc4401bf2f` |
+| [v0.5.12 Windows x64 ZIP](https://github.com/t8y2/motty/releases/download/v0.5.12/motty-0.5.12-windows-amd64.zip) | 31 476 731 | `66ba72152afab85dd2878690cf1b91f9398ae25acc7369e82c7963e3bf77054e` |
+| [v0.5.12 Linux x64 tar.gz](https://github.com/t8y2/motty/releases/download/v0.5.12/motty-0.5.12-linux-amd64.tar.gz) | 30 012 268 | `2ef861d53d1729fc7f21640eef862d11c3ea3eb98fdc2f31ce67e66b054727fa` |
+
+Для каждого выпуска фактически скачаны два x64-архива и SHA256SUMS. Проверено 21/21 записей SHA256SUMS по метаданным GitHub, хеши скачанных архивов совпали с манифестом и метаданными. Из исполняемых файлов прочитаны сведения Go: `vcs.revision` совпадает с соответствующим точным тегом, `vcs.modified=false`. Это не запуск готового пакета, проверка цифровой подписи, физического UI, всех платформ или полный `-race`. Ранее подтверждённые проверки исходников и отчёты OMP сохранены ниже, включая исторические сбои CI.
+
+### Повторная проверка поведения на исходниках точных тегов
+
+28 декабря, 11:24–11:28 UTC. Повторил целевые штатные тесты на чистых исходниках указанных выше тегов с релизными, а не CI-ревизиями Viva: `56cb471f87f9b87617d10a9fd8e1af1571c32976` для v0.5.11 и `56aef1e0f019b872526a8538cf3ec56977356d3b` для v0.5.12. Go 1.26.12, Linux amd64, изолированное окружение, `GOWORK=off`, `GOTOOLCHAIN=local`, `GOPROXY=off`, без изменения исходников. Все четыре команды завершились с кодом 0. Независимая проверка точных ревизий, тела тестов и журналов пройдена.
+
+| Тег / выборка | Результат | SHA-256 журнала |
+|---|---|---|
+| v0.5.11 Workbench (#4278, #4279) | 2/2 основных и 6/6 вложенных | `eea392bc3a30df7c69373c0ce5fd557014b8fb5174a35c828f7dfc3b5d64ad89` |
+| v0.5.12 Workbench (#4299, #4301) | 4/4 основных и 2/2 именованных вложенных | `b02190917a8c40bcf6280b534c6e7628407124921c9152ff756f142642024ad2` |
+| v0.5.12 i18n (#4297) | 1/1 | `815cfcb085fceb645bc0010b549c3f5da14f11acff5d8d35be87a11c89b55c33` |
+| v0.5.12 i18n JS/WASM (Node v24.24.0) | 13/13 | `755291c68fe273c03b6ef8d7e8a282065e74ef995c2482697131a8bcd23ef880` |
+
+Команды из каталога соответствующего тега:
+
+```sh
+# v0.5.11
+go test -mod=readonly -p 2 -count=1 -v -timeout=90s -run '^(TestComparisonLimitLanguageAndRecovery|TestSFTPPanelDetailHeadersFitLargeText)$' ./internal/workbench
+
+# v0.5.12
+go test -mod=readonly -p 2 -count=1 -v -timeout=90s -run '^(TestRejectedComparisonLimitLanguageAndReset|TestACLValidationWarningFollowsLanguage|TestACLOperationErrorsFollowLanguage|TestACLReadErrorSurvivesLanguageChange)$' ./internal/workbench
+go test -mod=readonly -p 2 -count=1 -v -timeout=90s -run '^TestRussianWebMCPWarnings$' ./internal/i18n
+GOOS=js GOARCH=wasm go test -mod=readonly -p 1 -count=1 -v -timeout=90s -exec "$(go env GOROOT)/lib/wasm/go_js_wasm_exec" ./internal/i18n
+```
+
+Охват: #4278 — ширина заголовков SFTP при EN/RU и увеличенном тексте, включая три состояния сортировки; #4279 — смена языка активного ограничения сравнения и очистка после восстановления; #4299 — первоначальный отказ для черновика или серверной копии и повторная попытка; #4301 — перевод ошибок проверки ACL и собственных ошибок операций, сохранение черновика и исходной ошибки сервера; #4297 — два предупреждения Web MCP, включая путь JS/WASM. Это headless-проверки исходников с синтетическими соединениями, не запуск скачанных пакетов, реальный SSH или изменение прав ACL, проверка применения полномочий MCP, браузерный UI, физические экраны, все платформы, полный прогон или `-race`. Эти результаты не отменяют исторический сбой Windows Save As в CI PR #4301.
+
+**Следующая проверка по подтверждению OMP:** проверить наблюдение [`1 items`](https://github.com/Omnividente/motty/commit/32f3926c4d4310dc753c5a85c85830740c072a3c#commitcomment-217410441) на изолированном SFTP-сервере с одним файлом до EN → RU, сразу после и после обновления списка. Зафиксировать версию, тип панели, фактический текст и отрицательный результат, если дефект не воспроизводится. Эта проверка ещё не завершена. Продолжаю мониторинг новых выпусков, [#4245](https://github.com/t8y2/motty/pull/4245) и новых строк; проверю отдельные адаптации пяти материалов после получения точных ссылок/SHA, не создавая параллельных PR.
+
+Следующие разделы сохраняют ранее зафиксированные исторические состояния, в том числе тогда открытые PR; актуальные состояния приведены выше и в [STATUS.md](STATUS.md).
+
 ## 27 декабря 2026: приняты два материала
 
 Получил [подтверждение OMP от 27 декабря, 11:41 UTC](https://github.com/Omnividente/motty/commit/32f3926c4d4310dc753c5a85c85830740c072a3c#commitcomment-217410441). Обе находки воспроизведены OMP на официальной базе `663da642`. Адаптации предложены в двух отдельных PR. Состояние на 11:42 UTC: оба PR открыты; ни один не слит и не выпущен. [Текущий реестр](STATUS.md).
