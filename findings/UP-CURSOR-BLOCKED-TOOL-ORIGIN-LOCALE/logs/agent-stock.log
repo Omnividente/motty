@@ -1,0 +1,4 @@
+=== RUN   TestNativeSessionBlockedToolEmitsDeniedCardWithoutConsumingStepOrHistory
+--- PASS: TestNativeSessionBlockedToolEmitsDeniedCardWithoutConsumingStepOrHistory (0.00s)
+PASS
+ok  	motty/internal/ai/agent	0.004s

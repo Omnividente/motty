@@ -1,0 +1,81 @@
+=== RUN   TestAIToolCardsFollowConversationWidth
+=== RUN   TestAIToolCardsFollowConversationWidth/width=280/expanded=false
+=== RUN   TestAIToolCardsFollowConversationWidth/width=280/expanded=true
+=== RUN   TestAIToolCardsFollowConversationWidth/width=480/expanded=false
+=== RUN   TestAIToolCardsFollowConversationWidth/width=480/expanded=true
+=== RUN   TestAIToolCardsFollowConversationWidth/width=640/expanded=false
+=== RUN   TestAIToolCardsFollowConversationWidth/width=640/expanded=true
+--- PASS: TestAIToolCardsFollowConversationWidth (0.07s)
+    --- PASS: TestAIToolCardsFollowConversationWidth/width=280/expanded=false (0.00s)
+    --- PASS: TestAIToolCardsFollowConversationWidth/width=280/expanded=true (0.00s)
+    --- PASS: TestAIToolCardsFollowConversationWidth/width=480/expanded=false (0.00s)
+    --- PASS: TestAIToolCardsFollowConversationWidth/width=480/expanded=true (0.00s)
+    --- PASS: TestAIToolCardsFollowConversationWidth/width=640/expanded=false (0.00s)
+    --- PASS: TestAIToolCardsFollowConversationWidth/width=640/expanded=true (0.00s)
+=== RUN   TestToolCardCopyTextsTakeTheCommandAndTheOutput
+=== RUN   TestToolCardCopyTextsTakeTheCommandAndTheOutput/a_command_and_its_output
+=== RUN   TestToolCardCopyTextsTakeTheCommandAndTheOutput/a_command_in_several_lines
+=== RUN   TestToolCardCopyTextsTakeTheCommandAndTheOutput/an_output_without_a_command
+=== RUN   TestToolCardCopyTextsTakeTheCommandAndTheOutput/arguments_the_card_cuts_are_copied_whole
+--- PASS: TestToolCardCopyTextsTakeTheCommandAndTheOutput (0.00s)
+    --- PASS: TestToolCardCopyTextsTakeTheCommandAndTheOutput/a_command_and_its_output (0.00s)
+    --- PASS: TestToolCardCopyTextsTakeTheCommandAndTheOutput/a_command_in_several_lines (0.00s)
+    --- PASS: TestToolCardCopyTextsTakeTheCommandAndTheOutput/an_output_without_a_command (0.00s)
+    --- PASS: TestToolCardCopyTextsTakeTheCommandAndTheOutput/arguments_the_card_cuts_are_copied_whole (0.00s)
+=== RUN   TestHeadlessToolCardCopiesCommandAndOutput
+--- PASS: TestHeadlessToolCardCopiesCommandAndOutput (0.14s)
+=== RUN   TestCursorBlockedCardLocaleSynthetic
+=== RUN   TestCursorBlockedCardLocaleSynthetic/en
+=== RUN   TestCursorBlockedCardLocaleSynthetic/en/cursor
+    zz_cursor_blocked_card_locale_test.go:145: collapsed actual status="Declined", show="Show output"; cached raw preview="Blocked by Cursor CLI before reaching Motty (rejected; s…" (visually ellipsized as needed)
+    zz_cursor_blocked_card_locale_test.go:156: expanded actual status="Declined" hide="Hide output" raw drawn lines=["Blocked by Cursor CLI before reaching Mott" "y (rejected; server=matched, tool=list_ses" "sions): synthetic opaque detail: x%_42"]
+    zz_cursor_blocked_card_locale_test.go:165: byte-exact synthetic output/copy, no approval, step/history controls PASS; two persisted user/assistant messages only
+=== RUN   TestCursorBlockedCardLocaleSynthetic/en/blank-cli-fallback
+    zz_cursor_blocked_card_locale_test.go:145: collapsed actual status="Declined", show="Show output"; cached raw preview="Blocked by CLI before reaching Motty" (visually ellipsized as needed)
+    zz_cursor_blocked_card_locale_test.go:156: expanded actual status="Declined" hide="Hide output" raw drawn lines=["Blocked by CLI before reaching Motty"]
+    zz_cursor_blocked_card_locale_test.go:165: byte-exact synthetic output/copy, no approval, step/history controls PASS; two persisted user/assistant messages only
+=== RUN   TestCursorBlockedCardLocaleSynthetic/ru
+=== RUN   TestCursorBlockedCardLocaleSynthetic/ru/cursor
+    zz_cursor_blocked_card_locale_test.go:145: collapsed actual status="Отклонено", show="Показать вывод"; cached raw preview="Blocked by Cursor CLI before reaching Motty (rejected; s…" (visually ellipsized as needed)
+    zz_cursor_blocked_card_locale_test.go:156: expanded actual status="Отклонено" hide="Скрыть вывод" raw drawn lines=["Blocked by Cursor CLI before reaching Mott" "y (rejected; server=matched, tool=list_ses" "sions): synthetic opaque detail: x%_42"]
+    zz_cursor_blocked_card_locale_test.go:165: byte-exact synthetic output/copy, no approval, step/history controls PASS; two persisted user/assistant messages only
+=== RUN   TestCursorBlockedCardLocaleSynthetic/ru/blank-cli-fallback
+    zz_cursor_blocked_card_locale_test.go:145: collapsed actual status="Отклонено", show="Показать вывод"; cached raw preview="Blocked by CLI before reaching Motty" (visually ellipsized as needed)
+    zz_cursor_blocked_card_locale_test.go:156: expanded actual status="Отклонено" hide="Скрыть вывод" raw drawn lines=["Blocked by CLI before reaching Motty"]
+    zz_cursor_blocked_card_locale_test.go:165: byte-exact synthetic output/copy, no approval, step/history controls PASS; two persisted user/assistant messages only
+=== RUN   TestCursorBlockedCardLocaleSynthetic/zh-CN
+=== RUN   TestCursorBlockedCardLocaleSynthetic/zh-CN/cursor
+    zz_cursor_blocked_card_locale_test.go:145: collapsed actual status="已拒绝", show="显示输出"; cached raw preview="Blocked by Cursor CLI before reaching Motty (rejected; s…" (visually ellipsized as needed)
+    zz_cursor_blocked_card_locale_test.go:156: expanded actual status="已拒绝" hide="隐藏输出" raw drawn lines=["Blocked by Cursor CLI before reaching Mott" "y (rejected; server=matched, tool=list_ses" "sions): synthetic opaque detail: x%_42"]
+    zz_cursor_blocked_card_locale_test.go:165: byte-exact synthetic output/copy, no approval, step/history controls PASS; two persisted user/assistant messages only
+=== RUN   TestCursorBlockedCardLocaleSynthetic/zh-CN/blank-cli-fallback
+    zz_cursor_blocked_card_locale_test.go:145: collapsed actual status="已拒绝", show="显示输出"; cached raw preview="Blocked by CLI before reaching Motty" (visually ellipsized as needed)
+    zz_cursor_blocked_card_locale_test.go:156: expanded actual status="已拒绝" hide="隐藏输出" raw drawn lines=["Blocked by CLI before reaching Motty"]
+    zz_cursor_blocked_card_locale_test.go:165: byte-exact synthetic output/copy, no approval, step/history controls PASS; two persisted user/assistant messages only
+=== RUN   TestCursorBlockedCardLocaleSynthetic/zh-TW
+=== RUN   TestCursorBlockedCardLocaleSynthetic/zh-TW/cursor
+    zz_cursor_blocked_card_locale_test.go:145: collapsed actual status="已拒絕", show="顯示輸出"; cached raw preview="Blocked by Cursor CLI before reaching Motty (rejected; s…" (visually ellipsized as needed)
+    zz_cursor_blocked_card_locale_test.go:156: expanded actual status="已拒絕" hide="隱藏輸出" raw drawn lines=["Blocked by Cursor CLI before reaching Mott" "y (rejected; server=matched, tool=list_ses" "sions): synthetic opaque detail: x%_42"]
+    zz_cursor_blocked_card_locale_test.go:165: byte-exact synthetic output/copy, no approval, step/history controls PASS; two persisted user/assistant messages only
+=== RUN   TestCursorBlockedCardLocaleSynthetic/zh-TW/blank-cli-fallback
+    zz_cursor_blocked_card_locale_test.go:145: collapsed actual status="已拒絕", show="顯示輸出"; cached raw preview="Blocked by CLI before reaching Motty" (visually ellipsized as needed)
+    zz_cursor_blocked_card_locale_test.go:156: expanded actual status="已拒絕" hide="隱藏輸出" raw drawn lines=["Blocked by CLI before reaching Motty"]
+    zz_cursor_blocked_card_locale_test.go:165: byte-exact synthetic output/copy, no approval, step/history controls PASS; two persisted user/assistant messages only
+--- PASS: TestCursorBlockedCardLocaleSynthetic (1.17s)
+    --- PASS: TestCursorBlockedCardLocaleSynthetic/en (0.29s)
+        --- PASS: TestCursorBlockedCardLocaleSynthetic/en/cursor (0.13s)
+        --- PASS: TestCursorBlockedCardLocaleSynthetic/en/blank-cli-fallback (0.16s)
+    --- PASS: TestCursorBlockedCardLocaleSynthetic/ru (0.21s)
+        --- PASS: TestCursorBlockedCardLocaleSynthetic/ru/cursor (0.11s)
+        --- PASS: TestCursorBlockedCardLocaleSynthetic/ru/blank-cli-fallback (0.10s)
+    --- PASS: TestCursorBlockedCardLocaleSynthetic/zh-CN (0.24s)
+        --- PASS: TestCursorBlockedCardLocaleSynthetic/zh-CN/cursor (0.12s)
+        --- PASS: TestCursorBlockedCardLocaleSynthetic/zh-CN/blank-cli-fallback (0.12s)
+    --- PASS: TestCursorBlockedCardLocaleSynthetic/zh-TW (0.43s)
+        --- PASS: TestCursorBlockedCardLocaleSynthetic/zh-TW/cursor (0.28s)
+        --- PASS: TestCursorBlockedCardLocaleSynthetic/zh-TW/blank-cli-fallback (0.15s)
+=== RUN   TestOrdinaryDeniedCardIdenticalOpaqueOutputSynthetic
+    zz_cursor_blocked_card_locale_test.go:196: ordinary denial with identical opaque result drawn unmodified, lines=["Blocked by Cursor CLI before reaching Mott" "y (rejected; server=matched, tool=list_ses" "sions): synthetic opaque detail: x%_42"]; not a provider-origin assertion
+--- PASS: TestOrdinaryDeniedCardIdenticalOpaqueOutputSynthetic (0.10s)
+PASS
+ok  	motty/internal/workbench	1.507s

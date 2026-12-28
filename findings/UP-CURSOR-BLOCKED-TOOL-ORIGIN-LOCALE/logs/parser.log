@@ -1,0 +1,7 @@
+=== RUN   TestCursorBlockedMCPToolCallEmitsSanitizedDiagnostic
+--- PASS: TestCursorBlockedMCPToolCallEmitsSanitizedDiagnostic (0.00s)
+=== RUN   TestCursorBlockedCardLocaleExactSyntheticParser
+    zz_cursor_blocked_card_locale_test.go:22: exact synthetic parser diagnostic: "Blocked by Cursor CLI before reaching Motty (rejected; server=matched, tool=list_sessions): synthetic opaque detail: x%_42"
+--- PASS: TestCursorBlockedCardLocaleExactSyntheticParser (0.00s)
+PASS
+ok  	motty/internal/ai/cli	0.006s
