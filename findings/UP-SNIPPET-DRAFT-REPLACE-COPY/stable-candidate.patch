@@ -1,0 +1,76 @@
+diff --git a/internal/i18n/chinese.go b/internal/i18n/chinese.go
+index ff5fb174e4dd2eccf893328ce56b4caead65cd27..e9c8b182b0c7ccd0989a5845965bc4cca38079f0 100644
+--- a/internal/i18n/chinese.go
++++ b/internal/i18n/chinese.go
+@@ -2857,6 +2857,7 @@ var chineseTools = ToolsMessages{
+ 	ResizeCommandInput:  "调整命令输入框高度",
+ 	EditAndRun:          "编辑后执行",
+ 	LoadDraft:           "填入输入框",
++	ReplaceDraft:        "替换草稿",
+ 	CommandInputHint:    "输入命令，Enter 发送，Shift + Enter 换行",
+ 	CommandsBarShow:     "显示快捷命令栏",
+ 	CommandsPlacement:   "快捷命令栏位置",
+diff --git a/internal/i18n/english.go b/internal/i18n/english.go
+index aedbbdce68b0d6d575c9d594a0b8c88a0b480663..05465cd0fb5a606df2de86b32b0f60429f36681a 100644
+--- a/internal/i18n/english.go
++++ b/internal/i18n/english.go
+@@ -2857,6 +2857,7 @@ var englishTools = ToolsMessages{
+ 	ResizeCommandInput:  "Resize command input",
+ 	EditAndRun:          "Edit and run",
+ 	LoadDraft:           "Insert into draft",
++	ReplaceDraft:        "Replace draft",
+ 	CommandInputHint:    "Enter a command, Enter to send, Shift + Enter for a new line",
+ 	CommandsBarShow:     "Show snippets bar",
+ 	CommandsPlacement:   "Snippets position",
+diff --git a/internal/i18n/russian.go b/internal/i18n/russian.go
+index 8e03646b76cda55123d38ee5168f39bcd133a541..a1cfff9d28cb1c74ecb88e4e40bd67ee7af179c5 100644
+--- a/internal/i18n/russian.go
++++ b/internal/i18n/russian.go
+@@ -1759,6 +1759,7 @@ var russianMessages = Messages{
+ 		ResizeCommandInput:                        "Изменить высоту поля команд",
+ 		EditAndRun:                                "Изменить и выполнить",
+ 		LoadDraft:                                 "Вставить в черновик",
++		ReplaceDraft:                              "Заменить черновик",
+ 		CommandInputHint:                          "Введите команду, Enter — отправить, Shift + Enter — новая строка",
+ 		CommandsBarShow:                           "Показать панель сниппетов",
+ 		CommandsPlacement:                         "Положение панели сниппетов",
+diff --git a/internal/i18n/terminal_tools.go b/internal/i18n/terminal_tools.go
+index 772b899cb4d2b9baa9dcbb5705d2218fe68463ba..5b9fb703adbf79b62769e332b03ae41ba9c357a2 100644
+--- a/internal/i18n/terminal_tools.go
++++ b/internal/i18n/terminal_tools.go
+@@ -257,6 +257,7 @@ type ToolsMessages struct {
+ 	ResizeCommandInput string
+ 	EditAndRun         string
+ 	LoadDraft          string
++	ReplaceDraft       string
+ 	CommandInputHint   string
+ 	// CommandsPlacement labels the picker's dock control, and
+ 	// CommandsPlaceBottom / CommandsPlaceSide name its two docks: the strip
+diff --git a/internal/i18n/traditional.go b/internal/i18n/traditional.go
+index 93c1da49e6685487ca4adbf8294d3a94a6669e76..04d9c9d638703345a741ce711276300c67905511 100644
+--- a/internal/i18n/traditional.go
++++ b/internal/i18n/traditional.go
+@@ -2857,6 +2857,7 @@ var traditionalTools = ToolsMessages{
+ 	ResizeCommandInput:  "調整指令輸入框高度",
+ 	EditAndRun:          "編輯後執行",
+ 	LoadDraft:           "填入輸入框",
++	ReplaceDraft:        "取代草稿",
+ 	CommandInputHint:    "輸入指令，Enter 傳送，Shift + Enter 換行",
+ 	CommandsBarShow:     "顯示快速指令欄",
+ 	CommandsPlacement:   "快速指令欄位置",
+diff --git a/internal/workbench/snippet_variables_dialog.go b/internal/workbench/snippet_variables_dialog.go
+index 0dc6e8d55c9623f0fbb2f207456ea35f4edb014c..549db9477441ab534a79313c9d45fbb6583316e3 100644
+--- a/internal/workbench/snippet_variables_dialog.go
++++ b/internal/workbench/snippet_variables_dialog.go
+@@ -106,6 +106,11 @@ func (state *State) declareSnippetVariablesDialog() {
+ 	if prompt.compose {
+ 		description = entry.Name
+ 		submit = m.LoadDraft
++		if s := state.composerSession(); s != nil && s.ID == prompt.targetSessionID && s.term.commandDraft != nil {
++			if editor := s.term.commandDraft.GetEditor(); editor != nil && editor.RuneCount() > 0 {
++				submit = m.ReplaceDraft
++			}
++		}
+ 	}
+ 
+ 	values := make(map[string]string, len(prompt.defs))

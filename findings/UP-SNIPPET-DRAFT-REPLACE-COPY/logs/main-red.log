@@ -1,0 +1,203 @@
+=== RUN   TestSnippetDraftActionLocale
+=== RUN   TestSnippetDraftActionLocale/en/menu/filled
+=== RUN   TestSnippetDraftActionLocale/en/menu/filled/label
+    snippet_draft_action_locale_test.go:125: painted="Insert into draft"; expected="Replace draft"
+    snippet_draft_action_locale_test.go:127: wrong action label
+=== RUN   TestSnippetDraftActionLocale/en/menu/filled/effect
+    snippet_draft_action_locale_test.go:144: draft "left|right" -> "echo 22"; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/en/menu/empty
+=== RUN   TestSnippetDraftActionLocale/en/menu/empty/label
+    snippet_draft_action_locale_test.go:125: painted="Insert into draft"; expected="Insert into draft"
+=== RUN   TestSnippetDraftActionLocale/en/menu/empty/effect
+    snippet_draft_action_locale_test.go:144: draft "" -> "echo 22"; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/en/run-cancel/filled
+=== RUN   TestSnippetDraftActionLocale/en/run-cancel/filled/label
+    snippet_draft_action_locale_test.go:125: painted="Run"; expected="Run"
+=== RUN   TestSnippetDraftActionLocale/en/run-cancel/filled/effect
+    snippet_draft_action_locale_test.go:144: draft "left|right" -> "left|right"; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/en/run-cancel/empty
+=== RUN   TestSnippetDraftActionLocale/en/run-cancel/empty/label
+    snippet_draft_action_locale_test.go:125: painted="Run"; expected="Run"
+=== RUN   TestSnippetDraftActionLocale/en/run-cancel/empty/effect
+    snippet_draft_action_locale_test.go:144: draft "" -> ""; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/ru/menu/filled
+=== RUN   TestSnippetDraftActionLocale/ru/menu/filled/label
+    snippet_draft_action_locale_test.go:125: painted="Вставить в черновик"; expected="Заменить черновик"
+    snippet_draft_action_locale_test.go:127: wrong action label
+=== RUN   TestSnippetDraftActionLocale/ru/menu/filled/effect
+    snippet_draft_action_locale_test.go:144: draft "left|right" -> "echo 22"; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/ru/menu/empty
+=== RUN   TestSnippetDraftActionLocale/ru/menu/empty/label
+    snippet_draft_action_locale_test.go:125: painted="Вставить в черновик"; expected="Вставить в черновик"
+=== RUN   TestSnippetDraftActionLocale/ru/menu/empty/effect
+    snippet_draft_action_locale_test.go:144: draft "" -> "echo 22"; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/ru/run-cancel/filled
+=== RUN   TestSnippetDraftActionLocale/ru/run-cancel/filled/label
+    snippet_draft_action_locale_test.go:125: painted="Запустить"; expected="Запустить"
+=== RUN   TestSnippetDraftActionLocale/ru/run-cancel/filled/effect
+    snippet_draft_action_locale_test.go:144: draft "left|right" -> "left|right"; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/ru/run-cancel/empty
+=== RUN   TestSnippetDraftActionLocale/ru/run-cancel/empty/label
+    snippet_draft_action_locale_test.go:125: painted="Запустить"; expected="Запустить"
+=== RUN   TestSnippetDraftActionLocale/ru/run-cancel/empty/effect
+    snippet_draft_action_locale_test.go:144: draft "" -> ""; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/zh-CN/menu/filled
+=== RUN   TestSnippetDraftActionLocale/zh-CN/menu/filled/label
+    snippet_draft_action_locale_test.go:125: painted="填入输入框"; expected="替换草稿"
+    snippet_draft_action_locale_test.go:127: wrong action label
+=== RUN   TestSnippetDraftActionLocale/zh-CN/menu/filled/effect
+    snippet_draft_action_locale_test.go:144: draft "left|right" -> "echo 22"; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/zh-CN/menu/empty
+=== RUN   TestSnippetDraftActionLocale/zh-CN/menu/empty/label
+    snippet_draft_action_locale_test.go:125: painted="填入输入框"; expected="填入输入框"
+=== RUN   TestSnippetDraftActionLocale/zh-CN/menu/empty/effect
+    snippet_draft_action_locale_test.go:144: draft "" -> "echo 22"; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/zh-CN/run-cancel/filled
+=== RUN   TestSnippetDraftActionLocale/zh-CN/run-cancel/filled/label
+    snippet_draft_action_locale_test.go:125: painted="运行"; expected="运行"
+=== RUN   TestSnippetDraftActionLocale/zh-CN/run-cancel/filled/effect
+    snippet_draft_action_locale_test.go:144: draft "left|right" -> "left|right"; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/zh-CN/run-cancel/empty
+=== RUN   TestSnippetDraftActionLocale/zh-CN/run-cancel/empty/label
+    snippet_draft_action_locale_test.go:125: painted="运行"; expected="运行"
+=== RUN   TestSnippetDraftActionLocale/zh-CN/run-cancel/empty/effect
+    snippet_draft_action_locale_test.go:144: draft "" -> ""; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/zh-TW/menu/filled
+=== RUN   TestSnippetDraftActionLocale/zh-TW/menu/filled/label
+    snippet_draft_action_locale_test.go:125: painted="填入輸入框"; expected="取代草稿"
+    snippet_draft_action_locale_test.go:127: wrong action label
+=== RUN   TestSnippetDraftActionLocale/zh-TW/menu/filled/effect
+    snippet_draft_action_locale_test.go:144: draft "left|right" -> "echo 22"; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/zh-TW/menu/empty
+=== RUN   TestSnippetDraftActionLocale/zh-TW/menu/empty/label
+    snippet_draft_action_locale_test.go:125: painted="填入輸入框"; expected="填入輸入框"
+=== RUN   TestSnippetDraftActionLocale/zh-TW/menu/empty/effect
+    snippet_draft_action_locale_test.go:144: draft "" -> "echo 22"; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/zh-TW/run-cancel/filled
+=== RUN   TestSnippetDraftActionLocale/zh-TW/run-cancel/filled/label
+    snippet_draft_action_locale_test.go:125: painted="執行"; expected="執行"
+=== RUN   TestSnippetDraftActionLocale/zh-TW/run-cancel/filled/effect
+    snippet_draft_action_locale_test.go:144: draft "left|right" -> "left|right"; no shell input or new dial
+=== RUN   TestSnippetDraftActionLocale/zh-TW/run-cancel/empty
+=== RUN   TestSnippetDraftActionLocale/zh-TW/run-cancel/empty/label
+    snippet_draft_action_locale_test.go:125: painted="執行"; expected="執行"
+=== RUN   TestSnippetDraftActionLocale/zh-TW/run-cancel/empty/effect
+    snippet_draft_action_locale_test.go:144: draft "" -> ""; no shell input or new dial
+--- FAIL: TestSnippetDraftActionLocale (1.07s)
+    --- FAIL: TestSnippetDraftActionLocale/en/menu/filled (0.49s)
+        --- FAIL: TestSnippetDraftActionLocale/en/menu/filled/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/en/menu/filled/effect (0.02s)
+    --- PASS: TestSnippetDraftActionLocale/en/menu/empty (0.07s)
+        --- PASS: TestSnippetDraftActionLocale/en/menu/empty/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/en/menu/empty/effect (0.00s)
+    --- PASS: TestSnippetDraftActionLocale/en/run-cancel/filled (0.04s)
+        --- PASS: TestSnippetDraftActionLocale/en/run-cancel/filled/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/en/run-cancel/filled/effect (0.00s)
+    --- PASS: TestSnippetDraftActionLocale/en/run-cancel/empty (0.04s)
+        --- PASS: TestSnippetDraftActionLocale/en/run-cancel/empty/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/en/run-cancel/empty/effect (0.01s)
+    --- FAIL: TestSnippetDraftActionLocale/ru/menu/filled (0.03s)
+        --- FAIL: TestSnippetDraftActionLocale/ru/menu/filled/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/ru/menu/filled/effect (0.00s)
+    --- PASS: TestSnippetDraftActionLocale/ru/menu/empty (0.04s)
+        --- PASS: TestSnippetDraftActionLocale/ru/menu/empty/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/ru/menu/empty/effect (0.00s)
+    --- PASS: TestSnippetDraftActionLocale/ru/run-cancel/filled (0.04s)
+        --- PASS: TestSnippetDraftActionLocale/ru/run-cancel/filled/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/ru/run-cancel/filled/effect (0.00s)
+    --- PASS: TestSnippetDraftActionLocale/ru/run-cancel/empty (0.03s)
+        --- PASS: TestSnippetDraftActionLocale/ru/run-cancel/empty/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/ru/run-cancel/empty/effect (0.01s)
+    --- FAIL: TestSnippetDraftActionLocale/zh-CN/menu/filled (0.03s)
+        --- FAIL: TestSnippetDraftActionLocale/zh-CN/menu/filled/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/zh-CN/menu/filled/effect (0.00s)
+    --- PASS: TestSnippetDraftActionLocale/zh-CN/menu/empty (0.03s)
+        --- PASS: TestSnippetDraftActionLocale/zh-CN/menu/empty/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/zh-CN/menu/empty/effect (0.00s)
+    --- PASS: TestSnippetDraftActionLocale/zh-CN/run-cancel/filled (0.04s)
+        --- PASS: TestSnippetDraftActionLocale/zh-CN/run-cancel/filled/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/zh-CN/run-cancel/filled/effect (0.01s)
+    --- PASS: TestSnippetDraftActionLocale/zh-CN/run-cancel/empty (0.04s)
+        --- PASS: TestSnippetDraftActionLocale/zh-CN/run-cancel/empty/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/zh-CN/run-cancel/empty/effect (0.01s)
+    --- FAIL: TestSnippetDraftActionLocale/zh-TW/menu/filled (0.04s)
+        --- FAIL: TestSnippetDraftActionLocale/zh-TW/menu/filled/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/zh-TW/menu/filled/effect (0.00s)
+    --- PASS: TestSnippetDraftActionLocale/zh-TW/menu/empty (0.04s)
+        --- PASS: TestSnippetDraftActionLocale/zh-TW/menu/empty/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/zh-TW/menu/empty/effect (0.01s)
+    --- PASS: TestSnippetDraftActionLocale/zh-TW/run-cancel/filled (0.04s)
+        --- PASS: TestSnippetDraftActionLocale/zh-TW/run-cancel/filled/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/zh-TW/run-cancel/filled/effect (0.00s)
+    --- PASS: TestSnippetDraftActionLocale/zh-TW/run-cancel/empty (0.03s)
+        --- PASS: TestSnippetDraftActionLocale/zh-TW/run-cancel/empty/label (0.00s)
+        --- PASS: TestSnippetDraftActionLocale/zh-TW/run-cancel/empty/effect (0.00s)
+=== RUN   TestSnippetDraftPinLocale
+=== RUN   TestSnippetDraftPinLocale/en/pin/filled
+=== RUN   TestSnippetDraftPinLocale/en/pin/filled/label
+    snippet_draft_action_locale_test.go:125: painted="Insert into draft"; expected="Insert into draft"
+=== RUN   TestSnippetDraftPinLocale/en/pin/filled/effect
+    snippet_draft_action_locale_test.go:144: draft "left|right" -> "leftecho 22|right"; no shell input or new dial
+=== RUN   TestSnippetDraftPinLocale/en/pin/empty
+=== RUN   TestSnippetDraftPinLocale/en/pin/empty/label
+    snippet_draft_action_locale_test.go:125: painted="Insert into draft"; expected="Insert into draft"
+=== RUN   TestSnippetDraftPinLocale/en/pin/empty/effect
+    snippet_draft_action_locale_test.go:144: draft "" -> "echo 22"; no shell input or new dial
+=== RUN   TestSnippetDraftPinLocale/ru/pin/filled
+=== RUN   TestSnippetDraftPinLocale/ru/pin/filled/label
+    snippet_draft_action_locale_test.go:125: painted="Вставить в черновик"; expected="Вставить в черновик"
+=== RUN   TestSnippetDraftPinLocale/ru/pin/filled/effect
+    snippet_draft_action_locale_test.go:144: draft "left|right" -> "leftecho 22|right"; no shell input or new dial
+=== RUN   TestSnippetDraftPinLocale/ru/pin/empty
+=== RUN   TestSnippetDraftPinLocale/ru/pin/empty/label
+    snippet_draft_action_locale_test.go:125: painted="Вставить в черновик"; expected="Вставить в черновик"
+=== RUN   TestSnippetDraftPinLocale/ru/pin/empty/effect
+    snippet_draft_action_locale_test.go:144: draft "" -> "echo 22"; no shell input or new dial
+=== RUN   TestSnippetDraftPinLocale/zh-CN/pin/filled
+=== RUN   TestSnippetDraftPinLocale/zh-CN/pin/filled/label
+    snippet_draft_action_locale_test.go:125: painted="填入输入框"; expected="填入输入框"
+=== RUN   TestSnippetDraftPinLocale/zh-CN/pin/filled/effect
+    snippet_draft_action_locale_test.go:144: draft "left|right" -> "leftecho 22|right"; no shell input or new dial
+=== RUN   TestSnippetDraftPinLocale/zh-CN/pin/empty
+=== RUN   TestSnippetDraftPinLocale/zh-CN/pin/empty/label
+    snippet_draft_action_locale_test.go:125: painted="填入输入框"; expected="填入输入框"
+=== RUN   TestSnippetDraftPinLocale/zh-CN/pin/empty/effect
+    snippet_draft_action_locale_test.go:144: draft "" -> "echo 22"; no shell input or new dial
+=== RUN   TestSnippetDraftPinLocale/zh-TW/pin/filled
+=== RUN   TestSnippetDraftPinLocale/zh-TW/pin/filled/label
+    snippet_draft_action_locale_test.go:125: painted="填入輸入框"; expected="填入輸入框"
+=== RUN   TestSnippetDraftPinLocale/zh-TW/pin/filled/effect
+    snippet_draft_action_locale_test.go:144: draft "left|right" -> "leftecho 22|right"; no shell input or new dial
+=== RUN   TestSnippetDraftPinLocale/zh-TW/pin/empty
+=== RUN   TestSnippetDraftPinLocale/zh-TW/pin/empty/label
+    snippet_draft_action_locale_test.go:125: painted="填入輸入框"; expected="填入輸入框"
+=== RUN   TestSnippetDraftPinLocale/zh-TW/pin/empty/effect
+    snippet_draft_action_locale_test.go:144: draft "" -> "echo 22"; no shell input or new dial
+--- PASS: TestSnippetDraftPinLocale (0.29s)
+    --- PASS: TestSnippetDraftPinLocale/en/pin/filled (0.03s)
+        --- PASS: TestSnippetDraftPinLocale/en/pin/filled/label (0.00s)
+        --- PASS: TestSnippetDraftPinLocale/en/pin/filled/effect (0.00s)
+    --- PASS: TestSnippetDraftPinLocale/en/pin/empty (0.04s)
+        --- PASS: TestSnippetDraftPinLocale/en/pin/empty/label (0.00s)
+        --- PASS: TestSnippetDraftPinLocale/en/pin/empty/effect (0.00s)
+    --- PASS: TestSnippetDraftPinLocale/ru/pin/filled (0.04s)
+        --- PASS: TestSnippetDraftPinLocale/ru/pin/filled/label (0.00s)
+        --- PASS: TestSnippetDraftPinLocale/ru/pin/filled/effect (0.01s)
+    --- PASS: TestSnippetDraftPinLocale/ru/pin/empty (0.04s)
+        --- PASS: TestSnippetDraftPinLocale/ru/pin/empty/label (0.00s)
+        --- PASS: TestSnippetDraftPinLocale/ru/pin/empty/effect (0.00s)
+    --- PASS: TestSnippetDraftPinLocale/zh-CN/pin/filled (0.04s)
+        --- PASS: TestSnippetDraftPinLocale/zh-CN/pin/filled/label (0.00s)
+        --- PASS: TestSnippetDraftPinLocale/zh-CN/pin/filled/effect (0.01s)
+    --- PASS: TestSnippetDraftPinLocale/zh-CN/pin/empty (0.03s)
+        --- PASS: TestSnippetDraftPinLocale/zh-CN/pin/empty/label (0.00s)
+        --- PASS: TestSnippetDraftPinLocale/zh-CN/pin/empty/effect (0.01s)
+    --- PASS: TestSnippetDraftPinLocale/zh-TW/pin/filled (0.03s)
+        --- PASS: TestSnippetDraftPinLocale/zh-TW/pin/filled/label (0.00s)
+        --- PASS: TestSnippetDraftPinLocale/zh-TW/pin/filled/effect (0.00s)
+    --- PASS: TestSnippetDraftPinLocale/zh-TW/pin/empty (0.03s)
+        --- PASS: TestSnippetDraftPinLocale/zh-TW/pin/empty/label (0.00s)
+        --- PASS: TestSnippetDraftPinLocale/zh-TW/pin/empty/effect (0.01s)
+FAIL
+FAIL	motty/internal/workbench	1.373s
+FAIL

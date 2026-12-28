@@ -1,0 +1,76 @@
+diff --git a/internal/i18n/chinese.go b/internal/i18n/chinese.go
+index 593ca618ee7f19a63624b59d7bc659d57f316f86..96188056b86590656607a834faae3a81367917b4 100644
+--- a/internal/i18n/chinese.go
++++ b/internal/i18n/chinese.go
+@@ -2859,6 +2859,7 @@ var chineseTools = ToolsMessages{
+ 	PinToInput:          "固定到输入框",
+ 	UnpinFromInput:      "取消固定",
+ 	LoadDraft:           "填入输入框",
++	ReplaceDraft:        "替换草稿",
+ 	CommandInputHint:    "输入命令，Enter 发送，Shift + Enter 换行",
+ 	CommandsBarShow:     "显示快捷命令栏",
+ 	CommandsPlacement:   "快捷命令栏位置",
+diff --git a/internal/i18n/english.go b/internal/i18n/english.go
+index 0271b85eecd346394fcf2e8438a5ef1420b5de37..f59f0bfa55db49348de16e303c7245c9363ae05b 100644
+--- a/internal/i18n/english.go
++++ b/internal/i18n/english.go
+@@ -2859,6 +2859,7 @@ var englishTools = ToolsMessages{
+ 	PinToInput:          "Pin to command input",
+ 	UnpinFromInput:      "Unpin",
+ 	LoadDraft:           "Insert into draft",
++	ReplaceDraft:        "Replace draft",
+ 	CommandInputHint:    "Enter a command, Enter to send, Shift + Enter for a new line",
+ 	CommandsBarShow:     "Show snippets bar",
+ 	CommandsPlacement:   "Snippets position",
+diff --git a/internal/i18n/russian.go b/internal/i18n/russian.go
+index 259d1022b623379c6c4a7ee182bac18b59e0ad39..87ac63c87746d6f67a520385b0318af6eeac1f7c 100644
+--- a/internal/i18n/russian.go
++++ b/internal/i18n/russian.go
+@@ -1761,6 +1761,7 @@ var russianMessages = Messages{
+ 		PinToInput:                                "Закрепить над полем ввода",
+ 		UnpinFromInput:                            "Открепить",
+ 		LoadDraft:                                 "Вставить в черновик",
++		ReplaceDraft:                              "Заменить черновик",
+ 		CommandInputHint:                          "Введите команду, Enter — отправить, Shift + Enter — новая строка",
+ 		CommandsBarShow:                           "Показать панель сниппетов",
+ 		CommandsPlacement:                         "Положение панели сниппетов",
+diff --git a/internal/i18n/terminal_tools.go b/internal/i18n/terminal_tools.go
+index f61bac970acd012cb7166eec6936e670ddbefcd8..488750fceb5797fe8e0df5114741c01ab7094dd3 100644
+--- a/internal/i18n/terminal_tools.go
++++ b/internal/i18n/terminal_tools.go
+@@ -257,6 +257,7 @@ type ToolsMessages struct {
+ 	ResizeCommandInput string
+ 	EditAndRun         string
+ 	LoadDraft          string
++	ReplaceDraft       string
+ 	PinToInput         string
+ 	UnpinFromInput     string
+ 	CommandInputHint   string
+diff --git a/internal/i18n/traditional.go b/internal/i18n/traditional.go
+index 0d521a9954139dca42a96f840b37985dc5ed93fa..5be4f4ac23965eaa098463556e238a6c808724b8 100644
+--- a/internal/i18n/traditional.go
++++ b/internal/i18n/traditional.go
+@@ -2859,6 +2859,7 @@ var traditionalTools = ToolsMessages{
+ 	PinToInput:          "固定到輸入框",
+ 	UnpinFromInput:      "取消固定",
+ 	LoadDraft:           "填入輸入框",
++	ReplaceDraft:        "取代草稿",
+ 	CommandInputHint:    "輸入指令，Enter 傳送，Shift + Enter 換行",
+ 	CommandsBarShow:     "顯示快速指令欄",
+ 	CommandsPlacement:   "快速指令欄位置",
+diff --git a/internal/workbench/snippet_variables_dialog.go b/internal/workbench/snippet_variables_dialog.go
+index ebfde411df1b950b092bf9c6e67316670340f386..ca685123aa1dc48b1957f19182cafe3a19fcde54 100644
+--- a/internal/workbench/snippet_variables_dialog.go
++++ b/internal/workbench/snippet_variables_dialog.go
+@@ -106,6 +106,11 @@ func (state *State) declareSnippetVariablesDialog() {
+ 	if prompt.compose {
+ 		description = entry.Name
+ 		submit = m.LoadDraft
++		if s := state.composerSession(); !prompt.insert && s != nil && s.ID == prompt.targetSessionID && s.term.commandDraft != nil {
++			if editor := s.term.commandDraft.GetEditor(); editor != nil && editor.RuneCount() > 0 {
++				submit = m.ReplaceDraft
++			}
++		}
+ 	}
+ 
+ 	values := make(map[string]string, len(prompt.defs))

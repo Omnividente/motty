@@ -1,0 +1,6 @@
+=== RUN   TestCommandComposerSnippet
+--- PASS: TestCommandComposerSnippet (0.04s)
+=== RUN   TestCommandPinsDraftIsolation
+--- PASS: TestCommandPinsDraftIsolation (0.06s)
+PASS
+ok  	motty/internal/workbench	0.117s
