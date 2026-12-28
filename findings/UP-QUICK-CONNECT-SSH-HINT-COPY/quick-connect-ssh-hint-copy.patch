@@ -1,0 +1,52 @@
+diff --git a/internal/i18n/chinese.go b/internal/i18n/chinese.go
+index ff5fb17..f940a4c 100644
+--- a/internal/i18n/chinese.go
++++ b/internal/i18n/chinese.go
+@@ -369,7 +369,7 @@ var ChineseMessages = Messages{
+ 		EmptyTitle:     "未找到已保存主机",
+ 		EmptySubFmt:    "按 Enter 或点击下方按钮直接发起 %s 临时连接",
+ 		EmptyActionFmt: "临时连接 %s",
+-		DescSSH:        "默认 22 端口，可省略 ssh 直接输入 user@ip",
++		DescSSH:        "SSH 默认端口：22",
+ 		DescSSHPort:    "指定自定义端口",
+ 		DescSFTP:       "直接打开 SFTP 文件会话",
+ 		DescTelnet:     "Telnet 终端连接",
+diff --git a/internal/i18n/english.go b/internal/i18n/english.go
+index aedbbdc..b99a110 100644
+--- a/internal/i18n/english.go
++++ b/internal/i18n/english.go
+@@ -369,7 +369,7 @@ var EnglishMessages = Messages{
+ 		EmptyTitle:     "No saved host matches",
+ 		EmptySubFmt:    "Press Enter or click below to open a temporary %s connection",
+ 		EmptyActionFmt: "Quick connect %s",
+-		DescSSH:        "Default port 22; ssh prefix is optional",
++		DescSSH:        "Default SSH port: 22",
+ 		DescSSHPort:    "Connect with a custom port",
+ 		DescSFTP:       "Open an SFTP file session directly",
+ 		DescTelnet:     "Open a Telnet terminal session",
+diff --git a/internal/i18n/russian.go b/internal/i18n/russian.go
+index 8e03646..c674490 100644
+--- a/internal/i18n/russian.go
++++ b/internal/i18n/russian.go
+@@ -4161,7 +4161,7 @@ var russianMessages = Messages{
+ 		EmptyTitle:     "Нет подходящих сохранённых хостов",
+ 		EmptySubFmt:    "Нажмите Enter или кнопку ниже для временного подключения по %s",
+ 		EmptyActionFmt: "Подключиться по %s",
+-		DescSSH:        "Порт 22 по умолчанию, ssh можно опустить",
++		DescSSH:        "Стандартный порт SSH — 22",
+ 		DescSSHPort:    "Подключение к другому порту",
+ 		DescSFTP:       "Открыть файловый сеанс SFTP",
+ 		DescTelnet:     "Открыть терминал Telnet",
+diff --git a/internal/i18n/traditional.go b/internal/i18n/traditional.go
+index 93c1da4..ca55317 100644
+--- a/internal/i18n/traditional.go
++++ b/internal/i18n/traditional.go
+@@ -369,7 +369,7 @@ var TraditionalMessages = Messages{
+ 		EmptyTitle:     "找不到已儲存的主機",
+ 		EmptySubFmt:    "按 Enter 或點擊下方按鈕直接發起 %s 臨時連線",
+ 		EmptyActionFmt: "臨時連線 %s",
+-		DescSSH:        "預設 22 連接埠，可省略 ssh 直接輸入 user@ip",
++		DescSSH:        "SSH 預設連接埠：22",
+ 		DescSSHPort:    "指定自訂連接埠",
+ 		DescSFTP:       "直接開啟 SFTP 檔案工作階段",
+ 		DescTelnet:     "Telnet 終端機連線",

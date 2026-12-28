@@ -1,0 +1,384 @@
+go: downloading github.com/pkg/sftp v1.13.11
+go: downloading github.com/google/uuid v1.6.0
+go: downloading github.com/zkrebbekx/go-mermaid v0.4.3
+go: downloading golang.org/x/image v0.49.0
+go: downloading golang.org/x/sys v0.51.0
+go: downloading golang.org/x/text v0.45.0
+go: downloading filippo.io/mldsa v1.0.0
+go: downloading github.com/kr/fs v0.1.0
+go: downloading golang.org/x/net v0.62.0
+go: downloading modernc.org/sqlite v1.62.0
+go: downloading github.com/pelletier/go-toml/v2 v2.4.3
+go: downloading gopkg.in/yaml.v3 v3.0.1
+go: downloading github.com/makiuchi-d/gozxing v0.1.1
+go: downloading github.com/creack/pty v1.1.24
+go: downloading github.com/ebitengine/purego v0.11.1
+go: downloading github.com/srwiley/oksvg v0.1.0
+go: downloading github.com/srwiley/rasterx v0.0.0-20261128041338-3ef3aeed05cd
+go: downloading aead.dev/minisign v0.3.0
+go: downloading github.com/andybalholm/brotli v1.0.6
+go: downloading github.com/klauspost/compress v1.17.4
+go: downloading github.com/hajimehoshi/go-mp3 v0.3.4
+go: downloading golang.org/x/xerrors v0.0.0-20200804184101-5ec99f83aff1
+go: downloading modernc.org/libc v1.80.1
+go: downloading github.com/dustin/go-humanize v1.1.0
+go: downloading modernc.org/mathutil v1.7.1
+go: downloading modernc.org/memory v1.12.1
+go: downloading github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec
+=== RUN   TestQuickConnectSSHHelpMatchesFilter
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/page/all/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/page/all/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Default port 22; ssh prefix is optional"; width 184.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Default port 22; ssh prefix is optional"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Default port 22; ssh prefix is optional", want "Default SSH port: 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/page/all/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/page/all/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/page/all/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Default port 22; ssh prefix is optional"; width 184.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Default port 22; ssh prefix is optional"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Default port 22; ssh prefix is optional", want "Default SSH port: 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/page/all/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/page/ftp/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/page/ftp/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Default port 22; ssh prefix is optional"; width 184.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Default port 22; ssh prefix is optional"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Default port 22; ssh prefix is optional", want "Default SSH port: 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/page/ftp/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/page/ftp/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/page/ftp/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Default port 22; ssh prefix is optional"; width 184.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Default port 22; ssh prefix is optional"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Default port 22; ssh prefix is optional", want "Default SSH port: 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/page/ftp/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/sidebar/all/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/sidebar/all/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Default port 22; ssh prefix is optional"; width 184.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Default port 22; ssh prefix is optional"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Default port 22; ssh prefix is optional", want "Default SSH port: 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/sidebar/all/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/sidebar/all/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/sidebar/all/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Default port 22; ssh prefix is optional"; width 184.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Default port 22; ssh prefix is optional"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Default port 22; ssh prefix is optional", want "Default SSH port: 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/sidebar/all/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/sidebar/ftp/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/sidebar/ftp/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Default port 22; ssh prefix is optional"; width 184.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Default port 22; ssh prefix is optional"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Default port 22; ssh prefix is optional", want "Default SSH port: 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/sidebar/ftp/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/sidebar/ftp/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/sidebar/ftp/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Default port 22; ssh prefix is optional"; width 184.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Default port 22; ssh prefix is optional"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Default port 22; ssh prefix is optional", want "Default SSH port: 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/en/sidebar/ftp/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/page/all/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/page/all/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Порт 22 по умолчанию, ssh можно опустить"; width 231.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Порт 22 по умолчанию, ssh можно опустить"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Порт 22 по умолчанию, ssh можно опустить", want "Стандартный порт SSH — 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/page/all/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/page/all/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/page/all/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Порт 22 по умолчанию, ssh можно опустить"; width 231.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Порт 22 по умолчанию, ssh можно опустить"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Порт 22 по умолчанию, ssh можно опустить", want "Стандартный порт SSH — 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/page/all/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/page/ftp/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/page/ftp/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Порт 22 по умолчанию, ssh можно опустить"; width 231.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Порт 22 по умолчанию, ssh можно опустить"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Порт 22 по умолчанию, ssh можно опустить", want "Стандартный порт SSH — 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/page/ftp/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/page/ftp/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/page/ftp/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Порт 22 по умолчанию, ssh можно опустить"; width 231.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Порт 22 по умолчанию, ssh можно опустить"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Порт 22 по умолчанию, ssh можно опустить", want "Стандартный порт SSH — 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/page/ftp/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/all/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/all/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Порт 22 по умолчанию, ssh можно опустить"; width 231.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Порт 22 по умолчанию, ssh можно опустить"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Порт 22 по умолчанию, ssh можно опустить", want "Стандартный порт SSH — 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/all/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/all/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/all/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Порт 22 по умолчанию, ssh можно опустить"; width 231.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Порт 22 по умолчанию, ssh можно опустить"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Порт 22 по умолчанию, ssh можно опустить", want "Стандартный порт SSH — 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/all/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/ftp/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/ftp/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Порт 22 по умолчанию, ssh можно опустить"; width 231.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Порт 22 по умолчанию, ssh можно опустить"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Порт 22 по умолчанию, ssh можно опустить", want "Стандартный порт SSH — 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/ftp/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/ftp/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/ftp/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "Порт 22 по умолчанию, ssh можно опустить"; width 231.2 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="Порт 22 по умолчанию, ssh можно опустить"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "Порт 22 по умолчанию, ssh можно опустить", want "Стандартный порт SSH — 22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/ftp/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/all/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/all/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "默认 22 端口，可省略 ssh 直接输入 user@ip"; width 218.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="默认 22 端口，可省略 ssh 直接输入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "默认 22 端口，可省略 ssh 直接输入 user@ip", want "SSH 默认端口：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/all/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/all/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/all/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "默认 22 端口，可省略 ssh 直接输入 user@ip"; width 218.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="默认 22 端口，可省略 ssh 直接输入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "默认 22 端口，可省略 ssh 直接输入 user@ip", want "SSH 默认端口：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/all/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/ftp/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/ftp/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "默认 22 端口，可省略 ssh 直接输入 user@ip"; width 218.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="默认 22 端口，可省略 ssh 直接输入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "默认 22 端口，可省略 ssh 直接输入 user@ip", want "SSH 默认端口：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/ftp/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/ftp/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/ftp/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "默认 22 端口，可省略 ssh 直接输入 user@ip"; width 218.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="默认 22 端口，可省略 ssh 直接输入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "默认 22 端口，可省略 ssh 直接输入 user@ip", want "SSH 默认端口：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/ftp/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/all/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/all/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "默认 22 端口，可省略 ssh 直接输入 user@ip"; width 218.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="默认 22 端口，可省略 ssh 直接输入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "默认 22 端口，可省略 ssh 直接输入 user@ip", want "SSH 默认端口：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/all/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/all/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/all/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "默认 22 端口，可省略 ssh 直接输入 user@ip"; width 218.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="默认 22 端口，可省略 ssh 直接输入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "默认 22 端口，可省略 ssh 直接输入 user@ip", want "SSH 默认端口：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/all/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/ftp/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/ftp/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "默认 22 端口，可省略 ssh 直接输入 user@ip"; width 218.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="默认 22 端口，可省略 ssh 直接输入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "默认 22 端口，可省略 ssh 直接输入 user@ip", want "SSH 默认端口：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/ftp/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/ftp/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/ftp/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "默认 22 端口，可省略 ssh 直接输入 user@ip"; width 218.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="默认 22 端口，可省略 ssh 直接输入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "默认 22 端口，可省略 ssh 直接输入 user@ip", want "SSH 默认端口：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/ftp/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/all/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/all/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "預設 22 連接埠，可省略 ssh 直接輸入 user@ip"; width 229.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="預設 22 連接埠，可省略 ssh 直接輸入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "預設 22 連接埠，可省略 ssh 直接輸入 user@ip", want "SSH 預設連接埠：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/all/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/all/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/all/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "預設 22 連接埠，可省略 ssh 直接輸入 user@ip"; width 229.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="預設 22 連接埠，可省略 ssh 直接輸入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "預設 22 連接埠，可省略 ssh 直接輸入 user@ip", want "SSH 預設連接埠：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/all/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/ftp/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/ftp/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "預設 22 連接埠，可省略 ssh 直接輸入 user@ip"; width 229.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="預設 22 連接埠，可省略 ssh 直接輸入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "預設 22 連接埠，可省略 ssh 直接輸入 user@ip", want "SSH 預設連接埠：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/ftp/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/ftp/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/ftp/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "預設 22 連接埠，可省略 ssh 直接輸入 user@ip"; width 229.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="預設 22 連接埠，可省略 ssh 直接輸入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "預設 22 連接埠，可省略 ssh 直接輸入 user@ip", want "SSH 預設連接埠：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/ftp/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/all/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/all/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "預設 22 連接埠，可省略 ssh 直接輸入 user@ip"; width 229.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="預設 22 連接埠，可省略 ssh 直接輸入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "預設 22 連接埠，可省略 ssh 直接輸入 user@ip", want "SSH 預設連接埠：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/all/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/all/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/all/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "預設 22 連接埠，可省略 ssh 直接輸入 user@ip"; width 229.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="預設 22 連接埠，可省略 ssh 直接輸入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "預設 22 連接埠，可省略 ssh 直接輸入 user@ip", want "SSH 預設連接埠：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/all/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": SSH port 22 files=false
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/ftp/1400
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/ftp/1400/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "預設 22 連接埠，可省略 ssh 直接輸入 user@ip"; width 229.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="預設 22 連接埠，可省略 ssh 直接輸入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "預設 22 連接埠，可省略 ssh 直接輸入 user@ip", want "SSH 預設連接埠：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/ftp/1400/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/ftp/1024
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/ftp/1024/copy
+    quick_connect_ssh_help_locale_test.go:82: painted copy "預設 22 連接埠，可省略 ssh 直接輸入 user@ip"; width 229.3 in 268.0
+    quick_connect_ssh_help_locale_test.go:93: SSH example "ssh user@192.168.1.10"; hint="預設 22 連接埠，可省略 ssh 直接輸入 user@ip"
+    quick_connect_ssh_help_locale_test.go:95: SSH explanation = "預設 22 連接埠，可省略 ssh 直接輸入 user@ip", want "SSH 預設連接埠：22" (full measured painted text=false, rendered label=false)
+=== RUN   TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/ftp/1024/routing
+    quick_connect_ssh_help_locale_test.go:143: explicit "ssh user@192.168.1.10": SSH port 22 files=false
+    quick_connect_ssh_help_locale_test.go:143: bare "user@192.168.1.10": FTP port 21 files=true
+--- FAIL: TestQuickConnectSSHHelpMatchesFilter (0.80s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/page/all/1400 (0.04s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/page/all/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/en/page/all/1400/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/page/all/1024 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/page/all/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/en/page/all/1024/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/page/ftp/1400 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/page/ftp/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/en/page/ftp/1400/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/page/ftp/1024 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/page/ftp/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/en/page/ftp/1024/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/sidebar/all/1400 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/sidebar/all/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/en/sidebar/all/1400/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/sidebar/all/1024 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/sidebar/all/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/en/sidebar/all/1024/routing (0.00s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/sidebar/ftp/1400 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/sidebar/ftp/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/en/sidebar/ftp/1400/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/sidebar/ftp/1024 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/en/sidebar/ftp/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/en/sidebar/ftp/1024/routing (0.00s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/page/all/1400 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/page/all/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/ru/page/all/1400/routing (0.00s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/page/all/1024 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/page/all/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/ru/page/all/1024/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/page/ftp/1400 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/page/ftp/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/ru/page/ftp/1400/routing (0.00s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/page/ftp/1024 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/page/ftp/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/ru/page/ftp/1024/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/all/1400 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/all/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/all/1400/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/all/1024 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/all/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/all/1024/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/ftp/1400 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/ftp/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/ftp/1400/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/ftp/1024 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/ftp/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/ru/sidebar/ftp/1024/routing (0.00s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/all/1400 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/all/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/all/1400/routing (0.00s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/all/1024 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/all/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/all/1024/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/ftp/1400 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/ftp/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/ftp/1400/routing (0.00s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/ftp/1024 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/ftp/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-CN/page/ftp/1024/routing (0.00s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/all/1400 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/all/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/all/1400/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/all/1024 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/all/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/all/1024/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/ftp/1400 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/ftp/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/ftp/1400/routing (0.00s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/ftp/1024 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/ftp/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-CN/sidebar/ftp/1024/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/all/1400 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/all/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/all/1400/routing (0.00s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/all/1024 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/all/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/all/1024/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/ftp/1400 (0.02s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/ftp/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/ftp/1400/routing (0.00s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/ftp/1024 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/ftp/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-TW/page/ftp/1024/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/all/1400 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/all/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/all/1400/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/all/1024 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/all/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/all/1024/routing (0.01s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/ftp/1400 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/ftp/1400/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/ftp/1400/routing (0.00s)
+    --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/ftp/1024 (0.03s)
+        --- FAIL: TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/ftp/1024/copy (0.00s)
+        --- PASS: TestQuickConnectSSHHelpMatchesFilter/zh-TW/sidebar/ftp/1024/routing (0.01s)
+FAIL
+FAIL	motty/internal/workbench	0.819s
+FAIL

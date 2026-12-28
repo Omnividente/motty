@@ -1,0 +1,28 @@
+=== RUN   TestAISettingsCatalogIsCompleteInBothLanguages
+--- PASS: TestAISettingsCatalogIsCompleteInBothLanguages (0.00s)
+=== RUN   TestEveryLanguageFillsEveryMessage
+--- PASS: TestEveryLanguageFillsEveryMessage (0.01s)
+=== RUN   TestTraditionalCatalogIsTranslated
+--- PASS: TestTraditionalCatalogIsTranslated (0.00s)
+=== RUN   TestTraditionalCatalogHasNoSimplifiedCharacters
+--- PASS: TestTraditionalCatalogHasNoSimplifiedCharacters (0.00s)
+=== RUN   TestChineseVariantFollowsScriptThenRegion
+--- PASS: TestChineseVariantFollowsScriptThenRegion (0.00s)
+=== RUN   TestChineseCatalogIsTranslated
+--- PASS: TestChineseCatalogIsTranslated (0.00s)
+=== RUN   TestChineseCatalogsAvoidMiddleDotSeparator
+--- PASS: TestChineseCatalogsAvoidMiddleDotSeparator (0.00s)
+=== RUN   TestSessionLogUserClosedUsesNaturalChinese
+--- PASS: TestSessionLogUserClosedUsesNaturalChinese (0.00s)
+=== RUN   TestRussianCatalog
+--- PASS: TestRussianCatalog (0.01s)
+=== RUN   TestRussianWebMCPWarnings
+--- PASS: TestRussianWebMCPWarnings (0.00s)
+=== RUN   TestRussianNavigationLabels
+--- PASS: TestRussianNavigationLabels (0.00s)
+=== RUN   TestToolsCatalogIsCompleteInBothLanguages
+--- PASS: TestToolsCatalogIsCompleteInBothLanguages (0.00s)
+=== RUN   TestDesktopCatalogIsCompleteInBothLanguages
+--- PASS: TestDesktopCatalogIsCompleteInBothLanguages (0.00s)
+PASS
+ok  	motty/internal/i18n	0.026s

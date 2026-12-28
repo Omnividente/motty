@@ -1,0 +1,42 @@
+=== RUN   TestQuickConnectHintHostsPagePopoverKeyboardAndDismissFocus
+--- PASS: TestQuickConnectHintHostsPagePopoverKeyboardAndDismissFocus (0.09s)
+=== RUN   TestQuickConnectHintHostsPageZeroSavedHostsAndSingleLabelHost
+=== RUN   TestQuickConnectHintHostsPageZeroSavedHostsAndSingleLabelHost/zero_saved_hosts_shows_quick-connect_empty_state
+=== RUN   TestQuickConnectHintHostsPageZeroSavedHostsAndSingleLabelHost/single-label_hostname_previews_and_connects_on_both_hosts_page_and_sidebar
+--- PASS: TestQuickConnectHintHostsPageZeroSavedHostsAndSingleLabelHost (0.03s)
+    --- PASS: TestQuickConnectHintHostsPageZeroSavedHostsAndSingleLabelHost/zero_saved_hosts_shows_quick-connect_empty_state (0.01s)
+    --- PASS: TestQuickConnectHintHostsPageZeroSavedHostsAndSingleLabelHost/single-label_hostname_previews_and_connects_on_both_hosts_page_and_sidebar (0.02s)
+=== RUN   TestQuickConnectHintPreviewMatchesFilterAndEnterRules
+=== RUN   TestQuickConnectHintPreviewMatchesFilterAndEnterRules/sidebar_connection-type_filter_hides_filtered_saved_SSH_host_from_quick-connect
+=== RUN   TestQuickConnectHintPreviewMatchesFilterAndEnterRules/hosts_page_tag_filter_hides_filtered_saved_host_from_primary_Connect
+=== RUN   TestQuickConnectHintPreviewMatchesFilterAndEnterRules/sidebar_bare-host_preview_ignores_matching_empty_group_rows
+=== RUN   TestQuickConnectHintPreviewMatchesFilterAndEnterRules/group-only_filter_with_connectionAll_hides_out-of-group_hosts_from_preview_and_connect
+=== RUN   TestQuickConnectHintPreviewMatchesFilterAndEnterRules/plain_search_word_with_visible_matches_keeps_toolbar_Connect_and_Enter_consistent
+--- PASS: TestQuickConnectHintPreviewMatchesFilterAndEnterRules (0.04s)
+    --- PASS: TestQuickConnectHintPreviewMatchesFilterAndEnterRules/sidebar_connection-type_filter_hides_filtered_saved_SSH_host_from_quick-connect (0.01s)
+    --- PASS: TestQuickConnectHintPreviewMatchesFilterAndEnterRules/hosts_page_tag_filter_hides_filtered_saved_host_from_primary_Connect (0.00s)
+    --- PASS: TestQuickConnectHintPreviewMatchesFilterAndEnterRules/sidebar_bare-host_preview_ignores_matching_empty_group_rows (0.01s)
+    --- PASS: TestQuickConnectHintPreviewMatchesFilterAndEnterRules/group-only_filter_with_connectionAll_hides_out-of-group_hosts_from_preview_and_connect (0.01s)
+    --- PASS: TestQuickConnectHintPreviewMatchesFilterAndEnterRules/plain_search_word_with_visible_matches_keeps_toolbar_Connect_and_Enter_consistent (0.01s)
+=== RUN   TestQuickConnectHintHostsPageEmptyStateConnectAndRedaction
+--- PASS: TestQuickConnectHintHostsPageEmptyStateConnectAndRedaction (0.01s)
+=== RUN   TestQuickConnectHintLongTargetEllipsisInNarrowContainers
+--- PASS: TestQuickConnectHintLongTargetEllipsisInNarrowContainers (0.01s)
+=== RUN   TestQuickConnectHintRespectsGroupAfterProtocolOverride
+=== RUN   TestQuickConnectHintRespectsGroupAfterProtocolOverride/hidden_with_tag_""
+=== RUN   TestQuickConnectHintRespectsGroupAfterProtocolOverride/hidden_with_tag_"prod"
+=== RUN   TestQuickConnectHintRespectsGroupAfterProtocolOverride/explicit_protocol_still_overrides_type_in_a_subgroup
+=== RUN   TestQuickConnectHintRespectsGroupAfterProtocolOverride/stale_selection_Enter
+=== RUN   TestQuickConnectHintRespectsGroupAfterProtocolOverride/stale_selection_Connect
+--- PASS: TestQuickConnectHintRespectsGroupAfterProtocolOverride (0.04s)
+    --- PASS: TestQuickConnectHintRespectsGroupAfterProtocolOverride/hidden_with_tag_"" (0.01s)
+    --- PASS: TestQuickConnectHintRespectsGroupAfterProtocolOverride/hidden_with_tag_"prod" (0.01s)
+    --- PASS: TestQuickConnectHintRespectsGroupAfterProtocolOverride/explicit_protocol_still_overrides_type_in_a_subgroup (0.01s)
+    --- PASS: TestQuickConnectHintRespectsGroupAfterProtocolOverride/stale_selection_Enter (0.01s)
+    --- PASS: TestQuickConnectHintRespectsGroupAfterProtocolOverride/stale_selection_Connect (0.01s)
+=== RUN   TestQuickConnectHintChinesePlaceholderFits
+--- PASS: TestQuickConnectHintChinesePlaceholderFits (0.03s)
+=== RUN   TestQuickConnectFTPFilterOpensFiles
+--- PASS: TestQuickConnectFTPFilterOpensFiles (0.00s)
+PASS
+ok  	motty/internal/workbench	0.277s
