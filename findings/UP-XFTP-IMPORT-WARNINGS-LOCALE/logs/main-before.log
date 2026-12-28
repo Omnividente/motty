@@ -1,0 +1,151 @@
+=== RUN   TestXftpImportWarningLocale
+=== RUN   TestXftpImportWarningLocale/en/files
+=== RUN   TestXftpImportWarningLocale/en/files/host
+    xftp_warning_locale_test.go:172: warning "2-missing-%s.xfp: not an Xftp session: missing connection host"
+=== RUN   TestXftpImportWarningLocale/en/files/port
+    xftp_warning_locale_test.go:172: warning "3-port-%d.xfp: invalid Xftp port"
+=== RUN   TestXftpImportWarningLocale/en/folder
+=== RUN   TestXftpImportWarningLocale/en/folder/host
+    xftp_warning_locale_test.go:172: warning "Lab/2-missing-%s.xfp: not an Xftp session: missing connection host"
+=== RUN   TestXftpImportWarningLocale/en/folder/port
+    xftp_warning_locale_test.go:172: warning "Lab/3-port-%d.xfp: invalid Xftp port"
+=== RUN   TestXftpImportWarningLocale/en/archive
+=== RUN   TestXftpImportWarningLocale/en/archive/host
+    xftp_warning_locale_test.go:172: warning "Lab/2-missing:%s.xfp: not an Xftp session: missing connection host"
+=== RUN   TestXftpImportWarningLocale/en/archive/port
+    xftp_warning_locale_test.go:172: warning "Lab/3-port-%d.xfp: invalid Xftp port"
+=== RUN   TestXftpImportWarningLocale/ru/files
+=== RUN   TestXftpImportWarningLocale/ru/files/host
+    xftp_warning_locale_test.go:172: warning "2-missing-%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:174: want painted "2-missing-%s.xfp: в сеансе Xftp не указан адрес хоста", actual warning "2-missing-%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/ru/files/port
+    xftp_warning_locale_test.go:172: warning "3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:174: want painted "3-port-%d.xfp: недопустимый порт Xftp", actual warning "3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/ru/folder
+=== RUN   TestXftpImportWarningLocale/ru/folder/host
+    xftp_warning_locale_test.go:172: warning "Lab/2-missing-%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:174: want painted "Lab/2-missing-%s.xfp: в сеансе Xftp не указан адрес хоста", actual warning "Lab/2-missing-%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/ru/folder/port
+    xftp_warning_locale_test.go:172: warning "Lab/3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:174: want painted "Lab/3-port-%d.xfp: недопустимый порт Xftp", actual warning "Lab/3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/ru/archive
+=== RUN   TestXftpImportWarningLocale/ru/archive/host
+    xftp_warning_locale_test.go:172: warning "Lab/2-missing:%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:174: want painted "Lab/2-missing:%s.xfp: в сеансе Xftp не указан адрес хоста", actual warning "Lab/2-missing:%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/ru/archive/port
+    xftp_warning_locale_test.go:172: warning "Lab/3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:174: want painted "Lab/3-port-%d.xfp: недопустимый порт Xftp", actual warning "Lab/3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/zh-CN/files
+=== RUN   TestXftpImportWarningLocale/zh-CN/files/host
+    xftp_warning_locale_test.go:172: warning "2-missing-%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:174: want painted "2-missing-%s.xfp: Xftp 会话缺少主机地址", actual warning "2-missing-%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/zh-CN/files/port
+    xftp_warning_locale_test.go:172: warning "3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:174: want painted "3-port-%d.xfp: Xftp 端口无效", actual warning "3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/zh-CN/folder
+=== RUN   TestXftpImportWarningLocale/zh-CN/folder/host
+    xftp_warning_locale_test.go:172: warning "Lab/2-missing-%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:174: want painted "Lab/2-missing-%s.xfp: Xftp 会话缺少主机地址", actual warning "Lab/2-missing-%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/zh-CN/folder/port
+    xftp_warning_locale_test.go:172: warning "Lab/3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:174: want painted "Lab/3-port-%d.xfp: Xftp 端口无效", actual warning "Lab/3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/zh-CN/archive
+=== RUN   TestXftpImportWarningLocale/zh-CN/archive/host
+    xftp_warning_locale_test.go:172: warning "Lab/2-missing:%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:174: want painted "Lab/2-missing:%s.xfp: Xftp 会话缺少主机地址", actual warning "Lab/2-missing:%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/zh-CN/archive/port
+    xftp_warning_locale_test.go:172: warning "Lab/3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:174: want painted "Lab/3-port-%d.xfp: Xftp 端口无效", actual warning "Lab/3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/zh-TW/files
+=== RUN   TestXftpImportWarningLocale/zh-TW/files/host
+    xftp_warning_locale_test.go:172: warning "2-missing-%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:174: want painted "2-missing-%s.xfp: Xftp 工作階段缺少主機位址", actual warning "2-missing-%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/zh-TW/files/port
+    xftp_warning_locale_test.go:172: warning "3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:174: want painted "3-port-%d.xfp: Xftp 連接埠無效", actual warning "3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/zh-TW/folder
+=== RUN   TestXftpImportWarningLocale/zh-TW/folder/host
+    xftp_warning_locale_test.go:172: warning "Lab/2-missing-%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:174: want painted "Lab/2-missing-%s.xfp: Xftp 工作階段缺少主機位址", actual warning "Lab/2-missing-%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/zh-TW/folder/port
+    xftp_warning_locale_test.go:172: warning "Lab/3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:174: want painted "Lab/3-port-%d.xfp: Xftp 連接埠無效", actual warning "Lab/3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/zh-TW/archive
+=== RUN   TestXftpImportWarningLocale/zh-TW/archive/host
+    xftp_warning_locale_test.go:172: warning "Lab/2-missing:%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:174: want painted "Lab/2-missing:%s.xfp: Xftp 工作階段缺少主機位址", actual warning "Lab/2-missing:%s.xfp: not an Xftp session: missing connection host"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+=== RUN   TestXftpImportWarningLocale/zh-TW/archive/port
+    xftp_warning_locale_test.go:172: warning "Lab/3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:174: want painted "Lab/3-port-%d.xfp: Xftp 連接埠無效", actual warning "Lab/3-port-%d.xfp: invalid Xftp port"
+    xftp_warning_locale_test.go:177: untranslated app-owned Xftp error reached dialog
+--- FAIL: TestXftpImportWarningLocale (0.23s)
+    --- PASS: TestXftpImportWarningLocale/en/files (0.03s)
+        --- PASS: TestXftpImportWarningLocale/en/files/host (0.00s)
+        --- PASS: TestXftpImportWarningLocale/en/files/port (0.00s)
+    --- PASS: TestXftpImportWarningLocale/en/folder (0.02s)
+        --- PASS: TestXftpImportWarningLocale/en/folder/host (0.00s)
+        --- PASS: TestXftpImportWarningLocale/en/folder/port (0.00s)
+    --- PASS: TestXftpImportWarningLocale/en/archive (0.02s)
+        --- PASS: TestXftpImportWarningLocale/en/archive/host (0.00s)
+        --- PASS: TestXftpImportWarningLocale/en/archive/port (0.00s)
+    --- FAIL: TestXftpImportWarningLocale/ru/files (0.02s)
+        --- FAIL: TestXftpImportWarningLocale/ru/files/host (0.00s)
+        --- FAIL: TestXftpImportWarningLocale/ru/files/port (0.00s)
+    --- FAIL: TestXftpImportWarningLocale/ru/folder (0.02s)
+        --- FAIL: TestXftpImportWarningLocale/ru/folder/host (0.00s)
+        --- FAIL: TestXftpImportWarningLocale/ru/folder/port (0.00s)
+    --- FAIL: TestXftpImportWarningLocale/ru/archive (0.02s)
+        --- FAIL: TestXftpImportWarningLocale/ru/archive/host (0.00s)
+        --- FAIL: TestXftpImportWarningLocale/ru/archive/port (0.00s)
+    --- FAIL: TestXftpImportWarningLocale/zh-CN/files (0.01s)
+        --- FAIL: TestXftpImportWarningLocale/zh-CN/files/host (0.00s)
+        --- FAIL: TestXftpImportWarningLocale/zh-CN/files/port (0.00s)
+    --- FAIL: TestXftpImportWarningLocale/zh-CN/folder (0.02s)
+        --- FAIL: TestXftpImportWarningLocale/zh-CN/folder/host (0.00s)
+        --- FAIL: TestXftpImportWarningLocale/zh-CN/folder/port (0.00s)
+    --- FAIL: TestXftpImportWarningLocale/zh-CN/archive (0.02s)
+        --- FAIL: TestXftpImportWarningLocale/zh-CN/archive/host (0.00s)
+        --- FAIL: TestXftpImportWarningLocale/zh-CN/archive/port (0.00s)
+    --- FAIL: TestXftpImportWarningLocale/zh-TW/files (0.02s)
+        --- FAIL: TestXftpImportWarningLocale/zh-TW/files/host (0.00s)
+        --- FAIL: TestXftpImportWarningLocale/zh-TW/files/port (0.00s)
+    --- FAIL: TestXftpImportWarningLocale/zh-TW/folder (0.02s)
+        --- FAIL: TestXftpImportWarningLocale/zh-TW/folder/host (0.00s)
+        --- FAIL: TestXftpImportWarningLocale/zh-TW/folder/port (0.00s)
+    --- FAIL: TestXftpImportWarningLocale/zh-TW/archive (0.02s)
+        --- FAIL: TestXftpImportWarningLocale/zh-TW/archive/host (0.00s)
+        --- FAIL: TestXftpImportWarningLocale/zh-TW/archive/port (0.00s)
+=== RUN   TestXftpAllFailedDirectImportControl
+=== RUN   TestXftpAllFailedDirectImportControl/en
+2026/12/28 09:58:26 motty: Import Xftp sessions: missing.xfp: not an Xftp session: missing connection host; port.xfp: invalid Xftp port
+=== RUN   TestXftpAllFailedDirectImportControl/ru
+2026/12/28 09:58:26 motty: Импортировать сеансы Xftp: missing.xfp: not an Xftp session: missing connection host; port.xfp: invalid Xftp port
+=== RUN   TestXftpAllFailedDirectImportControl/zh-CN
+2026/12/28 09:58:26 motty: 导入 Xftp 会话: missing.xfp: not an Xftp session: missing connection host; port.xfp: invalid Xftp port
+=== RUN   TestXftpAllFailedDirectImportControl/zh-TW
+2026/12/28 09:58:26 motty: 匯入 Xftp 工作階段: missing.xfp: not an Xftp session: missing connection host; port.xfp: invalid Xftp port
+--- PASS: TestXftpAllFailedDirectImportControl (0.07s)
+    --- PASS: TestXftpAllFailedDirectImportControl/en (0.02s)
+    --- PASS: TestXftpAllFailedDirectImportControl/ru (0.02s)
+    --- PASS: TestXftpAllFailedDirectImportControl/zh-CN (0.02s)
+    --- PASS: TestXftpAllFailedDirectImportControl/zh-TW (0.02s)
+FAIL
+FAIL	motty/internal/workbench	0.344s
+FAIL

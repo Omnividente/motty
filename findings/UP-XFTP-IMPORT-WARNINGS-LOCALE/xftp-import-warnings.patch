@@ -1,0 +1,261 @@
+diff --git a/internal/i18n/chinese.go b/internal/i18n/chinese.go
+index ba49281b18929289ec4799af71ad48578e64c54b..2f0041c0d5c1390ed8ce13e20d6f3297dbd5dbb6 100644
+--- a/internal/i18n/chinese.go
++++ b/internal/i18n/chinese.go
+@@ -3099,6 +3099,8 @@ var chineseTools = ToolsMessages{
+ 	ImportWarningCleartextFmt:    "有 %d 个会话在导出文件中含明文密码或密钥材料。使用后请妥善保管或删除源文件。",
+ 	ImportWarningLoopback:        "有会话指向本机（127.0.0.1 / localhost）。如果连接依赖临时隧道，隧道关闭后将无法连接。",
+ 	ImportWarningXshellLoopback:  "有会话指向本机（127.0.0.1 / localhost）。这通常是其他客户端打开的一次性隧道，隧道关闭后就无法再连。建议直接打开 .xsh 文件，或手动填写当前端口。",
++	ImportXftpMissingHostFmt:     "%s: Xftp 会话缺少主机地址",
++	ImportXftpInvalidPortFmt:     "%s: Xftp 端口无效",
+ 	ImportPasswordPreviewTitle:   "导入已保存的密码？",
+ 	ImportConnectionsBodyFmt:     "将导入 %d 台新主机，已保存的主机会被跳过。",
+ 	ImportPasswordPreviewBodyFmt: "将导入 %d 台新主机；找到 %d 个可读取的登录密码，可保存 %d 个。不会覆盖已有密码。",
+diff --git a/internal/i18n/english.go b/internal/i18n/english.go
+index 887be341372002563b1580ad16a6f83874074234..973fc1ac5d6fcfa23b0ceab75ecb558fcb082ab7 100644
+--- a/internal/i18n/english.go
++++ b/internal/i18n/english.go
+@@ -3099,6 +3099,8 @@ var englishTools = ToolsMessages{
+ 	ImportWarningCleartextFmt:    "%d sessions contain readable passwords or key material in this export. Protect or delete the source file when you are done.",
+ 	ImportWarningLoopback:        "A session points to this computer (127.0.0.1 / localhost). If it uses a temporary tunnel, it will stop working when the tunnel closes.",
+ 	ImportWarningXshellLoopback:  "A session points at this computer (127.0.0.1 / localhost). That is usually a one-shot tunnel from another client; it stops working when the tunnel closes. Prefer opening the .xsh file directly, or type the current port by hand.",
++	ImportXftpMissingHostFmt:     "%s: not an Xftp session: missing connection host",
++	ImportXftpInvalidPortFmt:     "%s: invalid Xftp port",
+ 	ImportPasswordPreviewTitle:   "Import saved passwords?",
+ 	ImportConnectionsBodyFmt:     "Import %d new hosts. Hosts already saved are skipped.",
+ 	ImportPasswordPreviewBodyFmt: "Import %d new hosts; %d readable login passwords found, %d can be saved. Existing passwords will not be replaced.",
+diff --git a/internal/i18n/russian.go b/internal/i18n/russian.go
+index f1d9ee869ba4f54bb3aa6c9d61042d479c6e809d..08e6688ed1a86d22b0e095dc6dc1ba710cbe68a9 100644
+--- a/internal/i18n/russian.go
++++ b/internal/i18n/russian.go
+@@ -2000,6 +2000,8 @@ var russianMessages = Messages{
+ 		ImportWarningCleartextFmt:                 "В файле экспорта есть пароли или данные ключей в открытом виде. Таких сеансов: %d. Закончив работу, защитите или удалите исходный файл.",
+ 		ImportWarningLoopback:                     "Сеанс указывает на этот компьютер (127.0.0.1 / localhost). Если используется временный туннель, после его закрытия подключиться не удастся.",
+ 		ImportWarningXshellLoopback:               "В одном из сеансов указан адрес этого компьютера (127.0.0.1 / localhost). Обычно это временный туннель другого клиента. После закрытия туннеля подключиться не удастся. Лучше открыть файл .xsh напрямую или вручную ввести текущий порт.",
++		ImportXftpMissingHostFmt:                  "%s: в сеансе Xftp не указан адрес хоста",
++		ImportXftpInvalidPortFmt:                  "%s: недопустимый порт Xftp",
+ 		ImportPasswordPreviewTitle:                "Импортировать сохранённые пароли?",
+ 		ImportPasswordPreviewBodyFmt:              "Новых хостов для импорта: %d. Удалось прочитать паролей для входа: %d. Можно сохранить: %d. Существующие пароли не будут заменены.",
+ 		ImportConnectionsBodyFmt:                  "Новых хостов для импорта: %d. Уже сохранённые хосты будут пропущены.",
+diff --git a/internal/i18n/terminal_tools.go b/internal/i18n/terminal_tools.go
+index bdc78648b243ee9523bdc6df732b8baa3edb41ad..fbed902daf97e32c5b376907a9d0e30a6540df79 100644
+--- a/internal/i18n/terminal_tools.go
++++ b/internal/i18n/terminal_tools.go
+@@ -548,6 +548,8 @@ type ToolsMessages struct {
+ 	ImportWarningPasswords       string
+ 	ImportWarningCleartextFmt    string // sessions whose file held readable passwords or keys
+ 	ImportWarningXshellLoopback  string
++	ImportXftpMissingHostFmt     string
++	ImportXftpInvalidPortFmt     string
+ 	ImportWarningLoopback        string // a session aimed at 127.0.0.1 / localhost
+ 	ImportPasswordPreviewTitle   string
+ 	ImportPasswordPreviewBodyFmt string
+diff --git a/internal/i18n/traditional.go b/internal/i18n/traditional.go
+index c879a40ac18ac983ae2ff1e8a91335ad7f3c6169..6bf6b673592d8aa751c0571d6ad02392bbdadb40 100644
+--- a/internal/i18n/traditional.go
++++ b/internal/i18n/traditional.go
+@@ -3099,6 +3099,8 @@ var traditionalTools = ToolsMessages{
+ 	ImportWarningCleartextFmt:    "有 %d 個工作階段在匯出檔案中含明文密碼或金鑰材料。使用後請妥善保管或刪除原始檔。",
+ 	ImportWarningLoopback:        "有工作階段指向本機（127.0.0.1 / localhost）。如果連線依賴臨時通道，通道關閉後將無法連線。",
+ 	ImportWarningXshellLoopback:  "有工作階段指向本機（127.0.0.1 / localhost）。這通常是其他用戶端開啟的一次性通道，通道關閉後就無法再連。建議直接開啟 .xsh 檔案，或手動填寫目前連接埠。",
++	ImportXftpMissingHostFmt:     "%s: Xftp 工作階段缺少主機位址",
++	ImportXftpInvalidPortFmt:     "%s: Xftp 連接埠無效",
+ 	ImportPasswordPreviewTitle:   "匯入已儲存的密碼？",
+ 	ImportConnectionsBodyFmt:     "將匯入 %d 台新主機，已儲存的主機會被跳過。",
+ 	ImportPasswordPreviewBodyFmt: "將匯入 %d 台新主機；找到 %d 個可讀取的登入密碼，可儲存 %d 個。不會覆蓋已有密碼。",
+diff --git a/internal/sessionimport/sessionimport.go b/internal/sessionimport/sessionimport.go
+index 44922ff5fe2ac826fb0b35b058141e43687fb093..91993026ba1b50fff1c5d47129566947b8cc6597 100644
+--- a/internal/sessionimport/sessionimport.go
++++ b/internal/sessionimport/sessionimport.go
+@@ -134,14 +134,32 @@ type Result struct {
+ 	// protect the export even if password saving was declined.
+ 	PlainSecrets int
+ 	Warnings     []string
++	// Only Xftp's typed parser reasons have detail, indexed by the admitted
++	// warning so generic warnings, merging, and the 64-warning cap stay aligned.
++	xftpWarnings map[int]XftpWarning
+ }
+ 
+ func (result *Result) warn(format string, args ...any) {
++	result.warnWithXftp(XftpWarning{}, format, args...)
++}
++
++func (result *Result) warnWithXftp(detail XftpWarning, format string, args ...any) {
+ 	if len(result.Warnings) < 64 {
++		if detail.Reason != 0 {
++			if result.xftpWarnings == nil {
++				result.xftpWarnings = make(map[int]XftpWarning)
++			}
++			result.xftpWarnings[len(result.Warnings)] = detail
++		}
+ 		result.Warnings = append(result.Warnings, fmt.Sprintf(format, args...))
+ 	}
+ }
+ 
++func (result *Result) warnError(source string, err error) {
++	reason, _ := err.(XftpWarningReason)
++	result.warnWithXftp(XftpWarning{Source: source, Reason: reason}, "%s: %v", source, err)
++}
++
+ func (result *Result) add(entry Entry) {
+ 	if len(result.Entries) >= MaxEntries {
+ 		result.warn("%s: more than %d sessions; the rest were not read", entry.Source, MaxEntries)
+@@ -181,8 +199,8 @@ func (result *Result) merge(other Result) {
+ 	result.Skipped += other.Skipped
+ 	result.Keys += other.Keys
+ 	result.PlainSecrets += other.PlainSecrets
+-	for _, warning := range other.Warnings {
+-		result.warn("%s", warning)
++	for index, warning := range other.Warnings {
++		result.warnWithXftp(other.xftpWarnings[index], "%s", warning)
+ 	}
+ }
+ 
+@@ -436,7 +454,11 @@ func ParseWithOptions(client Client, paths []string, options ParseOptions) (Resu
+ 	if len(paths) == 0 {
+ 		return result, errors.New("no file was chosen")
+ 	}
+-	var failed []string
++	type fileFailure struct {
++		source string
++		err    error
++	}
++	var failed []fileFailure
+ 	for _, path := range paths {
+ 		var (
+ 			part Result
+@@ -484,16 +506,20 @@ func ParseWithOptions(client Client, paths []string, options ParseOptions) (Resu
+ 			if errors.Is(err, ErrAmbiguousMobaEncoding) {
+ 				return Result{}, fmt.Errorf("%s: %w", filepath.Base(path), err)
+ 			}
+-			failed = append(failed, fmt.Sprintf("%s: %v", filepath.Base(path), err))
++			failed = append(failed, fileFailure{source: filepath.Base(path), err: err})
+ 			continue
+ 		}
+ 		result.merge(part)
+ 	}
+ 	if len(result.Entries) == 0 && len(failed) > 0 {
+-		return result, errors.New(strings.Join(failed, "; "))
++		messages := make([]string, len(failed))
++		for index, failure := range failed {
++			messages[index] = fmt.Sprintf("%s: %v", failure.source, failure.err)
++		}
++		return result, errors.New(strings.Join(messages, "; "))
+ 	}
+ 	for _, failure := range failed {
+-		result.warn("%s", failure)
++		result.warnError(failure.source, failure.err)
+ 	}
+ 	return result, nil
+ }
+@@ -1008,7 +1034,7 @@ func (profile netSarangProfile) archive(path string) (Result, error) {
+ 			group, base = strings.Trim(slashed[:at], "/"), slashed[at+1:]
+ 		}
+ 		if err := profile.parse(&result, decode(data), strings.TrimSuffix(base, filepath.Ext(base)), group, name); err != nil {
+-			result.warn("%s: %v", name, err)
++			result.warnError(name, err)
+ 		}
+ 	}
+ 	return result, nil
+@@ -1063,7 +1089,7 @@ func (profile netSarangProfile) folder(root string) (Result, error) {
+ 		files++
+ 		name := strings.TrimSuffix(entry.Name(), filepath.Ext(entry.Name()))
+ 		if err := profile.parse(&result, text, name, group, relative); err != nil {
+-			result.warn("%s: %v", relative, err)
++			result.warnError(relative, err)
+ 		}
+ 		return nil
+ 	})
+diff --git a/internal/sessionimport/xftp.go b/internal/sessionimport/xftp.go
+index 902a7dec6bfa1b6705b9081a860e4451cf8a1cda..fa1bbfb7d1a042dfd38fe390b5e03b1cb3a432b5 100644
+--- a/internal/sessionimport/xftp.go
++++ b/internal/sessionimport/xftp.go
+@@ -1,13 +1,46 @@
+ package sessionimport
+ 
+ import (
+-	"errors"
+ 	"strconv"
+ 	"strings"
+ 
+ 	"motty/internal/ftpclient"
+ )
+ 
++// XftpWarningReason identifies the two application-owned diagnostics for a
++// malformed Xftp session. Error keeps the existing English parser diagnostic.
++type XftpWarningReason uint8
++
++const (
++	XftpMissingHost XftpWarningReason = iota + 1
++	XftpInvalidPort
++)
++
++func (reason XftpWarningReason) Error() string {
++	switch reason {
++	case XftpMissingHost:
++		return "not an Xftp session: missing connection host"
++	case XftpInvalidPort:
++		return "invalid Xftp port"
++	default:
++		return "invalid Xftp session"
++	}
++}
++
++// XftpWarning carries the original source name so callers can localize the
++// reason, not the file name or an arbitrary operating-system error.
++type XftpWarning struct {
++	Source string
++	Reason XftpWarningReason
++}
++
++// XftpWarningAt returns typed detail for a warning, if the warning is one of
++// the two Xftp parser diagnostics. Warnings itself remains the English text.
++func (result Result) XftpWarningAt(index int) (XftpWarning, bool) {
++	warning, ok := result.xftpWarnings[index]
++	return warning, ok
++}
++
+ // ParseXftp reads .xfp profiles, an exported .xts archive or a Sessions tree.
+ // Only connection details are imported, never saved credentials.
+ func ParseXftp(path string) (Result, error) {
+@@ -19,7 +52,7 @@ func parseXftpSession(result *Result, text, name, group, source string) error {
+ 	file := parseINI(text)
+ 	connection, ok := file.section("Connection")
+ 	if !ok || connection.values["host"] == "" {
+-		return errors.New("not an Xftp session: missing connection host")
++		return XftpMissingHost
+ 	}
+ 	fields := connection.values
+ 	entry := Entry{
+@@ -29,7 +62,7 @@ func parseXftpSession(result *Result, text, name, group, source string) error {
+ 	if raw := fields["port"]; raw != "" {
+ 		port, err := strconv.ParseUint(raw, 10, 16)
+ 		if err != nil || port == 0 {
+-			return errors.New("invalid Xftp port")
++			return XftpInvalidPort
+ 		}
+ 		entry.Port = int(port)
+ 	}
+diff --git a/internal/workbench/session_import.go b/internal/workbench/session_import.go
+index fe4b330320dcb6e7ad314b12d02b1ebb1f8b3ad6..f4d665578907614e3eb202cdefef0216dfee591a 100644
+--- a/internal/workbench/session_import.go
++++ b/internal/workbench/session_import.go
+@@ -285,7 +285,17 @@ func (state *State) prepareSessionImport(client sessionimport.Client, result ses
+ 		}
+ 		plan.warnings = append(plan.warnings, warning)
+ 	}
+-	plan.warnings = append(plan.warnings, result.Warnings...)
++	for index, warning := range result.Warnings {
++		if detail, ok := result.XftpWarningAt(index); ok {
++			switch detail.Reason {
++			case sessionimport.XftpMissingHost:
++				warning = fmt.Sprintf(m.ImportXftpMissingHostFmt, detail.Source)
++			case sessionimport.XftpInvalidPort:
++				warning = fmt.Sprintf(m.ImportXftpInvalidPortFmt, detail.Source)
++			}
++		}
++		plan.warnings = append(plan.warnings, warning)
++	}
+ 	passwords, conflicts := state.sessionImportPasswords(result, plan)
+ 	if result.PlainSecrets > 0 {
+ 		plan.warnings = append(plan.warnings, fmt.Sprintf(m.ImportWarningCleartextFmt, result.PlainSecrets))
