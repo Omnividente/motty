@@ -1,0 +1,235 @@
+REV 45df49c3d6fefa3f97a82b8ed6f7e547ac31f4dc files 83 total 112
+close-capable: 98
+internal/workbench/agent_import.go:122 hitImportAgentClose
+internal/workbench/ai_cli_auth.go:362 hitAISetFormClose
+internal/workbench/ai_cli_settings.go:108 hitAISetFormClose
+internal/workbench/ai_import_paint.go:93 hitAISetFormClose
+internal/workbench/ai_import_paint.go:141 hitAISetFormClose
+internal/workbench/ai_import_paint.go:189 hitAISetFormClose
+internal/workbench/ai_rename.go:88 hitAIRenameClose
+internal/workbench/ai_route_rules.go:297 hitAISetFormClose
+internal/workbench/ai_settings_paint.go:1387 hitAISetFormClose
+internal/workbench/ai_settings_paint.go:1443 hitAISetFormClose
+internal/workbench/app_lock_ui.go:498 hitAppLockFormClose
+internal/workbench/autofill_rules.go:659 hitAutofillClose
+internal/workbench/autofill_rules.go:767 hitAutofillConfirmClose
+internal/workbench/command_palette_paint.go:75 hitCommandPaletteClose
+internal/workbench/command_quick_save.go:59 hitQuickClose
+internal/workbench/connection_copy.go:284 hitCopyCredentialConfirmClose
+internal/workbench/connection_timings.go:89 hitTimingsClose
+internal/workbench/credentials.go:444 hitCredentialClose
+internal/workbench/development_import.go:297 hitDevelopmentClose
+internal/workbench/font_picker.go:765 hitFontPickerClose
+internal/workbench/form_dialog.go:373 hitFormClose
+internal/workbench/forward_paint.go:305 hitForwardDialogClose
+internal/workbench/highlight_ui.go:555 hitHighlightClose
+internal/workbench/host_desktop_resolution.go:236 hitDesktopResolutionClose
+internal/workbench/host_import_paint.go:18 hitHostImportClose
+internal/workbench/host_type_choice.go:478 hitDialogClose
+internal/workbench/known_hosts_paint.go:259 hitKnownHostsDialogClose
+internal/workbench/launch.go:606 hitLaunchClose
+internal/workbench/local_proxy_ui.go:518 closeID
+internal/workbench/local_startup_command.go:705 hitLocalStartupClose
+internal/workbench/local_startup_command.go:781 hitLocalStartupClose
+internal/workbench/module_windows_dialog.go:148 hitModuleWindowsSettingsClose
+internal/workbench/notes_close.go:52 hitNoteExitCancel
+internal/workbench/notes_overlays.go:117 hitNoteCancel
+internal/workbench/outbound_proxy.go:751 hitOutboundProxyClose
+internal/workbench/outbound_proxy_profiles.go:521 hitProxyProfileClose
+internal/workbench/paint.go:4216 hitDialogClose
+internal/workbench/paint.go:4698 hitHostDeleteClose
+internal/workbench/paint.go:4766 hitMoveGroupClose
+internal/workbench/paint.go:4806 hitMoveGroupClose
+internal/workbench/paint.go:5044 hitHostKeyClose
+internal/workbench/paint.go:5117 hitPasswordClose
+internal/workbench/paint.go:5366 hitKeyPassphraseClose
+internal/workbench/paste_review.go:269 hitPasteReviewClose
+internal/workbench/proxy_batch.go:327 hitProxyBatchClose
+internal/workbench/proxy_paint.go:492 hitProxyDialogClose
+internal/workbench/proxy_paint.go:619 hitProxyDeleteConfirmClose
+internal/workbench/proxy_paint.go:642 hitProxyBatchDeleteConfirmClose
+internal/workbench/quit_keep.go:116 hitQuitKeepWindowsClose
+internal/workbench/recording_playback.go:328 hitPlaybackClose
+internal/workbench/remote_clipboard.go:133 hitClipboardClose
+internal/workbench/remote_container_details.go:936 hitRemoteContainerDetailsClose
+internal/workbench/remote_disk_prune.go:176 hitRemoteDiskUsageClose
+internal/workbench/remote_disk_prune.go:505 hitRemoteComposeCfgClose
+internal/workbench/remote_disk_prune.go:717 hitRemoteImageHistoryClose
+internal/workbench/remote_logs_ui.go:515 hitRemoteLogDismiss
+internal/workbench/remote_process_details.go:247 hitRemoteProcessDetailsClose
+internal/workbench/remote_tools_modal_page.go:71 hitRemoteClose
+internal/workbench/remote_tools_window_page.go:320 hitFormClose
+internal/workbench/rule_delete.go:263 hitRuleDeleteClose
+internal/workbench/rule_management.go:181 hitRuleManagerClose
+internal/workbench/session_import.go:446 hitImportSessionsClose
+internal/workbench/session_import.go:488 hitMobaEncodingClose
+internal/workbench/session_import.go:543 hitImportPreviewClose
+internal/workbench/session_link.go:259 hitSessionLinkClose
+internal/workbench/settings_manage.go:121 hitSettingsManageClose
+internal/workbench/sftp_acl_ui.go:172 hitSFTPDialogClose
+internal/workbench/sftp_bookmarks.go:452 hitSFTPBookmarkCancel
+internal/workbench/sftp_columns_ui.go:226 hitSFTPColumnSettingsClose
+internal/workbench/sftp_paint.go:1371 hitSFTPDialogClose
+internal/workbench/sftp_properties.go:397 hitFilePropertiesClose
+internal/workbench/sftp_sudo.go:326 hitSudoSFTPCancel
+internal/workbench/shortcut_paint.go:308 hitShortcutCaptureClose
+internal/workbench/snippet_group_management.go:533 hitSnippetGroupsClose
+internal/workbench/snippet_group_management.go:654 hitSnippetGroupRenameClose
+internal/workbench/snippet_group_management.go:714 hitSnippetGroupDeleteClose
+internal/workbench/snippet_group_management.go:843 hitSnippetMoveGroupClose
+internal/workbench/snippet_variables_dialog.go:135 hitSnippetVarClose
+internal/workbench/snippets.go:713 hitSnippetDeleteClose
+internal/workbench/ssh_username_prompt.go:309 hitSSHUsernameClose
+internal/workbench/state_notice.go:88 hitStateNoticeClose
+internal/workbench/tab_close.go:233 hitTabsCloseClose
+internal/workbench/tab_rename.go:106 hitTabRenameClose
+internal/workbench/terminal_input_guard_paint.go:64 hitInputClose
+internal/workbench/transfer.go:1076 hitTransferClose
+internal/workbench/transfer_xy.go:73 hitXYClose
+internal/workbench/trigger_actions.go:173 hitTriggerAlertClose
+internal/workbench/trigger_rules.go:304 hitTriggerCancel
+internal/workbench/update_dialog.go:136 hitUpdateClose
+internal/workbench/update_dialog.go:163 hitUpdateClose
+internal/workbench/update_dialog.go:241 hitUpdateClose
+internal/workbench/update_install.go:737 hitUpdateProgressCancel
+internal/workbench/vault_ui.go:596 hitVaultUnlockClose
+internal/workbench/vault_ui.go:724 hitVaultForgetClose
+internal/workbench/workspace_draft.go:816 hitWorkspaceDraftCancel
+internal/workbench/workspace_save.go:240 hitWorkspaceSaveClose
+internal/workbench/workspace_template_management.go:157 hitWorkspaceTemplateDeleteClose
+internal/workbench/x11_remote.go:726 hitX11AccessClose
+NoClose true: 13
+internal/workbench/ai_agent_hosts_dialog.go:238 hitAgentHostsClose (NoClose=true)
+internal/workbench/ai_settings_paint.go:1361 hitAISetConfirmCancel (NoClose=true)
+internal/workbench/file_window_ui.go:868 hitDocumentCancel (NoClose=true)
+internal/workbench/file_window_ui.go:891 hitDocumentCancel (NoClose=true)
+internal/workbench/file_window_ui.go:915 hitDocumentCancel (NoClose=true)
+internal/workbench/file_window_ui.go:928 hitDocumentCancel (NoClose=true)
+internal/workbench/file_window_ui.go:939 hitDocumentCancel (NoClose=true)
+internal/workbench/host_key_deploy_ui.go:247 hitHostKeyDeployClose (NoClose=true)
+internal/workbench/monitor_dashboard_page.go:621 hitDashboardDialogCancel (NoClose=true)
+internal/workbench/sftp_window_ui.go:192 hitSFTPWindowCloseCancel (NoClose=true)
+internal/workbench/sftp_window_ui.go:210 hitSFTPWindowExternalKeep (NoClose=true)
+internal/workbench/transfer_center_paint.go:44 cancel (NoClose=true)
+internal/workbench/transfer_conflict.go:313 hitTransferConflictCancel (NoClose=true)
+dynamic NoClose: 1
+internal/workbench/theme_editor_ui.go:21 hitThemeClose (NoClose=!e.deleting)
+missing/zero CloseID: 0
+
+REV 6a161dc6eee974441c64e5787c18ddb94ef0379c files 83 total 112
+close-capable: 98
+internal/workbench/agent_import.go:122 hitImportAgentClose
+internal/workbench/ai_cli_auth.go:362 hitAISetFormClose
+internal/workbench/ai_cli_settings.go:108 hitAISetFormClose
+internal/workbench/ai_import_paint.go:93 hitAISetFormClose
+internal/workbench/ai_import_paint.go:141 hitAISetFormClose
+internal/workbench/ai_import_paint.go:189 hitAISetFormClose
+internal/workbench/ai_rename.go:91 hitAIRenameClose
+internal/workbench/ai_route_rules.go:297 hitAISetFormClose
+internal/workbench/ai_settings_paint.go:1387 hitAISetFormClose
+internal/workbench/ai_settings_paint.go:1443 hitAISetFormClose
+internal/workbench/app_lock_ui.go:498 hitAppLockFormClose
+internal/workbench/autofill_rules.go:659 hitAutofillClose
+internal/workbench/autofill_rules.go:767 hitAutofillConfirmClose
+internal/workbench/command_palette_paint.go:78 hitCommandPaletteClose
+internal/workbench/command_quick_save.go:59 hitQuickClose
+internal/workbench/connection_copy.go:284 hitCopyCredentialConfirmClose
+internal/workbench/connection_timings.go:89 hitTimingsClose
+internal/workbench/credentials.go:444 hitCredentialClose
+internal/workbench/development_import.go:297 hitDevelopmentClose
+internal/workbench/font_picker.go:765 hitFontPickerClose
+internal/workbench/form_dialog.go:373 hitFormClose
+internal/workbench/forward_paint.go:305 hitForwardDialogClose
+internal/workbench/highlight_ui.go:555 hitHighlightClose
+internal/workbench/host_desktop_resolution.go:236 hitDesktopResolutionClose
+internal/workbench/host_import_paint.go:18 hitHostImportClose
+internal/workbench/host_type_choice.go:478 hitDialogClose
+internal/workbench/known_hosts_paint.go:259 hitKnownHostsDialogClose
+internal/workbench/launch.go:606 hitLaunchClose
+internal/workbench/local_proxy_ui.go:518 closeID
+internal/workbench/local_startup_command.go:705 hitLocalStartupClose
+internal/workbench/local_startup_command.go:781 hitLocalStartupClose
+internal/workbench/module_windows_dialog.go:148 hitModuleWindowsSettingsClose
+internal/workbench/notes_close.go:52 hitNoteExitCancel
+internal/workbench/notes_overlays.go:117 hitNoteCancel
+internal/workbench/outbound_proxy.go:751 hitOutboundProxyClose
+internal/workbench/outbound_proxy_profiles.go:521 hitProxyProfileClose
+internal/workbench/paint.go:4218 hitDialogClose
+internal/workbench/paint.go:4700 hitHostDeleteClose
+internal/workbench/paint.go:4768 hitMoveGroupClose
+internal/workbench/paint.go:4808 hitMoveGroupClose
+internal/workbench/paint.go:5046 hitHostKeyClose
+internal/workbench/paint.go:5119 hitPasswordClose
+internal/workbench/paint.go:5368 hitKeyPassphraseClose
+internal/workbench/paste_review.go:269 hitPasteReviewClose
+internal/workbench/proxy_batch.go:327 hitProxyBatchClose
+internal/workbench/proxy_paint.go:492 hitProxyDialogClose
+internal/workbench/proxy_paint.go:619 hitProxyDeleteConfirmClose
+internal/workbench/proxy_paint.go:642 hitProxyBatchDeleteConfirmClose
+internal/workbench/quit_keep.go:116 hitQuitKeepWindowsClose
+internal/workbench/recording_playback.go:328 hitPlaybackClose
+internal/workbench/remote_clipboard.go:133 hitClipboardClose
+internal/workbench/remote_container_details.go:936 hitRemoteContainerDetailsClose
+internal/workbench/remote_disk_prune.go:176 hitRemoteDiskUsageClose
+internal/workbench/remote_disk_prune.go:505 hitRemoteComposeCfgClose
+internal/workbench/remote_disk_prune.go:717 hitRemoteImageHistoryClose
+internal/workbench/remote_logs_ui.go:515 hitRemoteLogDismiss
+internal/workbench/remote_process_details.go:247 hitRemoteProcessDetailsClose
+internal/workbench/remote_tools_modal_page.go:71 hitRemoteClose
+internal/workbench/remote_tools_window_page.go:320 hitFormClose
+internal/workbench/rule_delete.go:263 hitRuleDeleteClose
+internal/workbench/rule_management.go:181 hitRuleManagerClose
+internal/workbench/session_import.go:446 hitImportSessionsClose
+internal/workbench/session_import.go:488 hitMobaEncodingClose
+internal/workbench/session_import.go:543 hitImportPreviewClose
+internal/workbench/session_link.go:259 hitSessionLinkClose
+internal/workbench/settings_manage.go:121 hitSettingsManageClose
+internal/workbench/sftp_acl_ui.go:172 hitSFTPDialogClose
+internal/workbench/sftp_bookmarks.go:452 hitSFTPBookmarkCancel
+internal/workbench/sftp_columns_ui.go:226 hitSFTPColumnSettingsClose
+internal/workbench/sftp_paint.go:1371 hitSFTPDialogClose
+internal/workbench/sftp_properties.go:397 hitFilePropertiesClose
+internal/workbench/sftp_sudo.go:326 hitSudoSFTPCancel
+internal/workbench/shortcut_paint.go:315 hitShortcutCaptureClose
+internal/workbench/snippet_group_management.go:533 hitSnippetGroupsClose
+internal/workbench/snippet_group_management.go:654 hitSnippetGroupRenameClose
+internal/workbench/snippet_group_management.go:714 hitSnippetGroupDeleteClose
+internal/workbench/snippet_group_management.go:843 hitSnippetMoveGroupClose
+internal/workbench/snippet_variables_dialog.go:135 hitSnippetVarClose
+internal/workbench/snippets.go:713 hitSnippetDeleteClose
+internal/workbench/ssh_username_prompt.go:309 hitSSHUsernameClose
+internal/workbench/state_notice.go:88 hitStateNoticeClose
+internal/workbench/tab_close.go:233 hitTabsCloseClose
+internal/workbench/tab_rename.go:106 hitTabRenameClose
+internal/workbench/terminal_input_guard_paint.go:64 hitInputClose
+internal/workbench/transfer.go:1076 hitTransferClose
+internal/workbench/transfer_xy.go:73 hitXYClose
+internal/workbench/trigger_actions.go:173 hitTriggerAlertClose
+internal/workbench/trigger_rules.go:304 hitTriggerCancel
+internal/workbench/update_dialog.go:136 hitUpdateClose
+internal/workbench/update_dialog.go:163 hitUpdateClose
+internal/workbench/update_dialog.go:241 hitUpdateClose
+internal/workbench/update_install.go:737 hitUpdateProgressCancel
+internal/workbench/vault_ui.go:596 hitVaultUnlockClose
+internal/workbench/vault_ui.go:724 hitVaultForgetClose
+internal/workbench/workspace_draft.go:816 hitWorkspaceDraftCancel
+internal/workbench/workspace_save.go:240 hitWorkspaceSaveClose
+internal/workbench/workspace_template_management.go:157 hitWorkspaceTemplateDeleteClose
+internal/workbench/x11_remote.go:726 hitX11AccessClose
+NoClose true: 13
+internal/workbench/ai_agent_hosts_dialog.go:238 hitAgentHostsClose (NoClose=true)
+internal/workbench/ai_settings_paint.go:1361 hitAISetConfirmCancel (NoClose=true)
+internal/workbench/file_window_ui.go:868 hitDocumentCancel (NoClose=true)
+internal/workbench/file_window_ui.go:891 hitDocumentCancel (NoClose=true)
+internal/workbench/file_window_ui.go:915 hitDocumentCancel (NoClose=true)
+internal/workbench/file_window_ui.go:928 hitDocumentCancel (NoClose=true)
+internal/workbench/file_window_ui.go:939 hitDocumentCancel (NoClose=true)
+internal/workbench/host_key_deploy_ui.go:247 hitHostKeyDeployClose (NoClose=true)
+internal/workbench/monitor_dashboard_page.go:621 hitDashboardDialogCancel (NoClose=true)
+internal/workbench/sftp_window_ui.go:192 hitSFTPWindowCloseCancel (NoClose=true)
+internal/workbench/sftp_window_ui.go:210 hitSFTPWindowExternalKeep (NoClose=true)
+internal/workbench/transfer_center_paint.go:44 cancel (NoClose=true)
+internal/workbench/transfer_conflict.go:313 hitTransferConflictCancel (NoClose=true)
+dynamic NoClose: 1
+internal/workbench/theme_editor_ui.go:21 hitThemeClose (NoClose=!e.deleting)
+missing/zero CloseID: 0

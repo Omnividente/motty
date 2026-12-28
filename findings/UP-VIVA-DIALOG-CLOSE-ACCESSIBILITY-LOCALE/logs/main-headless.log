@@ -1,0 +1,20 @@
+=== RUN   TestReviewDialogCloseAccessibleName
+=== RUN   TestReviewDialogCloseAccessibleName/en
+    motty_dialog_access_review_test.go:70: locale=en actual visible title="Global commands after login" cancel="Cancel" submit="Save"; AccessNode ID={97 2147483850} role=button label="Close dialog" Focusable=true; literal not visibly drawn
+    motty_dialog_access_review_test.go:85: AccessPress closed modal; unsaved draft was not saved; no fake dial
+=== RUN   TestReviewDialogCloseAccessibleName/ru
+    motty_dialog_access_review_test.go:70: locale=ru actual visible title="Общие команды после входа" cancel="Отмена" submit="Сохранить"; AccessNode ID={97 2147483850} role=button label="Close dialog" Focusable=true; literal not visibly drawn
+    motty_dialog_access_review_test.go:85: AccessPress closed modal; unsaved draft was not saved; no fake dial
+=== RUN   TestReviewDialogCloseAccessibleName/zh-CN
+    motty_dialog_access_review_test.go:70: locale=zh-CN actual visible title="全局登录后命令" cancel="取消" submit="保存"; AccessNode ID={97 2147483850} role=button label="Close dialog" Focusable=true; literal not visibly drawn
+    motty_dialog_access_review_test.go:85: AccessPress closed modal; unsaved draft was not saved; no fake dial
+=== RUN   TestReviewDialogCloseAccessibleName/zh-TW
+    motty_dialog_access_review_test.go:70: locale=zh-TW actual visible title="全域登入後指令" cancel="取消" submit="儲存"; AccessNode ID={97 2147483850} role=button label="Close dialog" Focusable=true; literal not visibly drawn
+    motty_dialog_access_review_test.go:85: AccessPress closed modal; unsaved draft was not saved; no fake dial
+--- PASS: TestReviewDialogCloseAccessibleName (0.21s)
+    --- PASS: TestReviewDialogCloseAccessibleName/en (0.06s)
+    --- PASS: TestReviewDialogCloseAccessibleName/ru (0.06s)
+    --- PASS: TestReviewDialogCloseAccessibleName/zh-CN (0.05s)
+    --- PASS: TestReviewDialogCloseAccessibleName/zh-TW (0.05s)
+PASS
+ok  	motty/internal/workbench	0.244s
