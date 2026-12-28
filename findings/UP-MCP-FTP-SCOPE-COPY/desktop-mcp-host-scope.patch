@@ -1,0 +1,103 @@
+diff --git a/internal/i18n/chinese.go b/internal/i18n/chinese.go
+index 088a2816866692e02af2e0c4f2c28755ee8f47f3..25a57c6458927e2682fbb776326b91cd2e14868f 100644
+--- a/internal/i18n/chinese.go
++++ b/internal/i18n/chinese.go
+@@ -2511,7 +2511,7 @@ var chineseAISettings = AISettingsMessages{
+ 	MCPModeAllowAll:             "全部允许",
+ 	MCPAllowAllTitle:            "允许 MCP 执行全部操作？",
+ 	MCPAllowAllBody:             "客户端可免审批执行高危命令、读写和删除文件，还可在已授权的 SSH 主机上开启持久 Shell、使用已保存的登录密码执行 sudo。此权限对它们可访问的全部本机及远程会话生效，可能导致数据丢失或系统损坏。请仅在信任接入客户端时开启。",
+-	MCPAllowAllWarning:          "已配置全部允许。客户端可免审批执行命令、修改或删除文件，在授权主机上使用 sudo 和持久 Shell。重新开启 HTTP 服务时仍按此权限生效。",
++	MCPAllowAllWarning:          "全部允许时，操作无需审批。客户端可修改或删除文件，在可访问的 Motty 会话及已授权的 SSH 主机上执行命令，并在这些 SSH 主机上使用 sudo 和持久 Shell。已授权的 FTP/FTPS 主机仅支持文件操作。重新开启 HTTP 服务时，这些权限仍然生效。",
+ 	MCPAllowAllConfirm:          "确认全部允许",
+ 	MCPEndpoint:                 "地址",
+ 	MCPNotRunning:               "未运行",
+@@ -2547,7 +2547,7 @@ var chineseAISettings = AISettingsMessages{
+ 	AgentsDescription:           "客户端按需启动独立服务连接已授权主机；权限与 HTTP 独立，无弹窗审批。",
+ 	AgentMacUpgrade:             "若服务是在 v0.5.5 及更早版本启动的，升级 Motty 后请等任务完成并在 MCP 客户端中重启该 stdio 服务。",
+ 	AgentAllowAllBody:           "客户端可免审批读写和删除已授权主机上的文件。在 SSH 主机上还可执行高危命令、开启持久 Shell，并使用已保存的登录密码执行 sudo。这可能造成数据丢失或敏感信息泄露。请仅对可信客户端启用，是否继续？",
+-	AgentAllowAllWarning:        "已为授权主机配置全部允许。执行命令、修改文件、使用 sudo 和持久 Shell 均无需审批。",
++	AgentAllowAllWarning:        "全部允许时，客户端无需审批即可修改或删除已授权主机上的文件。FTP/FTPS 主机仅支持文件操作；在 SSH 主机上还可执行命令、使用 sudo 和持久 Shell。",
+ 	AgentMode:                   "stdio 权限",
+ 	AgentModeDesc:               "只读：列目录、读文件。可运行命令：仅放行低风险。主机全部允许：免审批。",
+ 	AgentModeObserve:            "只读",
+diff --git a/internal/i18n/english.go b/internal/i18n/english.go
+index 2e967fe73867ed675393b582d25f56269c194e07..5b7f00332489273d4303f359b1952406afa7295f 100644
+--- a/internal/i18n/english.go
++++ b/internal/i18n/english.go
+@@ -2476,7 +2476,7 @@ var englishAISettings = AISettingsMessages{
+ 	ClearConfirm:            "Clear history",
+ 
+ 	MCPEnable:                   "Enable HTTP MCP server",
+-	MCPEnableDesc:               "Lets external tools reach Motty sessions and authorized SSH hosts over HTTP. Turning this off does not affect stdio.",
++	MCPEnableDesc:               "Lets external tools reach Motty sessions and authorized hosts over HTTP. Turning this off does not affect stdio.",
+ 	MCPSecConnect:               "Connect a client",
+ 	MCPSecConnectVia:            "How the client connects",
+ 	MCPSecPermissions:           "What it may do",
+@@ -2511,7 +2511,7 @@ var englishAISettings = AISettingsMessages{
+ 	MCPModeAllowAll:             "Allow all",
+ 	MCPAllowAllTitle:            "Allow every MCP operation?",
+ 	MCPAllowAllBody:             "Clients can run critical commands and read, change or delete files without approval. On authorized SSH hosts they can open persistent shells and run sudo with saved login passwords. This applies to every local and remote session they can access and may cause data loss or system damage. Enable this only for trusted clients.",
+-	MCPAllowAllWarning:          "Full access lets clients run commands, edit or delete files, and use sudo and persistent shells on authorized hosts without approval. This also applies when HTTP is enabled again.",
++	MCPAllowAllWarning:          "Full access skips approval. Clients can edit or delete files, run commands in accessible Motty sessions or on authorized SSH hosts, and use sudo and persistent shells on those SSH hosts. Authorized FTP/FTPS hosts support file operations only. These permissions also apply when HTTP is enabled again.",
+ 	MCPAllowAllConfirm:          "Allow all operations",
+ 	MCPEndpoint:                 "Endpoint",
+ 	MCPNotRunning:               "Not running",
+@@ -2546,7 +2546,7 @@ var englishAISettings = AISettingsMessages{
+ 	MCPHTTPDescription:          "Connect to running Motty to use window sessions and authorized hosts.",
+ 	AgentsDescription:           "The client starts an independent service and connects to authorized saved hosts. Its access level is separate from HTTP; no window is available for approvals.",
+ 	AgentAllowAllBody:           "Clients can read, change and delete files on authorized hosts without approval. On SSH hosts they can also run critical commands, open persistent shells and run sudo with saved login passwords. This can cause data loss or expose sensitive information. Only enable this for trusted clients. Continue?",
+-	AgentAllowAllWarning:        "Full access lets clients run commands, edit files, and use sudo and persistent shells on authorized hosts without approval.",
++	AgentAllowAllWarning:        "With full access, clients can edit or delete files on authorized hosts without approval. FTP/FTPS hosts support file operations only. On SSH hosts, clients can also run commands, use sudo and open persistent shells without approval.",
+ 	AgentMacUpgrade:             "If this service started with v0.5.5 or earlier, let tasks finish and collect the results after updating Motty. Then restart the stdio service once in your MCP client.",
+ 	AgentMode:                   "stdio permissions",
+ 	AgentModeDesc:               "Read only: list and read files. Commands: low risk only. Allow all on hosts: no approval.",
+diff --git a/internal/i18n/russian.go b/internal/i18n/russian.go
+index a374f9db2818c27cdfe6a5c5c3ca643fe041cd82..af9917e166ed9e938a4f4c70ab21dc8250078e42 100644
+--- a/internal/i18n/russian.go
++++ b/internal/i18n/russian.go
+@@ -1397,7 +1397,7 @@ var russianMessages = Messages{
+ 		MCPEnable:                       "Включить MCP-сервер по HTTP",
+ 		MCPHTTPTitle:                    "Сеансы Motty (HTTP)",
+ 		MCPHTTPDescription:              "Подключение к запущенному Motty для работы с сеансами и разрешёнными хостами.",
+-		MCPEnableDesc:                   "Разрешить внешним инструментам доступ к сеансам Motty и разрешённым SSH-хостам по HTTP. Отключение HTTP не влияет на доступ через stdio.",
++		MCPEnableDesc:                   "Разрешить внешним инструментам доступ к сеансам Motty и разрешённым хостам по HTTP. Отключение HTTP не влияет на доступ через stdio.",
+ 		MCPHostTerminals:                "sudo и постоянные сеансы оболочки",
+ 		MCPHostTerminalsDesc:            "Для HTTP и stdio действует общий список SSH-хостов ниже. Уровень доступа для каждого способа подключения задаётся отдельно. При полном доступе Motty может выполнять sudo с сохранёнными паролями для входа на хосты.",
+ 		MCPHostToolsOn:                  "Доступно",
+@@ -1475,12 +1475,12 @@ var russianMessages = Messages{
+ 		MCPAllowAllTitle:                "Разрешить все операции MCP?",
+ 		MCPAllowAllBody:                 "Клиенты смогут без подтверждения выполнять команды с критическим риском, читать, изменять и удалять файлы. На SSH-хостах, к которым им разрешён доступ, они также смогут открывать постоянные сеансы оболочки и выполнять sudo с сохранёнными паролями для входа. Эти разрешения действуют во всех доступных клиентам локальных и удалённых сеансах. Это может привести к потере данных или повреждению системы. Включайте этот режим только для доверенных клиентов.",
+ 		MCPAllowAllConfirm:              "Разрешить все операции",
+-		MCPAllowAllWarning:              "Полный доступ позволяет клиентам без подтверждения выполнять команды, изменять и удалять файлы, а на хостах, к которым им разрешён доступ, — использовать sudo и постоянные сеансы оболочки. Эти разрешения сохранятся и при повторном включении HTTP.",
++		MCPAllowAllWarning:              "При полном доступе подтверждение не требуется. Клиенты могут изменять и удалять файлы, выполнять команды в доступных сеансах Motty и на разрешённых SSH-хостах. На этих SSH-хостах доступны также sudo и постоянные сеансы оболочки. На разрешённых FTP- и FTPS-хостах доступны только операции с файлами. При повторном включении HTTP эти разрешения сохранятся.",
+ 		AgentsTitle:                     "Без запуска Motty (stdio)",
+ 		AgentsDescription:               "Клиент запускает отдельную службу и подключается к сохранённым хостам, к которым ему разрешён доступ. Уровень доступа не зависит от настроек HTTP. Окно для подтверждения операций недоступно.",
+ 		AgentMacUpgrade:                 "Если служба запущена в Motty v0.5.5 или более ранней версии, после обновления Motty дождитесь завершения задач и получите результаты. Затем один раз перезапустите службу stdio в клиенте MCP.",
+ 		AgentAllowAllBody:               "Клиенты смогут без подтверждения читать, изменять и удалять файлы на разрешённых хостах. На SSH-хостах они также смогут выполнять команды с критическим риском, открывать постоянные сеансы оболочки и выполнять sudo с сохранёнными паролями для входа. Это может привести к потере данных или утечке конфиденциальной информации. Включайте этот режим только для доверенных клиентов. Продолжить?",
+-		AgentAllowAllWarning:            "Полный доступ позволяет клиентам на хостах, к которым им разрешён доступ, без подтверждения выполнять команды, изменять файлы, использовать sudo и постоянные сеансы оболочки.",
++		AgentAllowAllWarning:            "При полном доступе подтверждение не требуется. Клиенты могут изменять и удалять файлы на разрешённых хостах. На FTP- и FTPS-хостах доступны только операции с файлами. На SSH-хостах клиенты также могут выполнять команды, использовать sudo и открывать постоянные сеансы оболочки.",
+ 		AgentMode:                       "Разрешения для stdio",
+ 		AgentModeDesc:                   "«Только чтение» — просмотр содержимого папок и чтение файлов. «Команды» — только команды с низким риском. «Разрешить все действия на хостах» — без подтверждения.",
+ 		AgentModeObserve:                "Только чтение",
+diff --git a/internal/i18n/traditional.go b/internal/i18n/traditional.go
+index 9a048427de4e8d08b1d867c3462eaf5fa536ade9..d4f1e5d83c58c53091bc93b6dc3dd345d4ffed10 100644
+--- a/internal/i18n/traditional.go
++++ b/internal/i18n/traditional.go
+@@ -2511,7 +2511,7 @@ var traditionalAISettings = AISettingsMessages{
+ 	MCPModeAllowAll:             "全部允許",
+ 	MCPAllowAllTitle:            "允許 MCP 執行全部操作？",
+ 	MCPAllowAllBody:             "用戶端可免核准執行高危指令、讀寫和刪除檔案，還可在已授權的 SSH 主機上開啟持久 Shell、使用已儲存的登入密碼執行 sudo。此權限對它們可存取的全部本機及遠端工作階段生效，可能導致資料丟失或系統損壞。請僅在信任接入用戶端時開啟。",
+-	MCPAllowAllWarning:          "已設定全部允許。用戶端可免核准執行指令、修改或刪除檔案，在授權主機上使用 sudo 和持久 Shell。重新開啟 HTTP 服務時仍按此權限生效。",
++	MCPAllowAllWarning:          "全部允許時，操作無需核准。用戶端可修改或刪除檔案，在可存取的 Motty 工作階段及已授權的 SSH 主機上執行指令，並在這些 SSH 主機上使用 sudo 和持久 Shell。已授權的 FTP/FTPS 主機僅支援檔案操作。重新開啟 HTTP 服務時，這些權限仍然生效。",
+ 	MCPAllowAllConfirm:          "確認全部允許",
+ 	MCPEndpoint:                 "位址",
+ 	MCPNotRunning:               "未執行",
+@@ -2547,7 +2547,7 @@ var traditionalAISettings = AISettingsMessages{
+ 	AgentsDescription:           "用戶端按需啟動獨立服務連線已授權主機；權限與 HTTP 獨立，無彈窗核准。",
+ 	AgentMacUpgrade:             "若服務是在 v0.5.5 及更早版本啟動的，升級 Motty 後請等任務完成並在 MCP 用戶端中重啟該 stdio 服務。",
+ 	AgentAllowAllBody:           "用戶端可免核准讀寫和刪除已授權主機上的檔案。在 SSH 主機上還可執行高危指令、開啟持久 Shell，並使用已儲存的登入密碼執行 sudo。這可能造成資料遺失或敏感資訊洩露。請僅對可信用戶端啟用，是否繼續？",
+-	AgentAllowAllWarning:        "已為授權主機設定全部允許。執行指令、修改檔案、使用 sudo 和持久 Shell 均無需核准。",
++	AgentAllowAllWarning:        "全部允許時，用戶端無需核准即可修改或刪除已授權主機上的檔案。FTP/FTPS 主機僅支援檔案操作；在 SSH 主機上還可執行指令、使用 sudo 和持久 Shell。",
+ 	AgentMode:                   "stdio 權限",
+ 	AgentModeDesc:               "只讀：列目錄、讀檔案。可執行指令：僅放行低風險。主機全部允許：免核准。",
+ 	AgentModeObserve:            "只讀",

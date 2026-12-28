@@ -1,0 +1,217 @@
+=== RUN   TestMCPHostScopeCopy
+=== RUN   TestMCPHostScopeCopy/en/FTP
+=== RUN   TestMCPHostScopeCopy/en/FTP/HTTP
+    mcp_host_scope_copy_test.go:110: painted toggle="Lets external tools reach Motty sessions and authorized SSH hosts over HTTP. Turning this off does not affect stdio." | connect="Connect to running Motty to use window sessions and authorized hosts." | banners http="Full access lets clients run commands, edit or delete files, and use sudo and persistent shells on authorized hosts without approval. This also applies when HTTP is enabled again." / stdio="Full access lets clients run commands, edit files, and use sudo and persistent shells on authorized hosts without approval." | confirmation="Clients can run critical commands and read, change or delete files without approval. On authorized SSH hosts they can open persistent shells and run sudo"
+=== RUN   TestMCPHostScopeCopy/en/FTP/HTTP/toggleScope
+    mcp_host_scope_copy_test.go:114: HTTP switch names only SSH hosts; FTP/FTPS are also eligible for files
+=== RUN   TestMCPHostScopeCopy/en/FTP/HTTP/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/en/FTP/stdio
+    mcp_host_scope_copy_test.go:110: painted toggle="Lets external tools reach Motty sessions and authorized SSH hosts over HTTP. Turning this off does not affect stdio." | connect="The client starts an independent service and connects to authorized saved hosts. Its access level is separate from HTTP; no window is available for approvals." | banners http="Full access lets clients run commands, edit or delete files, and use sudo and persistent shells on authorized hosts without approval. This also applies when HTTP is enabled again." / stdio="Full access lets clients run commands, edit files, and use sudo and persistent shells on authorized hosts without approval." | confirmation="Clients can read, change and delete files on authorized hosts without approval. On SSH hosts they can also run critical commands, open persistent shells and run sudo"
+=== RUN   TestMCPHostScopeCopy/en/FTP/stdio/toggleScope
+    mcp_host_scope_copy_test.go:114: HTTP switch names only SSH hosts; FTP/FTPS are also eligible for files
+=== RUN   TestMCPHostScopeCopy/en/FTP/stdio/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/en/FTPS
+=== RUN   TestMCPHostScopeCopy/en/FTPS/HTTP
+=== RUN   TestMCPHostScopeCopy/en/FTPS/HTTP/toggleScope
+    mcp_host_scope_copy_test.go:114: HTTP switch names only SSH hosts; FTP/FTPS are also eligible for files
+=== RUN   TestMCPHostScopeCopy/en/FTPS/HTTP/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/en/FTPS/stdio
+=== RUN   TestMCPHostScopeCopy/en/FTPS/stdio/toggleScope
+    mcp_host_scope_copy_test.go:114: HTTP switch names only SSH hosts; FTP/FTPS are also eligible for files
+=== RUN   TestMCPHostScopeCopy/en/FTPS/stdio/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/en/SSH
+=== RUN   TestMCPHostScopeCopy/en/SSH/HTTP
+=== RUN   TestMCPHostScopeCopy/en/SSH/HTTP/toggleScope
+    mcp_host_scope_copy_test.go:114: HTTP switch names only SSH hosts; FTP/FTPS are also eligible for files
+=== RUN   TestMCPHostScopeCopy/en/SSH/HTTP/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/en/SSH/stdio
+=== RUN   TestMCPHostScopeCopy/en/SSH/stdio/toggleScope
+    mcp_host_scope_copy_test.go:114: HTTP switch names only SSH hosts; FTP/FTPS are also eligible for files
+=== RUN   TestMCPHostScopeCopy/en/SSH/stdio/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/ru/FTP
+=== RUN   TestMCPHostScopeCopy/ru/FTP/HTTP
+    mcp_host_scope_copy_test.go:110: painted toggle="Разрешить внешним инструментам доступ к сеансам Motty и разрешённым SSH-хостам по HTTP. Отключение HTTP не влияет на доступ через stdio." | connect="Подключение к запущенному Motty для работы с сеансами и разрешёнными хостами." | banners http="Полный доступ позволяет клиентам без подтверждения выполнять команды, изменять и удалять файлы, а на хостах, к которым им разрешён доступ, — использовать sudo и постоянные сеансы оболочки. Эти разрешения сохранятся и при повторном включении HTTP." / stdio="Полный доступ позволяет клиентам на хостах, к которым им разрешён доступ, без подтверждения выполнять команды, изменять файлы, использовать sudo и постоянные сеансы оболочки." | confirmation="Клиенты смогут без подтверждения выполнять команды с критическим риском, читать, изменять и удалять файлы. На SSH-хостах, к которым им разрешён доступ, они также смогут открывать постоянные сеансы оболочки и выполнять sudo"
+=== RUN   TestMCPHostScopeCopy/ru/FTP/HTTP/toggleScope
+    mcp_host_scope_copy_test.go:114: HTTP switch names only SSH hosts; FTP/FTPS are also eligible for files
+=== RUN   TestMCPHostScopeCopy/ru/FTP/HTTP/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/ru/FTP/stdio
+    mcp_host_scope_copy_test.go:110: painted toggle="Разрешить внешним инструментам доступ к сеансам Motty и разрешённым SSH-хостам по HTTP. Отключение HTTP не влияет на доступ через stdio." | connect="Клиент запускает отдельную службу и подключается к сохранённым хостам, к которым ему разрешён доступ. Уровень доступа не зависит от настроек HTTP. Окно для подтверждения операций недоступно." | banners http="Полный доступ позволяет клиентам без подтверждения выполнять команды, изменять и удалять файлы, а на хостах, к которым им разрешён доступ, — использовать sudo и постоянные сеансы оболочки. Эти разрешения сохранятся и при повторном включении HTTP." / stdio="Полный доступ позволяет клиентам на хостах, к которым им разрешён доступ, без подтверждения выполнять команды, изменять файлы, использовать sudo и постоянные сеансы оболочки." | confirmation="Клиенты смогут без подтверждения читать, изменять и удалять файлы на разрешённых хостах. На SSH-хостах они также смогут выполнять команды с критическим риском, открывать постоянные сеансы оболочки и выполнять sudo"
+=== RUN   TestMCPHostScopeCopy/ru/FTP/stdio/toggleScope
+    mcp_host_scope_copy_test.go:114: HTTP switch names only SSH hosts; FTP/FTPS are also eligible for files
+=== RUN   TestMCPHostScopeCopy/ru/FTP/stdio/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/ru/FTPS
+=== RUN   TestMCPHostScopeCopy/ru/FTPS/HTTP
+=== RUN   TestMCPHostScopeCopy/ru/FTPS/HTTP/toggleScope
+    mcp_host_scope_copy_test.go:114: HTTP switch names only SSH hosts; FTP/FTPS are also eligible for files
+=== RUN   TestMCPHostScopeCopy/ru/FTPS/HTTP/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/ru/FTPS/stdio
+=== RUN   TestMCPHostScopeCopy/ru/FTPS/stdio/toggleScope
+    mcp_host_scope_copy_test.go:114: HTTP switch names only SSH hosts; FTP/FTPS are also eligible for files
+=== RUN   TestMCPHostScopeCopy/ru/FTPS/stdio/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/ru/SSH
+=== RUN   TestMCPHostScopeCopy/ru/SSH/HTTP
+=== RUN   TestMCPHostScopeCopy/ru/SSH/HTTP/toggleScope
+    mcp_host_scope_copy_test.go:114: HTTP switch names only SSH hosts; FTP/FTPS are also eligible for files
+=== RUN   TestMCPHostScopeCopy/ru/SSH/HTTP/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/ru/SSH/stdio
+=== RUN   TestMCPHostScopeCopy/ru/SSH/stdio/toggleScope
+    mcp_host_scope_copy_test.go:114: HTTP switch names only SSH hosts; FTP/FTPS are also eligible for files
+=== RUN   TestMCPHostScopeCopy/ru/SSH/stdio/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTP
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTP/HTTP
+    mcp_host_scope_copy_test.go:110: painted toggle="允许外部工具通过 HTTP 访问 Motty 会话和已授权主机，不影响 stdio 接入。" | connect="连接运行中的 Motty，操作窗口会话和已授权主机。" | banners http="已配置全部允许。客户端可免审批执行命令、修改或删除文件，在授权主机上使用 sudo 和持久 Shell。重新开启 HTTP 服务时仍按此权限生效。" / stdio="已为授权主机配置全部允许。执行命令、修改文件、使用 sudo 和持久 Shell 均无需审批。" | confirmation="客户端可免审批执行高危命令、读写和删除文件，还可在已授权的 SSH 主机上开启持久 Shell、使用已保存的登录密码执行 sudo"
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTP/HTTP/toggleScope
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTP/HTTP/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTP/stdio
+    mcp_host_scope_copy_test.go:110: painted toggle="允许外部工具通过 HTTP 访问 Motty 会话和已授权主机，不影响 stdio 接入。" | connect="客户端按需启动独立服务连接已授权主机；权限与 HTTP 独立，无弹窗审批。" | banners http="已配置全部允许。客户端可免审批执行命令、修改或删除文件，在授权主机上使用 sudo 和持久 Shell。重新开启 HTTP 服务时仍按此权限生效。" / stdio="已为授权主机配置全部允许。执行命令、修改文件、使用 sudo 和持久 Shell 均无需审批。" | confirmation="客户端可免审批读写和删除已授权主机上的文件。在 SSH 主机上还可执行高危命令、开启持久 Shell，并使用已保存的登录密码执行 sudo"
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTP/stdio/toggleScope
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTP/stdio/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTPS
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTPS/HTTP
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTPS/HTTP/toggleScope
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTPS/HTTP/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTPS/stdio
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTPS/stdio/toggleScope
+=== RUN   TestMCPHostScopeCopy/zh-CN/FTPS/stdio/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/zh-CN/SSH
+=== RUN   TestMCPHostScopeCopy/zh-CN/SSH/HTTP
+=== RUN   TestMCPHostScopeCopy/zh-CN/SSH/HTTP/toggleScope
+=== RUN   TestMCPHostScopeCopy/zh-CN/SSH/HTTP/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/zh-CN/SSH/stdio
+=== RUN   TestMCPHostScopeCopy/zh-CN/SSH/stdio/toggleScope
+=== RUN   TestMCPHostScopeCopy/zh-CN/SSH/stdio/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTP
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTP/HTTP
+    mcp_host_scope_copy_test.go:110: painted toggle="允許外部工具透過 HTTP 存取 Motty 工作階段和已授權主機，不影響 stdio 接入。" | connect="連線至執行中的 Motty，操作視窗工作階段和已授權主機。" | banners http="已設定全部允許。用戶端可免核准執行指令、修改或刪除檔案，在授權主機上使用 sudo 和持久 Shell。重新開啟 HTTP 服務時仍按此權限生效。" / stdio="已為授權主機設定全部允許。執行指令、修改檔案、使用 sudo 和持久 Shell 均無需核准。" | confirmation="用戶端可免核准執行高危指令、讀寫和刪除檔案，還可在已授權的 SSH 主機上開啟持久 Shell、使用已儲存的登入密碼執行 sudo"
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTP/HTTP/toggleScope
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTP/HTTP/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTP/stdio
+    mcp_host_scope_copy_test.go:110: painted toggle="允許外部工具透過 HTTP 存取 Motty 工作階段和已授權主機，不影響 stdio 接入。" | connect="用戶端按需啟動獨立服務連線已授權主機；權限與 HTTP 獨立，無彈窗核准。" | banners http="已設定全部允許。用戶端可免核准執行指令、修改或刪除檔案，在授權主機上使用 sudo 和持久 Shell。重新開啟 HTTP 服務時仍按此權限生效。" / stdio="已為授權主機設定全部允許。執行指令、修改檔案、使用 sudo 和持久 Shell 均無需核准。" | confirmation="用戶端可免核准讀寫和刪除已授權主機上的檔案。在 SSH 主機上還可執行高危指令、開啟持久 Shell，並使用已儲存的登入密碼執行 sudo"
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTP/stdio/toggleScope
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTP/stdio/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTPS
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTPS/HTTP
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTPS/HTTP/toggleScope
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTPS/HTTP/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTPS/stdio
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTPS/stdio/toggleScope
+=== RUN   TestMCPHostScopeCopy/zh-TW/FTPS/stdio/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/zh-TW/SSH
+=== RUN   TestMCPHostScopeCopy/zh-TW/SSH/HTTP
+=== RUN   TestMCPHostScopeCopy/zh-TW/SSH/HTTP/toggleScope
+=== RUN   TestMCPHostScopeCopy/zh-TW/SSH/HTTP/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+=== RUN   TestMCPHostScopeCopy/zh-TW/SSH/stdio
+=== RUN   TestMCPHostScopeCopy/zh-TW/SSH/stdio/toggleScope
+=== RUN   TestMCPHostScopeCopy/zh-TW/SSH/stdio/warningScope
+    mcp_host_scope_copy_test.go:123: persistent full-access warning gives remote terminal capabilities on authorized hosts without the SSH restriction shown by confirmation and terminal controls
+--- FAIL: TestMCPHostScopeCopy (0.28s)
+    --- FAIL: TestMCPHostScopeCopy/en/FTP (0.03s)
+        --- FAIL: TestMCPHostScopeCopy/en/FTP/HTTP (0.01s)
+            --- FAIL: TestMCPHostScopeCopy/en/FTP/HTTP/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/en/FTP/HTTP/warningScope (0.00s)
+        --- FAIL: TestMCPHostScopeCopy/en/FTP/stdio (0.01s)
+            --- FAIL: TestMCPHostScopeCopy/en/FTP/stdio/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/en/FTP/stdio/warningScope (0.00s)
+    --- FAIL: TestMCPHostScopeCopy/en/FTPS (0.02s)
+        --- FAIL: TestMCPHostScopeCopy/en/FTPS/HTTP (0.01s)
+            --- FAIL: TestMCPHostScopeCopy/en/FTPS/HTTP/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/en/FTPS/HTTP/warningScope (0.00s)
+        --- FAIL: TestMCPHostScopeCopy/en/FTPS/stdio (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/en/FTPS/stdio/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/en/FTPS/stdio/warningScope (0.00s)
+    --- FAIL: TestMCPHostScopeCopy/en/SSH (0.03s)
+        --- FAIL: TestMCPHostScopeCopy/en/SSH/HTTP (0.01s)
+            --- FAIL: TestMCPHostScopeCopy/en/SSH/HTTP/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/en/SSH/HTTP/warningScope (0.00s)
+        --- FAIL: TestMCPHostScopeCopy/en/SSH/stdio (0.01s)
+            --- FAIL: TestMCPHostScopeCopy/en/SSH/stdio/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/en/SSH/stdio/warningScope (0.00s)
+    --- FAIL: TestMCPHostScopeCopy/ru/FTP (0.02s)
+        --- FAIL: TestMCPHostScopeCopy/ru/FTP/HTTP (0.01s)
+            --- FAIL: TestMCPHostScopeCopy/ru/FTP/HTTP/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/ru/FTP/HTTP/warningScope (0.00s)
+        --- FAIL: TestMCPHostScopeCopy/ru/FTP/stdio (0.01s)
+            --- FAIL: TestMCPHostScopeCopy/ru/FTP/stdio/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/ru/FTP/stdio/warningScope (0.00s)
+    --- FAIL: TestMCPHostScopeCopy/ru/FTPS (0.02s)
+        --- FAIL: TestMCPHostScopeCopy/ru/FTPS/HTTP (0.01s)
+            --- FAIL: TestMCPHostScopeCopy/ru/FTPS/HTTP/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/ru/FTPS/HTTP/warningScope (0.00s)
+        --- FAIL: TestMCPHostScopeCopy/ru/FTPS/stdio (0.01s)
+            --- FAIL: TestMCPHostScopeCopy/ru/FTPS/stdio/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/ru/FTPS/stdio/warningScope (0.00s)
+    --- FAIL: TestMCPHostScopeCopy/ru/SSH (0.03s)
+        --- FAIL: TestMCPHostScopeCopy/ru/SSH/HTTP (0.01s)
+            --- FAIL: TestMCPHostScopeCopy/ru/SSH/HTTP/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/ru/SSH/HTTP/warningScope (0.00s)
+        --- FAIL: TestMCPHostScopeCopy/ru/SSH/stdio (0.01s)
+            --- FAIL: TestMCPHostScopeCopy/ru/SSH/stdio/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/ru/SSH/stdio/warningScope (0.00s)
+    --- FAIL: TestMCPHostScopeCopy/zh-CN/FTP (0.02s)
+        --- FAIL: TestMCPHostScopeCopy/zh-CN/FTP/HTTP (0.01s)
+            --- PASS: TestMCPHostScopeCopy/zh-CN/FTP/HTTP/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/zh-CN/FTP/HTTP/warningScope (0.00s)
+        --- FAIL: TestMCPHostScopeCopy/zh-CN/FTP/stdio (0.00s)
+            --- PASS: TestMCPHostScopeCopy/zh-CN/FTP/stdio/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/zh-CN/FTP/stdio/warningScope (0.00s)
+    --- FAIL: TestMCPHostScopeCopy/zh-CN/FTPS (0.02s)
+        --- FAIL: TestMCPHostScopeCopy/zh-CN/FTPS/HTTP (0.01s)
+            --- PASS: TestMCPHostScopeCopy/zh-CN/FTPS/HTTP/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/zh-CN/FTPS/HTTP/warningScope (0.00s)
+        --- FAIL: TestMCPHostScopeCopy/zh-CN/FTPS/stdio (0.00s)
+            --- PASS: TestMCPHostScopeCopy/zh-CN/FTPS/stdio/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/zh-CN/FTPS/stdio/warningScope (0.00s)
+    --- FAIL: TestMCPHostScopeCopy/zh-CN/SSH (0.02s)
+        --- FAIL: TestMCPHostScopeCopy/zh-CN/SSH/HTTP (0.01s)
+            --- PASS: TestMCPHostScopeCopy/zh-CN/SSH/HTTP/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/zh-CN/SSH/HTTP/warningScope (0.00s)
+        --- FAIL: TestMCPHostScopeCopy/zh-CN/SSH/stdio (0.00s)
+            --- PASS: TestMCPHostScopeCopy/zh-CN/SSH/stdio/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/zh-CN/SSH/stdio/warningScope (0.00s)
+    --- FAIL: TestMCPHostScopeCopy/zh-TW/FTP (0.02s)
+        --- FAIL: TestMCPHostScopeCopy/zh-TW/FTP/HTTP (0.00s)
+            --- PASS: TestMCPHostScopeCopy/zh-TW/FTP/HTTP/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/zh-TW/FTP/HTTP/warningScope (0.00s)
+        --- FAIL: TestMCPHostScopeCopy/zh-TW/FTP/stdio (0.01s)
+            --- PASS: TestMCPHostScopeCopy/zh-TW/FTP/stdio/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/zh-TW/FTP/stdio/warningScope (0.00s)
+    --- FAIL: TestMCPHostScopeCopy/zh-TW/FTPS (0.02s)
+        --- FAIL: TestMCPHostScopeCopy/zh-TW/FTPS/HTTP (0.01s)
+            --- PASS: TestMCPHostScopeCopy/zh-TW/FTPS/HTTP/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/zh-TW/FTPS/HTTP/warningScope (0.00s)
+        --- FAIL: TestMCPHostScopeCopy/zh-TW/FTPS/stdio (0.01s)
+            --- PASS: TestMCPHostScopeCopy/zh-TW/FTPS/stdio/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/zh-TW/FTPS/stdio/warningScope (0.00s)
+    --- FAIL: TestMCPHostScopeCopy/zh-TW/SSH (0.02s)
+        --- FAIL: TestMCPHostScopeCopy/zh-TW/SSH/HTTP (0.00s)
+            --- PASS: TestMCPHostScopeCopy/zh-TW/SSH/HTTP/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/zh-TW/SSH/HTTP/warningScope (0.00s)
+        --- FAIL: TestMCPHostScopeCopy/zh-TW/SSH/stdio (0.01s)
+            --- PASS: TestMCPHostScopeCopy/zh-TW/SSH/stdio/toggleScope (0.00s)
+            --- FAIL: TestMCPHostScopeCopy/zh-TW/SSH/stdio/warningScope (0.00s)
+FAIL
+FAIL	motty/internal/workbench	0.295s
+FAIL

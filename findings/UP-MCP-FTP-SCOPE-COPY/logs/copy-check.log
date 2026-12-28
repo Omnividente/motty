@@ -1,0 +1,9 @@
+english/MCPAllowAllWarning: 8 candidate-specific wording anchors; human semantic review also required
+english/AgentAllowAllWarning: 6 candidate-specific wording anchors; human semantic review also required
+russian/MCPAllowAllWarning: 8 candidate-specific wording anchors; human semantic review also required
+russian/AgentAllowAllWarning: 7 candidate-specific wording anchors; human semantic review also required
+chinese/MCPAllowAllWarning: 8 candidate-specific wording anchors; human semantic review also required
+chinese/AgentAllowAllWarning: 6 candidate-specific wording anchors; human semantic review also required
+traditional/MCPAllowAllWarning: 8 candidate-specific wording anchors; human semantic review also required
+traditional/AgentAllowAllWarning: 6 candidate-specific wording anchors; human semantic review also required
+Scope: 10 changed scalar catalog values; controls/confirmations above unchanged.

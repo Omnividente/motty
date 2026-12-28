@@ -72,3 +72,14 @@ c2763b3e503661896f91d2b1141f524c4c68a4760b1d1071a669f3ef0d8d7107  findings/UP-MC
 fdee05b32627ce3648de03e2dfb41308d3dd7b4effea55e0720b438d52b3daed  findings/UP-MCP-TRANSFER-ROOT-LOCALE/logs/stock-after.log
 bea2fd74fab19bfd903d839b86d043a924c265b51eb692809b22a568ebddb0d1  findings/UP-MCP-TRANSFER-ROOT-LOCALE/transfer-root-validation.patch
 00bb72214afca785b530142d9b502959d805bff6b4233fcddbb55b7b3cc7019f  findings/UP-MCP-TRANSFER-ROOT-LOCALE/verification.md
+d3b792379cfa5860e3b75c4fe576a646ba26c42aa8ee9d154245f222b7ffc517  findings/UP-MCP-FTP-SCOPE-COPY/README.md
+b498f1aaae1442cd410a8c924b207bbbeb37cf3b2af9203c9723400643773df5  findings/UP-MCP-FTP-SCOPE-COPY/SHA256SUMS
+650d924138366a4fee19def11cdf18b9ed758271cba38cb66d1c0304cb4ac48f  findings/UP-MCP-FTP-SCOPE-COPY/desktop-mcp-host-scope.patch
+6a2c5b1147f3ca3c16365b0ffc1421f397b922eb0987c3e65473f147f7be3b29  findings/UP-MCP-FTP-SCOPE-COPY/evidence/check_candidate_copy.py
+aa6fc360611389ac3868dde51018ef2379f7955ea13ab2d3db6545db94203f18  findings/UP-MCP-FTP-SCOPE-COPY/evidence/mcp_host_scope_copy_test.go
+9ee7e651e62641632e4f19de72050a0ee0ab5fd50557744fe3b14453e903a3ff  findings/UP-MCP-FTP-SCOPE-COPY/logs/after.log
+7ea5423f685e8576526dfa6e367b42d29a6e1c3629807fa87720c355c51bdcbf  findings/UP-MCP-FTP-SCOPE-COPY/logs/before.log
+e45d87b73ad5f68dcf697b869e807686dcbef8069971d79d44ab7b20c2ac6792  findings/UP-MCP-FTP-SCOPE-COPY/logs/copy-check.log
+0921cb972e15cd2656f5cde91ff63039eb22957ff7c43cc1316e65fd5d285743  findings/UP-MCP-FTP-SCOPE-COPY/logs/i18n-after.log
+58ddf7d00c6dd1dfc385a951682d7d7a4edd39ecce18c143408c83c5a4624311  findings/UP-MCP-FTP-SCOPE-COPY/logs/stock-after.log
+4aa3cb339a82068398524684b4b23f0ca2e3792de91fa1efa2b8f1db2e1091e6  findings/UP-MCP-FTP-SCOPE-COPY/verification.md

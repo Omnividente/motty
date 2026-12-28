@@ -1,0 +1,8 @@
+=== RUN   TestAgentFTPPickerAndProtocolChange
+--- PASS: TestAgentFTPPickerAndProtocolChange (0.02s)
+=== RUN   TestMCPTransferDirectorySitsWithinHTTPSettings
+--- PASS: TestMCPTransferDirectorySitsWithinHTTPSettings (0.01s)
+=== RUN   TestMCPHostAccessRemainsReachableInNarrowSettings
+--- PASS: TestMCPHostAccessRemainsReachableInNarrowSettings (0.02s)
+PASS
+ok  	motty/internal/workbench	0.066s
