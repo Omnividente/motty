@@ -1,0 +1,163 @@
+=== RUN   TestBitwardenURIAddress
+--- PASS: TestBitwardenURIAddress (0.00s)
+=== RUN   TestBitwardenHostAuthentication
+--- PASS: TestBitwardenHostAuthentication (0.02s)
+=== RUN   TestBitwardenAuthUsesDialedJumpPolicy
+--- PASS: TestBitwardenAuthUsesDialedJumpPolicy (0.01s)
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=false; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked
+    zz_bitwarden_unlock_locale_test.go:211: catalog=ru; Cancel="Отмена" and visibility label="Показать пароль" current; form title="Unlock Bitwarden" submit="Unlock" field="Master password"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/title
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Unlock Bitwarden" want fully drawn "Разблокировать Bitwarden"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/description
+    zz_bitwarden_unlock_locale_test.go:220: form copy "The master password is passed only to bw and is not saved; the unlocked key stays in memory until Motty exits." want fully drawn "Главный пароль передаётся только bw и не сохраняется; ключ разблокировки остаётся в памяти до выхода из Motty."
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/submit
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Unlock" want fully drawn "Разблокировать"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/field
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Master password" want fully drawn "Главный пароль"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=true; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown
+    zz_bitwarden_unlock_locale_test.go:211: catalog=ru; Cancel="Отмена" and visibility label="Скрыть пароль" current; form title="Unlock Bitwarden" submit="Unlock" field="Master password"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/title
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Unlock Bitwarden" want fully drawn "Разблокировать Bitwarden"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/description
+    zz_bitwarden_unlock_locale_test.go:220: form copy "The master password is passed only to bw and is not saved; the unlocked key stays in memory until Motty exits." want fully drawn "Главный пароль передаётся только bw и не сохраняется; ключ разблокировки остаётся в памяти до выхода из Motty."
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/submit
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Unlock" want fully drawn "Разблокировать"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/field
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Master password" want fully drawn "Главный пароль"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=false; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked
+    zz_bitwarden_unlock_locale_test.go:211: catalog=en; Cancel="Cancel" and visibility label="Show password" current; form title="Разблокировать Bitwarden" submit="Разблокировать" field="Главный пароль"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/title
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Разблокировать Bitwarden" want fully drawn "Unlock Bitwarden"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/description
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Главный пароль передаётся только bw и не сохраняется; ключ разблокировки остаётся в памяти до выхода из Motty." want fully drawn "The master password is passed only to bw and is not saved; the unlocked key stays in memory until Motty exits."
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/submit
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Разблокировать" want fully drawn "Unlock"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/field
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Главный пароль" want fully drawn "Master password"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=true; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown
+    zz_bitwarden_unlock_locale_test.go:211: catalog=en; Cancel="Cancel" and visibility label="Hide password" current; form title="Разблокировать Bitwarden" submit="Разблокировать" field="Главный пароль"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/title
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Разблокировать Bitwarden" want fully drawn "Unlock Bitwarden"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/description
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Главный пароль передаётся только bw и не сохраняется; ключ разблокировки остаётся в памяти до выхода из Motty." want fully drawn "The master password is passed only to bw and is not saved; the unlocked key stays in memory until Motty exits."
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/submit
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Разблокировать" want fully drawn "Unlock"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/field
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Главный пароль" want fully drawn "Master password"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=false; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked
+    zz_bitwarden_unlock_locale_test.go:211: catalog=zh-CN; Cancel="取消" and visibility label="显示密码" current; form title="Unlock Bitwarden" submit="Unlock" field="Master password"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/title
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Unlock Bitwarden" want fully drawn "解锁 Bitwarden"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/description
+    zz_bitwarden_unlock_locale_test.go:220: form copy "The master password is passed only to bw and is not saved; the unlocked key stays in memory until Motty exits." want fully drawn "主密码只交给 bw，不保存；密钥只留内存，退出 Motty 后失效。"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/submit
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Unlock" want fully drawn "解锁"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/field
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Master password" want fully drawn "主密码"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=true; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown
+    zz_bitwarden_unlock_locale_test.go:211: catalog=zh-CN; Cancel="取消" and visibility label="隐藏密码" current; form title="Unlock Bitwarden" submit="Unlock" field="Master password"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/title
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Unlock Bitwarden" want fully drawn "解锁 Bitwarden"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/description
+    zz_bitwarden_unlock_locale_test.go:220: form copy "The master password is passed only to bw and is not saved; the unlocked key stays in memory until Motty exits." want fully drawn "主密码只交给 bw，不保存；密钥只留内存，退出 Motty 后失效。"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/submit
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Unlock" want fully drawn "解锁"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/field
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Master password" want fully drawn "主密码"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=false; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked
+    zz_bitwarden_unlock_locale_test.go:211: catalog=zh-TW; Cancel="取消" and visibility label="顯示密碼" current; form title="Unlock Bitwarden" submit="Unlock" field="Master password"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/title
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Unlock Bitwarden" want fully drawn "解鎖 Bitwarden"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/description
+    zz_bitwarden_unlock_locale_test.go:220: form copy "The master password is passed only to bw and is not saved; the unlocked key stays in memory until Motty exits." want fully drawn "主密碼只交給 bw，不會儲存；金鑰只留在記憶體中，退出 Motty 後失效。"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/submit
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Unlock" want fully drawn "解鎖"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/field
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Master password" want fully drawn "主密碼"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=true; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown
+    zz_bitwarden_unlock_locale_test.go:211: catalog=zh-TW; Cancel="取消" and visibility label="隱藏密碼" current; form title="Unlock Bitwarden" submit="Unlock" field="Master password"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/title
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Unlock Bitwarden" want fully drawn "解鎖 Bitwarden"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/description
+    zz_bitwarden_unlock_locale_test.go:220: form copy "The master password is passed only to bw and is not saved; the unlocked key stays in memory until Motty exits." want fully drawn "主密碼只交給 bw，不會儲存；金鑰只留在記憶體中，退出 Motty 後失效。"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/submit
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Unlock" want fully drawn "解鎖"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/field
+    zz_bitwarden_unlock_locale_test.go:220: form copy "Master password" want fully drawn "主密碼"
+--- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic (0.39s)
+    --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked (0.05s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/state-controls (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/title (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/description (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/submit (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/field (0.00s)
+    --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown (0.05s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/state-controls (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/title (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/description (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/submit (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/field (0.00s)
+    --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked (0.06s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/state-controls (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/title (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/description (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/submit (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/field (0.00s)
+    --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown (0.05s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/state-controls (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/title (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/description (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/submit (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/field (0.00s)
+    --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked (0.05s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/state-controls (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/title (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/description (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/submit (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/field (0.00s)
+    --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown (0.05s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/state-controls (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/title (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/description (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/submit (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/field (0.00s)
+    --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked (0.05s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/state-controls (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/title (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/description (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/submit (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/field (0.00s)
+    --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown (0.04s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/state-controls (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/title (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/description (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/submit (0.00s)
+        --- FAIL: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/field (0.00s)
+FAIL
+FAIL	motty/internal/workbench	0.450s
+FAIL

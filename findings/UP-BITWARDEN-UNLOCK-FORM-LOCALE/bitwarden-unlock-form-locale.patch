@@ -1,0 +1,29 @@
+diff --git a/internal/workbench/bitwarden.go b/internal/workbench/bitwarden.go
+index a8a5eabc2a12ac9c1a43494f79865f36f75d9ae1..1c07db3c5dab0bb5d44cbe76946155c64fcc9d42 100644
+--- a/internal/workbench/bitwarden.go
++++ b/internal/workbench/bitwarden.go
+@@ -537,9 +537,11 @@ func (state *State) openBitwardenUnlockForm(session *Session) *formDialog {
+ 	message := state.bitwarden.unlockError
+ 	state.bitwarden.unlockError = ""
+ 	form := state.openForm(formDialog{
+-		title:       state.messages.BitwardenUnlockTitle,
+-		description: state.messages.BitwardenUnlockDescription,
+-		submit:      state.messages.BitwardenUnlockSubmit,
++		refreshLabels: func(form *formDialog) {
++			m := &state.messages
++			form.title, form.description, form.submit = m.BitwardenUnlockTitle, m.BitwardenUnlockDescription, m.BitwardenUnlockSubmit
++			form.fields[0].label = m.BitwardenMasterPassword
++		},
+ 		cancel: func(state *State) {
+ 			state.stopBitwardenLookup(id)
+ 			if session := find(state); session != nil {
+@@ -563,7 +565,8 @@ func (state *State) openBitwardenUnlockForm(session *Session) *formDialog {
+ 			state.startBitwardenUnlock(session, password)
+ 			return ""
+ 		},
+-	}, formField{label: state.messages.BitwardenMasterPassword, secure: true})
++	}, formField{secure: true})
++	form.refreshLabels(form)
+ 	form.dialogError = message
+ 	state.bitwarden.unlockFormOpen = true
+ 	return form

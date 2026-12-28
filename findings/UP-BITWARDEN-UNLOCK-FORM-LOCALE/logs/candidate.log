@@ -1,0 +1,130 @@
+=== RUN   TestBitwardenURIAddress
+--- PASS: TestBitwardenURIAddress (0.00s)
+=== RUN   TestBitwardenHostAuthentication
+--- PASS: TestBitwardenHostAuthentication (0.02s)
+=== RUN   TestBitwardenAuthUsesDialedJumpPolicy
+--- PASS: TestBitwardenAuthUsesDialedJumpPolicy (0.01s)
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=false; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked
+    zz_bitwarden_unlock_locale_test.go:211: catalog=ru; Cancel="Отмена" and visibility label="Показать пароль" current; form title="Разблокировать Bitwarden" submit="Разблокировать" field="Главный пароль"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/title
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/description
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/submit
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/field
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=true; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown
+    zz_bitwarden_unlock_locale_test.go:211: catalog=ru; Cancel="Отмена" and visibility label="Скрыть пароль" current; form title="Разблокировать Bitwarden" submit="Разблокировать" field="Главный пароль"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/title
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/description
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/submit
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/field
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=false; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked
+    zz_bitwarden_unlock_locale_test.go:211: catalog=en; Cancel="Cancel" and visibility label="Show password" current; form title="Unlock Bitwarden" submit="Unlock" field="Master password"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/title
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/description
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/submit
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/field
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=true; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown
+    zz_bitwarden_unlock_locale_test.go:211: catalog=en; Cancel="Cancel" and visibility label="Hide password" current; form title="Unlock Bitwarden" submit="Unlock" field="Master password"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/title
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/description
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/submit
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/field
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=false; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked
+    zz_bitwarden_unlock_locale_test.go:211: catalog=zh-CN; Cancel="取消" and visibility label="显示密码" current; form title="解锁 Bitwarden" submit="解锁" field="主密码"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/title
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/description
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/submit
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/field
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=true; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown
+    zz_bitwarden_unlock_locale_test.go:211: catalog=zh-CN; Cancel="取消" and visibility label="隐藏密码" current; form title="解锁 Bitwarden" submit="解锁" field="主密码"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/title
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/description
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/submit
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/field
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=false; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked
+    zz_bitwarden_unlock_locale_test.go:211: catalog=zh-TW; Cancel="取消" and visibility label="顯示密碼" current; form title="解鎖 Bitwarden" submit="解鎖" field="主密碼"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/title
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/description
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/submit
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/field
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/state-controls
+    zz_bitwarden_unlock_locale_test.go:189: same open prompt and draft/focus/selection/caret; secure=true shown=true; no CLI/Dial/submission; opaque diagnostic unchanged
+=== NAME  TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown
+    zz_bitwarden_unlock_locale_test.go:211: catalog=zh-TW; Cancel="取消" and visibility label="隱藏密碼" current; form title="解鎖 Bitwarden" submit="解鎖" field="主密碼"
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/title
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/description
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/submit
+=== RUN   TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/field
+--- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic (0.48s)
+    --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked (0.04s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/state-controls (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/title (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/description (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/submit (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/masked/field (0.00s)
+    --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown (0.03s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/state-controls (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/title (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/description (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/submit (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-ru/shown/field (0.00s)
+    --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked (0.04s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/state-controls (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/title (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/description (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/submit (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/masked/field (0.00s)
+    --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown (0.20s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/state-controls (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/title (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/description (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/submit (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/ru-en/shown/field (0.00s)
+    --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked (0.04s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/state-controls (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/title (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/description (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/submit (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/masked/field (0.00s)
+    --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown (0.04s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/state-controls (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/title (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/description (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/submit (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-CN/shown/field (0.00s)
+    --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked (0.04s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/state-controls (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/title (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/description (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/submit (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/masked/field (0.00s)
+    --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown (0.04s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/state-controls (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/title (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/description (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/submit (0.00s)
+        --- PASS: TestBitwardenUnlockFormLiveLocaleSynthetic/en-zh-TW/shown/field (0.00s)
+PASS
+ok  	motty/internal/workbench	0.523s
