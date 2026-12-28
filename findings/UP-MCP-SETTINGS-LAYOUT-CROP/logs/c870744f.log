@@ -1,0 +1,144 @@
+=== RUN   TestMCPTransferDirectorySitsWithinHTTPSettings
+--- PASS: TestMCPTransferDirectorySitsWithinHTTPSettings (0.05s)
+=== RUN   TestMCPHostAccessRemainsReachableInNarrowSettings
+--- PASS: TestMCPHostAccessRemainsReachableInNarrowSettings (0.05s)
+=== RUN   TestMCPPermissionLayoutObservation
+=== RUN   TestMCPPermissionLayoutObservation/en-1400
+    zz_mcp_layout_observation_test.go:71: derived settings card width from actual viewport=760.0
+    zz_mcp_layout_observation_test.go:73: viewport=1400x2800 scale=1 settings viewport hit=true {430 37 962 2755}; host count=1, HTTP enabled=false, selected mode=3
+    zz_mcp_layout_observation_test.go:85: stdio choice "Read only" hit={858.78613 907 138.07129 32} checked=false disabled=false pad=12
+    zz_mcp_layout_observation_test.go:92:   stdio raw "Read only" bounds={895.53076 907 138.07129 32} natural=64.58 clip={430 125 962 2667} hasClip=true natural>hit=false natural+pad>hit=false
+    zz_mcp_layout_observation_test.go:97:   stdio drawn "Read only" bounds={896 907 138 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:85: stdio choice "Commands" hit={996.8574 907 138.07129 32} checked=false disabled=false pad=12
+    zz_mcp_layout_observation_test.go:92:   stdio raw "Commands" bounds={1028.2334 907 138.07129 32} natural=75.32 clip={430 125 962 2667} hasClip=true natural>hit=false natural+pad>hit=false
+    zz_mcp_layout_observation_test.go:97:   stdio drawn "Commands" bounds={1028 907 138 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:85: stdio choice "Allow all on hosts" hit={1134.9287 907 138.07129 32} checked=true disabled=false pad=12
+    zz_mcp_layout_observation_test.go:92:   stdio raw "Allow all on hosts" bounds={1146.9287 907 138.07129 32} natural=114.07 clip={430 125 962 2667} hasClip=true natural>hit=false natural+pad>hit=false
+    zz_mcp_layout_observation_test.go:97:   stdio drawn "Allow all on hosts" bounds={1147 907 138 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:108: host select "Select hosts" bounds={832.5586 1161.5 106.0918 28} disabled=false
+    zz_mcp_layout_observation_test.go:115: host scope "None" bounds={946.6504 1159.5 108.7832 32} checked=false
+    zz_mcp_layout_observation_test.go:115: host scope "Per host" bounds={1055.4336 1159.5 108.7832 32} checked=true
+    zz_mcp_layout_observation_test.go:115: host scope "All SSH hosts" bounds={1164.2168 1159.5 108.7832 32} checked=false
+    zz_mcp_layout_observation_test.go:121: scope section "Host and transfer scope" bounds={535 1109 752 22}
+    zz_mcp_layout_observation_test.go:136: expected host title="Hosts open to agents"; count description="1 hosts open"; region Y 1109.0..1232.0
+    zz_mcp_layout_observation_test.go:147:   scope raw "Hosts open to agents" runes=20 bounds={549 1155 259.5586 21} natural=140.15 clip={430 125 962 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "1 hosts open" runes=12 bounds={549 1178 259.5586 18} natural=72.43 clip={430 125 962 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "Select hosts" runes=12 bounds={846.5586 1161.5 106.0918 28} natural=78.09 clip={430 125 962 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "None" runes=4 bounds={983.2129 1159.5 108.7832 32} natural=35.66 clip={430 125 962 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "Per host" runes=8 bounds={1082.4902 1159.5 108.7832 32} natural=54.67 clip={430 125 962 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "All SSH hosts" runes=13 bounds={1176.2168 1159.5 108.7832 32} natural=84.78 clip={430 125 962 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:149: full raw host title observed=true
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Hosts open to agents" bounds={549 1155 260 21} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "1 hosts open" bounds={549 1178 260 18} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Select hosts" bounds={847 1162 106 28} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "None" bounds={983 1160 109 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Per host" bounds={1082 1160 109 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "All SSH hosts" bounds={1176 1160 109 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:164: zero SSH dials/sessions, HTTP service stays disabled; no mode/host control was activated
+=== RUN   TestMCPPermissionLayoutObservation/en-760
+    zz_mcp_layout_observation_test.go:71: derived settings card width from actual viewport=364.0
+    zz_mcp_layout_observation_test.go:73: viewport=760x2800 scale=1 settings viewport hit=true {356 37 396 2755}; host count=1, HTTP enabled=false, selected mode=3
+    zz_mcp_layout_observation_test.go:85: stdio choice "Read only" hit={414 1219 101.33331 32} checked=false disabled=false pad=12
+    zz_mcp_layout_observation_test.go:92:   stdio raw "Read only" bounds={432.37564 1219 101.33331 32} natural=64.58 clip={356 125 396 2667} hasClip=true natural>hit=false natural+pad>hit=false
+    zz_mcp_layout_observation_test.go:97:   stdio drawn "Read only" bounds={432 1219 101 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:85: stdio choice "Commands" hit={515.3333 1219 101.333374 32} checked=false disabled=false pad=12
+    zz_mcp_layout_observation_test.go:92:   stdio raw "Commands" bounds={528.34033 1219 101.333374 32} natural=75.32 clip={356 125 396 2667} hasClip=true natural>hit=false natural+pad>hit=false
+    zz_mcp_layout_observation_test.go:97:   stdio drawn "Commands" bounds={528 1219 101 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:85: stdio choice "Allow all on hosts" hit={616.6667 1219 101.33331 32} checked=true disabled=false pad=12
+    zz_mcp_layout_observation_test.go:92:   stdio raw "Allow all on hosts" bounds={616.6667 1219 101.33331 32} natural=114.07 clip={356 125 396 2667} hasClip=true natural>hit=true natural+pad>hit=true
+    zz_mcp_layout_observation_test.go:97:   stdio drawn "Allow all on hosts" bounds={617 1219 101 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:108: host select "Select hosts" bounds={390 1619 106.0918 28} disabled=false
+    zz_mcp_layout_observation_test.go:115: host scope "None" bounds={504.0918 1617 101.33331 32} checked=false
+    zz_mcp_layout_observation_test.go:115: host scope "Per host" bounds={605.4251 1617 101.333374 32} checked=true
+    zz_mcp_layout_observation_test.go:115: host scope "All SSH hosts" bounds={706.7585 1617 45.241516 32} checked=false
+    zz_mcp_layout_observation_test.go:121: scope section "Host and transfer scope" bounds={376 1520 356 22}
+    zz_mcp_layout_observation_test.go:136: expected host title="Hosts open to agents"; count description="1 hosts open"; region Y 1520.0..1685.0
+    zz_mcp_layout_observation_test.go:147:   scope raw "Hosts open to agents" runes=20 bounds={390 1566 328 21} natural=140.15 clip={356 125 396 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "1 hosts open" runes=12 bounds={390 1589 328 18} natural=72.43 clip={356 125 396 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "Select hosts" runes=12 bounds={404 1619 106.0918 28} natural=78.09 clip={356 125 396 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "None" runes=4 bounds={536.9293 1617 101.33331 32} natural=35.66 clip={356 125 396 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "Per host" runes=8 bounds={628.75684 1617 101.333374 32} natural=54.67 clip={356 125 396 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "All SSH hosts" runes=13 bounds={715.03357 1617 101.33331 32} natural=84.78 clip={356 125 396 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:149: full raw host title observed=true
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Hosts open to agents" bounds={390 1566 328 21} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "1 hosts open" bounds={390 1589 328 18} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Select hosts" bounds={404 1619 106 28} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "None" bounds={537 1617 101 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Per host" bounds={629 1617 101 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "All SSH hosts" bounds={715 1617 101 32} clip={356 125 396 2667} clipped=true
+    zz_mcp_layout_observation_test.go:164: zero SSH dials/sessions, HTTP service stays disabled; no mode/host control was activated
+=== RUN   TestMCPPermissionLayoutObservation/ru-1400
+    zz_mcp_layout_observation_test.go:71: derived settings card width from actual viewport=760.0
+    zz_mcp_layout_observation_test.go:73: viewport=1400x2800 scale=1 settings viewport hit=true {458 37 934 2755}; host count=1, HTTP enabled=false, selected mode=3
+    zz_mcp_layout_observation_test.go:85: stdio choice "Только чтение" hit={587 1111 233.33331 32} checked=false disabled=false pad=12
+    zz_mcp_layout_observation_test.go:92:   stdio raw "Только чтение" bounds={653.79846 1111 233.33331 32} natural=99.74 clip={458 125 934 2667} hasClip=true natural>hit=false natural+pad>hit=false
+    zz_mcp_layout_observation_test.go:97:   stdio drawn "Только чтение" bounds={654 1111 233 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:85: stdio choice "Команды" hit={820.3333 1111 233.33331 32} checked=false disabled=false pad=12
+    zz_mcp_layout_observation_test.go:92:   stdio raw "Команды" bounds={905.31836 1111 233.33331 32} natural=63.36 clip={458 125 934 2667} hasClip=true natural>hit=false natural+pad>hit=false
+    zz_mcp_layout_observation_test.go:97:   stdio drawn "Команды" bounds={905 1111 233 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:85: stdio choice "Разрешить все действия на хостах" hit={1053.6666 1111 233.33337 32} checked=true disabled=false pad=12
+    zz_mcp_layout_observation_test.go:92:   stdio raw "Разрешить все действия на хостах" bounds={1053.6666 1111 233.33337 32} natural=237.80 clip={458 125 934 2667} hasClip=true natural>hit=true natural+pad>hit=true
+    zz_mcp_layout_observation_test.go:97:   stdio drawn "Разрешить все действия на хостах" bounds={1054 1111 233 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:108: host select "Выбрать хосты" bounds={641.39453 1409.5 131.33203 28} disabled=false
+    zz_mcp_layout_observation_test.go:115: host scope "Ни одного" bounds={780.72656 1407.5 168.75781 32} checked=false
+    zz_mcp_layout_observation_test.go:115: host scope "По настройкам хоста" bounds={949.4844 1407.5 168.75781 32} checked=true
+    zz_mcp_layout_observation_test.go:115: host scope "Все SSH-хосты" bounds={1118.2422 1407.5 168.75781 32} checked=false
+    zz_mcp_layout_observation_test.go:121: scope section "Доступ к хостам и передаче файлов" bounds={549 1339 752 22}
+    zz_mcp_layout_observation_test.go:136: expected host title="Хосты, доступные агентам"; count description="Доступно хостов: 1"; region Y 1339.0..1498.0
+    zz_mcp_layout_observation_test.go:147:   scope raw "Хосты, доступные агентам" runes=24 bounds={563 1385 54.39453 21} natural=181.10 clip={563 1385 54.39453 21} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "Доступн" runes=7 bounds={563 1408 54.39453 18} natural=48.28 clip={458 125 934 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "о хостов:" runes=9 bounds={563 1426 54.39453 18} natural=52.49 clip={458 125 934 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "1" runes=1 bounds={563 1444 54.39453 18} natural=6.86 clip={458 125 934 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "Выбрать хосты" runes=13 bounds={655.39453 1409.5 131.33203 28} natural=103.33 clip={458 125 934 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "Ни одного" runes=9 bounds={829.40625 1407.5 168.75781 32} natural=71.40 clip={458 125 934 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "По настройкам хоста" runes=19 bounds={961.4844 1407.5 168.75781 32} natural=144.76 clip={458 125 934 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "Все SSH-хосты" runes=13 bounds={1153.8813 1407.5 168.75781 32} natural=97.48 clip={458 125 934 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:149: full raw host title observed=true
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Хосты, доступные агентам" bounds={563 1385 54 21} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Доступн" bounds={563 1408 54 18} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "о хостов:" bounds={563 1426 54 18} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "1" bounds={563 1444 54 18} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Выбрать хосты" bounds={655 1410 131 28} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Ни одного" bounds={829 1408 169 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "По настройкам хоста" bounds={961 1408 169 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Все SSH-хосты" bounds={1154 1408 169 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:164: zero SSH dials/sessions, HTTP service stays disabled; no mode/host control was activated
+=== RUN   TestMCPPermissionLayoutObservation/ru-760
+    zz_mcp_layout_observation_test.go:71: derived settings card width from actual viewport=364.0
+    zz_mcp_layout_observation_test.go:73: viewport=760x2800 scale=1 settings viewport hit=true {356 37 396 2755}; host count=1, HTTP enabled=false, selected mode=3
+    zz_mcp_layout_observation_test.go:85: stdio choice "Только чтение" hit={414 1443 101.33331 32} checked=false disabled=false pad=12
+    zz_mcp_layout_observation_test.go:92:   stdio raw "Только чтение" bounds={414.7985 1443 101.33331 32} natural=99.74 clip={356 125 396 2667} hasClip=true natural>hit=false natural+pad>hit=true
+    zz_mcp_layout_observation_test.go:97:   stdio drawn "Только чтение" bounds={415 1443 101 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:85: stdio choice "Команды" hit={515.3333 1443 101.333374 32} checked=false disabled=false pad=12
+    zz_mcp_layout_observation_test.go:92:   stdio raw "Команды" bounds={534.31836 1443 101.333374 32} natural=63.36 clip={356 125 396 2667} hasClip=true natural>hit=false natural+pad>hit=false
+    zz_mcp_layout_observation_test.go:97:   stdio drawn "Команды" bounds={534 1443 101 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:85: stdio choice "Разрешить все действия на хостах" hit={616.6667 1443 101.33331 32} checked=true disabled=false pad=12
+    zz_mcp_layout_observation_test.go:92:   stdio raw "Разрешить все действия на хостах" bounds={616.6667 1443 101.33331 32} natural=237.80 clip={356 125 396 2667} hasClip=true natural>hit=true natural+pad>hit=true
+    zz_mcp_layout_observation_test.go:97:   stdio drawn "Разрешить все действия на хостах" bounds={617 1443 101 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:108: host select "Выбрать хосты" bounds={390 1898 131.33203 28} disabled=false
+    zz_mcp_layout_observation_test.go:115: host scope "Ни одного" bounds={529.33203 1896 101.33331 32} checked=false
+    zz_mcp_layout_observation_test.go:115: host scope "По настройкам хоста" bounds={630.66534 1896 101.333374 32} checked=true
+    zz_mcp_layout_observation_test.go:115: host scope "Все SSH-хосты" bounds={731.9987 1896 20.001282 32} checked=false
+    zz_mcp_layout_observation_test.go:121: scope section "Доступ к хостам и передаче файлов" bounds={376 1799 356 22}
+    zz_mcp_layout_observation_test.go:136: expected host title="Хосты, доступные агентам"; count description="Доступно хостов: 1"; region Y 1799.0..1964.0
+    zz_mcp_layout_observation_test.go:147:   scope raw "Хосты, доступные агентам" runes=24 bounds={390 1845 328 21} natural=181.10 clip={356 125 396 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "Доступно хостов: 1" runes=18 bounds={390 1868 328 18} natural=110.75 clip={356 125 396 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "Выбрать хосты" runes=13 bounds={404 1898 131.33203 28} natural=103.33 clip={356 125 396 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "Ни одного" runes=9 bounds={544.29944 1896 101.33331 32} natural=71.40 clip={356 125 396 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "По настройкам хоста" runes=19 bounds={630.66534 1896 101.333374 32} natural=144.76 clip={356 125 396 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:147:   scope raw "Все SSH-хосты" runes=13 bounds={733.92566 1896 101.33331 32} natural=97.48 clip={356 125 396 2667} hasClip=true
+    zz_mcp_layout_observation_test.go:149: full raw host title observed=true
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Хосты, доступные агентам" bounds={390 1845 328 21} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Доступно хостов: 1" bounds={390 1868 328 18} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Выбрать хосты" bounds={404 1898 131 28} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Ни одного" bounds={544 1896 101 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "По настройкам хоста" bounds={631 1896 101 32} clip={0 0 0 0} clipped=false
+    zz_mcp_layout_observation_test.go:154:   scope drawn "Все SSH-хосты" bounds={734 1896 101 32} clip={356 125 396 2667} clipped=true
+    zz_mcp_layout_observation_test.go:164: zero SSH dials/sessions, HTTP service stays disabled; no mode/host control was activated
+--- PASS: TestMCPPermissionLayoutObservation (0.72s)
+    --- PASS: TestMCPPermissionLayoutObservation/en-1400 (0.19s)
+    --- PASS: TestMCPPermissionLayoutObservation/en-760 (0.15s)
+    --- PASS: TestMCPPermissionLayoutObservation/ru-1400 (0.18s)
+    --- PASS: TestMCPPermissionLayoutObservation/ru-760 (0.20s)
+PASS
+ok  	motty/internal/workbench	0.856s
