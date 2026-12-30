@@ -1,0 +1,13 @@
+Source SHA-256: 6125992c0d6fbd5d70305ab5a44ea696674742a6bfac9fea9ee3ada1fbbadb0f
+Exit: 0
+Selected original lines in source order; not the complete log.
+
+=== RUN   TestReviewRUSettingsTerminologyVaultCount
+    zz_review_ru_terms_vault_test.go:21: stage=empty count=0 want=0
+    zz_review_ru_terms_vault_test.go:25: stage=token-only count=1 want=1
+    zz_review_ru_terms_vault_test.go:29: stage=password-and-token count=2 want=2
+    zz_review_ru_terms_vault_test.go:33: stage=one-live-one-tombstone count=1 want=1
+    zz_review_ru_terms_vault_test.go:37: stage=only-tombstones-key-loaded count=0 want=0
+    zz_review_ru_terms_vault_test.go:39: stage=only-tombstones-key-unloaded-record-count count=2 want=2
+--- PASS: TestReviewRUSettingsTerminologyVaultCount (0.00s)
+PASS

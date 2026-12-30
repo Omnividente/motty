@@ -1,0 +1,26 @@
+    zz_review_omp_sync_additional_test.go:115: restore-password-source locale=en row-equals-expected=true
+    zz_review_omp_sync_additional_test.go:117: restore-password-target locale=ru row-equals-expected=false
+    zz_review_omp_sync_additional_test.go:117: restore-password-target painted reason does not follow expected language or literal
+    zz_review_omp_sync_additional_test.go:120: sync-password-source locale=en row-equals-expected=true
+    zz_review_omp_sync_additional_test.go:122: sync-password-target locale=ru row-equals-expected=false
+    zz_review_omp_sync_additional_test.go:122: sync-password-target painted reason does not follow expected language or literal
+    zz_review_omp_sync_additional_test.go:125: literal-source locale=ru row-equals-expected=true
+    zz_review_omp_sync_additional_test.go:127: literal-target locale=en row-equals-expected=true
+    zz_review_omp_sync_additional_test.go:128: checks: synthetic real password open/reject; unchanged records=9; HTTP=0 fake-SSH=0
+    zz_review_omp_sync_additional_test.go:115: restore-password-source locale=ru row-equals-expected=true
+    zz_review_omp_sync_additional_test.go:117: restore-password-target locale=en row-equals-expected=false
+    zz_review_omp_sync_additional_test.go:117: restore-password-target painted reason does not follow expected language or literal
+    zz_review_omp_sync_additional_test.go:120: sync-password-source locale=ru row-equals-expected=true
+    zz_review_omp_sync_additional_test.go:122: sync-password-target locale=en row-equals-expected=false
+    zz_review_omp_sync_additional_test.go:122: sync-password-target painted reason does not follow expected language or literal
+    zz_review_omp_sync_additional_test.go:125: literal-source locale=en row-equals-expected=true
+    zz_review_omp_sync_additional_test.go:127: literal-target locale=ru row-equals-expected=true
+    zz_review_omp_sync_additional_test.go:128: checks: synthetic real password open/reject; unchanged records=9; HTTP=0 fake-SSH=0
+--- FAIL: TestReviewOMPSyncFailureAdditionalControls (0.22s)
+    --- FAIL: TestReviewOMPSyncFailureAdditionalControls/en-to-ru (0.18s)
+    --- FAIL: TestReviewOMPSyncFailureAdditionalControls/ru-to-en (0.04s)
+    zz_review_omp_sync_additional_test.go:233: source row did not display complete partial failure
+    zz_review_omp_sync_additional_test.go:233: source row did not display complete partial failure
+--- FAIL: TestReviewOMPSyncPartialRestore (0.05s)
+    --- FAIL: TestReviewOMPSyncPartialRestore/en-to-ru (0.03s)
+    --- FAIL: TestReviewOMPSyncPartialRestore/ru-to-en (0.02s)

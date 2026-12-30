@@ -1,0 +1,162 @@
+# Sanitized excerpt of fresh synthetic source test; 160 selected lines of 167.
+# Original log bytes: 20218; SHA-256: 44e17055c2dbcc1ac9e4dc7f68463c21083148f14fd668c869d53025bb787500. Packet manifest covers this excerpt.
+--- PASS: TestHostsPanelConnectedOnlyShowsOnlyConnectedHosts (0.02s)
+--- PASS: TestHostsPanelConnectedOnlyButtonTogglesFilter (0.02s)
+--- PASS: TestHostsPanelConnectedOnlyRefreshesWhenSessionDisconnects (0.02s)
+--- PASS: TestHostsPanelConnectedOnlyTracksStandaloneSFTP (0.06s)
+--- PASS: TestHostsPanelConnectedOnlyNarrowsGroupsAndQuickConnect (0.01s)
+--- PASS: TestHostsPanelConnectedOnlyEmptyStateNamesNoConnected (0.03s)
+--- PASS: TestRevealHostInHostsPanelClearsConnectedOnly (0.01s)
+=== RUN   TestReviewSavedHostFilterCopy
+=== RUN   TestReviewSavedHostFilterCopy/en
+    zz_review_saved_host_filter_copy_test.go:180: ROW unfiltered-no-live filtered=false live=0 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:181: BUTTON unfiltered filtered=false drawnTip="Show only connected saved hosts" hit="Show only connected saved hosts"
+    zz_review_saved_host_filter_copy_test.go:183: ROW filtered-no-live filtered=true live=0 tabs=1 saved=1 savedRows=0 painted=["No matching hosts"] emptyWidth=102.11 room=171.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:184: BUTTON filtered filtered=true drawnTip="Show all saved hosts" hit="Show all saved hosts"
+    zz_review_saved_host_filter_copy_test.go:186: ROW filtered-live-quick-only filtered=true live=1 tabs=1 saved=1 savedRows=0 painted=["No matching hosts"] emptyWidth=102.11 room=171.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:188: ROW unfiltered-live-quick-only filtered=false live=1 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-1-saved-tabs filtered=true live=2 tabs=2 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=2
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-2-saved-tabs filtered=true live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+    zz_review_saved_host_filter_copy_test.go:203: ROW unfiltered-final filtered=false live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+=== RUN   TestReviewSavedHostFilterCopy/ru
+    zz_review_saved_host_filter_copy_test.go:180: ROW unfiltered-no-live filtered=false live=0 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:181: BUTTON unfiltered filtered=false drawnTip="Показать сохранённые хосты с подключением" hit="Показать сохранённые хосты с подключением"
+    zz_review_saved_host_filter_copy_test.go:183: ROW filtered-no-live filtered=true live=0 tabs=1 saved=1 savedRows=0 painted=["В списке нет хостов"] emptyWidth=114.42 room=177.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:184: BUTTON filtered filtered=true drawnTip="Показать все сохранённые хосты" hit="Показать все сохранённые хосты"
+    zz_review_saved_host_filter_copy_test.go:186: ROW filtered-live-quick-only filtered=true live=1 tabs=1 saved=1 savedRows=0 painted=["В списке нет хостов"] emptyWidth=114.42 room=177.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:188: ROW unfiltered-live-quick-only filtered=false live=1 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-1-saved-tabs filtered=true live=2 tabs=2 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=2
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-2-saved-tabs filtered=true live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+    zz_review_saved_host_filter_copy_test.go:203: ROW unfiltered-final filtered=false live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+=== RUN   TestReviewSavedHostFilterCopy/zh-CN
+    zz_review_saved_host_filter_copy_test.go:180: ROW unfiltered-no-live filtered=false live=0 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:181: BUTTON unfiltered filtered=false drawnTip="仅显示有活动连接的已保存主机" hit="仅显示有活动连接的已保存主机"
+    zz_review_saved_host_filter_copy_test.go:183: ROW filtered-no-live filtered=true live=0 tabs=1 saved=1 savedRows=0 painted=["没有符合条件的主机"] emptyWidth=108.00 room=174.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:184: BUTTON filtered filtered=true drawnTip="显示全部已保存主机" hit="显示全部已保存主机"
+    zz_review_saved_host_filter_copy_test.go:186: ROW filtered-live-quick-only filtered=true live=1 tabs=1 saved=1 savedRows=0 painted=["没有符合条件的主机"] emptyWidth=108.00 room=174.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:188: ROW unfiltered-live-quick-only filtered=false live=1 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-1-saved-tabs filtered=true live=2 tabs=2 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=2
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-2-saved-tabs filtered=true live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+    zz_review_saved_host_filter_copy_test.go:203: ROW unfiltered-final filtered=false live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+=== RUN   TestReviewSavedHostFilterCopy/zh-TW
+    zz_review_saved_host_filter_copy_test.go:180: ROW unfiltered-no-live filtered=false live=0 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:181: BUTTON unfiltered filtered=false drawnTip="僅顯示有活動連線的已儲存主機" hit="僅顯示有活動連線的已儲存主機"
+    zz_review_saved_host_filter_copy_test.go:183: ROW filtered-no-live filtered=true live=0 tabs=1 saved=1 savedRows=0 painted=["沒有符合條件的主機"] emptyWidth=108.00 room=174.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:184: BUTTON filtered filtered=true drawnTip="顯示全部已儲存主機" hit="顯示全部已儲存主機"
+    zz_review_saved_host_filter_copy_test.go:186: ROW filtered-live-quick-only filtered=true live=1 tabs=1 saved=1 savedRows=0 painted=["沒有符合條件的主機"] emptyWidth=108.00 room=174.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:188: ROW unfiltered-live-quick-only filtered=false live=1 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-1-saved-tabs filtered=true live=2 tabs=2 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=2
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-2-saved-tabs filtered=true live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+    zz_review_saved_host_filter_copy_test.go:203: ROW unfiltered-final filtered=false live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+--- PASS: TestReviewSavedHostFilterCopy (0.55s)
+    --- PASS: TestReviewSavedHostFilterCopy/en (0.14s)
+    --- PASS: TestReviewSavedHostFilterCopy/ru (0.13s)
+    --- PASS: TestReviewSavedHostFilterCopy/zh-CN (0.16s)
+    --- PASS: TestReviewSavedHostFilterCopy/zh-TW (0.12s)
+=== RUN   TestReviewSavedHostFilterEmptyGeometry
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/en
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/en/panel-180/body-14
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="No matching hosts" size=12.00 need=102.11 oldNeed=127.55 paddedRoom=148.00 actualBox=102.11 effective=102.11
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/en/panel-180/body-18
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="No matching hosts" size=15.43 need=131.28 oldNeed=164.00 paddedRoom=148.00 actualBox=131.28 effective=131.28
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/en/panel-240/body-14
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="No matching hosts" size=12.00 need=102.11 oldNeed=127.55 paddedRoom=208.00 actualBox=102.11 effective=102.11
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/en/panel-240/body-18
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="No matching hosts" size=15.43 need=131.28 oldNeed=164.00 paddedRoom=208.00 actualBox=131.28 effective=131.28
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/ru
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/ru/panel-180/body-14
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="В списке нет хостов" size=12.00 need=114.42 oldNeed=158.97 paddedRoom=148.00 actualBox=114.42 effective=114.42
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/ru/panel-180/body-18
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="В списке нет хостов" size=15.43 need=147.11 oldNeed=204.39 paddedRoom=148.00 actualBox=147.11 effective=147.11
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/ru/panel-240/body-14
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="В списке нет хостов" size=12.00 need=114.42 oldNeed=158.97 paddedRoom=208.00 actualBox=114.42 effective=114.42
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/ru/panel-240/body-18
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="В списке нет хостов" size=15.43 need=147.11 oldNeed=204.39 paddedRoom=208.00 actualBox=147.11 effective=147.11
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/zh-CN
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/zh-CN/panel-180/body-14
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="没有符合条件的主机" size=12.00 need=108.00 oldNeed=96.00 paddedRoom=148.00 actualBox=108.00 effective=108.00
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/zh-CN/panel-180/body-18
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="没有符合条件的主机" size=15.43 need=138.86 oldNeed=123.43 paddedRoom=148.00 actualBox=138.86 effective=138.86
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/zh-CN/panel-240/body-14
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="没有符合条件的主机" size=12.00 need=108.00 oldNeed=96.00 paddedRoom=208.00 actualBox=108.00 effective=108.00
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/zh-CN/panel-240/body-18
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="没有符合条件的主机" size=15.43 need=138.86 oldNeed=123.43 paddedRoom=208.00 actualBox=138.86 effective=138.86
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/zh-TW
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/zh-TW/panel-180/body-14
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="沒有符合條件的主機" size=12.00 need=108.00 oldNeed=120.00 paddedRoom=148.00 actualBox=108.00 effective=108.00
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/zh-TW/panel-180/body-18
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="沒有符合條件的主機" size=15.43 need=138.86 oldNeed=154.29 paddedRoom=148.00 actualBox=138.86 effective=138.86
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/zh-TW/panel-240/body-14
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="沒有符合條件的主機" size=12.00 need=108.00 oldNeed=120.00 paddedRoom=208.00 actualBox=108.00 effective=108.00
+=== RUN   TestReviewSavedHostFilterEmptyGeometry/zh-TW/panel-240/body-18
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="沒有符合條件的主機" size=15.43 need=138.86 oldNeed=154.29 paddedRoom=208.00 actualBox=138.86 effective=138.86
+--- PASS: TestReviewSavedHostFilterEmptyGeometry (0.16s)
+    --- PASS: TestReviewSavedHostFilterEmptyGeometry/en (0.04s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/en/panel-180/body-14 (0.01s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/en/panel-180/body-18 (0.01s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/en/panel-240/body-14 (0.00s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/en/panel-240/body-18 (0.00s)
+    --- PASS: TestReviewSavedHostFilterEmptyGeometry/ru (0.04s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/ru/panel-180/body-14 (0.01s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/ru/panel-180/body-18 (0.00s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/ru/panel-240/body-14 (0.00s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/ru/panel-240/body-18 (0.00s)
+    --- PASS: TestReviewSavedHostFilterEmptyGeometry/zh-CN (0.04s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/zh-CN/panel-180/body-14 (0.01s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/zh-CN/panel-180/body-18 (0.00s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/zh-CN/panel-240/body-14 (0.00s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/zh-CN/panel-240/body-18 (0.00s)
+    --- PASS: TestReviewSavedHostFilterEmptyGeometry/zh-TW (0.04s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/zh-TW/panel-180/body-14 (0.01s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/zh-TW/panel-180/body-18 (0.00s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/zh-TW/panel-240/body-14 (0.01s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/zh-TW/panel-240/body-18 (0.01s)
+=== RUN   TestReviewSavedHostFilterPendingShell
+=== RUN   TestReviewSavedHostFilterPendingShell/en
+    zz_review_saved_host_filter_pending_test.go:84: PENDING before-transport transportConnected=false shellPending=false terminalLive=false hostConnected=false rows=0 text="No matching hosts" fakeDials=1
+    zz_review_saved_host_filter_pending_test.go:89: PENDING transport-before-output transportConnected=true shellPending=true terminalLive=false hostConnected=false rows=0 text="No matching hosts" fakeDials=1
+    zz_review_saved_host_filter_pending_test.go:92: PENDING after-first-output transportConnected=true shellPending=false terminalLive=true hostConnected=true rows=1 text="" fakeDials=1
+=== RUN   TestReviewSavedHostFilterPendingShell/ru
+    zz_review_saved_host_filter_pending_test.go:84: PENDING before-transport transportConnected=false shellPending=false terminalLive=false hostConnected=false rows=0 text="В списке нет хостов" fakeDials=1
+    zz_review_saved_host_filter_pending_test.go:89: PENDING transport-before-output transportConnected=true shellPending=true terminalLive=false hostConnected=false rows=0 text="В списке нет хостов" fakeDials=1
+    zz_review_saved_host_filter_pending_test.go:92: PENDING after-first-output transportConnected=true shellPending=false terminalLive=true hostConnected=true rows=1 text="" fakeDials=1
+=== RUN   TestReviewSavedHostFilterPendingShell/zh-CN
+    zz_review_saved_host_filter_pending_test.go:84: PENDING before-transport transportConnected=false shellPending=false terminalLive=false hostConnected=false rows=0 text="没有符合条件的主机" fakeDials=1
+    zz_review_saved_host_filter_pending_test.go:89: PENDING transport-before-output transportConnected=true shellPending=true terminalLive=false hostConnected=false rows=0 text="没有符合条件的主机" fakeDials=1
+    zz_review_saved_host_filter_pending_test.go:92: PENDING after-first-output transportConnected=true shellPending=false terminalLive=true hostConnected=true rows=1 text="" fakeDials=1
+=== RUN   TestReviewSavedHostFilterPendingShell/zh-TW
+    zz_review_saved_host_filter_pending_test.go:84: PENDING before-transport transportConnected=false shellPending=false terminalLive=false hostConnected=false rows=0 text="沒有符合條件的主機" fakeDials=1
+    zz_review_saved_host_filter_pending_test.go:89: PENDING transport-before-output transportConnected=true shellPending=true terminalLive=false hostConnected=false rows=0 text="沒有符合條件的主機" fakeDials=1
+    zz_review_saved_host_filter_pending_test.go:92: PENDING after-first-output transportConnected=true shellPending=false terminalLive=true hostConnected=true rows=1 text="" fakeDials=1
+--- PASS: TestReviewSavedHostFilterPendingShell (0.18s)
+    --- PASS: TestReviewSavedHostFilterPendingShell/en (0.04s)
+    --- PASS: TestReviewSavedHostFilterPendingShell/ru (0.04s)
+    --- PASS: TestReviewSavedHostFilterPendingShell/zh-CN (0.05s)
+    --- PASS: TestReviewSavedHostFilterPendingShell/zh-TW (0.05s)
+=== RUN   TestReviewSavedHostFilterEmptyScope
+=== RUN   TestReviewSavedHostFilterEmptyScope/en
+    zz_review_saved_host_filter_scope_test.go:68: SCOPE connected-visible liveSaved=true rows=1 text="" noConnectedVisible=false fakeDials=1
+    zz_review_saved_host_filter_scope_test.go:74: typed-search-no-match empty="No matching hosts" found=1 false-no-connected=1
+=== RUN   TestReviewSavedHostFilterEmptyScope/ru
+    zz_review_saved_host_filter_scope_test.go:68: SCOPE connected-visible liveSaved=true rows=1 text="" noConnectedVisible=false fakeDials=1
+    zz_review_saved_host_filter_scope_test.go:74: SCOPE typed-search-no-match liveSaved=true rows=0 text="Подходящих хостов нет" noConnectedVisible=false fakeDials=1
+    zz_review_saved_host_filter_scope_test.go:79: SCOPE protocol-no-match liveSaved=true rows=0 text="Подходящих хостов нет" noConnectedVisible=false fakeDials=1
+    zz_review_saved_host_filter_scope_test.go:82: SCOPE restored liveSaved=true rows=1 text="" noConnectedVisible=false fakeDials=1
+=== RUN   TestReviewSavedHostFilterEmptyScope/zh-CN
+    zz_review_saved_host_filter_scope_test.go:68: SCOPE connected-visible liveSaved=true rows=1 text="" noConnectedVisible=false fakeDials=1
+    zz_review_saved_host_filter_scope_test.go:74: SCOPE typed-search-no-match liveSaved=true rows=0 text="没有匹配的主机" noConnectedVisible=false fakeDials=1
+    zz_review_saved_host_filter_scope_test.go:79: SCOPE protocol-no-match liveSaved=true rows=0 text="没有匹配的主机" noConnectedVisible=false fakeDials=1
+    zz_review_saved_host_filter_scope_test.go:82: SCOPE restored liveSaved=true rows=1 text="" noConnectedVisible=false fakeDials=1
+=== RUN   TestReviewSavedHostFilterEmptyScope/zh-TW
+    zz_review_saved_host_filter_scope_test.go:68: SCOPE connected-visible liveSaved=true rows=1 text="" noConnectedVisible=false fakeDials=1
+    zz_review_saved_host_filter_scope_test.go:74: SCOPE typed-search-no-match liveSaved=true rows=0 text="沒有符合的主機" noConnectedVisible=false fakeDials=1
+    zz_review_saved_host_filter_scope_test.go:79: SCOPE protocol-no-match liveSaved=true rows=0 text="沒有符合的主機" noConnectedVisible=false fakeDials=1
+    zz_review_saved_host_filter_scope_test.go:82: SCOPE restored liveSaved=true rows=1 text="" noConnectedVisible=false fakeDials=1
+--- FAIL: TestReviewSavedHostFilterEmptyScope (0.20s)
+    --- FAIL: TestReviewSavedHostFilterEmptyScope/en (0.05s)
+    --- PASS: TestReviewSavedHostFilterEmptyScope/ru (0.05s)
+    --- PASS: TestReviewSavedHostFilterEmptyScope/zh-CN (0.05s)
+    --- PASS: TestReviewSavedHostFilterEmptyScope/zh-TW (0.05s)
+FAIL
+FAIL	motty/internal/workbench	1.291s
+FAIL

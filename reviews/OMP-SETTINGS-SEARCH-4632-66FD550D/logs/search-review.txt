@@ -1,0 +1,418 @@
+--- PASS: TestSettingsSearchFindsEveryRowThePagesPaint (6.61s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-CN/default (0.19s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-CN/active_sync_server (0.16s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-CN/custom_appearance (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-CN/CLI_provider_and_global_shortcut (0.17s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-CN/provider_with_models_and_no_host_tags (0.16s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-CN/narrow_page_with_the_models_expanded (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-CN/assistant_store_failed (0.13s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-CN/no_password_vault (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-CN/AI_routing_probe_without_cooldown (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-CN/tags_and_proxies_named_like_settings (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/en/default (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/en/active_sync_server (0.16s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/en/custom_appearance (0.26s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/en/CLI_provider_and_global_shortcut (0.27s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/en/provider_with_models_and_no_host_tags (0.17s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/en/narrow_page_with_the_models_expanded (0.16s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/en/assistant_store_failed (0.14s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/en/no_password_vault (0.14s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/en/AI_routing_probe_without_cooldown (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/en/tags_and_proxies_named_like_settings (0.16s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-TW/default (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-TW/active_sync_server (0.16s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-TW/custom_appearance (0.16s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-TW/CLI_provider_and_global_shortcut (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-TW/provider_with_models_and_no_host_tags (0.16s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-TW/narrow_page_with_the_models_expanded (0.29s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-TW/assistant_store_failed (0.13s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-TW/no_password_vault (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-TW/AI_routing_probe_without_cooldown (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/zh-TW/tags_and_proxies_named_like_settings (0.16s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/ru/default (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/ru/active_sync_server (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/ru/custom_appearance (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/ru/CLI_provider_and_global_shortcut (0.16s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/ru/provider_with_models_and_no_host_tags (0.16s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/ru/narrow_page_with_the_models_expanded (0.16s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/ru/assistant_store_failed (0.13s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/ru/no_password_vault (0.14s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/ru/AI_routing_probe_without_cooldown (0.15s)
+    --- PASS: TestSettingsSearchFindsEveryRowThePagesPaint/ru/tags_and_proxies_named_like_settings (0.27s)
+--- PASS: TestSettingsSearchEnterOpensTheRowsItNowFinds (1.15s)
+    --- PASS: TestSettingsSearchEnterOpensTheRowsItNowFinds/zh-CN (0.31s)
+    --- PASS: TestSettingsSearchEnterOpensTheRowsItNowFinds/en (0.29s)
+    --- PASS: TestSettingsSearchEnterOpensTheRowsItNowFinds/zh-TW (0.26s)
+    --- PASS: TestSettingsSearchEnterOpensTheRowsItNowFinds/ru (0.29s)
+--- PASS: TestSettingsSearchFormerRussianLabels (0.33s)
+--- PASS: TestSettingsSearchOldLabelsAndTabMode (0.03s)
+=== RUN   TestReview4245SearchUI
+=== RUN   TestReview4245SearchUI/en/px14/item0/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=en px=14 historical=false query="Terminal lines automatically included in Ask" target="Terminal lines automatically included in Ask" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/en/px14/item0/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=en px=14 historical=true query="Terminal context" target="Terminal lines automatically included in Ask" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/en/px14/item1/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=en px=14 historical=false query="Connection limit" target="Connection limit" results=2 target_index=0
+=== RUN   TestReview4245SearchUI/en/px14/item1/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=en px=14 historical=true query="Connection limit" target="Connection limit" results=2 target_index=0
+=== RUN   TestReview4245SearchUI/en/px14/item2/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=en px=14 historical=false query="Preview size limit (MB)" target="Preview size limit (MB)" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/en/px14/item2/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=en px=14 historical=true query="Preview size limit" target="Preview size limit (MB)" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/ru/px14/item0/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=ru px=14 historical=false query="Строки терминала, автоматически добавляемые в Ask" target="Строки терминала, автоматически добавляемые в Ask" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/ru/px14/item0/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=ru px=14 historical=true query="Контекст терминала" target="Строки терминала, автоматически добавляемые в Ask" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/ru/px14/item1/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=ru px=14 historical=false query="Лимит подключений" target="Лимит подключений" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/ru/px14/item1/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=ru px=14 historical=true query="Лимит подключений" target="Лимит подключений" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/ru/px14/item2/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=ru px=14 historical=false query="Ограничение размера для предпросмотра (МБ)" target="Ограничение размера для предпросмотра (МБ)" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/ru/px14/item2/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=ru px=14 historical=true query="Предельный размер файла для предпросмотра" target="Ограничение размера для предпросмотра (МБ)" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-CN/px14/item0/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=14 historical=false query="Ask 自动附带的终端行数" target="Ask 自动附带的终端行数" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-CN/px14/item0/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=14 historical=true query="终端上下文" target="Ask 自动附带的终端行数" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-CN/px14/item1/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=14 historical=false query="每次提问的连接上限" target="每次提问的连接上限" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-CN/px14/item1/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=14 historical=true query="主机数量上限" target="每次提问的连接上限" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-CN/px14/item2/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=14 historical=false query="预览大小上限（MB）" target="预览大小上限（MB）" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-CN/px14/item2/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=14 historical=true query="文件预览上限" target="预览大小上限（MB）" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-TW/px14/item0/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=14 historical=false query="Ask 自動附帶的終端機行數" target="Ask 自動附帶的終端機行數" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-TW/px14/item0/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=14 historical=true query="終端機上下文" target="Ask 自動附帶的終端機行數" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-TW/px14/item1/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=14 historical=false query="每次提問的連線上限" target="每次提問的連線上限" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-TW/px14/item1/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=14 historical=true query="主機數量上限" target="每次提問的連線上限" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-TW/px14/item2/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=14 historical=false query="預覽大小上限（MB）" target="預覽大小上限（MB）" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-TW/px14/item2/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=14 historical=true query="檔案預覽上限" target="預覽大小上限（MB）" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/en/px18/item0/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=en px=18 historical=false query="Terminal lines automatically included in Ask" target="Terminal lines automatically included in Ask" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/en/px18/item0/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=en px=18 historical=true query="Terminal context" target="Terminal lines automatically included in Ask" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/en/px18/item1/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=en px=18 historical=false query="Connection limit" target="Connection limit" results=2 target_index=0
+=== RUN   TestReview4245SearchUI/en/px18/item1/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=en px=18 historical=true query="Connection limit" target="Connection limit" results=2 target_index=0
+=== RUN   TestReview4245SearchUI/en/px18/item2/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=en px=18 historical=false query="Preview size limit (MB)" target="Preview size limit (MB)" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/en/px18/item2/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=en px=18 historical=true query="Preview size limit" target="Preview size limit (MB)" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/ru/px18/item0/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=ru px=18 historical=false query="Строки терминала, автоматически добавляемые в Ask" target="Строки терминала, автоматически добавляемые в Ask" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/ru/px18/item0/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=ru px=18 historical=true query="Контекст терминала" target="Строки терминала, автоматически добавляемые в Ask" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/ru/px18/item1/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=ru px=18 historical=false query="Лимит подключений" target="Лимит подключений" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/ru/px18/item1/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=ru px=18 historical=true query="Лимит подключений" target="Лимит подключений" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/ru/px18/item2/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=ru px=18 historical=false query="Ограничение размера для предпросмотра (МБ)" target="Ограничение размера для предпросмотра (МБ)" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/ru/px18/item2/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=ru px=18 historical=true query="Предельный размер файла для предпросмотра" target="Ограничение размера для предпросмотра (МБ)" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-CN/px18/item0/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=18 historical=false query="Ask 自动附带的终端行数" target="Ask 自动附带的终端行数" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-CN/px18/item0/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=18 historical=true query="终端上下文" target="Ask 自动附带的终端行数" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-CN/px18/item1/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=18 historical=false query="每次提问的连接上限" target="每次提问的连接上限" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-CN/px18/item1/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=18 historical=true query="主机数量上限" target="每次提问的连接上限" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-CN/px18/item2/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=18 historical=false query="预览大小上限（MB）" target="预览大小上限（MB）" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-CN/px18/item2/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=18 historical=true query="文件预览上限" target="预览大小上限（MB）" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-TW/px18/item0/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=18 historical=false query="Ask 自動附帶的終端機行數" target="Ask 自動附帶的終端機行數" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-TW/px18/item0/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=18 historical=true query="終端機上下文" target="Ask 自動附帶的終端機行數" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-TW/px18/item1/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=18 historical=false query="每次提問的連線上限" target="每次提問的連線上限" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-TW/px18/item1/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=18 historical=true query="主機數量上限" target="每次提問的連線上限" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-TW/px18/item2/oldfalse
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=18 historical=false query="預覽大小上限（MB）" target="預覽大小上限（MB）" results=1 target_index=0
+=== RUN   TestReview4245SearchUI/zh-TW/px18/item2/oldtrue
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=18 historical=true query="檔案預覽上限" target="預覽大小上限（MB）" results=1 target_index=0
+--- PASS: TestReview4245SearchUI (5.46s)
+    --- PASS: TestReview4245SearchUI/en/px14/item0/oldfalse (0.11s)
+    --- PASS: TestReview4245SearchUI/en/px14/item0/oldtrue (0.11s)
+    --- PASS: TestReview4245SearchUI/en/px14/item1/oldfalse (0.10s)
+    --- PASS: TestReview4245SearchUI/en/px14/item1/oldtrue (0.10s)
+    --- PASS: TestReview4245SearchUI/en/px14/item2/oldfalse (0.25s)
+    --- PASS: TestReview4245SearchUI/en/px14/item2/oldtrue (0.10s)
+    --- PASS: TestReview4245SearchUI/ru/px14/item0/oldfalse (0.14s)
+    --- PASS: TestReview4245SearchUI/ru/px14/item0/oldtrue (0.13s)
+    --- PASS: TestReview4245SearchUI/ru/px14/item1/oldfalse (0.13s)
+    --- PASS: TestReview4245SearchUI/ru/px14/item1/oldtrue (0.11s)
+    --- PASS: TestReview4245SearchUI/ru/px14/item2/oldfalse (0.09s)
+    --- PASS: TestReview4245SearchUI/ru/px14/item2/oldtrue (0.09s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px14/item0/oldfalse (0.13s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px14/item0/oldtrue (0.14s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px14/item1/oldfalse (0.13s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px14/item1/oldtrue (0.11s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px14/item2/oldfalse (0.09s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px14/item2/oldtrue (0.08s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px14/item0/oldfalse (0.11s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px14/item0/oldtrue (0.11s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px14/item1/oldfalse (0.11s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px14/item1/oldtrue (0.12s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px14/item2/oldfalse (0.23s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px14/item2/oldtrue (0.09s)
+    --- PASS: TestReview4245SearchUI/en/px18/item0/oldfalse (0.11s)
+    --- PASS: TestReview4245SearchUI/en/px18/item0/oldtrue (0.11s)
+    --- PASS: TestReview4245SearchUI/en/px18/item1/oldfalse (0.11s)
+    --- PASS: TestReview4245SearchUI/en/px18/item1/oldtrue (0.12s)
+    --- PASS: TestReview4245SearchUI/en/px18/item2/oldfalse (0.08s)
+    --- PASS: TestReview4245SearchUI/en/px18/item2/oldtrue (0.09s)
+    --- PASS: TestReview4245SearchUI/ru/px18/item0/oldfalse (0.10s)
+    --- PASS: TestReview4245SearchUI/ru/px18/item0/oldtrue (0.11s)
+    --- PASS: TestReview4245SearchUI/ru/px18/item1/oldfalse (0.12s)
+    --- PASS: TestReview4245SearchUI/ru/px18/item1/oldtrue (0.11s)
+    --- PASS: TestReview4245SearchUI/ru/px18/item2/oldfalse (0.08s)
+    --- PASS: TestReview4245SearchUI/ru/px18/item2/oldtrue (0.08s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px18/item0/oldfalse (0.10s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px18/item0/oldtrue (0.10s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px18/item1/oldfalse (0.10s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px18/item1/oldtrue (0.10s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px18/item2/oldfalse (0.08s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px18/item2/oldtrue (0.07s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px18/item0/oldfalse (0.14s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px18/item0/oldtrue (0.24s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px18/item1/oldfalse (0.12s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px18/item1/oldtrue (0.11s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px18/item2/oldfalse (0.08s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px18/item2/oldtrue (0.09s)
+    zz_review_module_defaults_search_compat_test.go:78: query="Поведение окон модулей" group="Где открывать модули по умолчанию" results=1 group_index=0 expected_group=true
+    zz_review_module_defaults_search_compat_test.go:104: opened module defaults on General; search cleared and section visible
+    zz_review_module_defaults_search_compat_test.go:78: query="поведение окон" group="Где открывать модули по умолчанию" results=1 group_index=0 expected_group=true
+    zz_review_module_defaults_search_compat_test.go:104: opened module defaults on General; search cleared and section visible
+    zz_review_module_defaults_search_compat_test.go:78: query="Где открывать модули по умолчанию" group="Где открывать модули по умолчанию" results=1 group_index=0 expected_group=true
+    zz_review_module_defaults_search_compat_test.go:104: opened module defaults on General; search cleared and section visible
+    zz_review_module_defaults_search_compat_test.go:78: query="Module window behavior" group="Default module location" results=1 group_index=0 expected_group=true
+    zz_review_module_defaults_search_compat_test.go:104: opened module defaults on General; search cleared and section visible
+    zz_review_module_defaults_search_compat_test.go:78: query="模块窗口行为" group="模块默认打开位置" results=1 group_index=0 expected_group=true
+    zz_review_module_defaults_search_compat_test.go:104: opened module defaults on General; search cleared and section visible
+    zz_review_module_defaults_search_compat_test.go:78: query="模組視窗行為" group="模組預設開啟位置" results=1 group_index=0 expected_group=true
+    zz_review_module_defaults_search_compat_test.go:104: opened module defaults on General; search cleared and section visible
+    zz_review_module_defaults_search_compat_test.go:78: query="Поведение окон модулей" group="Где открывать модули по умолчанию" results=0 group_index=-1 expected_group=false
+    zz_review_module_defaults_search_compat_test.go:78: query="Где открывать модули по умолчанию" group="Где открывать модули по умолчанию" results=0 group_index=-1 expected_group=false
+    zz_review_module_defaults_search_compat_test.go:78: query="Поведение окон модулей" group="Где открывать модули по умолчанию" results=0 group_index=-1 expected_group=false
+    zz_review_module_defaults_search_compat_test.go:78: query="Где открывать модули по умолчанию" group="Где открывать модули по умолчанию" results=0 group_index=-1 expected_group=false
+--- PASS: TestModuleDefaultsLocalizedSearchCompatibility (0.51s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/old-RU (0.06s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/short-old-RU (0.06s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/new-RU (0.06s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/old-EN (0.06s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/old-zh-CN (0.05s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/old-zh-TW (0.06s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/no-opener-old-RU (0.04s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/no-opener-active-RU (0.04s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/terminal-only-old-RU (0.04s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/terminal-only-active-RU (0.04s)
+=== RUN   TestReviewOMPSettingsAliasMatrix
+=== RUN   TestReviewOMPSettingsAliasMatrix/en/px14
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=0 query="Module window behavior" target="Default module location" results=1 index=0 first="Default module location" opened=true row_y=375.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=0 query="Default module location" target="Default module location" results=1 index=0 first="Default module location" opened=true row_y=375.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=1 query="Group vertical tabs" target="Group tabs by server" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=1 query="Group tabs by server" target="Group tabs by server" results=1 index=0 first="Group tabs by server" opened=true row_y=500.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=2 query="Remote clipboard (OSC 52)" target="Remote writes to the local clipboard" results=1 index=0 first="Remote writes to the local clipboard" opened=true row_y=326.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=2 query="Remote writes to the local clipboard" target="Remote writes to the local clipboard" results=1 index=0 first="Remote writes to the local clipboard" opened=true row_y=326.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=3 query="Sync now" target="Sync status" results=1 index=-1 first="Trusted host keys" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=3 query="Sync status" target="Sync status" results=2 index=0 first="Sync status" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=4 query="Show SFTP panel by default" target="Open the file panel in new workspaces" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=4 query="Open the file panel in new workspaces" target="Open the file panel in new workspaces" results=1 index=0 first="Open the file panel in new workspaces" opened=true row_y=165.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=5 query="Preview size limit" target="Preview size limit (MB)" results=1 index=0 first="Preview size limit (MB)" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=5 query="Preview size limit (MB)" target="Preview size limit (MB)" results=1 index=0 first="Preview size limit (MB)" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=6 query="Local transfer folder" target="Allowed local folder and subfolders" results=2 index=1 first="Local folders for stdio transfers" opened=true row_y=273.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=6 query="Allowed local folder and subfolders" target="Allowed local folder and subfolders" results=1 index=0 first="Allowed local folder and subfolders" opened=true row_y=273.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=7 query="Terminal context" target="Terminal lines automatically included in Ask" results=1 index=0 first="Terminal lines automatically included in Ask" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=7 query="Terminal lines automatically included in Ask" target="Terminal lines automatically included in Ask" results=1 index=0 first="Terminal lines automatically included in Ask" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=8 query="Connection limit" target="Connection limit" results=2 index=0 first="Connection limit" opened=true row_y=354.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=8 query="Connection limit" target="Connection limit" results=2 index=0 first="Connection limit" opened=true row_y=354.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=0 query="Observe" target="HTTP access level" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=1 query="Ask" target="HTTP access level" results=10 index=-1 first="Logo color" opened=false
+    zz_review_omp_alias_matrix_test.go:145: ALIAS kind=current-mode-row item=0 query="HTTP access level" target="HTTP access level" results=2 index=0 first="HTTP access level" opened=true row_y=185.0 view=139.0..579.0
+=== RUN   TestReviewOMPSettingsAliasMatrix/ru/px14
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=0 query="Поведение окон модулей" target="Где открывать модули по умолчанию" results=1 index=0 first="Где открывать модули по умолчанию" opened=true row_y=375.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=0 query="Где открывать модули по умолчанию" target="Где открывать модули по умолчанию" results=1 index=0 first="Где открывать модули по умолчанию" opened=true row_y=375.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=1 query="Группировать вертикальные вкладки" target="Группировать вкладки по серверу" results=1 index=0 first="Группировать вкладки по серверу" opened=true row_y=500.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=1 query="Группировать вкладки по серверу" target="Группировать вкладки по серверу" results=1 index=0 first="Группировать вкладки по серверу" opened=true row_y=500.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=2 query="Удалённый буфер обмена (OSC 52)" target="Запись в локальный буфер обмена с удалённого хоста" results=1 index=0 first="Запись в локальный буфер обмена с удалённого хоста" opened=true row_y=301.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=2 query="Запись в локальный буфер обмена с удалённого хоста" target="Запись в локальный буфер обмена с удалённого хоста" results=1 index=0 first="Запись в локальный буфер обмена с удалённого хоста" opened=true row_y=301.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=3 query="Синхронизировать сейчас" target="Состояние синхронизации" results=1 index=0 first="Состояние синхронизации" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=3 query="Состояние синхронизации" target="Состояние синхронизации" results=1 index=0 first="Состояние синхронизации" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=4 query="По умолчанию показывать панель SFTP" target="Открывать файловую панель в новых рабочих областях" results=1 index=0 first="Открывать файловую панель в новых рабочих областях" opened=true row_y=165.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=4 query="Открывать файловую панель в новых рабочих областях" target="Открывать файловую панель в новых рабочих областях" results=1 index=0 first="Открывать файловую панель в новых рабочих областях" opened=true row_y=165.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=5 query="Предельный размер файла для предпросмотра" target="Ограничение размера для предпросмотра (МБ)" results=1 index=0 first="Ограничение размера для предпросмотра (МБ)" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=5 query="Ограничение размера для предпросмотра (МБ)" target="Ограничение размера для предпросмотра (МБ)" results=1 index=0 first="Ограничение размера для предпросмотра (МБ)" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=6 query="Локальная папка для передачи файлов" target="Разрешённая локальная папка и её подпапки" results=1 index=0 first="Разрешённая локальная папка и её подпапки" opened=true row_y=273.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=6 query="Разрешённая локальная папка и её подпапки" target="Разрешённая локальная папка и её подпапки" results=1 index=0 first="Разрешённая локальная папка и её подпапки" opened=true row_y=273.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=7 query="Контекст терминала" target="Строки терминала, автоматически добавляемые в Ask" results=1 index=0 first="Строки терминала, автоматически добавляемые в Ask" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=7 query="Строки терминала, автоматически добавляемые в Ask" target="Строки терминала, автоматически добавляемые в Ask" results=1 index=0 first="Строки терминала, автоматически добавляемые в Ask" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=8 query="Лимит подключений" target="Лимит подключений" results=1 index=0 first="Лимит подключений" opened=true row_y=399.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=8 query="Лимит подключений" target="Лимит подключений" results=1 index=0 first="Лимит подключений" opened=true row_y=399.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=0 query="Наблюдение" target="Уровень доступа по HTTP" results=1 index=0 first="Уровень доступа по HTTP" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=1 query="Запрашивать" target="Уровень доступа по HTTP" results=8 index=6 first="Запрашивать подтверждение перед вставкой нескольких строк" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:145: ALIAS kind=current-mode-row item=0 query="Уровень доступа по HTTP" target="Уровень доступа по HTTP" results=2 index=0 first="Уровень доступа по HTTP" opened=true row_y=185.0 view=139.0..579.0
+=== RUN   TestReviewOMPSettingsAliasMatrix/zh-CN/px14
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=0 query="模块窗口行为" target="模块默认打开位置" results=1 index=0 first="模块默认打开位置" opened=true row_y=375.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=0 query="模块默认打开位置" target="模块默认打开位置" results=1 index=0 first="模块默认打开位置" opened=true row_y=375.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=1 query="支持垂直聚合" target="按服务器分组" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=1 query="按服务器分组" target="按服务器分组" results=1 index=0 first="按服务器分组" opened=true row_y=500.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=2 query="远端剪贴板 (OSC 52)" target="远端写入本机剪贴板" results=1 index=0 first="远端写入本机剪贴板" opened=true row_y=346.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=2 query="远端写入本机剪贴板" target="远端写入本机剪贴板" results=1 index=0 first="远端写入本机剪贴板" opened=true row_y=346.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=3 query="立即同步" target="同步状态" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=3 query="同步状态" target="同步状态" results=1 index=0 first="同步状态" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=4 query="默认显示SFTP面板" target="新工作区默认展开文件面板" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=4 query="新工作区默认展开文件面板" target="新工作区默认展开文件面板" results=1 index=0 first="新工作区默认展开文件面板" opened=true row_y=165.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=5 query="文件预览上限" target="预览大小上限（MB）" results=1 index=0 first="预览大小上限（MB）" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=5 query="预览大小上限（MB）" target="预览大小上限（MB）" results=1 index=0 first="预览大小上限（MB）" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=6 query="本机传输目录" target="允许访问的本机目录及子目录" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=6 query="允许访问的本机目录及子目录" target="允许访问的本机目录及子目录" results=1 index=0 first="允许访问的本机目录及子目录" opened=true row_y=273.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=7 query="终端上下文" target="Ask 自动附带的终端行数" results=1 index=0 first="Ask 自动附带的终端行数" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=7 query="Ask 自动附带的终端行数" target="Ask 自动附带的终端行数" results=1 index=0 first="Ask 自动附带的终端行数" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=8 query="主机数量上限" target="每次提问的连接上限" results=1 index=0 first="每次提问的连接上限" opened=true row_y=316.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=8 query="每次提问的连接上限" target="每次提问的连接上限" results=1 index=0 first="每次提问的连接上限" opened=true row_y=316.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=0 query="观察" target="HTTP 访问级别" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=1 query="询问" target="HTTP 访问级别" results=3 index=-1 first="未指定用户名时询问" opened=false
+    zz_review_omp_alias_matrix_test.go:145: ALIAS kind=current-mode-row item=0 query="HTTP 访问级别" target="HTTP 访问级别" results=1 index=0 first="HTTP 访问级别" opened=true row_y=185.0 view=139.0..579.0
+=== RUN   TestReviewOMPSettingsAliasMatrix/zh-TW/px14
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=0 query="模組視窗行為" target="模組預設開啟位置" results=1 index=0 first="模組預設開啟位置" opened=true row_y=375.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=0 query="模組預設開啟位置" target="模組預設開啟位置" results=1 index=0 first="模組預設開啟位置" opened=true row_y=375.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=1 query="支援垂直聚合" target="按伺服器群組" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=1 query="按伺服器群組" target="按伺服器群組" results=1 index=0 first="按伺服器群組" opened=true row_y=500.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=2 query="遠端剪貼簿 (OSC 52)" target="遠端寫入本機剪貼簿" results=1 index=0 first="遠端寫入本機剪貼簿" opened=true row_y=346.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=2 query="遠端寫入本機剪貼簿" target="遠端寫入本機剪貼簿" results=1 index=0 first="遠端寫入本機剪貼簿" opened=true row_y=346.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=3 query="立即同步" target="同步狀態" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=3 query="同步狀態" target="同步狀態" results=1 index=0 first="同步狀態" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=4 query="預設顯示SFTP面板" target="新工作區預設展開檔案面板" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=4 query="新工作區預設展開檔案面板" target="新工作區預設展開檔案面板" results=1 index=0 first="新工作區預設展開檔案面板" opened=true row_y=165.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=5 query="檔案預覽上限" target="預覽大小上限（MB）" results=1 index=0 first="預覽大小上限（MB）" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=5 query="預覽大小上限（MB）" target="預覽大小上限（MB）" results=1 index=0 first="預覽大小上限（MB）" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=6 query="本機傳輸目錄" target="允許存取的本機目錄及子目錄" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=6 query="允許存取的本機目錄及子目錄" target="允許存取的本機目錄及子目錄" results=1 index=0 first="允許存取的本機目錄及子目錄" opened=true row_y=273.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=7 query="終端機上下文" target="Ask 自動附帶的終端機行數" results=1 index=0 first="Ask 自動附帶的終端機行數" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=7 query="Ask 自動附帶的終端機行數" target="Ask 自動附帶的終端機行數" results=1 index=0 first="Ask 自動附帶的終端機行數" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=8 query="主機數量上限" target="每次提問的連線上限" results=1 index=0 first="每次提問的連線上限" opened=true row_y=316.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=8 query="每次提問的連線上限" target="每次提問的連線上限" results=1 index=0 first="每次提問的連線上限" opened=true row_y=316.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=0 query="觀察" target="HTTP 存取級別" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=1 query="詢問" target="HTTP 存取級別" results=3 index=-1 first="未指定使用者名稱時詢問" opened=false
+    zz_review_omp_alias_matrix_test.go:145: ALIAS kind=current-mode-row item=0 query="HTTP 存取級別" target="HTTP 存取級別" results=1 index=0 first="HTTP 存取級別" opened=true row_y=185.0 view=139.0..579.0
+=== RUN   TestReviewOMPSettingsAliasMatrix/en/px18
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=0 query="Module window behavior" target="Default module location" results=1 index=0 first="Default module location" opened=true row_y=366.6 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=0 query="Default module location" target="Default module location" results=1 index=0 first="Default module location" opened=true row_y=366.6 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=1 query="Group vertical tabs" target="Group tabs by server" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=1 query="Group tabs by server" target="Group tabs by server" results=1 index=0 first="Group tabs by server" opened=true row_y=500.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=2 query="Remote clipboard (OSC 52)" target="Remote writes to the local clipboard" results=1 index=0 first="Remote writes to the local clipboard" opened=true row_y=307.3 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=2 query="Remote writes to the local clipboard" target="Remote writes to the local clipboard" results=1 index=0 first="Remote writes to the local clipboard" opened=true row_y=307.3 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=3 query="Sync now" target="Sync status" results=1 index=-1 first="Trusted host keys" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=3 query="Sync status" target="Sync status" results=2 index=0 first="Sync status" opened=true row_y=185.3 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=4 query="Show SFTP panel by default" target="Open the file panel in new workspaces" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=4 query="Open the file panel in new workspaces" target="Open the file panel in new workspaces" results=1 index=0 first="Open the file panel in new workspaces" opened=true row_y=165.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=5 query="Preview size limit" target="Preview size limit (MB)" results=1 index=0 first="Preview size limit (MB)" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=5 query="Preview size limit (MB)" target="Preview size limit (MB)" results=1 index=0 first="Preview size limit (MB)" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=6 query="Local transfer folder" target="Allowed local folder and subfolders" results=2 index=1 first="Local folders for stdio transfers" opened=true row_y=265.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=6 query="Allowed local folder and subfolders" target="Allowed local folder and subfolders" results=1 index=0 first="Allowed local folder and subfolders" opened=true row_y=265.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=7 query="Terminal context" target="Terminal lines automatically included in Ask" results=1 index=0 first="Terminal lines automatically included in Ask" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=7 query="Terminal lines automatically included in Ask" target="Terminal lines automatically included in Ask" results=1 index=0 first="Terminal lines automatically included in Ask" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=8 query="Connection limit" target="Connection limit" results=2 index=0 first="Connection limit" opened=true row_y=389.9 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=8 query="Connection limit" target="Connection limit" results=2 index=0 first="Connection limit" opened=true row_y=389.9 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=0 query="Observe" target="HTTP access level" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=1 query="Ask" target="HTTP access level" results=10 index=-1 first="Logo color" opened=false
+    zz_review_omp_alias_matrix_test.go:145: ALIAS kind=current-mode-row item=0 query="HTTP access level" target="HTTP access level" results=2 index=0 first="HTTP access level" opened=true row_y=185.4 view=139.0..579.0
+=== RUN   TestReviewOMPSettingsAliasMatrix/ru/px18
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=0 query="Поведение окон модулей" target="Где открывать модули по умолчанию" results=1 index=0 first="Где открывать модули по умолчанию" opened=true row_y=367.3 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=0 query="Где открывать модули по умолчанию" target="Где открывать модули по умолчанию" results=1 index=0 first="Где открывать модули по умолчанию" opened=true row_y=367.3 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=1 query="Группировать вертикальные вкладки" target="Группировать вкладки по серверу" results=1 index=0 first="Группировать вкладки по серверу" opened=true row_y=500.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=1 query="Группировать вкладки по серверу" target="Группировать вкладки по серверу" results=1 index=0 first="Группировать вкладки по серверу" opened=true row_y=500.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=2 query="Удалённый буфер обмена (OSC 52)" target="Запись в локальный буфер обмена с удалённого хоста" results=1 index=0 first="Запись в локальный буфер обмена с удалённого хоста" opened=true row_y=233.1 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=2 query="Запись в локальный буфер обмена с удалённого хоста" target="Запись в локальный буфер обмена с удалённого хоста" results=1 index=0 first="Запись в локальный буфер обмена с удалённого хоста" opened=true row_y=233.1 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=3 query="Синхронизировать сейчас" target="Состояние синхронизации" results=1 index=0 first="Состояние синхронизации" opened=true row_y=184.6 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=3 query="Состояние синхронизации" target="Состояние синхронизации" results=1 index=0 first="Состояние синхронизации" opened=true row_y=184.6 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=4 query="По умолчанию показывать панель SFTP" target="Открывать файловую панель в новых рабочих областях" results=1 index=0 first="Открывать файловую панель в новых рабочих областях" opened=true row_y=165.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=4 query="Открывать файловую панель в новых рабочих областях" target="Открывать файловую панель в новых рабочих областях" results=1 index=0 first="Открывать файловую панель в новых рабочих областях" opened=true row_y=165.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=5 query="Предельный размер файла для предпросмотра" target="Ограничение размера для предпросмотра (МБ)" results=1 index=0 first="Ограничение размера для предпросмотра (МБ)" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=5 query="Ограничение размера для предпросмотра (МБ)" target="Ограничение размера для предпросмотра (МБ)" results=1 index=0 first="Ограничение размера для предпросмотра (МБ)" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=6 query="Локальная папка для передачи файлов" target="Разрешённая локальная папка и её подпапки" results=1 index=0 first="Разрешённая локальная папка и её подпапки" opened=true row_y=265.4 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=6 query="Разрешённая локальная папка и её подпапки" target="Разрешённая локальная папка и её подпапки" results=1 index=0 first="Разрешённая локальная папка и её подпапки" opened=true row_y=265.4 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=7 query="Контекст терминала" target="Строки терминала, автоматически добавляемые в Ask" results=1 index=0 first="Строки терминала, автоматически добавляемые в Ask" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=7 query="Строки терминала, автоматически добавляемые в Ask" target="Строки терминала, автоматически добавляемые в Ask" results=1 index=0 first="Строки терминала, автоматически добавляемые в Ask" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=8 query="Лимит подключений" target="Лимит подключений" results=1 index=0 first="Лимит подключений" opened=true row_y=399.3 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=8 query="Лимит подключений" target="Лимит подключений" results=1 index=0 first="Лимит подключений" opened=true row_y=399.3 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=0 query="Наблюдение" target="Уровень доступа по HTTP" results=1 index=0 first="Уровень доступа по HTTP" opened=true row_y=185.4 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=1 query="Запрашивать" target="Уровень доступа по HTTP" results=8 index=6 first="Запрашивать подтверждение перед вставкой нескольких строк" opened=true row_y=185.4 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:145: ALIAS kind=current-mode-row item=0 query="Уровень доступа по HTTP" target="Уровень доступа по HTTP" results=2 index=0 first="Уровень доступа по HTTP" opened=true row_y=185.4 view=139.0..579.0
+=== RUN   TestReviewOMPSettingsAliasMatrix/zh-CN/px18
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=0 query="模块窗口行为" target="模块默认打开位置" results=1 index=0 first="模块默认打开位置" opened=true row_y=366.7 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=0 query="模块默认打开位置" target="模块默认打开位置" results=1 index=0 first="模块默认打开位置" opened=true row_y=366.7 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=1 query="支持垂直聚合" target="按服务器分组" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=1 query="按服务器分组" target="按服务器分组" results=1 index=0 first="按服务器分组" opened=true row_y=500.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=2 query="远端剪贴板 (OSC 52)" target="远端写入本机剪贴板" results=1 index=0 first="远端写入本机剪贴板" opened=true row_y=338.9 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=2 query="远端写入本机剪贴板" target="远端写入本机剪贴板" results=1 index=0 first="远端写入本机剪贴板" opened=true row_y=338.9 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=3 query="立即同步" target="同步状态" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=3 query="同步状态" target="同步状态" results=1 index=0 first="同步状态" opened=true row_y=185.4 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=4 query="默认显示SFTP面板" target="新工作区默认展开文件面板" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=4 query="新工作区默认展开文件面板" target="新工作区默认展开文件面板" results=1 index=0 first="新工作区默认展开文件面板" opened=true row_y=165.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=5 query="文件预览上限" target="预览大小上限（MB）" results=1 index=0 first="预览大小上限（MB）" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=5 query="预览大小上限（MB）" target="预览大小上限（MB）" results=1 index=0 first="预览大小上限（MB）" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=6 query="本机传输目录" target="允许访问的本机目录及子目录" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=6 query="允许访问的本机目录及子目录" target="允许访问的本机目录及子目录" results=1 index=0 first="允许访问的本机目录及子目录" opened=true row_y=265.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=7 query="终端上下文" target="Ask 自动附带的终端行数" results=1 index=0 first="Ask 自动附带的终端行数" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=7 query="Ask 自动附带的终端行数" target="Ask 自动附带的终端行数" results=1 index=0 first="Ask 自动附带的终端行数" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=8 query="主机数量上限" target="每次提问的连接上限" results=1 index=0 first="每次提问的连接上限" opened=true row_y=345.9 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=8 query="每次提问的连接上限" target="每次提问的连接上限" results=1 index=0 first="每次提问的连接上限" opened=true row_y=345.9 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=0 query="观察" target="HTTP 访问级别" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=1 query="询问" target="HTTP 访问级别" results=3 index=-1 first="未指定用户名时询问" opened=false
+    zz_review_omp_alias_matrix_test.go:145: ALIAS kind=current-mode-row item=0 query="HTTP 访问级别" target="HTTP 访问级别" results=1 index=0 first="HTTP 访问级别" opened=true row_y=185.4 view=139.0..579.0
+=== RUN   TestReviewOMPSettingsAliasMatrix/zh-TW/px18
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=0 query="模組視窗行為" target="模組預設開啟位置" results=1 index=0 first="模組預設開啟位置" opened=true row_y=366.7 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=0 query="模組預設開啟位置" target="模組預設開啟位置" results=1 index=0 first="模組預設開啟位置" opened=true row_y=366.7 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=1 query="支援垂直聚合" target="按伺服器群組" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=1 query="按伺服器群組" target="按伺服器群組" results=1 index=0 first="按伺服器群組" opened=true row_y=500.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=2 query="遠端剪貼簿 (OSC 52)" target="遠端寫入本機剪貼簿" results=1 index=0 first="遠端寫入本機剪貼簿" opened=true row_y=338.3 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=2 query="遠端寫入本機剪貼簿" target="遠端寫入本機剪貼簿" results=1 index=0 first="遠端寫入本機剪貼簿" opened=true row_y=338.3 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=3 query="立即同步" target="同步狀態" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=3 query="同步狀態" target="同步狀態" results=1 index=0 first="同步狀態" opened=true row_y=185.4 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=4 query="預設顯示SFTP面板" target="新工作區預設展開檔案面板" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=4 query="新工作區預設展開檔案面板" target="新工作區預設展開檔案面板" results=1 index=0 first="新工作區預設展開檔案面板" opened=true row_y=165.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=5 query="檔案預覽上限" target="預覽大小上限（MB）" results=1 index=0 first="預覽大小上限（MB）" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=5 query="預覽大小上限（MB）" target="預覽大小上限（MB）" results=1 index=0 first="預覽大小上限（MB）" opened=true row_y=185.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=6 query="本機傳輸目錄" target="允許存取的本機目錄及子目錄" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=6 query="允許存取的本機目錄及子目錄" target="允許存取的本機目錄及子目錄" results=1 index=0 first="允許存取的本機目錄及子目錄" opened=true row_y=265.0 view=139.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=7 query="終端機上下文" target="Ask 自動附帶的終端機行數" results=1 index=0 first="Ask 自動附帶的終端機行數" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=7 query="Ask 自動附帶的終端機行數" target="Ask 自動附帶的終端機行數" results=1 index=0 first="Ask 自動附帶的終端機行數" opened=true row_y=213.0 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:139: ALIAS kind=old item=8 query="主機數量上限" target="每次提問的連線上限" results=1 index=0 first="每次提問的連線上限" opened=true row_y=345.9 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:140: ALIAS kind=current item=8 query="每次提問的連線上限" target="每次提問的連線上限" results=1 index=0 first="每次提問的連線上限" opened=true row_y=345.9 view=187.0..579.0
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=0 query="觀察" target="HTTP 存取級別" results=0 index=-1 first="" opened=false
+    zz_review_omp_alias_matrix_test.go:143: ALIAS kind=old-mode item=1 query="詢問" target="HTTP 存取級別" results=3 index=-1 first="未指定使用者名稱時詢問" opened=false
+    zz_review_omp_alias_matrix_test.go:145: ALIAS kind=current-mode-row item=0 query="HTTP 存取級別" target="HTTP 存取級別" results=1 index=0 first="HTTP 存取級別" opened=true row_y=185.4 view=139.0..579.0
+--- PASS: TestReviewOMPSettingsAliasMatrix (4.56s)
+    --- PASS: TestReviewOMPSettingsAliasMatrix/en/px14 (0.51s)
+    --- PASS: TestReviewOMPSettingsAliasMatrix/ru/px14 (0.65s)
+    --- PASS: TestReviewOMPSettingsAliasMatrix/zh-CN/px14 (0.54s)
+    --- PASS: TestReviewOMPSettingsAliasMatrix/zh-TW/px14 (0.53s)
+    --- PASS: TestReviewOMPSettingsAliasMatrix/en/px18 (0.57s)
+    --- PASS: TestReviewOMPSettingsAliasMatrix/ru/px18 (0.66s)
+    --- PASS: TestReviewOMPSettingsAliasMatrix/zh-CN/px18 (0.57s)
+    --- PASS: TestReviewOMPSettingsAliasMatrix/zh-TW/px18 (0.53s)
+=== RUN   TestReviewOMPSettingsMCPAliasesHints
+    zz_review_omp_alias_matrix_test.go:194: HTTP mode=0 hint="Подтверждайте остальные действия на панели ИИ." stdio-hint="Разрешены только команды с низким уровнем риска." HTTP-alias=true stdio-alias=false
+    zz_review_omp_alias_matrix_test.go:194: HTTP mode=1 hint="" stdio-hint="" HTTP-alias=true stdio-alias=false
+    zz_review_omp_alias_matrix_test.go:194: HTTP mode=3 hint="" stdio-hint="" HTTP-alias=true stdio-alias=false
+    zz_review_omp_alias_matrix_test.go:227: HTTP live mode=0 target_count=1 want_hint="Подтверждайте остальные действия на панели ИИ.", service_disabled=true
+    zz_review_omp_alias_matrix_test.go:227: HTTP live mode=1 target_count=1 want_hint="", service_disabled=true
+    zz_review_omp_alias_matrix_test.go:227: HTTP live mode=3 target_count=1 want_hint="", service_disabled=true
+    zz_review_omp_alias_matrix_test.go:227: HTTP live mode=0 target_count=1 want_hint="Подтверждайте остальные действия на панели ИИ.", service_disabled=true
+--- PASS: TestReviewOMPSettingsMCPAliasesHints (0.05s)
+PASS
+ok  	motty/internal/workbench	18.800s

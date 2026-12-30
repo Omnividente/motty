@@ -1,0 +1,2 @@
+FAIL	motty/internal/workbench [build failed]
+FAIL

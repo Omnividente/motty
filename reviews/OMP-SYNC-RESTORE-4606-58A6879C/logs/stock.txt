@@ -1,0 +1,7 @@
+--- PASS: TestAISettingsSaveFailureKeepsWorkers (0.01s)
+--- PASS: TestBackupAutoSyncSwitchDisabledUntilSyncConfigured (0.02s)
+--- PASS: TestSyncRunningShowsProgressOnSettingsPage (0.01s)
+--- PASS: TestSyncRestoreFailureFollowsLanguage (0.00s)
+--- PASS: TestSyncRestoreShowsApplyFailureOnSettingsPage (0.00s)
+    --- PASS: TestSyncRestoreShowsApplyFailureOnSettingsPage/unsupported_backup (0.00s)
+--- PASS: TestSyncTargetChangeCancelsOldWindowWorkAndRejectsOldProgress (0.01s)

@@ -1,0 +1,29 @@
+Source SHA-256: 1bf8586cfc6573f881304fe48e5979050208d3df0ab2553e4feccf903bbd4217
+Exit: 0
+Selected original lines in source order; not the complete log.
+
+=== RUN   TestAISettingsHintsFollowLiveValues
+--- PASS: TestAISettingsHintsFollowLiveValues (0.10s)
+=== RUN   TestSettingsCategoriesWithSubPagesShowOneAtATime
+--- PASS: TestSettingsCategoriesWithSubPagesShowOneAtATime (0.11s)
+=== RUN   TestReviewRUSettingsTerminologyUI
+=== RUN   TestReviewRUSettingsTerminologyUI/context/0
+    zz_review_ru_terms_ui_test.go:73: mode="Вопрос" selector="Только режим «Вопрос»" context_lines=0 label="Сколько строк терминала автоматически добавлять в режиме «Вопрос»" painted=true hint_painted=true
+=== RUN   TestReviewRUSettingsTerminologyUI/context/60
+    zz_review_ru_terms_ui_test.go:73: mode="Вопрос" selector="Только режим «Вопрос»" context_lines=60 label="Сколько строк терминала автоматически добавлять в режиме «Вопрос»" painted=true hint_painted=false
+=== RUN   TestReviewRUSettingsTerminologyUI/vault/empty
+    zz_review_ru_terms_ui_test.go:134: kind=empty count=0 text="Хранилище пусто" painted=true
+=== RUN   TestReviewRUSettingsTerminologyUI/vault/token
+    zz_review_ru_terms_ui_test.go:134: kind=token count=1 text="Записей в хранилище: 1" painted=true
+=== RUN   TestReviewRUSettingsTerminologyUI/vault/password+token
+    zz_review_ru_terms_ui_test.go:134: kind=password+token count=2 text="Записей в хранилище: 2" painted=true
+=== RUN   TestReviewRUSettingsTerminologyUI/vault/tombstone
+    zz_review_ru_terms_ui_test.go:134: kind=tombstone count=0 text="Хранилище пусто" painted=true
+--- PASS: TestReviewRUSettingsTerminologyUI (0.42s)
+    --- PASS: TestReviewRUSettingsTerminologyUI/context/0 (0.09s)
+    --- PASS: TestReviewRUSettingsTerminologyUI/context/60 (0.08s)
+    --- PASS: TestReviewRUSettingsTerminologyUI/vault/empty (0.06s)
+    --- PASS: TestReviewRUSettingsTerminologyUI/vault/token (0.06s)
+    --- PASS: TestReviewRUSettingsTerminologyUI/vault/password+token (0.06s)
+    --- PASS: TestReviewRUSettingsTerminologyUI/vault/tombstone (0.06s)
+PASS

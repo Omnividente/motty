@@ -1,0 +1,3 @@
+--- PASS: TestAISettingsHintsFollowLiveValues (0.09s)
+PASS
+ok  	motty/internal/workbench	0.108s

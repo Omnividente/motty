@@ -1,0 +1,37 @@
+Source SHA-256: afab36263f90bc57c7289e6527566791b903945ff620d6a43e7aab9fa69a9ddf
+Exit: 0
+Selected original lines in source order; not the complete log.
+
+--- PASS: TestAISettingsCatalogIsCompleteInBothLanguages (0.00s)
+--- PASS: TestEveryLanguageFillsEveryMessage (0.00s)
+--- PASS: TestTraditionalCatalogIsTranslated (0.00s)
+--- PASS: TestTraditionalCatalogHasNoSimplifiedCharacters (0.00s)
+--- PASS: TestChineseVariantFollowsScriptThenRegion (0.00s)
+--- PASS: TestChineseCatalogIsTranslated (0.00s)
+--- PASS: TestChineseCatalogsAvoidMiddleDotSeparator (0.00s)
+--- PASS: TestMenuGutterDateIsTranslated (0.00s)
+--- PASS: TestSessionLogUserClosedUsesNaturalChinese (0.00s)
+--- PASS: TestRussianCatalog (0.00s)
+--- PASS: TestRussianWebMCPWarnings (0.00s)
+--- PASS: TestRussianNavigationLabels (0.00s)
+--- PASS: TestToolsCatalogIsCompleteInBothLanguages (0.00s)
+--- PASS: TestDesktopCatalogIsCompleteInBothLanguages (0.00s)
+=== RUN   TestReviewRUSettingsTerminologyCatalog
+=== RUN   TestReviewRUSettingsTerminologyCatalog/Ask-mode-name
+    zz_review_ru_terms_catalog_test.go:11: mode="Вопрос" selector="Только режим «Вопрос»" label="Сколько строк терминала автоматически добавлять в режиме «Вопрос»"
+=== RUN   TestReviewRUSettingsTerminologyCatalog/context-off-hint
+    zz_review_ru_terms_catalog_test.go:18: hint="Текст выбранных и упомянутых через @ сеансов по-прежнему передаётся." off="Отключено"
+=== RUN   TestReviewRUSettingsTerminologyCatalog/entry-count
+    zz_review_ru_terms_catalog_test.go:26: count=1 text="Записей в хранилище: 1"
+    zz_review_ru_terms_catalog_test.go:26: count=2 text="Записей в хранилище: 2"
+=== RUN   TestReviewRUSettingsTerminologyCatalog/empty
+    zz_review_ru_terms_catalog_test.go:33: text="Хранилище пусто"
+=== RUN   TestReviewRUSettingsTerminologyCatalog/locked
+    zz_review_ru_terms_catalog_test.go:40: text="Записей в хранилище: 2. Чтобы открыть хранилище, один раз введите мастер-пароль из предыдущей версии."
+--- PASS: TestReviewRUSettingsTerminologyCatalog (0.00s)
+    --- PASS: TestReviewRUSettingsTerminologyCatalog/Ask-mode-name (0.00s)
+    --- PASS: TestReviewRUSettingsTerminologyCatalog/context-off-hint (0.00s)
+    --- PASS: TestReviewRUSettingsTerminologyCatalog/entry-count (0.00s)
+    --- PASS: TestReviewRUSettingsTerminologyCatalog/empty (0.00s)
+    --- PASS: TestReviewRUSettingsTerminologyCatalog/locked (0.00s)
+PASS

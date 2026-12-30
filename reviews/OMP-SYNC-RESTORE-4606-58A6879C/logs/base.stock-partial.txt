@@ -1,0 +1,2 @@
+--- PASS: TestSyncRestoreShowsApplyFailureOnSettingsPage (0.02s)
+    --- PASS: TestSyncRestoreShowsApplyFailureOnSettingsPage/partial_restore (0.02s)

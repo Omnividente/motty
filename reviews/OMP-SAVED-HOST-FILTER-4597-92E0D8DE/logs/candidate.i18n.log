@@ -1,0 +1,18 @@
+# Sanitized excerpt of fresh synthetic source test; 16 selected lines of 30.
+# Original log bytes: 1457; SHA-256: dc448794e6412e41b557aa8ce380b553ee4d17ee99da7dc52d6b5a3c0fe9a0d1. Packet manifest covers this excerpt.
+--- PASS: TestAISettingsCatalogIsCompleteInBothLanguages (0.00s)
+--- PASS: TestEveryLanguageFillsEveryMessage (0.00s)
+--- PASS: TestTraditionalCatalogIsTranslated (0.00s)
+--- PASS: TestTraditionalCatalogHasNoSimplifiedCharacters (0.00s)
+--- PASS: TestChineseVariantFollowsScriptThenRegion (0.00s)
+--- PASS: TestChineseCatalogIsTranslated (0.00s)
+--- PASS: TestChineseCatalogsAvoidMiddleDotSeparator (0.00s)
+--- PASS: TestMenuGutterDateIsTranslated (0.00s)
+--- PASS: TestSessionLogUserClosedUsesNaturalChinese (0.00s)
+--- PASS: TestRussianCatalog (0.00s)
+--- PASS: TestRussianWebMCPWarnings (0.00s)
+--- PASS: TestRussianNavigationLabels (0.00s)
+--- PASS: TestToolsCatalogIsCompleteInBothLanguages (0.00s)
+--- PASS: TestDesktopCatalogIsCompleteInBothLanguages (0.00s)
+PASS
+ok  	motty/internal/i18n	0.018s
