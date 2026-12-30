@@ -6,19 +6,19 @@
 
 ## Ответы на просьбы о ретесте, 30 декабря 2026 г.
 
-[Парные проверки по обращениям #4441, #4434, #4435 и #4218](reviews/RELEASE-RETEST-4441-4434-4435-4218-2026-12-30/README.md) · **READY_FOR_OMP**. Исходники релизных тегов и заявленные зависимости Viva, независимый повтор и [журналы](reviews/RELEASE-RETEST-4441-4434-4435-4218-2026-12-30/RUNS.tsv). Для готовых пакетов [отдельно зафиксированы ограничения по #4324 и #4607](reviews/RELEASE-RETEST-4441-4434-4435-4218-2026-12-30/PACKAGED-APP-GATES.md). [Дополнение по публичным ответам OMP и отдельному запуску пакета X11](handoff/RETEST-RESPONSES-2026-12-30.md) различает сообщённые результаты, собственные проверки и ещё открытые ограничения.
+[Парные проверки по обращениям #4441, #4434, #4435 и #4218](reviews/RELEASE-RETEST-4441-4434-4435-4218-2026-12-30/README.md) · **ACCEPTED (тесты исходников)**. [Подтверждение OMP, 19:18 UTC](https://github.com/Omnividente/motty/commit/540a18fd605a3dbbcb844e4671fb3479e82d1fc7#commitcomment-217958182). Исходники релизных тегов и заявленные зависимости Viva, независимый повтор и [журналы](reviews/RELEASE-RETEST-4441-4434-4435-4218-2026-12-30/RUNS.tsv). Для готовых пакетов [отдельно зафиксированы ограничения по #4324 и #4607](reviews/RELEASE-RETEST-4441-4434-4435-4218-2026-12-30/PACKAGED-APP-GATES.md). [Дополнение по публичным ответам OMP и отдельному запуску пакета X11](handoff/RETEST-RESPONSES-2026-12-30.md) различает сообщённые результаты, собственные проверки и ещё открытые ограничения.
 
 ## Текст подтверждения полного доступа после #4245, 30 декабря 2026 г.
 
-[Проверка двух подтверждений MCP](reviews/SETTINGS-CONFIRMATION-TEXT-4245/README.md) · **READY_FOR_OMP**, без патча. Четыре языка, две ревизии, обычный и крупный шрифт при 820×580.
+[Проверка двух подтверждений MCP](reviews/SETTINGS-CONFIRMATION-TEXT-4245/README.md) · **ACCEPTED (наблюдения)**, без патча. Четыре языка, две ревизии, обычный и крупный шрифт при 820×580. [Приёмка OMP, 19:21 UTC](https://github.com/Omnividente/motty/commit/2df53560fab65e7fa911e7470c238375990b6dcd#commitcomment-217958569): обрезка русского предупреждения зарегистрирована в отдельном [#4631](https://github.com/t8y2/motty/issues/4631), обращение открыто.
 
 ## Поиск прежнего названия размера предпросмотра, 30 декабря 2026 г.
 
-[Размер предпросмотра в настройках файлов](findings/SETTINGS-PREVIEW-LIMIT-RU-SEARCH-4245/README.md) · **READY_FOR_OMP**. После #4245 прежнее русское название перестало находить строку. [Патч](findings/SETTINGS-PREVIEW-LIMIT-RU-SEARCH-4245/preview-ru.patch) добавляет только поисковый синоним.
+[Размер предпросмотра в настройках файлов](findings/SETTINGS-PREVIEW-LIMIT-RU-SEARCH-4245/README.md) · **ACCEPTED**. После #4245 прежнее русское название перестало находить строку. [Патч](findings/SETTINGS-PREVIEW-LIMIT-RU-SEARCH-4245/preview-ru.patch) добавляет только поисковый синоним. [Приёмка OMP](https://github.com/Omnividente/motty/commit/540a18fd605a3dbbcb844e4671fb3479e82d1fc7#commitcomment-217958182) подтверждает этот материал; включение в официальный репозиторий или релиз не подтверждено.
 
 ## Поиск прежнего названия раздела модулей, 30 декабря 2026 г.
 
-[Русское название после #4245](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/README.md) · **ACCEPTED**. [Подтверждение OMP, 30 декабря](https://github.com/Omnividente/motty/commit/e5a7a567f2127f71fc6d3981082f839605a9b4de#commitcomment-217948829): приняты доказательство и [однострочный патч](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/module-search-ru.patch). [Исходный пакет](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/) сохранён в том виде, в котором был передан на проверку. Включение патча в upstream и релиз не подтверждены.
+[Русское название после #4245](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/README.md) · **ACCEPTED**. [Подтверждение OMP, 30 декабря](https://github.com/Omnividente/motty/commit/e5a7a567f2127f71fc6d3981082f839605a9b4de#commitcomment-217948829): приняты доказательство и [однострочный патч](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/module-search-ru.patch). [Исходный пакет](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/) сохранён в том виде, в котором был передан на проверку. Оба поисковых синонима указаны в описании [PR #4632](https://github.com/t8y2/motty/pull/4632) (открыт, head `66fd550d518d7daae61473950f80f3eefe0c136a`). Включение патча в официальный main и релиз не подтверждены.
 
 ## Что передано в пакете 84c8646 от 30 декабря 2026 г.
 
@@ -27,7 +27,7 @@
 | Материал | Что передаётся |
 |---|---|
 | [Подписи фильтра сохранённых хостов (#4597)](findings/SAVED-HOST-FILTER-COPY-4597/README.md) | READY_FOR_OMP: diff четырёх каталогов на v0.5.20, без изменения механизма фильтра. На 4ee97f0d совпадение проверено только по исходникам; перед интеграцией сверить текущий main, при необходимости перенести diff и повторить целевые тесты. |
-| [Локализация отказа при восстановлении синхронизации (#4606)](findings/SYNC-RESTORE-STATUS-LOCALE-4606/README.md) | READY_FOR_OMP. [Повтор на fd99b06a](findings/SYNC-RESTORE-STATUS-LOCALE-4606/retest-fd99b06a/README.md): текст 12/14 до, 14/14 с локальным патчем; изоляция целей A→B 5/5 до и после. Исторический пакет на d9befbd8 сохранён. Приёмки OMP или включения в upstream нет. |
+| [Локализация отказа при восстановлении синхронизации (#4606)](findings/SYNC-RESTORE-STATUS-LOCALE-4606/README.md) | READY_FOR_OMP. [Повтор на fd99b06a](findings/SYNC-RESTORE-STATUS-LOCALE-4606/retest-fd99b06a/README.md): текст 12/14 до, 14/14 с локальным патчем; изоляция целей A→B 5/5 до и после. Исторический пакет на d9befbd8 сохранён. [OMP принял только проверку изоляции позднего завершения A после перехода к B](https://github.com/Omnividente/motty/commit/540a18fd605a3dbbcb844e4671fb3479e82d1fc7#commitcomment-217958182); это не приёмка патча целиком. Включение в upstream не подтверждено. |
 | [Выбор монитора RDP (#4607)](reviews/RDP-DISPLAY-HELP-4607/README.md) | Доказательство без патча: пункт меню, подсказка и выбор монитора на синтетических дисплеях, без физической RDP-сессии. |
 | [Локализация диалога учётных данных (#4602)](reviews/CREDENTIAL-PROMPT-LOCALE-4602/README.md) | Доказательство на head 42c44f22; синтетическая форма, не вход в реальный сервис. |
 | [Отображение сведений о ключе хоста (#4535)](reviews/HOST-KEY-DISCLOSURE-4535/README.md) | Доказательство видимости строки в фазе входа, не дефект шифрования и не проверка физического подключения. |
