@@ -1,0 +1,13 @@
+diff --git a/internal/workbench/settings_search.go b/internal/workbench/settings_search.go
+index 7bfb9b90bdc872b55871714b4462e37c08e28fa7..e2accec6cd57e85fffb77243c2100f60d3f55d38 100644
+--- a/internal/workbench/settings_search.go
++++ b/internal/workbench/settings_search.go
+@@ -808,7 +808,7 @@ func (state *State) eachSettingsEntryWithAI(settings *aiSettings, add func(setti
+ 	row(settingsFiles, tools.FilesDefaultSort, "")
+ 	rowSearch(settingsFiles, m.SettingsFileRenameOnClick, "", "改名 重命名 重新命名 rename")
+ 	row(settingsFiles, tools.FilesLocalDoubleClick, tools.FilesOpenInMotty+" "+tools.FilesOpenLocally+" "+tools.FilesDoubleClickUpload)
+-	rowSearch(settingsFiles, tools.FilesPreviewLimit, tools.FilesPreviewLimitDescription, "文件预览上限 檔案預覽上限 file preview limit")
++	rowSearch(settingsFiles, tools.FilesPreviewLimit, tools.FilesPreviewLimitDescription, "文件预览上限 檔案預覽上限 file preview limit Предельный размер файла для предпросмотра")
+ 	group(settingsFiles, m.SettingsSecEditor, m.SettingsSecEditor, "")
+ 	row(settingsFiles, tools.FilesEditorTabLimit, tools.FilesEditorTabLimitDescription)
+ 	if !browserPlatform() {

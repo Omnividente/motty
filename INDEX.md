@@ -4,6 +4,10 @@
 
 [Запрос OMP](https://github.com/Omnividente/motty/commit/24607a998dd95be73e6868678c4a8ed4a4bf4e95#commitcomment-217953523) · [План проверок](STATUS.md#план-повторных-проверок-30-декабря-2026-г) · [Порядок ретеста после выпуска](handoff/PROTOCOL.md#повторная-проверка-после-выпуска-motty).
 
+## Поиск прежнего названия размера предпросмотра, 30 декабря 2026 г.
+
+[Размер предпросмотра в настройках файлов](findings/SETTINGS-PREVIEW-LIMIT-RU-SEARCH-4245/README.md) · **READY_FOR_OMP**. После #4245 прежнее русское название перестало находить строку. [Патч](findings/SETTINGS-PREVIEW-LIMIT-RU-SEARCH-4245/preview-ru.patch) добавляет только поисковый синоним.
+
 ## Поиск прежнего названия раздела модулей, 30 декабря 2026 г.
 
 [Русское название после #4245](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/README.md) · **ACCEPTED**. [Подтверждение OMP, 30 декабря](https://github.com/Omnividente/motty/commit/e5a7a567f2127f71fc6d3981082f839605a9b4de#commitcomment-217948829): приняты доказательство и [однострочный патч](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/module-search-ru.patch). [Исходный пакет](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/) сохранён в том виде, в котором был передан на проверку. Включение патча в upstream и релиз не подтверждены.

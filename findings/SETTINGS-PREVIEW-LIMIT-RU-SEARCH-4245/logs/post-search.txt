@@ -1,0 +1,101 @@
+    zz_review_4245_search_ui_test.go:74: lang=en px=14 historical=false query="Terminal lines automatically included in Ask" target="Terminal lines automatically included in Ask" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=en px=14 historical=true query="Terminal context" target="Terminal lines automatically included in Ask" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=en px=14 historical=false query="Connection limit" target="Connection limit" results=2 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=en px=14 historical=true query="Connection limit" target="Connection limit" results=2 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=en px=14 historical=false query="Preview size limit (MB)" target="Preview size limit (MB)" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=en px=14 historical=true query="Preview size limit" target="Preview size limit (MB)" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=ru px=14 historical=false query="Строки терминала, автоматически добавляемые в Ask" target="Строки терминала, автоматически добавляемые в Ask" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=ru px=14 historical=true query="Контекст терминала" target="Строки терминала, автоматически добавляемые в Ask" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=ru px=14 historical=false query="Лимит подключений" target="Лимит подключений" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=ru px=14 historical=true query="Лимит подключений" target="Лимит подключений" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=ru px=14 historical=false query="Ограничение размера для предпросмотра (МБ)" target="Ограничение размера для предпросмотра (МБ)" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=ru px=14 historical=true query="Предельный размер файла для предпросмотра" target="Ограничение размера для предпросмотра (МБ)" results=0 target_index=-1
+    zz_review_4245_search_ui_test.go:76: target absent
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=14 historical=false query="Ask 自动附带的终端行数" target="Ask 自动附带的终端行数" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=14 historical=true query="终端上下文" target="Ask 自动附带的终端行数" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=14 historical=false query="每次提问的连接上限" target="每次提问的连接上限" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=14 historical=true query="主机数量上限" target="每次提问的连接上限" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=14 historical=false query="预览大小上限（MB）" target="预览大小上限（MB）" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=14 historical=true query="文件预览上限" target="预览大小上限（MB）" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=14 historical=false query="Ask 自動附帶的終端機行數" target="Ask 自動附帶的終端機行數" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=14 historical=true query="終端機上下文" target="Ask 自動附帶的終端機行數" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=14 historical=false query="每次提問的連線上限" target="每次提問的連線上限" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=14 historical=true query="主機數量上限" target="每次提問的連線上限" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=14 historical=false query="預覽大小上限（MB）" target="預覽大小上限（MB）" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=14 historical=true query="檔案預覽上限" target="預覽大小上限（MB）" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=en px=18 historical=false query="Terminal lines automatically included in Ask" target="Terminal lines automatically included in Ask" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=en px=18 historical=true query="Terminal context" target="Terminal lines automatically included in Ask" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=en px=18 historical=false query="Connection limit" target="Connection limit" results=2 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=en px=18 historical=true query="Connection limit" target="Connection limit" results=2 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=en px=18 historical=false query="Preview size limit (MB)" target="Preview size limit (MB)" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=en px=18 historical=true query="Preview size limit" target="Preview size limit (MB)" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=ru px=18 historical=false query="Строки терминала, автоматически добавляемые в Ask" target="Строки терминала, автоматически добавляемые в Ask" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=ru px=18 historical=true query="Контекст терминала" target="Строки терминала, автоматически добавляемые в Ask" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=ru px=18 historical=false query="Лимит подключений" target="Лимит подключений" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=ru px=18 historical=true query="Лимит подключений" target="Лимит подключений" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=ru px=18 historical=false query="Ограничение размера для предпросмотра (МБ)" target="Ограничение размера для предпросмотра (МБ)" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=ru px=18 historical=true query="Предельный размер файла для предпросмотра" target="Ограничение размера для предпросмотра (МБ)" results=0 target_index=-1
+    zz_review_4245_search_ui_test.go:76: target absent
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=18 historical=false query="Ask 自动附带的终端行数" target="Ask 自动附带的终端行数" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=18 historical=true query="终端上下文" target="Ask 自动附带的终端行数" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=18 historical=false query="每次提问的连接上限" target="每次提问的连接上限" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=18 historical=true query="主机数量上限" target="每次提问的连接上限" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=18 historical=false query="预览大小上限（MB）" target="预览大小上限（MB）" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-CN px=18 historical=true query="文件预览上限" target="预览大小上限（MB）" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=18 historical=false query="Ask 自動附帶的終端機行數" target="Ask 自動附帶的終端機行數" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=18 historical=true query="終端機上下文" target="Ask 自動附帶的終端機行數" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=18 historical=false query="每次提問的連線上限" target="每次提問的連線上限" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=18 historical=true query="主機數量上限" target="每次提問的連線上限" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=18 historical=false query="預覽大小上限（MB）" target="預覽大小上限（MB）" results=1 target_index=0
+    zz_review_4245_search_ui_test.go:74: lang=zh-TW px=18 historical=true query="檔案預覽上限" target="預覽大小上限（MB）" results=1 target_index=0
+--- FAIL: TestReview4245SearchUI (2.99s)
+    --- PASS: TestReview4245SearchUI/en/px14/item0/oldfalse (0.08s)
+    --- PASS: TestReview4245SearchUI/en/px14/item0/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/en/px14/item1/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/en/px14/item1/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/en/px14/item2/oldfalse (0.05s)
+    --- PASS: TestReview4245SearchUI/en/px14/item2/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/ru/px14/item0/oldfalse (0.07s)
+    --- PASS: TestReview4245SearchUI/ru/px14/item0/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/ru/px14/item1/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/ru/px14/item1/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/ru/px14/item2/oldfalse (0.06s)
+    --- FAIL: TestReview4245SearchUI/ru/px14/item2/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px14/item0/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px14/item0/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px14/item1/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px14/item1/oldtrue (0.07s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px14/item2/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px14/item2/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px14/item0/oldfalse (0.07s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px14/item0/oldtrue (0.07s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px14/item1/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px14/item1/oldtrue (0.07s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px14/item2/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px14/item2/oldtrue (0.05s)
+    --- PASS: TestReview4245SearchUI/en/px18/item0/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/en/px18/item0/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/en/px18/item1/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/en/px18/item1/oldtrue (0.16s)
+    --- PASS: TestReview4245SearchUI/en/px18/item2/oldfalse (0.07s)
+    --- PASS: TestReview4245SearchUI/en/px18/item2/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/ru/px18/item0/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/ru/px18/item0/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/ru/px18/item1/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/ru/px18/item1/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/ru/px18/item2/oldfalse (0.05s)
+    --- FAIL: TestReview4245SearchUI/ru/px18/item2/oldtrue (0.05s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px18/item0/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px18/item0/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px18/item1/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px18/item1/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px18/item2/oldfalse (0.05s)
+    --- PASS: TestReview4245SearchUI/zh-CN/px18/item2/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px18/item0/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px18/item0/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px18/item1/oldfalse (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px18/item1/oldtrue (0.06s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px18/item2/oldfalse (0.05s)
+    --- PASS: TestReview4245SearchUI/zh-TW/px18/item2/oldtrue (0.05s)
+FAIL
+FAIL
