@@ -1,0 +1,38 @@
+=== RUN   TestModuleDefaultsLocalizedSearchCompatibility
+=== RUN   TestModuleDefaultsLocalizedSearchCompatibility/old-RU
+    module_defaults_search_compat_test.go:78: query="Поведение окон модулей" group="Где открывать модули по умолчанию" results=0 group_index=-1 expected_group=true
+    module_defaults_search_compat_test.go:80: module defaults group present=false, want true
+=== RUN   TestModuleDefaultsLocalizedSearchCompatibility/short-old-RU
+    module_defaults_search_compat_test.go:78: query="поведение окон" group="Где открывать модули по умолчанию" results=0 group_index=-1 expected_group=true
+    module_defaults_search_compat_test.go:80: module defaults group present=false, want true
+=== RUN   TestModuleDefaultsLocalizedSearchCompatibility/new-RU
+    module_defaults_search_compat_test.go:78: query="Где открывать модули по умолчанию" group="Где открывать модули по умолчанию" results=1 group_index=0 expected_group=true
+    module_defaults_search_compat_test.go:104: opened module defaults on General; search cleared and section visible
+=== RUN   TestModuleDefaultsLocalizedSearchCompatibility/old-EN
+    module_defaults_search_compat_test.go:78: query="Module window behavior" group="Default module location" results=1 group_index=0 expected_group=true
+    module_defaults_search_compat_test.go:104: opened module defaults on General; search cleared and section visible
+=== RUN   TestModuleDefaultsLocalizedSearchCompatibility/old-zh-CN
+    module_defaults_search_compat_test.go:78: query="模块窗口行为" group="模块默认打开位置" results=1 group_index=0 expected_group=true
+    module_defaults_search_compat_test.go:104: opened module defaults on General; search cleared and section visible
+=== RUN   TestModuleDefaultsLocalizedSearchCompatibility/old-zh-TW
+    module_defaults_search_compat_test.go:78: query="模組視窗行為" group="模組預設開啟位置" results=1 group_index=0 expected_group=true
+    module_defaults_search_compat_test.go:104: opened module defaults on General; search cleared and section visible
+=== RUN   TestModuleDefaultsLocalizedSearchCompatibility/no-opener-old-RU
+    module_defaults_search_compat_test.go:78: query="Поведение окон модулей" group="Где открывать модули по умолчанию" results=0 group_index=-1 expected_group=false
+=== RUN   TestModuleDefaultsLocalizedSearchCompatibility/no-opener-active-RU
+    module_defaults_search_compat_test.go:78: query="Где открывать модули по умолчанию" group="Где открывать модули по умолчанию" results=0 group_index=-1 expected_group=false
+=== RUN   TestModuleDefaultsLocalizedSearchCompatibility/terminal-only-old-RU
+    module_defaults_search_compat_test.go:78: query="Поведение окон модулей" group="Где открывать модули по умолчанию" results=0 group_index=-1 expected_group=false
+=== RUN   TestModuleDefaultsLocalizedSearchCompatibility/terminal-only-active-RU
+    module_defaults_search_compat_test.go:78: query="Где открывать модули по умолчанию" group="Где открывать модули по умолчанию" results=0 group_index=-1 expected_group=false
+--- FAIL: TestModuleDefaultsLocalizedSearchCompatibility (0.36s)
+    --- FAIL: TestModuleDefaultsLocalizedSearchCompatibility/old-RU (0.04s)
+    --- FAIL: TestModuleDefaultsLocalizedSearchCompatibility/short-old-RU (0.03s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/new-RU (0.05s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/old-EN (0.05s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/old-zh-CN (0.05s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/old-zh-TW (0.05s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/no-opener-old-RU (0.03s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/no-opener-active-RU (0.03s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/terminal-only-old-RU (0.03s)
+    --- PASS: TestModuleDefaultsLocalizedSearchCompatibility/terminal-only-active-RU (0.03s)

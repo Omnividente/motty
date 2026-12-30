@@ -1,0 +1,13 @@
+diff --git a/internal/workbench/settings_search.go b/internal/workbench/settings_search.go
+index 7bfb9b90bdc872b55871714b4462e37c08e28fa7..b105d5c100f62976a0aea80f71e3d86e42f80fcc 100644
+--- a/internal/workbench/settings_search.go
++++ b/internal/workbench/settings_search.go
+@@ -465,7 +465,7 @@ func (state *State) eachSettingsEntryWithAI(settings *aiSettings, add func(setti
+ 		add(settingsEntry{category: settingsGeneral, anchor: m.SettingsSidebar, label: m.HideAppNavigation, search: m.SettingsSidebar})
+ 		if state.options.OpenContentWindow != nil {
+ 			mw := m.ModuleWindows
+-			moduleAlias := "模块窗口行为 模組視窗行為 module window behavior separate window pop out detach floating process container docker podman 独立窗口 弹出 分离 弹窗 进程 容器 視窗 彈出 行程"
++			moduleAlias := "模块窗口行为 模組視窗行為 module window behavior поведение окон модулей separate window pop out detach floating process container docker podman 独立窗口 弹出 分离 弹窗 进程 容器 視窗 彈出 行程"
+ 			rowSearch(settingsGeneral, mw.Group, "", moduleAlias)
+ 			for mod := detachableModule(0); mod < detachableModuleCount; mod++ {
+ 				group(settingsGeneral, mw.Group, state.moduleLabel(mod), "")

@@ -1,0 +1,18 @@
+=== RUN   TestRussianSettingsSearch
+--- PASS: TestRussianSettingsSearch (0.03s)
+=== RUN   TestModuleWindowsSettingsPersistReloadResetAndSearch
+--- PASS: TestModuleWindowsSettingsPersistReloadResetAndSearch (0.04s)
+=== RUN   TestModuleWindowsSettingsHeadlessRenderAndLayout
+--- PASS: TestModuleWindowsSettingsHeadlessRenderAndLayout (0.08s)
+=== RUN   TestSettingsSearchEnterOpensTheRowsItNowFinds
+=== RUN   TestSettingsSearchEnterOpensTheRowsItNowFinds/zh-CN
+=== RUN   TestSettingsSearchEnterOpensTheRowsItNowFinds/en
+=== RUN   TestSettingsSearchEnterOpensTheRowsItNowFinds/zh-TW
+=== RUN   TestSettingsSearchEnterOpensTheRowsItNowFinds/ru
+--- PASS: TestSettingsSearchEnterOpensTheRowsItNowFinds (1.08s)
+    --- PASS: TestSettingsSearchEnterOpensTheRowsItNowFinds/zh-CN (0.22s)
+    --- PASS: TestSettingsSearchEnterOpensTheRowsItNowFinds/en (0.38s)
+    --- PASS: TestSettingsSearchEnterOpensTheRowsItNowFinds/zh-TW (0.24s)
+    --- PASS: TestSettingsSearchEnterOpensTheRowsItNowFinds/ru (0.23s)
+=== RUN   TestSettingsSearchOldLabelsAndTabMode
+--- PASS: TestSettingsSearchOldLabelsAndTabMode (0.02s)
