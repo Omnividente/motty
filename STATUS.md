@@ -1,5 +1,9 @@
 # Текущее состояние
 
+## Пакеты Linux и переключение раскладки X11, 30 декабря 2026 г.
+
+**READY_FOR_OMP (доказательство без патча).** [Проверены официальные DEB/RPM v0.5.20 и поставщики XCB-XKB](reviews/X11-XKB-4324-PACKAGE-PROVIDERS-2026-12-30/README.md). Пакеты Motty явно требуют основную XCB, но не XCB-XKB. В ALT p11, Fedora 44 и Arch проверенный основной пакет уже поставляет обе библиотеки; в Debian trixie и openSUSE Leap 16.0 XKB поставляется отдельно. Это не ретест физической ALT и не утверждение о составе конкретной установки. [Предыдущий запуск tar.gz в Xvfb](https://github.com/t8y2/motty/issues/4324#issuecomment-8231423468) остаётся отдельным свидетельством.
+
 ## Независимая проверка веток OMP, 30 декабря 2026 г.
 
 Четыре независимые проверки точных веток OMP переданы на рассмотрение по [запросу от 19:18 UTC](https://github.com/Omnividente/motty/commit/540a18fd605a3dbbcb844e4671fb3479e82d1fc7#commitcomment-217958182) и [уточнению от 19:21 UTC](https://github.com/Omnividente/motty/commit/2df53560fab65e7fa911e7470c238375990b6dcd#commitcomment-217958569). База — официальный main fd99b06a; Go 1.26.12, Linux amd64, CI-пин Viva cdacfcd1. Это новые отчёты **READY_FOR_OMP**, не подтверждение интеграции, выпуска или приёмки всех результатов.

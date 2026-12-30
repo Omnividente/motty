@@ -1,0 +1,9 @@
+source	file	bytes	sha256	blake2b_512_if_matched_to_vendor_index	url
+Motty 0.5.20	motty_0.5.20_amd64.deb	30869690	0e8c0fd92d770d9c10ceceab78c1492fa6ab4d7199a9b4e224665b539d869b4b	-	https://github.com/t8y2/motty/releases/download/v0.5.20/motty_0.5.20_amd64.deb
+Motty 0.5.20	motty-0.5.20-1.x86_64.rpm	30871512	336577a7ee06943ff09d63cef0dd331c2cdb409d8cd18a57b9f6e4c92d6eef6e	-	https://github.com/t8y2/motty/releases/download/v0.5.20/motty-0.5.20-1.x86_64.rpm
+Motty 0.5.20	SHA256SUMS	2018	f63b8060d45f2c6bf17a48cb933659ace8dcbe987caff7b11de331bfbf68fe15	-	https://github.com/t8y2/motty/releases/download/v0.5.20/SHA256SUMS
+ALT p11	libxcb-1.17.0-alt1.x86_64.rpm	197808	d648a6edc675cca9e4e7c8a41b70ab9403388e821b4bcb596f8b5e714a695d96	b4aa7abb710a9509690529d87ec780d36fbbea9745a6ba6b13a6316828349bb60d82478d265a0c975d381b59bad65da38e7f0c314ea58d9397bf9ae33e9bd48f	https://ftp.altlinux.org/pub/distributions/ALTLinux/p11/branch/x86_64/RPMS.classic/libxcb-1.17.0-alt1.x86_64.rpm
+ALT p11 2026-12-29	pkglist.classic.xz	29281132	55da185c2e17d959faaad2b1fae92dd21c0d0499b2d9a4784808c0cfae624220	1ed27e518847e676f5438b3119a4f79efb3f65c18df24202cd09792f543b5b845b7aa80d1ec9e8ee235e24bb737710061658598e2162f373a0013e65d4338a89	https://ftp.altlinux.org/pub/distributions/ALTLinux/p11/branch/x86_64/base/pkglist.classic.xz
+ALT p11 2026-12-29	release	4210	37762f93c9526e6f68dd9f8a661bb74c2555dab951f21baacc68cfa01c6748f2	-	https://ftp.altlinux.org/pub/distributions/ALTLinux/p11/branch/x86_64/base/release
+openSUSE Leap 16.0	libxcb1-1.17.0-160000.2.2.x86_64.rpm	65410	7b84570c0719d92df3ee98211d2d56610c09e610ce5b5d462a2f26bcdb78e1d0	-	https://download.opensuse.org/distribution/leap/16.0/repo/oss/x86_64/libxcb1-1.17.0-160000.2.2.x86_64.rpm
+openSUSE Leap 16.0	libxcb-xkb1-1.17.0-160000.2.2.x86_64.rpm	51534	5b98dfad15e97011812caa62dd69be7af10e5273e4bc1397cff59a414036a1e2	-	https://download.opensuse.org/distribution/leap/16.0/repo/oss/x86_64/libxcb-xkb1-1.17.0-160000.2.2.x86_64.rpm
