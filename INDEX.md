@@ -2,7 +2,7 @@
 
 ## Поиск прежнего названия раздела модулей, 30 декабря 2026 г.
 
-[Русское название после #4245](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/README.md) · **READY_FOR_OMP**. После переименования запросы «Поведение окон модулей» и «поведение окон» дают 0 результатов. Минимальный [кандидат](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/module-search-ru.patch) возвращает оба запроса к нужному разделу. В нативном тесте: 10/10 до переименования, 8/10 после, 10/10 с исправлением. Это проверка исходников main и поведения интерфейса на точных ревизиях, не дефект опубликованного v0.5.20 и не подтверждение приёмки.
+[Русское название после #4245](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/README.md) · **ACCEPTED**. [Подтверждение OMP, 30 декабря](https://github.com/Omnividente/motty/commit/e5a7a567f2127f71fc6d3981082f839605a9b4de#commitcomment-217948829): приняты доказательство и [однострочный патч](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/module-search-ru.patch). [Исходный пакет](findings/SETTINGS-MODULE-DEFAULTS-RU-SEARCH-4245/) сохранён в том виде, в котором был передан на проверку. Включение патча в upstream и релиз не подтверждены.
 
 ## Что передано в пакете 84c8646 от 30 декабря 2026 г.
 
