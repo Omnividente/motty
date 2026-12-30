@@ -1,0 +1,7 @@
+base-native.log 1
+base-wasm-build.log 0
+base-wasm-relay.log 1
+head-native.log 0
+head-wasm-build.log 0
+head-wasm-relay.log 0
+mixed-head-wasm-base-relay.log 0

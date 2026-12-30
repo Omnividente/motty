@@ -1,0 +1,8 @@
+# Public extract from archived synthetic check; 6 selected lines of 10.
+# Source SHA-256: 0a6e6d4eabe597318f4547c8e2f0724eaf4bd7c42534d9f6553be7dc95d27057. Not a new run.
+--- PASS: TestBackupAutoSyncSwitchDisabledUntilSyncConfigured (0.30s)
+--- PASS: TestSyncRunningShowsProgressOnSettingsPage (0.10s)
+--- PASS: TestSyncRestoreShowsApplyFailureOnSettingsPage (0.10s)
+    --- PASS: TestSyncRestoreShowsApplyFailureOnSettingsPage/unsupported_backup (0.10s)
+PASS
+ok  	motty/internal/workbench	0.712s

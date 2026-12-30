@@ -1,0 +1,10 @@
+# Public extract from archived synthetic check; 8 selected lines of 82.
+# Source SHA-256: 42e9f1de3b4390be9ee2a65467869a768f29f39884ee662a423fcaedfd21ad10. Not a new run.
+--- PASS: TestDesktopDualOfferFallsBackToImageOnFileError (0.08s)
+    --- PASS: TestDesktopDualOfferFallsBackToImageOnFileError/failed_fallback_clears_sentKey_for_retry (0.04s)
+--- PASS: TestDesktopDualOfferFallsBackToImageOnFileError (0.09s)
+    --- PASS: TestDesktopDualOfferFallsBackToImageOnFileError/failed_fallback_clears_sentKey_for_retry (0.03s)
+--- PASS: TestDesktopDualOfferFallsBackToImageOnFileError (0.05s)
+    --- PASS: TestDesktopDualOfferFallsBackToImageOnFileError/failed_fallback_clears_sentKey_for_retry (0.03s)
+PASS
+ok  	motty/internal/workbench	1.368s

@@ -1,0 +1,3 @@
+# Public extract from archived synthetic check; 1 selected lines of 11.
+# Source SHA-256: add3d984847c9701e0fc87871f19bb5fe1206fb33c945798034c0872f7d4fd1d. Not a new run.
+source check only: e5a3dad52d5a0d168521fb7ed84f106cca46dbe4 ... 4ee97f0d01b38bc8d8e870bc2cc0d4d62dbe89a2; status=ahead; ahead=4; behind=0

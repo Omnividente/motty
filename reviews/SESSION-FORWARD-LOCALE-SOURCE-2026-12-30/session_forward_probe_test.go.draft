@@ -1,0 +1,167 @@
+package workbench
+
+import (
+ "context"
+ "errors"
+ "net"
+ "slices"
+ "sync"
+ "sync/atomic"
+ "testing"
+ "time"
+
+ "github.com/vivaui/viva/gfx"
+ "motty/internal/i18n"
+ "motty/internal/portforward"
+ "motty/internal/sshconn"
+)
+
+// Supplemental DRAFT, not executed. The only listener is a gate callback
+// returning nil,error; no actual port is opened or dialed. A normal synthetic
+// profile and ordinary language setting may write their own temporary state.
+func TestReviewSessionForwardDisconnectLocale(t *testing.T) {
+ for _, pair := range [][2]i18n.Language{
+  {i18n.English,i18n.Russian},{i18n.Russian,i18n.English},
+ } {
+  from,to:=pair[0],pair[1]
+  t.Run(from.String()+"-to-"+to.String(),func(t *testing.T){
+   w,o:=newWorld(t)
+   o=withSystemLanguages(o,from.String())
+   o.Group=NewGroup()
+   var direct,local atomic.Int32
+   o.DialDirect=func(context.Context,string,string)(net.Conn,error){direct.Add(1);return nil,errors.New("unexpected direct dial")}
+   o.ListenLocal=func(string,string)(net.Listener,error){local.Add(1);return nil,errors.New("unexpected local listen")}
+   a:=newTestState(t,o)
+   o.WindowID=2
+   b:=newTestState(t,o)
+   a.startupReuse=false
+   b.Click(hitSettings)
+   b.selectSettingsCategory(settingsGeneral)
+   if a.language!=from || b.language!=from {t.Fatal("initial language guard")}
+
+   // Stock fake connection and scripted shell. Wake a real terminal pane;
+   // never mark the phase or live flag directly in the application State.
+   c:=connectToHost(t,a,w)
+   c.set(func(x *sshconn.Status){x.Phase=sshconn.PhaseConnected})
+   a.Wake()
+   if len(a.sessions)!=1 {t.Fatal("expected 1 synthetic session")}
+   id:=a.sessions[0].ID
+   sess:=func()*Session{ t.Helper(); s,ok:=a.sessionByIDPointer(id);if !ok{t.Fatal("session vanished")};return s }
+   waitForward(t,a,func()bool{return sess().term!=nil&&sess().term.shell!=nil})
+   c.shell(t).say("$ ")
+   waitForward(t,a,func()bool{return sess().term.live})
+   if a.activeSection!=sectionTerminal {t.Fatal("not a terminal page")}
+   if !a.canDisconnect(sess()) {t.Fatal("must be eligible for ordinary disconnect")}
+
+   gate,started,returned:=make(chan struct{}),make(chan struct{}),make(chan struct{})
+   var release sync.Once
+   unbind:=func(){release.Do(func(){close(gate)})}
+   t.Cleanup(unbind)
+   c.mu.Lock()
+   c.listen=func(_, _ string)(net.Listener,error){close(started);<-gate;defer close(returned);return nil,errors.New("synthetic canceled pending listener")}
+   c.mu.Unlock()
+
+   // Open the normal terminal toolbar menu and its session-scoped panel
+   // along the route in the upstream stock TestSessionForwardPanelScopesRulesAndReleasesListeners.
+   a.Resize(gfx.Size{Width:1600,Height:900})
+   a.Click(hitForwardMenu)
+   if !a.forwardMenu.open || a.forwardMenu.session!=id {t.Fatal("ordinary forward menu not opened")}
+   a.clickForwardMenu(hitForwardMenuSession)
+   panel:=sess().forwards
+   if panel==nil||!panel.open {t.Fatal("ordinary panel not open")}
+   scope:=sessionForwardPanelScope(sess())
+   openAdd:=func(){t.Helper();var before gfx.Canvas;a.Paint(&before,gfx.Size{Width:1600,Height:900})
+    hit,ok:=hitByID(&before,tree.ID(scope,"add"));if !ok||hit.Disabled{t.Fatal("panel Add not available")}
+    var event gfx.Canvas;event.BeginEventPass(hit.ID,gfx.ClickInfo{});a.Paint(&event,gfx.Size{Width:1600,Height:900});event.EndEventPass()
+    if a.modal!=modalNewForward||a.forwardEditor.sessionID!=id{t.Fatal("wrong add dialog scope")}
+   }
+   openAdd()
+   clickSettingsChoice(t,a,a.messages.ForwardModeRemote)
+   if a.forwardEditor.mode!=portforward.ModeRemote{t.Fatal("ModeRemote choice not applied")}
+   const label="Synthetic pending remote"
+   replaceForwardField(a,hitForwardDialogLabel,label)
+   replaceForwardField(a,hitForwardDialogLocalPort,"34567") // input only; no bind on machine
+   replaceForwardField(a,hitForwardDialogDestination,"localhost")
+   replaceForwardField(a,hitForwardDialogDestinationPort,"45678")
+   windowKeyRoutes(a,gfx.KeyEvent{Key:gfx.KeyEnter,Target:hitForwardDialogDestinationPort})
+   if a.modal!=modalNone||len(panel.rules)!=1{t.Fatalf("submit did not add one scoped rule: %q",a.forwardDialogError)}
+   select{case <-started:case <-time.After(2*time.Second):t.Fatal("injected fake listener did not block")}
+   ruleID:=panel.rules[0].ID
+   request:=panel.rules[0].sessionStart
+   if request==nil||!panel.rules[0].starting||panel.rules[0].runner!=nil{t.Fatal("expected pending synthetic remote request")}
+   toggleID:=tree.Sub(scope,tree.Name("toggle")).At(int(ruleID))
+   editID:=tree.Sub(scope,tree.Name("edit")).At(int(ruleID))
+   check:=func(stage string,language i18n.Language,detail string,starting bool){
+    t.Helper()
+    if a.language!=language||b.language!=language||a.activeSection!=sectionTerminal||
+       a.activeSessionID!=id||sess().forwards!=panel||!panel.open||
+       len(panel.rules)!=1||panel.rules[0].ID!=ruleID||panel.rules[0].Label!=label||
+       len(a.forwards)!=0||len(w.conns)!=1||direct.Load()!=0||local.Load()!=0 {
+     t.Fatalf("%s changed scope/IDs/saved forwards or attempted unexpected I/O",stage)
+    }
+    r:=&panel.rules[0]
+    if r.starting!=starting||r.runner!=nil||r.pending||(!starting&&(r.status!=forwardStoppedError||r.sessionStart!=nil||!sess().disconnected||!sess().term.ended)) {
+     t.Fatalf("%s unexpected lifecycle starting=%v pending=%v runner=%v status=%v ended=%v",stage,r.starting,r.pending,r.runner!=nil,r.status,sess().term.ended)
+    }
+    var canvas gfx.Canvas;a.Paint(&canvas,gfx.Size{Width:1600,Height:900})
+    m:=i18n.For(language)
+    toggle,ok:=hitByID(&canvas,toggleID)
+    edit,eok:=hitByID(&canvas,editID)
+    wantAction:=m.ForwardStart;if starting{wantAction=m.ForwardStop}
+    if !ok||toggle.Label!=wantAction||!eok||edit.Label!=m.ForwardEdit {t.Fatalf("%s missing/current action guard: toggle=%+v edit=%+v",stage,toggle,edit)}
+    // Use real row label and the text directly beneath it in the same row
+    // left of that row's action. Never match the status bar's ConnClosed.
+    var title,row *gfx.Text
+    for _,v:=range canvas.Texts(){
+     if v.Value==m.ForwardSessionTitle&&v.Bounds.Y<toggle.Bounds.Y&&v.Bounds.Y>toggle.Bounds.Y-110 {q:=v;title=&q}
+     if v.Value==label&&v.Bounds.X<toggle.Bounds.X&&v.Bounds.Y>=toggle.Bounds.Y-25&&v.Bounds.Y<=toggle.Bounds.Bottom(){q:=v;row=&q}
+    }
+    if title==nil||row==nil {t.Fatalf("%s missing actual panel title/row geometry",stage)}
+    var actual []string
+    for _,v:=range canvas.Texts(){
+     if v.Bounds.X>=row.Bounds.X-1&&v.Bounds.X<=row.Bounds.X+1&&v.Bounds.Y>row.Bounds.Y+1&&v.Bounds.Y<=toggle.Bounds.Bottom()+15 {
+      actual=append(actual,v.Value)
+     }
+    }
+    t.Logf("%s language=%s session=%d rule=%d title=%q action=%q expected=%q actual=%q",stage,a.language,id,ruleID,title.Value,toggle.Label,detail,actual)
+    if !slices.Contains(actual,detail){t.Errorf("%s actual row detail %q, want %q",stage,actual,detail)}
+   }
+   sw:=func(l i18n.Language){t.Helper();clickSettingsChoice(t,b,b.settingsLanguageLabel(l));if a.language!=l||b.language!=l{t.Fatal("settings choice did not update both windows")}}
+   check("starting-source",from,i18n.For(from).ForwardStarting,true)
+   sw(to)
+   check("starting-target",to,i18n.For(to).ForwardStarting,true)
+   sw(from)
+   check("starting-source-again",from,i18n.For(from).ForwardStarting,true)
+
+   // Same tab's normal disconnect action, followed by its actual confirmation.
+   workspace:=a.deck.ActiveWorkspace()
+   a.tabMenu=tabMenu{open:true,workspace:workspace}
+   a.chooseTabMenu(hitTabMenuDisconnect)
+   if a.modal!=modalSessionLink||!a.sessionLink.disconnect||a.sessionLink.session!=id{t.Fatal("ordinary disconnect did not ask for confirmation")}
+   a.Click(hitSessionLinkConfirm)
+   if a.modal!=modalNone||!sess().disconnected||!sess().term.ended||a.deck.ActiveWorkspace()!=workspace{t.Fatal("confirmation did not end same tab")}
+   check("disconnected-source",from,i18n.For(from).ForwardConnectionClosed,false)
+   request.mu.Lock();canceled:=request.canceled&&request.result==nil;request.mu.Unlock()
+   if !canceled {t.Fatal("pending start token not canceled")}
+   sw(to)
+   check("disconnected-target",to,i18n.For(to).ForwardConnectionClosed,false) // intended semantic assertion
+   // Let the already canceled request return without a real listener. Wait
+   // for the callback to return, not a purported native SSH acknowledgment.
+   unbind()
+   select{case <-returned:case <-time.After(2*time.Second):t.Fatal("fake listener callback did not return")}
+   // Explicitly exercise the canceled request delivery guard, separately from
+   // the asynchronous real callback. This is a deterministic synthetic
+   // sentinel, not an actual late server result or a worker-join assertion.
+   request.deliver(forwardStartResult{forwardID:ruleID,err:errors.New("synthetic ignored late result")})
+   if request.take()!=nil{t.Fatal("canceled token retained a delivered result")}
+   c.set(func(x *sshconn.Status){x.Phase=sshconn.PhaseClosed})
+   a.Wake()
+   check("disconnected-target-after-late-cancel",to,i18n.For(to).ForwardConnectionClosed,false)
+   sw(from)
+   check("disconnected-source-again",from,i18n.For(from).ForwardConnectionClosed,false)
+   c.mu.Lock();listens,dials,shellDials:=len(c.listenCalls),len(c.dialCalls),len(c.shellDialCalls);c.mu.Unlock()
+   if listens!=1||dials!=0||shellDials!=0||direct.Load()!=0||local.Load()!=0{t.Fatal("fake I/O guard failed")}
+   t.Logf("guard fake login=1 remote Listen calls=%d fake Dial calls=%d shell dial=%d local listen=%d direct dial=%d; no real sockets; same terminal/session/rule",listens,dials,shellDials,local.Load(),direct.Load())
+  })
+ }
+}

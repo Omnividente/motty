@@ -1,0 +1,23 @@
+# Public extract from archived synthetic check; 21 selected lines of 33.
+# Source SHA-256: 6edfaf9b61336aee22e54f82262f438d6dbc2657a469177275f0328b8c74a2d0. Not a new run.
+    subsystem_test.go:331: download 2: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+    subsystem_test.go:331: download 1: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+    subsystem_test.go:331: download 2: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+--- FAIL: TestDownloadLosesSubsystemBeforeReading (0.02s)
+    --- FAIL: TestDownloadLosesSubsystemBeforeReading/read_131072 (0.01s)
+    --- FAIL: TestDownloadLosesSubsystemBeforeReading/openfile_big.bin (0.00s)
+    subsystem_test.go:331: download 2: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+    subsystem_test.go:331: download 1: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+    subsystem_test.go:331: download 2: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+--- FAIL: TestDownloadLosesSubsystemBeforeReading (0.02s)
+    --- FAIL: TestDownloadLosesSubsystemBeforeReading/read_131072 (0.01s)
+    --- FAIL: TestDownloadLosesSubsystemBeforeReading/openfile_big.bin (0.00s)
+    subsystem_test.go:331: download 2: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+    subsystem_test.go:331: download 1: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+    subsystem_test.go:331: download 2: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+--- FAIL: TestDownloadLosesSubsystemBeforeReading (0.01s)
+    --- FAIL: TestDownloadLosesSubsystemBeforeReading/read_131072 (0.01s)
+    --- FAIL: TestDownloadLosesSubsystemBeforeReading/openfile_big.bin (0.00s)
+FAIL
+FAIL	motty/internal/sftpclient	0.054s
+FAIL

@@ -1,0 +1,48 @@
+# Public extract from archived synthetic check; 46 selected lines of 50.
+# Source SHA-256: d3a30327bddcc4559ec3e503a06925994ccc1a17a38f01fed23bd27f5bea5284. Not a new run.
+    zz_review_rdp_display_editor_test.go:98: REASON stage=before offset=399 visible=false hits=true semantic=true
+    zz_review_rdp_display_editor_test.go:98: REASON stage=before offset=598 visible=false hits=true semantic=true
+    zz_review_rdp_display_editor_test.go:129: FORM before checkpoints=7 max=1085.00 stride=199.50 view={234 85 546 399} potential-or-visible-reason=true
+    zz_review_rdp_display_editor_test.go:146: ROWS microphone={234 237 32 30} selector={234 269 32 30} fullscreenOnConnect={234 301 32 30} label="Использовать все мониторы для удалённого сеанса" value="" hint=""
+    zz_review_rdp_display_editor_test.go:187: GLYPH stage=neighbor text="Перенаправлять звук с локального микрофона" measured=405.66 room=502.00 rect={262 240 502 25} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:188: GLYPH stage=neighbor text="Открывать в полноэкранном режиме" measured=322.06 room=502.00 rect={262 304 502 25} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:208: LEGACY HELP rect={722.3379 276 16 16} onHover="В полноэкранном режиме сеанс занимает все мониторы. Сервер должен поддерживать такое количество мониторов. В macOS откройте «Системные настройки» › «Рабочий стол и Dock» и отключите «Мониторы с разными рабочими пространствами». "
+    zz_review_rdp_display_editor_test.go:303: END sessions=0 fakeDials=0 uiFont=18 monitors=1
+    zz_review_rdp_display_editor_test.go:129: FORM before checkpoints=7 max=1123.00 stride=199.50 view={234 85 546 399} potential-or-visible-reason=false
+    zz_review_rdp_display_editor_test.go:146: ROWS microphone={234 217 32 30} selector={238 268 526 32} fullscreenOnConnect={234 319 32 30} label="Монитор для полноэкранного режима" value="Текущий монитор" hint=""
+    zz_review_rdp_display_editor_test.go:187: GLYPH stage=neighbor text="Перенаправлять звук с локального микрофона" measured=405.66 room=502.00 rect={262 220 502 25} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:188: GLYPH stage=neighbor text="Открывать в полноэкранном режиме" measured=322.06 room=502.00 rect={262 322 502 25} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:217: TITLE rect={238 242 526 22} neighboring square={234 217 32 30}
+    zz_review_rdp_display_editor_test.go:219: GLYPH stage=picker-title text="Монитор для полноэкранного режима" measured=331.00 room=331.00 rect={238 242 331 22} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:224: GLYPH stage=picker-value text="Текущий монитор" measured=153.18 room=484.00 rect={249 268 484 32} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:242: POPUP option="Текущий монитор" rect={242 308 518 32} hint=""
+    zz_review_rdp_display_editor_test.go:242: POPUP option="Все мониторы" rect={242 340 518 32} hint=""
+    zz_review_rdp_display_editor_test.go:242: POPUP option="Монитор 1 (1920 × 1080)" rect={242 372 518 32} hint=""
+    zz_review_rdp_display_editor_test.go:242: POPUP option="Монитор 2 (1280 × 1024)" rect={242 404 518 32} hint=""
+    zz_review_rdp_display_editor_test.go:257: GLYPH stage=popup text="Текущий монитор" measured=153.18 room=478.00 rect={250 308 478 32} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:257: GLYPH stage=popup text="Все мониторы" measured=121.94 room=478.00 rect={250 340 478 32} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:257: GLYPH stage=popup text="Монитор 1 (1920 × 1080)" measured=204.62 room=478.00 rect={250 372 478 32} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:257: GLYPH stage=popup text="Монитор 2 (1280 × 1024)" measured=208.21 room=478.00 rect={250 404 478 32} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:271: GLYPH stage=after-selection text="Все мониторы" measured=121.94 room=484.00 rect={249 268 484 32} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:277: FORM all-selected checkpoints=7 max=1123.00 stride=199.50 view={234 85 546 399} potential-or-visible-reason=false
+    zz_review_rdp_display_editor_test.go:298: SAVED reopened=true monitorID="" all=true
+    zz_review_rdp_display_editor_test.go:303: END sessions=0 fakeDials=0 uiFont=18 monitors=2
+    zz_review_rdp_display_editor_test.go:129: FORM before checkpoints=7 max=1123.00 stride=199.50 view={234 85 546 399} potential-or-visible-reason=false
+    zz_review_rdp_display_editor_test.go:146: ROWS microphone={234 217 32 30} selector={238 268 526 32} fullscreenOnConnect={234 319 32 30} label="Монитор для полноэкранного режима" value="" hint=""
+    zz_review_rdp_display_editor_test.go:187: GLYPH stage=neighbor text="Перенаправлять звук с локального микрофона" measured=405.66 room=502.00 rect={262 220 502 25} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:188: GLYPH stage=neighbor text="Открывать в полноэкранном режиме" measured=322.06 room=502.00 rect={262 322 502 25} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:217: TITLE rect={238 242 526 22} neighboring square={234 217 32 30}
+    zz_review_rdp_display_editor_test.go:219: GLYPH stage=picker-title text="Монитор для полноэкранного режима" measured=331.00 room=331.00 rect={238 242 331 22} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:224: GLYPH stage=picker-value text="Недоступный монитор" measured=193.06 room=484.00 rect={249 268 484 32} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:242: POPUP option="Текущий монитор" rect={242 308 518 32} hint=""
+    zz_review_rdp_display_editor_test.go:242: POPUP option="Все мониторы" rect={242 340 518 32} hint=""
+    zz_review_rdp_display_editor_test.go:257: GLYPH stage=popup text="Текущий монитор" measured=153.18 room=478.00 rect={250 308 478 32} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:257: GLYPH stage=popup text="Все мониторы" measured=121.94 room=478.00 rect={250 340 478 32} clip={0 0 0 0}
+    zz_review_rdp_display_editor_test.go:298: SAVED reopened=true monitorID="side" all=false
+    zz_review_rdp_display_editor_test.go:303: END sessions=0 fakeDials=0 uiFont=18 monitors=1
+--- PASS: TestReviewRDPDisplayEditor (6.03s)
+    --- PASS: TestReviewRDPDisplayEditor/single (3.04s)
+    --- PASS: TestReviewRDPDisplayEditor/dual (2.09s)
+    --- PASS: TestReviewRDPDisplayEditor/unplugged (0.91s)
+PASS
+ok  	motty/internal/workbench	6.309s

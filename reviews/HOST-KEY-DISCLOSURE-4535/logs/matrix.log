@@ -1,0 +1,10 @@
+# Public extract from archived synthetic check; 8 selected lines of 34.
+# Source SHA-256: de2918a258590951097a4823129be9697c78d19f329573b8b6e14a99a6093766. Not a new run.
+--- PASS: TestObserveHostKeyDisclosureInNaturalConnectionPaint (0.83s)
+    --- PASS: TestObserveHostKeyDisclosureInNaturalConnectionPaint/EN/1400x900/14px/auto=false (0.13s)
+    --- PASS: TestObserveHostKeyDisclosureInNaturalConnectionPaint/EN/1400x900/14px/auto=true (0.05s)
+    --- PASS: TestObserveHostKeyDisclosureInNaturalConnectionPaint/RU/1400x900/14px/auto=true (0.05s)
+    --- PASS: TestObserveHostKeyDisclosureInNaturalConnectionPaint/RU/820x580/18px/auto=false (0.47s)
+    --- PASS: TestObserveHostKeyDisclosureInNaturalConnectionPaint/RU/820x580/18px/auto=true (0.06s)
+PASS
+ok  	motty/internal/workbench	0.874s

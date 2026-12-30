@@ -1,0 +1,10 @@
+# Public extract from archived synthetic check; 8 selected lines of 131.
+# Source SHA-256: c8614959960b074c1402d5bc42b3b8030a74167ca11bb4fe66940a741b54e38a. Not a new run.
+--- PASS: TestAIHistorySearchFindsOlderMessagesAndLiveConversations (0.26s)
+--- PASS: TestAIHistorySearchMatchesSavedAndLiveCyrillicCaseInsensitively (0.23s)
+--- PASS: TestAIFindNavigatesRenderedTextAndLongReplies (0.19s)
+    --- PASS: TestAIHistoryUnicodeReviewDedupAndSupersede/Ё (0.01s)
+    --- PASS: TestAIHistoryUnicodeReviewDedupAndSupersede/ё (0.01s)
+    --- PASS: TestAIHistoryUnicodeReviewDedupAndSupersede/supersede-query (0.02s)
+PASS
+ok  	motty/internal/workbench	1.509s

@@ -1,0 +1,202 @@
+# Public extract from archived synthetic check; 200 selected lines of 622.
+# Source SHA-256: 0dc84f6a35558b0ee8abb8bf93257009a02e6a30af8513e521652bca5a7d0965. Not a new run.
+--- PASS: TestLocalizedDialogButtons (0.48s)
+    --- PASS: TestLocalizedDialogButtons/en (0.13s)
+    --- PASS: TestLocalizedDialogButtons/zh-CN (0.11s)
+    zz_review_otp_buttons_test.go:103: face="Remove" field=SSH hit=(68.00,760.50 84.00x30.00) scan_y=722.50 paste_y=722.50 viewport=(64.00,260.50 632.00x664.00) text_width=52.28 clip=(64.00,260.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Keep" field=SSH hit=(68.00,760.50 84.00x30.00) scan_y=722.50 paste_y=722.50 viewport=(64.00,260.50 632.00x664.00) text_width=33.34 clip=(64.00,260.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Remove" field=RDP hit=(68.00,463.00 84.00x30.00) scan_y=425.00 paste_y=425.00 viewport=(64.00,81.00 632.00x1023.00) text_width=52.28 clip=(64.00,81.00 632.00x1023.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Keep" field=RDP hit=(68.00,463.00 84.00x30.00) scan_y=425.00 paste_y=425.00 viewport=(64.00,81.00 632.00x1023.00) text_width=33.34 clip=(64.00,81.00 632.00x1023.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Remove" field=SSH hit=(302.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(298.00,282.50 598.00x620.00) text_width=52.28 clip=(298.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Keep" field=SSH hit=(302.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(298.00,282.50 598.00x620.00) text_width=33.34 clip=(298.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Remove" field=RDP hit=(302.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(298.00,81.00 598.00x1023.00) text_width=52.28 clip=(298.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Keep" field=RDP hit=(302.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(298.00,81.00 598.00x1023.00) text_width=33.34 clip=(298.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Remove" field=SSH hit=(502.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(498.00,282.50 598.00x620.00) text_width=52.28 clip=(498.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Keep" field=SSH hit=(502.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(498.00,282.50 598.00x620.00) text_width=33.34 clip=(498.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Remove" field=RDP hit=(502.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(498.00,81.00 598.00x1023.00) text_width=52.28 clip=(498.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Keep" field=RDP hit=(502.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(498.00,81.00 598.00x1023.00) text_width=33.34 clip=(498.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Remove" field=SSH hit=(68.00,762.50 95.22x30.00) scan_y=724.50 paste_y=724.50 viewport=(64.00,262.50 632.00x664.00) text_width=67.22 clip=(64.00,262.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Keep" field=SSH hit=(68.00,762.50 84.00x30.00) scan_y=724.50 paste_y=724.50 viewport=(64.00,262.50 632.00x664.00) text_width=42.86 clip=(64.00,262.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Remove" field=RDP hit=(68.00,467.00 95.22x30.00) scan_y=429.00 paste_y=429.00 viewport=(64.00,85.00 632.00x1019.00) text_width=67.22 clip=(64.00,85.00 632.00x1019.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Keep" field=RDP hit=(68.00,467.00 84.00x30.00) scan_y=429.00 paste_y=429.00 viewport=(64.00,85.00 632.00x1019.00) text_width=42.86 clip=(64.00,85.00 632.00x1019.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Remove" field=SSH hit=(302.00,740.50 95.22x30.00) scan_y=702.50 paste_y=702.50 viewport=(298.00,284.50 598.00x620.00) text_width=67.22 clip=(298.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Keep" field=SSH hit=(302.00,740.50 84.00x30.00) scan_y=702.50 paste_y=702.50 viewport=(298.00,284.50 598.00x620.00) text_width=42.86 clip=(298.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Remove" field=RDP hit=(302.00,423.00 95.22x30.00) scan_y=385.00 paste_y=385.00 viewport=(298.00,85.00 598.00x1019.00) text_width=67.22 clip=(298.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Keep" field=RDP hit=(302.00,423.00 84.00x30.00) scan_y=385.00 paste_y=385.00 viewport=(298.00,85.00 598.00x1019.00) text_width=42.86 clip=(298.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Remove" field=SSH hit=(502.00,740.50 95.22x30.00) scan_y=702.50 paste_y=702.50 viewport=(498.00,284.50 598.00x620.00) text_width=67.22 clip=(498.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Keep" field=SSH hit=(502.00,740.50 84.00x30.00) scan_y=702.50 paste_y=702.50 viewport=(498.00,284.50 598.00x620.00) text_width=42.86 clip=(498.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Remove" field=RDP hit=(502.00,423.00 95.22x30.00) scan_y=385.00 paste_y=385.00 viewport=(498.00,85.00 598.00x1019.00) text_width=67.22 clip=(498.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Keep" field=RDP hit=(502.00,423.00 84.00x30.00) scan_y=385.00 paste_y=385.00 viewport=(498.00,85.00 598.00x1019.00) text_width=42.86 clip=(498.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="删除" field=SSH hit=(68.00,760.50 84.00x30.00) scan_y=722.50 paste_y=722.50 viewport=(64.00,260.50 632.00x664.00) text_width=28.00 clip=(64.00,260.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=SSH hit=(68.00,760.50 84.00x30.00) scan_y=722.50 paste_y=722.50 viewport=(64.00,260.50 632.00x664.00) text_width=28.00 clip=(64.00,260.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="删除" field=RDP hit=(68.00,463.00 84.00x30.00) scan_y=425.00 paste_y=425.00 viewport=(64.00,81.00 632.00x1023.00) text_width=28.00 clip=(64.00,81.00 632.00x1023.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=RDP hit=(68.00,463.00 84.00x30.00) scan_y=425.00 paste_y=425.00 viewport=(64.00,81.00 632.00x1023.00) text_width=28.00 clip=(64.00,81.00 632.00x1023.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="删除" field=SSH hit=(302.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(298.00,282.50 598.00x620.00) text_width=28.00 clip=(298.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=SSH hit=(302.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(298.00,282.50 598.00x620.00) text_width=28.00 clip=(298.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="删除" field=RDP hit=(302.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(298.00,81.00 598.00x1023.00) text_width=28.00 clip=(298.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=RDP hit=(302.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(298.00,81.00 598.00x1023.00) text_width=28.00 clip=(298.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="删除" field=SSH hit=(502.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(498.00,282.50 598.00x620.00) text_width=28.00 clip=(498.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=SSH hit=(502.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(498.00,282.50 598.00x620.00) text_width=28.00 clip=(498.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="删除" field=RDP hit=(502.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(498.00,81.00 598.00x1023.00) text_width=28.00 clip=(498.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=RDP hit=(502.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(498.00,81.00 598.00x1023.00) text_width=28.00 clip=(498.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="删除" field=SSH hit=(68.00,762.50 84.00x30.00) scan_y=724.50 paste_y=724.50 viewport=(64.00,262.50 632.00x664.00) text_width=36.00 clip=(64.00,262.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=SSH hit=(68.00,762.50 84.00x30.00) scan_y=724.50 paste_y=724.50 viewport=(64.00,262.50 632.00x664.00) text_width=36.00 clip=(64.00,262.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="删除" field=RDP hit=(68.00,467.00 84.00x30.00) scan_y=429.00 paste_y=429.00 viewport=(64.00,85.00 632.00x1019.00) text_width=36.00 clip=(64.00,85.00 632.00x1019.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=RDP hit=(68.00,467.00 84.00x30.00) scan_y=429.00 paste_y=429.00 viewport=(64.00,85.00 632.00x1019.00) text_width=36.00 clip=(64.00,85.00 632.00x1019.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="删除" field=SSH hit=(302.00,740.50 84.00x30.00) scan_y=702.50 paste_y=702.50 viewport=(298.00,284.50 598.00x620.00) text_width=36.00 clip=(298.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=SSH hit=(302.00,740.50 84.00x30.00) scan_y=702.50 paste_y=702.50 viewport=(298.00,284.50 598.00x620.00) text_width=36.00 clip=(298.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="删除" field=RDP hit=(302.00,423.00 84.00x30.00) scan_y=385.00 paste_y=385.00 viewport=(298.00,85.00 598.00x1019.00) text_width=36.00 clip=(298.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=RDP hit=(302.00,423.00 84.00x30.00) scan_y=385.00 paste_y=385.00 viewport=(298.00,85.00 598.00x1019.00) text_width=36.00 clip=(298.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="删除" field=SSH hit=(502.00,740.50 84.00x30.00) scan_y=702.50 paste_y=702.50 viewport=(498.00,284.50 598.00x620.00) text_width=36.00 clip=(498.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=SSH hit=(502.00,740.50 84.00x30.00) scan_y=702.50 paste_y=702.50 viewport=(498.00,284.50 598.00x620.00) text_width=36.00 clip=(498.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="删除" field=RDP hit=(502.00,423.00 84.00x30.00) scan_y=385.00 paste_y=385.00 viewport=(498.00,85.00 598.00x1019.00) text_width=36.00 clip=(498.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=RDP hit=(502.00,423.00 84.00x30.00) scan_y=385.00 paste_y=385.00 viewport=(498.00,85.00 598.00x1019.00) text_width=36.00 clip=(498.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="刪除" field=SSH hit=(68.00,760.50 84.00x30.00) scan_y=722.50 paste_y=722.50 viewport=(64.00,260.50 632.00x664.00) text_width=28.00 clip=(64.00,260.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=SSH hit=(68.00,760.50 84.00x30.00) scan_y=722.50 paste_y=722.50 viewport=(64.00,260.50 632.00x664.00) text_width=28.00 clip=(64.00,260.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="刪除" field=RDP hit=(68.00,463.00 84.00x30.00) scan_y=425.00 paste_y=425.00 viewport=(64.00,81.00 632.00x1023.00) text_width=28.00 clip=(64.00,81.00 632.00x1023.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=RDP hit=(68.00,463.00 84.00x30.00) scan_y=425.00 paste_y=425.00 viewport=(64.00,81.00 632.00x1023.00) text_width=28.00 clip=(64.00,81.00 632.00x1023.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="刪除" field=SSH hit=(302.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(298.00,282.50 598.00x620.00) text_width=28.00 clip=(298.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=SSH hit=(302.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(298.00,282.50 598.00x620.00) text_width=28.00 clip=(298.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="刪除" field=RDP hit=(302.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(298.00,81.00 598.00x1023.00) text_width=28.00 clip=(298.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=RDP hit=(302.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(298.00,81.00 598.00x1023.00) text_width=28.00 clip=(298.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="刪除" field=SSH hit=(502.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(498.00,282.50 598.00x620.00) text_width=28.00 clip=(498.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=SSH hit=(502.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(498.00,282.50 598.00x620.00) text_width=28.00 clip=(498.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="刪除" field=RDP hit=(502.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(498.00,81.00 598.00x1023.00) text_width=28.00 clip=(498.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=RDP hit=(502.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(498.00,81.00 598.00x1023.00) text_width=28.00 clip=(498.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="刪除" field=SSH hit=(68.00,762.50 84.00x30.00) scan_y=724.50 paste_y=724.50 viewport=(64.00,262.50 632.00x664.00) text_width=36.00 clip=(64.00,262.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=SSH hit=(68.00,762.50 84.00x30.00) scan_y=724.50 paste_y=724.50 viewport=(64.00,262.50 632.00x664.00) text_width=36.00 clip=(64.00,262.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="刪除" field=RDP hit=(68.00,467.00 84.00x30.00) scan_y=429.00 paste_y=429.00 viewport=(64.00,85.00 632.00x1019.00) text_width=36.00 clip=(64.00,85.00 632.00x1019.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=RDP hit=(68.00,467.00 84.00x30.00) scan_y=429.00 paste_y=429.00 viewport=(64.00,85.00 632.00x1019.00) text_width=36.00 clip=(64.00,85.00 632.00x1019.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="刪除" field=SSH hit=(302.00,740.50 84.00x30.00) scan_y=702.50 paste_y=702.50 viewport=(298.00,284.50 598.00x620.00) text_width=36.00 clip=(298.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=SSH hit=(302.00,740.50 84.00x30.00) scan_y=702.50 paste_y=702.50 viewport=(298.00,284.50 598.00x620.00) text_width=36.00 clip=(298.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="刪除" field=RDP hit=(302.00,423.00 84.00x30.00) scan_y=385.00 paste_y=385.00 viewport=(298.00,85.00 598.00x1019.00) text_width=36.00 clip=(298.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=RDP hit=(302.00,423.00 84.00x30.00) scan_y=385.00 paste_y=385.00 viewport=(298.00,85.00 598.00x1019.00) text_width=36.00 clip=(298.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="刪除" field=SSH hit=(502.00,740.50 84.00x30.00) scan_y=702.50 paste_y=702.50 viewport=(498.00,284.50 598.00x620.00) text_width=36.00 clip=(498.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=SSH hit=(502.00,740.50 84.00x30.00) scan_y=702.50 paste_y=702.50 viewport=(498.00,284.50 598.00x620.00) text_width=36.00 clip=(498.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="刪除" field=RDP hit=(502.00,423.00 84.00x30.00) scan_y=385.00 paste_y=385.00 viewport=(498.00,85.00 598.00x1019.00) text_width=36.00 clip=(498.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="保留" field=RDP hit=(502.00,423.00 84.00x30.00) scan_y=385.00 paste_y=385.00 viewport=(498.00,85.00 598.00x1019.00) text_width=36.00 clip=(498.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Удалить" field=SSH hit=(68.00,760.50 84.00x30.00) scan_y=722.50 paste_y=722.50 viewport=(64.00,260.50 632.00x664.00) text_width=55.04 clip=(64.00,260.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Оставить" field=SSH hit=(68.00,760.50 89.98x30.00) scan_y=722.50 paste_y=722.50 viewport=(64.00,260.50 632.00x664.00) text_width=61.98 clip=(64.00,260.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Удалить" field=RDP hit=(68.00,463.00 84.00x30.00) scan_y=425.00 paste_y=425.00 viewport=(64.00,81.00 632.00x1023.00) text_width=55.04 clip=(64.00,81.00 632.00x1023.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Оставить" field=RDP hit=(68.00,463.00 89.98x30.00) scan_y=425.00 paste_y=425.00 viewport=(64.00,81.00 632.00x1023.00) text_width=61.98 clip=(64.00,81.00 632.00x1023.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Удалить" field=SSH hit=(302.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(298.00,282.50 598.00x620.00) text_width=55.04 clip=(298.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Оставить" field=SSH hit=(302.00,738.50 89.98x30.00) scan_y=700.50 paste_y=700.50 viewport=(298.00,282.50 598.00x620.00) text_width=61.98 clip=(298.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Удалить" field=RDP hit=(302.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(298.00,81.00 598.00x1023.00) text_width=55.04 clip=(298.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Оставить" field=RDP hit=(302.00,419.00 89.98x30.00) scan_y=381.00 paste_y=381.00 viewport=(298.00,81.00 598.00x1023.00) text_width=61.98 clip=(298.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Удалить" field=SSH hit=(502.00,738.50 84.00x30.00) scan_y=700.50 paste_y=700.50 viewport=(498.00,282.50 598.00x620.00) text_width=55.04 clip=(498.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Оставить" field=SSH hit=(502.00,738.50 89.98x30.00) scan_y=700.50 paste_y=700.50 viewport=(498.00,282.50 598.00x620.00) text_width=61.98 clip=(498.00,282.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Удалить" field=RDP hit=(502.00,419.00 84.00x30.00) scan_y=381.00 paste_y=381.00 viewport=(498.00,81.00 598.00x1023.00) text_width=55.04 clip=(498.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Оставить" field=RDP hit=(502.00,419.00 89.98x30.00) scan_y=381.00 paste_y=381.00 viewport=(498.00,81.00 598.00x1023.00) text_width=61.98 clip=(498.00,81.00 598.00x1023.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Удалить" field=SSH hit=(68.00,762.50 98.76x30.00) scan_y=724.50 paste_y=724.50 viewport=(64.00,262.50 632.00x664.00) text_width=70.76 clip=(64.00,262.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Оставить" field=SSH hit=(68.00,762.50 107.69x30.00) scan_y=724.50 paste_y=724.50 viewport=(64.00,262.50 632.00x664.00) text_width=79.69 clip=(64.00,262.50 632.00x664.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Удалить" field=RDP hit=(68.00,467.00 98.76x30.00) scan_y=429.00 paste_y=429.00 viewport=(64.00,85.00 632.00x1019.00) text_width=70.76 clip=(64.00,85.00 632.00x1019.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Оставить" field=RDP hit=(68.00,467.00 107.69x30.00) scan_y=429.00 paste_y=429.00 viewport=(64.00,85.00 632.00x1019.00) text_width=79.69 clip=(64.00,85.00 632.00x1019.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Удалить" field=SSH hit=(302.00,740.50 98.76x30.00) scan_y=702.50 paste_y=702.50 viewport=(298.00,284.50 598.00x620.00) text_width=70.76 clip=(298.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Оставить" field=SSH hit=(302.00,740.50 107.69x30.00) scan_y=702.50 paste_y=702.50 viewport=(298.00,284.50 598.00x620.00) text_width=79.69 clip=(298.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Удалить" field=RDP hit=(302.00,423.00 98.76x30.00) scan_y=385.00 paste_y=385.00 viewport=(298.00,85.00 598.00x1019.00) text_width=70.76 clip=(298.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Оставить" field=RDP hit=(302.00,423.00 107.69x30.00) scan_y=385.00 paste_y=385.00 viewport=(298.00,85.00 598.00x1019.00) text_width=79.69 clip=(298.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Удалить" field=SSH hit=(502.00,740.50 98.76x30.00) scan_y=702.50 paste_y=702.50 viewport=(498.00,284.50 598.00x620.00) text_width=70.76 clip=(498.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Оставить" field=SSH hit=(502.00,740.50 107.69x30.00) scan_y=702.50 paste_y=702.50 viewport=(498.00,284.50 598.00x620.00) text_width=79.69 clip=(498.00,284.50 598.00x620.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+    zz_review_otp_buttons_test.go:103: face="Удалить" field=RDP hit=(502.00,423.00 98.76x30.00) scan_y=385.00 paste_y=385.00 viewport=(498.00,85.00 598.00x1019.00) text_width=70.76 clip=(498.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:122: Tab reached remove in 3 steps
+    zz_review_otp_buttons_test.go:131: face="Оставить" field=RDP hit=(502.00,423.00 107.69x30.00) scan_y=385.00 paste_y=385.00 viewport=(498.00,85.00 598.00x1019.00) text_width=79.69 clip=(498.00,85.00 598.00x1019.00)
+    zz_review_otp_buttons_test.go:165: keyboard Space and Enter, pointer Remove and Keep toggled draft only; no real secret, dial or host save
+--- PASS: TestOTPRemoveKeepPictures (0.23s)
+    --- PASS: TestOTPRemoveKeepPictures/remove (0.12s)
+    --- PASS: TestOTPRemoveKeepPictures/keep (0.10s)
+PASS
+ok  	motty/internal/workbench	7.174s

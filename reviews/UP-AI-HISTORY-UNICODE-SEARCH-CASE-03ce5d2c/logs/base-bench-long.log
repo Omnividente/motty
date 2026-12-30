@@ -1,0 +1,12 @@
+# Public extract from archived synthetic check; 10 selected lines of 14.
+# Source SHA-256: fe0497991ddf4af4e71209ba9cba89b59935fec8a6f7a9e5f62e6628553b80a6. Not a new run.
+BenchmarkHistoryUnicodeLongMessages/4KiB/hit-tail         	      10	    708377 ns/op	    7848 B/op	      41 allocs/op
+BenchmarkHistoryUnicodeLongMessages/4KiB/hit-tail         	      10	    669432 ns/op	    7848 B/op	      41 allocs/op
+BenchmarkHistoryUnicodeLongMessages/4KiB/no-hit           	      10	    628332 ns/op	    7592 B/op	      34 allocs/op
+BenchmarkHistoryUnicodeLongMessages/4KiB/no-hit           	      10	    684596 ns/op	    7592 B/op	      34 allocs/op
+BenchmarkHistoryUnicodeLongMessages/64KiB/hit-tail        	      10	  10453628 ns/op	    7848 B/op	      41 allocs/op
+BenchmarkHistoryUnicodeLongMessages/64KiB/hit-tail        	      10	   9758157 ns/op	    7848 B/op	      41 allocs/op
+BenchmarkHistoryUnicodeLongMessages/64KiB/no-hit          	      10	  10221830 ns/op	    7592 B/op	      34 allocs/op
+BenchmarkHistoryUnicodeLongMessages/64KiB/no-hit          	      10	  11357678 ns/op	    7592 B/op	      34 allocs/op
+PASS
+ok  	motty/internal/ai/store	1.412s

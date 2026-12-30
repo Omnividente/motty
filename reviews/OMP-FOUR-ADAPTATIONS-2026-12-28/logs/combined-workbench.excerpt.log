@@ -1,0 +1,10 @@
+# Public extract from archived synthetic check; 8 selected lines of 106.
+# Source SHA-256: 20e372e8c583c35d99c7c463b4ae102791ae6038d77d99caf467131f956921f2. Not a new run.
+00002: --- PASS: TestBitwardenURIAddress (0.00s)
+00004: --- PASS: TestBitwardenHostAuthentication (0.02s)
+00006: --- PASS: TestBitwardenUnlockFormFollowsLanguage (0.11s)
+00443: --- PASS: TestRDPSharedDriveWarningLocale (1.08s)
+00549: --- PASS: TestRDPSharedDriveWarningLocaleMaximumReview (1.08s)
+00615: --- PASS: TestSnippetBatchDraftLocaleSyntheticReview (1.08s)
+00632: PASS
+00633: ok  	motty/internal/workbench	6.100s

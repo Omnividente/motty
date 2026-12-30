@@ -1,0 +1,20 @@
+# Public extract from archived synthetic check; 18 selected lines of 114.
+# Source SHA-256: a1ab8ceb690ed4345cb63368845f1e68fd831891f10028e027db96f0e25de6c4. Not a new run.
+--- PASS: TestReadSettingsEscapedPath (0.06s)
+--- PASS: TestConversationsRoundTrip (0.04s)
+--- PASS: TestBounds (0.09s)
+--- FAIL: TestHistoryUnicodeReviewNative (0.21s)
+    --- FAIL: TestHistoryUnicodeReviewNative/rw (0.00s)
+        --- FAIL: TestHistoryUnicodeReviewNative/rw/lower-cyrillic (0.00s)
+        --- FAIL: TestHistoryUnicodeReviewNative/rw/lower-yo (0.00s)
+        --- FAIL: TestHistoryUnicodeReviewNative/rw/after-filter-limit (0.00s)
+    --- FAIL: TestHistoryUnicodeReviewNative/read-only (0.00s)
+        --- FAIL: TestHistoryUnicodeReviewNative/read-only/lower-cyrillic (0.00s)
+        --- FAIL: TestHistoryUnicodeReviewNative/read-only/lower-yo (0.00s)
+        --- FAIL: TestHistoryUnicodeReviewNative/read-only/after-filter-limit (0.00s)
+        --- PASS: TestHistoryUnicodeReviewNative/read-only/cancel-and-reuse (0.00s)
+        --- PASS: TestHistoryUnicodeReviewNative/read-only/data-unchanged (0.00s)
+    --- PASS: TestHistoryUnicodeReviewNative/private-driver-scope (0.00s)
+FAIL
+FAIL	motty/internal/ai/store	0.431s
+FAIL

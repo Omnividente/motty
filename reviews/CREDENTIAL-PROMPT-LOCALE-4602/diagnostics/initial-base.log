@@ -1,0 +1,12 @@
+# Public extract from archived synthetic check; 10 selected lines of 53.
+# Source SHA-256: 00d23e3c090975df7b1801027497accdfb609e40a3dca232351f26aa733b16e8. Not a new run.
+--- FAIL: TestReviewPromptCredentialsLanguage (1.44s)
+    --- FAIL: TestReviewPromptCredentialsLanguage/Telnet/en-to-ru (0.34s)
+    --- FAIL: TestReviewPromptCredentialsLanguage/Telnet/ru-to-en (0.18s)
+    --- FAIL: TestReviewPromptCredentialsLanguage/Telnet/en-to-zh-CN (0.23s)
+    --- FAIL: TestReviewPromptCredentialsLanguage/Telnet/zh-TW-to-ru (0.20s)
+    --- FAIL: TestReviewPromptCredentialsLanguage/FTPS/en-to-ru (0.26s)
+    --- FAIL: TestReviewPromptCredentialsLanguage/FTPS/ru-to-en (0.23s)
+FAIL
+FAIL	motty/internal/workbench	1.506s
+FAIL

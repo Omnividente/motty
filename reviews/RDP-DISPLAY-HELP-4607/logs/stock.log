@@ -1,0 +1,10 @@
+# Public extract from archived synthetic check; 8 selected lines of 14.
+# Source SHA-256: becf412b8757b0d1fecd2ae3e27b4409670cdfe0c358a6ee9c0d66b808e4dad6. Not a new run.
+--- PASS: TestRDPFullscreenStaysOnOneMonitorUnlessAllMonitorsCanBeUsed (0.96s)
+    --- PASS: TestRDPFullscreenStaysOnOneMonitorUnlessAllMonitorsCanBeUsed/switch_off (0.17s)
+    --- PASS: TestRDPFullscreenStaysOnOneMonitorUnlessAllMonitorsCanBeUsed/server_takes_one (0.15s)
+    --- PASS: TestRDPFullscreenStaysOnOneMonitorUnlessAllMonitorsCanBeUsed/channel_not_open (0.64s)
+--- PASS: TestRDPAllMonitorsSwitchExplainsWhenAndWhereItApplies (0.18s)
+--- PASS: TestRDPFullscreenDisplaySurvivesSaveAndTargetsOneMonitor (0.25s)
+PASS
+ok  	motty/internal/workbench	1.461s

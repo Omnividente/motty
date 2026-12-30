@@ -1,0 +1,9 @@
+# Public extract from archived synthetic check; 7 selected lines of 9.
+# Source SHA-256: 5734eef51d231236015bada8dc06bf5f774a082d876d9c7b92f7220874fcb052. Not a new run.
+    button_layout_test.go:135: "Удалить": clipped "Удалить" 33.02832 of 70.76074 px wide are cut off
+    button_layout_test.go:135: "Оставить": clipped "Оставить" 41.958008 of 79.69043 px wide are cut off
+--- FAIL: TestLocalizedDialogButtons (0.11s)
+    --- FAIL: TestLocalizedDialogButtons/ru (0.11s)
+FAIL
+FAIL	motty/internal/workbench	0.136s
+FAIL

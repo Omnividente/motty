@@ -1,0 +1,21 @@
+# Public extract from archived synthetic check; 19 selected lines of 22.
+# Source SHA-256: 4a23102acc91c04b64a931bdb87e8781de2774205614eead98a2680c3b82787b. Not a new run.
+    zz_review_sftp_items_locale_observation_test.go:64: Files action label="Files: browse remote files" disabled=false section=1 connected=true hasServer=true
+    zz_review_sftp_items_locale_observation_test.go:149: before language=en fresh-text="1 items" driver-text=["1 items"] column="Name ↑" entries=1 selected=0 listID=1 navigationID=1 format="%d items"
+    zz_review_sftp_items_locale_observation_test.go:157: immediate language=ru fresh-text="Элементов: 1" driver-text=["Элементов: 1"] column="Имя ↑" entries=1 selected=0 listID=1 navigationID=1 format="Элементов: %d"
+    zz_review_sftp_items_locale_observation_test.go:185: refresh via painted More item "Обновить"
+    zz_review_sftp_items_locale_observation_test.go:190: refreshed language=ru fresh-text="Элементов: 1" driver-text=["Элементов: 1"] column="Имя ↑" entries=1 selected=0 listID=2 navigationID=2 format="Элементов: %d"
+    zz_review_sftp_items_locale_observation_test.go:192: real loopback SSH connections before/after language and refresh: 1/1
+    zz_review_sftp_items_locale_observation_test.go:200: server temp root unchanged; no filesystem writes or ACL actions requested
+    zz_review_sftp_items_locale_observation_test.go:64: Files action label="Files: browse remote files" disabled=false section=1 connected=true hasServer=true
+    zz_review_sftp_items_locale_observation_test.go:149: before language=en fresh-text="1 items" driver-text=["1 items"] column="Name ↑" entries=1 selected=1 listID=1 navigationID=1 format="%d items"
+    zz_review_sftp_items_locale_observation_test.go:157: immediate language=ru fresh-text="Элементов: 1" driver-text=["Элементов: 1"] column="Имя ↑" entries=1 selected=1 listID=1 navigationID=1 format="Элементов: %d"
+    zz_review_sftp_items_locale_observation_test.go:185: refresh via painted More item "Обновить"
+    zz_review_sftp_items_locale_observation_test.go:190: refreshed language=ru fresh-text="Элементов: 1" driver-text=["Элементов: 1"] column="Имя ↑" entries=1 selected=0 listID=2 navigationID=2 format="Элементов: %d"
+    zz_review_sftp_items_locale_observation_test.go:192: real loopback SSH connections before/after language and refresh: 1/1
+    zz_review_sftp_items_locale_observation_test.go:200: server temp root unchanged; no filesystem writes or ACL actions requested
+--- PASS: TestSFTPItemsLocaleObservation (0.37s)
+    --- PASS: TestSFTPItemsLocaleObservation/embedded-list (0.19s)
+    --- PASS: TestSFTPItemsLocaleObservation/embedded-selected (0.18s)
+PASS
+ok  	motty/internal/workbench	0.397s

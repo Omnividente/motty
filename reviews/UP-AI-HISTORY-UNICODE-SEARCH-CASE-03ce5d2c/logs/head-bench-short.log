@@ -1,0 +1,6 @@
+# Public extract from archived synthetic check; 4 selected lines of 8.
+# Source SHA-256: 2d578e4788ea01d186777ab34d4179edcc62facb5d55e9a430492af2fb8d746d. Not a new run.
+BenchmarkConversationsSearch 	     100	   1008400 ns/op	  187514 B/op	    8797 allocs/op
+BenchmarkConversationsSearch 	     100	    738815 ns/op	  187513 B/op	    8797 allocs/op
+PASS
+ok  	motty/internal/ai/store	9.320s

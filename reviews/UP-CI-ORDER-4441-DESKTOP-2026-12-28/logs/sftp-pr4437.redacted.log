@@ -1,0 +1,20 @@
+# Public extract from archived synthetic check; 18 selected lines of 28.
+# Source SHA-256: 90999ecc0bb68d7ac9bb8a329492c68143f4f85490b402606958743ddc6bc16c. Not a new run.
+    subsystem_test.go:371: download 2: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+--- FAIL: TestDownloadsAndAListingOpenBesideEachOther (0.02s)
+    --- FAIL: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.01s)
+    subsystem_test.go:371: download 2: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+--- FAIL: TestDownloadsAndAListingOpenBesideEachOther (0.01s)
+    --- FAIL: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.01s)
+    subsystem_test.go:371: download 2: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+--- FAIL: TestDownloadsAndAListingOpenBesideEachOther (0.02s)
+    --- FAIL: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.01s)
+    subsystem_test.go:371: download 2: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+--- FAIL: TestDownloadsAndAListingOpenBesideEachOther (0.02s)
+    --- FAIL: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.02s)
+    subsystem_test.go:371: download 2: connection lost, saved 0 bytes of 524288, open <temporary-test-path> no such file or directory
+--- FAIL: TestDownloadsAndAListingOpenBesideEachOther (0.02s)
+    --- FAIL: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.02s)
+FAIL
+FAIL	motty/internal/sftpclient	0.088s
+FAIL

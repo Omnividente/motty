@@ -1,0 +1,62 @@
+# Public extract from archived synthetic check; 60 selected lines of 120.
+# Source SHA-256: 5c589935e02a79e6b5d63019f00a7422c40c9115e9804f79afb549f160e9573e. Not a new run.
+--- PASS: TestHostsPanelConnectedOnlyShowsOnlyConnectedHosts (0.10s)
+--- PASS: TestHostsPanelConnectedOnlyButtonTogglesFilter (0.09s)
+--- PASS: TestHostsPanelConnectedOnlyRefreshesWhenSessionDisconnects (0.12s)
+    zz_review_saved_host_filter_copy_test.go:180: ROW unfiltered-no-live filtered=false live=0 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:181: BUTTON unfiltered filtered=false drawnTip="Show only connected saved hosts" hit="Show only connected saved hosts"
+    zz_review_saved_host_filter_copy_test.go:183: ROW filtered-no-live filtered=true live=0 tabs=1 saved=1 savedRows=0 painted=["No connected hosts"] emptyWidth=109.66 room=175.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:184: BUTTON filtered filtered=true drawnTip="Show all saved hosts" hit="Show all saved hosts"
+    zz_review_saved_host_filter_copy_test.go:186: ROW filtered-live-quick-only filtered=true live=1 tabs=1 saved=1 savedRows=0 painted=["No connected hosts"] emptyWidth=109.66 room=175.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:188: ROW unfiltered-live-quick-only filtered=false live=1 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-1-saved-tabs filtered=true live=2 tabs=2 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=2
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-2-saved-tabs filtered=true live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+    zz_review_saved_host_filter_copy_test.go:203: ROW unfiltered-final filtered=false live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+    zz_review_saved_host_filter_copy_test.go:180: ROW unfiltered-no-live filtered=false live=0 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:181: BUTTON unfiltered filtered=false drawnTip="Показать сохранённые хосты с подключением" hit="Показать сохранённые хосты с подключением"
+    zz_review_saved_host_filter_copy_test.go:183: ROW filtered-no-live filtered=true live=0 tabs=1 saved=1 savedRows=0 painted=["В списке нет хостов"] emptyWidth=114.42 room=177.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:184: BUTTON filtered filtered=true drawnTip="Показать все сохранённые хосты" hit="Показать все сохранённые хосты"
+    zz_review_saved_host_filter_copy_test.go:186: ROW filtered-live-quick-only filtered=true live=1 tabs=1 saved=1 savedRows=0 painted=["В списке нет хостов"] emptyWidth=114.42 room=177.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:188: ROW unfiltered-live-quick-only filtered=false live=1 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-1-saved-tabs filtered=true live=2 tabs=2 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=2
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-2-saved-tabs filtered=true live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+    zz_review_saved_host_filter_copy_test.go:203: ROW unfiltered-final filtered=false live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+    zz_review_saved_host_filter_copy_test.go:180: ROW unfiltered-no-live filtered=false live=0 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:181: BUTTON unfiltered filtered=false drawnTip="仅显示有活动连接的已保存主机" hit="仅显示有活动连接的已保存主机"
+    zz_review_saved_host_filter_copy_test.go:183: ROW filtered-no-live filtered=true live=0 tabs=1 saved=1 savedRows=0 painted=["已保存主机均未连接"] emptyWidth=108.00 room=174.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:184: BUTTON filtered filtered=true drawnTip="显示全部已保存主机" hit="显示全部已保存主机"
+    zz_review_saved_host_filter_copy_test.go:186: ROW filtered-live-quick-only filtered=true live=1 tabs=1 saved=1 savedRows=0 painted=["已保存主机均未连接"] emptyWidth=108.00 room=174.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:188: ROW unfiltered-live-quick-only filtered=false live=1 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-1-saved-tabs filtered=true live=2 tabs=2 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=2
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-2-saved-tabs filtered=true live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+    zz_review_saved_host_filter_copy_test.go:203: ROW unfiltered-final filtered=false live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+    zz_review_saved_host_filter_copy_test.go:180: ROW unfiltered-no-live filtered=false live=0 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:181: BUTTON unfiltered filtered=false drawnTip="僅顯示有活動連線的已儲存主機" hit="僅顯示有活動連線的已儲存主機"
+    zz_review_saved_host_filter_copy_test.go:183: ROW filtered-no-live filtered=true live=0 tabs=1 saved=1 savedRows=0 painted=["已儲存主機均未連線"] emptyWidth=108.00 room=174.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:184: BUTTON filtered filtered=true drawnTip="顯示全部已儲存主機" hit="顯示全部已儲存主機"
+    zz_review_saved_host_filter_copy_test.go:186: ROW filtered-live-quick-only filtered=true live=1 tabs=1 saved=1 savedRows=0 painted=["已儲存主機均未連線"] emptyWidth=108.00 room=174.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:188: ROW unfiltered-live-quick-only filtered=false live=1 tabs=1 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=1
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-1-saved-tabs filtered=true live=2 tabs=2 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=2
+    zz_review_saved_host_filter_copy_test.go:200: ROW filtered-2-saved-tabs filtered=true live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+    zz_review_saved_host_filter_copy_test.go:203: ROW unfiltered-final filtered=false live=3 tabs=3 saved=1 savedRows=1 painted=["Fixture saved host"] emptyWidth=0.00 room=0.00 fakeDials=3
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="No connected hosts" size=12.00 need=109.66 oldNeed=127.55 paddedRoom=148.00 actualBox=109.66 effective=109.66
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="No connected hosts" size=15.43 need=140.99 oldNeed=164.00 paddedRoom=148.00 actualBox=140.99 effective=140.99
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="No connected hosts" size=12.00 need=109.66 oldNeed=127.55 paddedRoom=208.00 actualBox=109.66 effective=109.66
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="No connected hosts" size=15.43 need=140.99 oldNeed=164.00 paddedRoom=208.00 actualBox=140.99 effective=140.99
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="В списке нет хостов" size=12.00 need=114.42 oldNeed=158.97 paddedRoom=148.00 actualBox=114.42 effective=114.42
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="В списке нет хостов" size=15.43 need=147.11 oldNeed=204.39 paddedRoom=148.00 actualBox=147.11 effective=147.11
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="В списке нет хостов" size=12.00 need=114.42 oldNeed=158.97 paddedRoom=208.00 actualBox=114.42 effective=114.42
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="В списке нет хостов" size=15.43 need=147.11 oldNeed=204.39 paddedRoom=208.00 actualBox=147.11 effective=147.11
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="已保存主机均未连接" size=12.00 need=108.00 oldNeed=96.00 paddedRoom=148.00 actualBox=108.00 effective=108.00
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="已保存主机均未连接" size=15.43 need=138.86 oldNeed=123.43 paddedRoom=148.00 actualBox=138.86 effective=138.86
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="已保存主机均未连接" size=12.00 need=108.00 oldNeed=96.00 paddedRoom=208.00 actualBox=108.00 effective=108.00
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="已保存主机均未连接" size=15.43 need=138.86 oldNeed=123.43 paddedRoom=208.00 actualBox=138.86 effective=138.86
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="已儲存主機均未連線" size=12.00 need=108.00 oldNeed=120.00 paddedRoom=148.00 actualBox=108.00 effective=108.00
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="已儲存主機均未連線" size=15.43 need=138.86 oldNeed=154.29 paddedRoom=148.00 actualBox=138.86 effective=138.86
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="已儲存主機均未連線" size=12.00 need=108.00 oldNeed=120.00 paddedRoom=208.00 actualBox=108.00 effective=108.00
+    zz_review_saved_host_filter_geometry_test.go:56: GEOMETRY text="已儲存主機均未連線" size=15.43 need=138.86 oldNeed=154.29 paddedRoom=208.00 actualBox=138.86 effective=138.86
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/zh-TW/panel-180/body-18 (0.02s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/zh-TW/panel-240/body-14 (0.03s)
+        --- PASS: TestReviewSavedHostFilterEmptyGeometry/zh-TW/panel-240/body-18 (0.02s)
+PASS
+ok  	motty/internal/workbench	5.862s

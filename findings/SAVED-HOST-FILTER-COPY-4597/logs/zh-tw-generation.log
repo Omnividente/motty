@@ -1,0 +1,10 @@
+# Public extract from archived synthetic check; 8 selected lines of 9.
+# Source SHA-256: cdc3aeaf69a5f6476c4ccaf45c3f14b5a6e5eee1f5f20fca50450fc03ca3f5e8. Not a new run.
+generated base to candidate: exactly one source row replaced; tracked base to candidate: identical targeted replacement
+generated: -OnlyConnected: "僅顯示已連線工作階段", ShowAll: "顯示全部工作階段", NoConnected: "沒有已連線的工作階段",
+generated: +OnlyConnected: "僅顯示有活動連線的已儲存主機", ShowAll: "顯示全部已儲存主機", NoConnected: "已儲存主機均未連線",
+regenerated baseline 9232673a824fe0f5ca9e8a9b367e1d73891d8f79534671f982282936c4e37665
+tracked baseline a3f9f7c0151b29b90340e6cd98cd25414aa91e6ccc6824ff4643542ec6d21659
+regenerated candidate 11cdc503ec6cbb576c5df8f52a02417d94b9b80e45f6a006711cbc64d595a594
+tracked candidate 419b7a51e22d5ec7596b13b99a23cb2cb56d748ba23afdeeb7400d551df8e889
+Full regeneration byte-identical to tracked? baseline=False, candidate=False. Existing out-of-scope drift is unchanged; no unrelated regenerated rows are in the patch.

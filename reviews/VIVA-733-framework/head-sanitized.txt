@@ -1,0 +1,9 @@
+=== RUN   TestBounded733LocaleSwitch
+    review733_test.go:59: phase 0: button "Close dialog" focused=true bounds={X:416 Y:183.5 Width:32 Height:32}
+    review733_test.go:59: phase 1: button "Закрыть диалог" focused=true bounds={X:416 Y:183.5 Width:32 Height:32}
+    review733_test.go:59: phase 2: button "关闭对话框" focused=true bounds={X:416 Y:183.5 Width:32 Height:32}
+    review733_test.go:59: phase 3: button "關閉對話框" focused=true bounds={X:416 Y:183.5 Width:32 Height:32}
+    review733_test.go:59: phase 4: button "Close dialog" focused=true bounds={X:416 Y:183.5 Width:32 Height:32}
+--- PASS: TestBounded733LocaleSwitch (0.00s)
+ok  	github.com/vivaui/viva/ui	0.014s
+ok  	github.com/vivaui/viva/components	0.018s

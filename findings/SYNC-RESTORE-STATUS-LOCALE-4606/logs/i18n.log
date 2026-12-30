@@ -1,0 +1,10 @@
+# Public extract from archived synthetic check; 8 selected lines of 30.
+# Source SHA-256: d6b2dc7d05cb4263889487f5e5fdbf44888d067c1e5a27833ded83366794e0d6. Not a new run.
+--- PASS: TestAISettingsCatalogIsCompleteInBothLanguages (0.00s)
+--- PASS: TestEveryLanguageFillsEveryMessage (0.01s)
+--- PASS: TestTraditionalCatalogIsTranslated (0.00s)
+--- PASS: TestRussianNavigationLabels (0.00s)
+--- PASS: TestToolsCatalogIsCompleteInBothLanguages (0.00s)
+--- PASS: TestDesktopCatalogIsCompleteInBothLanguages (0.00s)
+PASS
+ok  	motty/internal/i18n	0.051s

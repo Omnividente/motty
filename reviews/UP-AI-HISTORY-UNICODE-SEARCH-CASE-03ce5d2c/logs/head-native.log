@@ -1,0 +1,10 @@
+# Public extract from archived synthetic check; 8 selected lines of 109.
+# Source SHA-256: cad413017c2dc57a8ad209c29f4596d381afdf381be7b107cc0b9bd34898d687. Not a new run.
+--- PASS: TestReadSettingsEscapedPath (0.06s)
+--- PASS: TestConversationsRoundTrip (0.03s)
+--- PASS: TestBounds (0.10s)
+        --- PASS: TestHistoryUnicodeReviewNative/read-only/cancel-and-reuse (0.00s)
+        --- PASS: TestHistoryUnicodeReviewNative/read-only/data-unchanged (0.00s)
+    --- PASS: TestHistoryUnicodeReviewNative/private-driver-scope (0.00s)
+PASS
+ok  	motty/internal/ai/store	0.772s

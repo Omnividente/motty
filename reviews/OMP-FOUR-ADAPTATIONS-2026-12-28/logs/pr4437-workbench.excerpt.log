@@ -1,0 +1,10 @@
+# Public extract from archived synthetic check; 8 selected lines of 85.
+# Source SHA-256: f95909599fd7afb1b12d3cc45f18246c47719b13832ca5d0d383a6bf53df021d. Not a new run.
+00007: --- PASS: TestSnippetDraftAction (0.32s)
+00014: --- PASS: TestCommandComposerSnippet (0.03s)
+00016: --- PASS: TestCommandPinsDraftIsolation (0.08s)
+00214: --- PASS: TestSnippetSendFillAndEdit (0.09s)
+00216: --- PASS: TestSnippetSendChosenVariables (0.04s)
+00250: --- PASS: TestSnippetBatchDraftLocaleSyntheticReview (0.90s)
+00267: PASS
+00268: ok  	motty/internal/workbench	3.014s

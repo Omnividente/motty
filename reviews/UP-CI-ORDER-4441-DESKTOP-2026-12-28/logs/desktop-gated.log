@@ -1,0 +1,13 @@
+# Public extract from archived synthetic check; 11 selected lines of 14.
+# Source SHA-256: 46a8ba0f43534f2f119c1390188cb9777ad57cc751c49da4d5cdd45e129581c7. Not a new run.
+    zz_review_desktop_dual_offer_test.go:64: stock wait predicate true; image bytes match; worker running, 0 queued results, sentKey nonempty, offeredKey empty; original assertion would fail
+    zz_review_desktop_dual_offer_test.go:76: worker released; UI drained result, nonempty sentKey equals offeredKey, one synthetic image offer; no real clipboard or desktop connection
+--- PASS: TestReviewDesktopDualOfferCompletionOrder (0.05s)
+    zz_review_desktop_dual_offer_test.go:64: stock wait predicate true; image bytes match; worker running, 0 queued results, sentKey nonempty, offeredKey empty; original assertion would fail
+    zz_review_desktop_dual_offer_test.go:76: worker released; UI drained result, nonempty sentKey equals offeredKey, one synthetic image offer; no real clipboard or desktop connection
+--- PASS: TestReviewDesktopDualOfferCompletionOrder (0.04s)
+    zz_review_desktop_dual_offer_test.go:64: stock wait predicate true; image bytes match; worker running, 0 queued results, sentKey nonempty, offeredKey empty; original assertion would fail
+    zz_review_desktop_dual_offer_test.go:76: worker released; UI drained result, nonempty sentKey equals offeredKey, one synthetic image offer; no real clipboard or desktop connection
+--- PASS: TestReviewDesktopDualOfferCompletionOrder (0.04s)
+PASS
+ok  	motty/internal/workbench	0.150s

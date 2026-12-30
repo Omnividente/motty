@@ -1,0 +1,53 @@
+package workbench
+
+import (
+ "testing"
+ "time"
+ "github.com/vivaui/viva/app"
+ "github.com/vivaui/viva/gfx"
+ "motty/internal/i18n"
+)
+
+// Supplemental observational fixture: opens real menu rows with a headless pointer,
+// captures the arguments passed to fake native pickers, then returns Cancel.
+func TestReviewLinkedTextChooserLocales(t *testing.T) {
+ type row struct { tag string; lang i18n.Language; menu, filter, folder, locate string }
+ for _, tc := range []row{
+  {"en",i18n.English,"Link text file","Text files","Link Markdown folder","Locate text file"},
+  {"ru",i18n.Russian,"Связать с текстовым файлом","Текстовые файлы","Связать с папкой Markdown","Найти текстовый файл"},
+  {"zh-CN",i18n.Chinese,"链接文本文件","文本文件","链接 Markdown 文件夹","重新定位文本文件"},
+  {"zh-TW",i18n.TraditionalChinese,"Link text file","Text files","Link Markdown folder","Locate text file"},
+ } {
+  t.Run(tc.tag,func(t *testing.T){
+   opt:=withSystemLanguages(freshOptions(t),tc.tag)
+   var files []app.OpenFileOptions; var dirs []app.OpenDirectoryOptions
+   opt.OpenFiles=func(x app.OpenFileOptions)([]string,error){files=append(files,x);return nil,app.ErrCanceled}
+   opt.OpenDirectory=func(x app.OpenDirectoryOptions)(string,error){dirs=append(dirs,x);return "",app.ErrCanceled}
+   s:=newTestState(t,opt)
+   if s.language!=tc.lang || s.messages.SettingsTitle!=i18n.For(tc.lang).SettingsTitle {t.Fatalf("locale=%v marker=%q",s.language,s.messages.SettingsTitle)}
+   if tc.tag=="zh-TW" && s.messages.SettingsTitle!="設定" {t.Fatal("not traditional Chinese catalog")}
+   s.setActiveSection(sectionNotes)
+   s.notes.view.width=160
+   s.notes.view.collapsed=false
+   size:=gfx.Size{Width:1600,Height:900};s.Resize(size)
+   d:=desktopNotesDriver(t,s,size)
+   tick:=func(){t.Helper();for j:=0;j<4;j++{if e:=d.Advance(100*time.Millisecond);e!=nil{t.Fatal(e)}}}
+   tick()
+   const pat="*.md;*.markdown;*.txt;*.json;*.xml;*.config"
+   open:=func(){t.Helper(); clickSidebarHit(t,d,hitOf(t,d,hitNoteTreeMore));tick(); if s.noteContent().view.menu!="tree"{t.Fatal("tree menu not open")}}
+   open()
+   menu:=sidebarMenuRow(t,d,tc.menu); folder:=sidebarMenuRow(t,d,tc.folder)
+   t.Logf("locale=%s catalog.SettingsTitle=%q menu=%q folder_menu=%q",tc.tag,s.messages.SettingsTitle,menu.Label,folder.Label)
+   clickSidebarHit(t,d,menu);tick()
+   if len(files)!=1 || len(dirs)!=0 {t.Fatalf("picker calls file=%d dir=%d",len(files),len(dirs))}
+   x:=files[0];if x.Title!=tc.menu || !x.AllowMultiple || len(x.Filters)!=1||x.Filters[0].Pattern!=pat||x.Filters[0].Name!=tc.filter {t.Fatalf("file args=%+v",x)}
+   open(); clickSidebarHit(t,d,sidebarMenuRow(t,d,tc.folder));tick()
+   if len(dirs)!=1 || dirs[0].Title!=tc.folder||len(files)!=1 {t.Fatalf("folder picker %+v; files=%d",dirs,len(files))}
+   // Direct relocation callback, not an actual missing file or relocation.
+   s.noteLinkLocate("synthetic-unused-id")
+   if len(files)!=2 || files[1].Title!=tc.locate || len(files[1].Filters)!=0||files[1].AllowMultiple {t.Fatalf("relocate args=%+v",files)}
+   if len(s.notes.list)!=0||len(s.notes.folders)!=0||len(s.sessions)!=0||s.notes.error!="" {t.Fatalf("state after cancel: notes=%d folders=%d sessions=%d error=%q",len(s.notes.list),len(s.notes.folders),len(s.sessions),s.notes.error)}
+   t.Logf("locale=%s picker=%q filter=%q globs=%q multi=%v folder_picker=%q direct_relocate=%q locate_filters=0 notes=0 folders=0 sessions=0 error=%q",tc.tag,x.Title,x.Filters[0].Name,x.Filters[0].Pattern,x.AllowMultiple,dirs[0].Title,files[1].Title,s.notes.error)
+  })
+ }
+}

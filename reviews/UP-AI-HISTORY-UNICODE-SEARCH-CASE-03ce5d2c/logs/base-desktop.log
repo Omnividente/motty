@@ -1,0 +1,21 @@
+# Public extract from archived synthetic check; 19 selected lines of 138.
+# Source SHA-256: f9cfb084b33b5211d5a824b038ef4302bf9e1d14655dfee87090711dd2f6b7eb. Not a new run.
+--- PASS: TestAIHistorySearchFindsOlderMessagesAndLiveConversations (0.20s)
+--- PASS: TestAIFindNavigatesRenderedTextAndLongReplies (0.14s)
+--- PASS: TestAIFindInDetachedAssistant (0.11s)
+--- FAIL: TestAIHistoryCaseParitySynthetic (0.28s)
+    --- FAIL: TestAIHistoryCaseParitySynthetic/folded_cyrillic (0.02s)
+        --- FAIL: TestAIHistoryCaseParitySynthetic/folded_cyrillic/stored_title (0.00s)
+        --- FAIL: TestAIHistoryCaseParitySynthetic/folded_cyrillic/stored_body_outside_limit (0.00s)
+    --- FAIL: TestAIHistoryCaseParitySynthetic/folded_yo (0.01s)
+        --- FAIL: TestAIHistoryCaseParitySynthetic/folded_yo/stored_title (0.00s)
+        --- FAIL: TestAIHistoryCaseParitySynthetic/folded_yo/stored_body_outside_limit (0.00s)
+--- FAIL: TestAIHistoryUnicodeReviewDedupAndSupersede (0.20s)
+    --- PASS: TestAIHistoryUnicodeReviewDedupAndSupersede/Проверка (0.01s)
+    --- FAIL: TestAIHistoryUnicodeReviewDedupAndSupersede/проверка (0.01s)
+    --- PASS: TestAIHistoryUnicodeReviewDedupAndSupersede/Ё (0.01s)
+    --- FAIL: TestAIHistoryUnicodeReviewDedupAndSupersede/ё (0.01s)
+    --- PASS: TestAIHistoryUnicodeReviewDedupAndSupersede/supersede-query (0.01s)
+FAIL
+FAIL	motty/internal/workbench	0.947s
+FAIL

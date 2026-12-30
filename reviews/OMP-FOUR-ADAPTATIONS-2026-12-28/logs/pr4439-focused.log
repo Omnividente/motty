@@ -1,0 +1,6 @@
+# Public extract from archived synthetic check; 4 selected lines of 6.
+# Source SHA-256: 0e87775c7360026dcca437117c25c042c2341b54996bb9e0dd33e29ede52744e. Not a new run.
+--- PASS: TestSFTPPanelCountLocale (0.02s)
+--- PASS: TestSFTPPanelCountAfterSave (0.06s)
+PASS
+ok  	motty/internal/workbench	0.111s

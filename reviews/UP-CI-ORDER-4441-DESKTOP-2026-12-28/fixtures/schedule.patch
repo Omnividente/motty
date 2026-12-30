@@ -1,0 +1,16 @@
+--- a/internal/sftpclient/subsystem_test.go
++++ b/internal/sftpclient/subsystem_test.go
+@@ -24,12 +24,12 @@
+ 	return WithLiveness(remote, func() bool { return true }), err
+ }
+ 
+-// queueBig asks for big.bin that many times and returns the first download.
+ func (panel *filePanel) queueBig(folder string, copies int) (first uint64) {
+ 	for i := range copies {
+ 		id, _ := panel.QueueDownload("big.bin", filepath.Join(folder, fmt.Sprint(i)), false, ExistingFail)
+ 		if i == 0 {
+ 			first = id
++			synctest.Wait() // Let the first download reach its blocked read.
+ 		}
+ 	}
+ 	synctest.Wait()

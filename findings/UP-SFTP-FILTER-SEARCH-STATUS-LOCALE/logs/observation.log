@@ -1,0 +1,21 @@
+# Public extract from archived synthetic check; 19 selected lines of 22.
+# Source SHA-256: 91f9463530e847cafa00cca5f1cbe24c915b28ab2c25d89cd822d5a034b55752. Not a new run.
+    zz_review_sftp_composed_status_test.go:216: initial-English-control language=en actual="1 of 3 items" current-catalog="1 of 3 items" driver="1 of 3 items" header="Name ↑" control="Match case" search-control="" query="keep-" shown=1 listID=1 navigationID=1
+    zz_review_sftp_composed_status_test.go:232: immediate-Russian-observation language=ru actual="1 of 3 items" current-catalog="Элементов: 1 из 3" driver="1 of 3 items" header="Имя ↑" control="Учитывать регистр" search-control="" query="keep-" shown=1 listID=1 navigationID=1
+    zz_review_sftp_composed_status_test.go:267: after-explicit-refresh-Russian-control language=ru actual="Элементов: 1 из 3" current-catalog="Элементов: 1 из 3" driver="Элементов: 1 из 3" header="Имя ↑" control="Учитывать регистр" search-control="" query="keep-" shown=1 listID=2 navigationID=2
+    zz_review_sftp_composed_status_test.go:272: immediate-English-observation language=en actual="Элементов: 1 из 3" current-catalog="1 of 3 items" driver="Элементов: 1 из 3" header="Name ↑" control="Match case" search-control="" query="keep-" shown=1 listID=2 navigationID=2
+    zz_review_sftp_composed_status_test.go:285: after-clear-English-normal-count language=en actual="3 items" current-catalog="3 items" driver="3 items" header="Name ↑" control="Match case" search-control="" query="" shown=3 listID=2 navigationID=2
+    zz_review_sftp_composed_status_test.go:290: real loopback SSH connections before/after switches+refresh+clear: 1/1
+    zz_review_sftp_composed_status_test.go:316: synthetic temporary server tree unchanged; no filesystem mutation or operations requested
+    zz_review_sftp_composed_status_test.go:216: initial-English-control language=en actual="Matches 2 · read 5" current-catalog="Matches 2 · read 5" driver="Matches 2 · read 5" header="" control="Match case" search-control="Include subfolders" query="keep-" shown=2 listID=1 navigationID=1
+    zz_review_sftp_composed_status_test.go:232: immediate-Russian-observation language=ru actual="Matches 2 · read 5" current-catalog="Совпадений: 2 · Всего прочитано: 5" driver="Matches 2 · read 5" header="" control="Учитывать регистр" search-control="Включать вложенные папки" query="keep-" shown=2 listID=1 navigationID=1
+    zz_review_sftp_composed_status_test.go:267: after-explicit-refresh-Russian-control language=ru actual="Совпадений: 2 · Всего прочитано: 5" current-catalog="Совпадений: 2 · Всего прочитано: 5" driver="Совпадений: 2 · Всего прочитано: 5" header="" control="Учитывать регистр" search-control="Включать вложенные папки" query="keep-" shown=2 listID=2 navigationID=2
+    zz_review_sftp_composed_status_test.go:272: immediate-English-observation language=en actual="Совпадений: 2 · Всего прочитано: 5" current-catalog="Matches 2 · read 5" driver="Совпадений: 2 · Всего прочитано: 5" header="" control="Match case" search-control="Include subfolders" query="keep-" shown=2 listID=2 navigationID=2
+    zz_review_sftp_composed_status_test.go:285: after-clear-English-normal-count language=en actual="3 items" current-catalog="3 items" driver="3 items" header="Name ↑" control="Match case" search-control="" query="" shown=3 listID=2 navigationID=2
+    zz_review_sftp_composed_status_test.go:290: real loopback SSH connections before/after switches+refresh+clear: 1/1
+    zz_review_sftp_composed_status_test.go:316: synthetic temporary server tree unchanged; no filesystem mutation or operations requested
+--- PASS: TestEmbeddedSFTPComposedStatusLocaleObservation (0.62s)
+    --- PASS: TestEmbeddedSFTPComposedStatusLocaleObservation/filter (0.22s)
+    --- PASS: TestEmbeddedSFTPComposedStatusLocaleObservation/recursive-search (0.40s)
+PASS
+ok  	motty/internal/workbench	0.645s

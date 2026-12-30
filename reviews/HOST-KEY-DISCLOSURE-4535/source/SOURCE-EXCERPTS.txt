@@ -1,0 +1,456 @@
+
+=== motty/.github/workflows/tests.yml:32–36 ===
+32: # Viva is pinned to one commit so that a run of this workflow tests exactly one
+33: # Motty tree against exactly one framework tree. Move the pin in the same commit
+34: # that needs a newer Viva API; do not check out the default branch here.
+35: env:
+36:   VIVA_REF: 04631c190a86e8053b38ee523741f29073ae2edc
+
+=== motty/internal/sshconn/hostkey.go:100–106 ===
+100: func (conn *Conn) verifyHostKey(keys *hostKeys, hostname string, remote net.Addr, key ssh.PublicKey, acceptNew bool) error {
+101: 	err := keys.callback(hostname, knownHostsRemote(remote), key)
+102: 	if err == nil {
+103: 		return nil
+104: 	}
+105: 	var mismatch *knownhosts.KeyError
+106: 	unknown := errors.As(err, &mismatch) && len(mismatch.Want) == 0
+
+=== motty/internal/sshconn/hostkey.go:133–146 ===
+133: 	// connections cannot both add one. A host certificate the file has no
+134: 	// authority for, or one it rejected, asks, and so does a key that cannot
+135: 	// be saved: the user may still take it for this connection.
+136: 	if acceptNew && unknown && !strings.HasSuffix(key.Type(), "-cert-v01@openssh.com") &&
+137: 		newToOpenSSH(conn.config.OpenSSHKnownHosts, hostname, remote, key) {
+138: 		added, err := keys.rememberNew(hostname, remote, key)
+139: 		if err == nil && added {
+140: 			info.AutoTrusted = true
+141: 			conn.update(func(status *Status) {
+142: 				status.Phase = PhaseAuthenticating
+143: 				status.HostKey = info
+144: 			})
+145: 			return nil
+146: 		}
+
+=== motty/internal/sshconn/conn.go:90–99 ===
+90: 	Known []string
+91: 	// File is the known-hosts file that holds (or will hold) the entry.
+92: 	File string
+93: 	// AutoTrusted says accept-new saved this first connection's key without
+94: 	// asking. The connection continues and the key is now in File.
+95: 	AutoTrusted bool
+96: }
+97: 
+98: // Endpoint identifies one SSH account.
+99: type Endpoint struct {
+
+=== motty/internal/workbench/connection.go:1624–1656 ===
+1624: 	previousPhase := session.phase
+1625: 	session.version = status.Version
+1626: 	session.phase = status.Phase
+1627: 	state.adoptAuthPrompt(session, status)
+1628: 	session.securityKey = status.SecurityKey
+1629: 	session.busy = false
+1630: 	session.hostKey = status.HostKey
+1631: 	session.questions = status.Questions
+1632: 	session.identity = status.IdentityPath
+1633: 	if status.Endpoint.Host != "" {
+1634: 		session.endpoint = status.Endpoint
+1635: 		session.role = status.EndpointRole
+1636: 	}
+1637: 	if status.ServerVersion != "" {
+1638: 		session.serverVersion = status.ServerVersion
+1639: 	}
+1640: 	if status.Method != "" {
+1641: 		session.method = status.Method
+1642: 	}
+1643: 	state.adoptSystem(session, status)
+1644: 	state.adoptProbesAnswered(session, status)
+1645: 	state.adoptProbeRefusal(session, status)
+1646: 	switch {
+1647: 	case status.EndpointRole == sshconn.EndpointProxyJump && status.Phase != sshconn.PhaseConnected:
+1648: 		session.stage = stageConnect
+1649: 	case status.Phase == sshconn.PhaseConnecting:
+1650: 		session.stage = stageConnect
+1651: 	case status.Phase == sshconn.PhaseHostKeyPrompt:
+1652: 		session.stage = stageHostKey
+1653: 	case status.Phase == sshconn.PhaseAuthenticating || status.Phase == sshconn.PhaseKeyPassphrasePrompt || status.Phase == sshconn.PhasePasswordPrompt:
+1654: 		session.stage = stageLogin
+1655: 	case status.Phase == sshconn.PhaseConnected:
+1656: 		session.stage = stageShell
+
+=== motty/internal/workbench/connect_page.go:32–39 ===
+32: const (
+33: 	stageConnect = iota // reach the server and exchange keys
+34: 	stageHostKey        // check the key the server presented
+35: 	stageLogin          // prove who the user is
+36: 	stageShell          // ask for a terminal and wait for it to speak
+37: 	stageCount
+38: )
+39: 
+
+=== motty/internal/workbench/connect_page.go:321–347 ===
+321: 		return
+322: 	}
+323: 	switch key := session.hostKey; {
+324: 	case session.phase == sshconn.PhaseHostKeyPrompt:
+325: 		session.details[stageHostKey] = fmt.Sprintf(m.ConnDetailKeyAskFmt, key.Type, key.Fingerprint)
+326: 	case key.AutoTrusted && key.Fingerprint != "":
+327: 		session.details[stageHostKey] = fmt.Sprintf(m.ConnDetailAutoTrustedFmt, key.Type, key.Fingerprint)
+328: 	case key.Fingerprint != "" && session.stage > stageHostKey:
+329: 		session.details[stageHostKey] = key.Type + " " + key.Fingerprint
+330: 	case session.stage > stageHostKey:
+331: 		session.details[stageHostKey] = m.ConnDetailKnownHost
+332: 	}
+333: 
+334: 	session.details[stageLogin] = ""
+335: 	switch {
+336: 	case session.phase == sshconn.PhasePasswordPrompt:
+337: 		session.details[stageLogin] = m.ConnDetailPasswordAsk
+338: 	case session.phase == sshconn.PhaseKeyPassphrasePrompt:
+339: 		session.details[stageLogin] = fmt.Sprintf(m.ConnDetailKeyPassphraseFmt, state.identityLabel(session.identity))
+340: 	case session.securityKey:
+341: 		session.details[stageLogin] = m.SecurityKeyWaiting
+342: 	case session.phase == sshconn.PhaseConnected && session.method != "":
+343: 		session.details[stageLogin] = fmt.Sprintf(m.ConnDetailMethodFmt, session.method)
+344: 	case session.stage == stageLogin:
+345: 		session.details[stageLogin] = m.ConnDetailAgent
+346: 	case session.stage > stageLogin && session.method != "":
+347: 		session.details[stageLogin] = fmt.Sprintf(m.ConnDetailMethodFmt, session.method)
+
+=== motty/internal/workbench/connect_page.go:573–576 ===
+573: 	failed := session.failed()
+574: 	stage := connectionDisplayStage(session)
+575: 	step := session.stepOf(stage)
+576: 	if failed {
+
+=== motty/internal/workbench/connect_page.go:621–631 ===
+621: 	panelFill.Alpha *= 0.72
+622: 	statusTitle := m.HostStateConnecting
+623: 	switch step {
+624: 	case stepWaiting:
+625: 		statusTitle = titles[stage]
+626: 	case stepFailed:
+627: 		statusTitle = m.HostStateFailed
+628: 	case stepDone:
+629: 		statusTitle = m.HostStateConnected
+630: 	}
+631: 	detail := elide(canvas, session.details[stage], metrics.FontSizeS, gfx.WeightRegular, innerWidth-36)
+
+=== motty/internal/workbench/connect_page.go:724–729 ===
+724: 								}
+725: 							})
+726: 							if detail != "" {
+727: 								ui.Text(detail).FontSize(metrics.FontSizeS).Color(pal.muted).LineHeight(20).MarginX(18)
+728: 							} else {
+729: 								ui.Column().Height(20).Shrink(0)
+
+=== motty/internal/workbench/connect_page.go:800–810 ===
+800: func connectionDisplayStage(session *Session) int {
+801: 	switch {
+802: 	case session.shellFailed:
+803: 		return stageShell
+804: 	case errors.Is(session.err, sshconn.ErrAuthFailed):
+805: 		return stageLogin
+806: 	case errors.Is(session.err, sshconn.ErrHostKeyChanged), errors.Is(session.err, sshconn.ErrHostKeyRejected):
+807: 		return stageHostKey
+808: 	}
+809: 	return min(max(session.stage, 0), stageCount-1)
+810: }
+
+=== motty/internal/workbench/connect_page.go:1103–1108 ===
+1103: 	case hitConnectionTimings:
+1104: 		state.openConnectionTimings(session)
+1105: 	case hitConnLog:
+1106: 		session.showLog = true
+1107: 	case hitConnProgress:
+1108: 		session.showLog = false
+
+=== motty/internal/workbench/connection_log.go:55–76 ===
+55: 		return
+56: 	}
+57: 	switch status.Phase {
+58: 	case sshconn.PhaseHostKeyPrompt:
+59: 		state.recordConnectionEvent(session, connectionEventHostKeyPrompt, "")
+60: 	case sshconn.PhaseAuthenticating, sshconn.PhaseKeyPassphrasePrompt, sshconn.PhasePasswordPrompt:
+61: 		// accept-new reports the saved key on the first transition out of the
+62: 		// handshake; later authentication phases keep the same status.
+63: 		if status.Phase == sshconn.PhaseAuthenticating && previous == sshconn.PhaseConnecting && status.HostKey.AutoTrusted {
+64: 			detail := status.HostKey.Type + " " + status.HostKey.Fingerprint
+65: 			if status.EndpointRole == sshconn.EndpointProxyJump && status.Endpoint.Host != "" {
+66: 				detail += " · jump " + formatEndpoint(status.Endpoint)
+67: 			}
+68: 			state.recordConnectionEvent(session, connectionEventHostKeyAutoTrusted, detail)
+69: 		}
+70: 		state.recordConnectionEvent(session, connectionEventAuthenticating, "")
+71: 	case sshconn.PhaseConnected:
+72: 		detail := status.Method
+73: 		if status.ServerVersion != "" {
+74: 			if detail != "" {
+75: 				detail += " · "
+76: 			}
+
+=== motty/internal/workbench/connection_log.go:121–139 ===
+121: func appendConnectionLog(dst []byte, session *Session) []byte {
+122: 	dst = append(dst, "Motty connection log\n\nSession: "...)
+123: 	dst = append(dst, session.Title...)
+124: 	dst = append(dst, "\nTarget: "...)
+125: 	dst = append(dst, session.Address...)
+126: 	// A serial host's address is the device; the line it was opened at is what
+127: 	// tells a reader whether the settings could explain a silent console.
+128: 	if session.host.Protocol == protocolSerial {
+129: 		dst = append(dst, "\nLine: "...)
+130: 		dst = append(dst, lineText(session.host.Line)...)
+131: 	}
+132: 	dst = append(dst, "\n\nConnection story:\n"...)
+133: 	origin := time.Duration(0)
+134: 	if len(session.connectionStory) > 0 {
+135: 		origin = session.connectionStory[0].at
+136: 	}
+137: 	for _, event := range session.connectionStory {
+138: 		dst = fmt.Appendf(dst, "[%s] %s\n", clockText(int64(max(event.at-origin, 0)/time.Second)), connectionEventText(event))
+139: 	}
+
+=== motty/internal/workbench/connection_log.go:158–176 ===
+158: 	dst = append(dst, "\nTerminal retained text:\n"...)
+159: 	if session.term != nil {
+160: 		dst = session.term.screen.AppendRetainedText(dst)
+161: 	}
+162: 	dst = append(dst, '\n')
+163: 	return dst
+164: }
+165: 
+166: func connectionEventText(event connectionEvent) string {
+167: 	var text string
+168: 	switch event.kind {
+169: 	case connectionEventConnectStarted:
+170: 		text = "Connection started"
+171: 	case connectionEventHostKeyPrompt:
+172: 		text = "Waiting for host key verification"
+173: 	case connectionEventHostKeyAutoTrusted:
+174: 		text = "Auto-trusted and saved new host key"
+175: 	case connectionEventAuthenticating:
+176: 		text = "Authenticating"
+
+=== motty/internal/workbench/connect_page_test.go:142–219 ===
+142: func TestAHostAlreadyInKnownHostsIsSaidToMatch(t *testing.T) {
+143: 	world, options := newWorld(t)
+144: 	state := newTestState(t, options)
+145: 	fake := connect(t, state, world)
+146: 	fake.set(func(s *sshconn.Status) { s.Phase = sshconn.PhaseAuthenticating })
+147: 	state.Wake()
+148: 	if got := state.sessions[0].details[stageHostKey]; !strings.Contains(got, "known_hosts") {
+149: 		t.Fatalf("host key row says %q", got)
+150: 	}
+151: 	for _, event := range state.sessions[0].connectionStory {
+152: 		if event.kind == connectionEventHostKeyAutoTrusted {
+153: 			t.Fatal("a known host was logged as auto-trusted")
+154: 		}
+155: 	}
+156: }
+157: 
+158: // A key accept-new saved unasked is reported as auto-trusted, never as a key
+159: // that was already in known_hosts, and the connection log records it once.
+160: func TestAnAutoTrustedHostKeyIsReportedAndLogged(t *testing.T) {
+161: 	world, options := newWorld(t)
+162: 	state := newTestState(t, options)
+163: 	fake := connect(t, state, world)
+164: 	key := testHostKey
+165: 	key.AutoTrusted = true
+166: 	fake.set(func(s *sshconn.Status) { s.Phase = sshconn.PhaseAuthenticating; s.HostKey = key })
+167: 	state.Wake()
+168: 	session := &state.sessions[0]
+169: 	got := session.details[stageHostKey]
+170: 	if got == state.messages.ConnDetailKnownHost || !strings.Contains(got, key.Type) || !strings.Contains(got, key.Fingerprint) {
+171: 		t.Fatalf("auto-trusted host key row says %q", got)
+172: 	}
+173: 	// Later authentication phases keep the same status and must not log it again.
+174: 	fake.set(func(s *sshconn.Status) { s.Phase = sshconn.PhasePasswordPrompt; s.Attempt = 1 })
+175: 	state.Wake()
+176: 	fake.set(func(s *sshconn.Status) { s.Phase = sshconn.PhaseAuthenticating })
+177: 	state.Wake()
+178: 	count := 0
+179: 	for _, event := range session.connectionStory {
+180: 		if event.kind == connectionEventHostKeyAutoTrusted {
+181: 			count++
+182: 			if !strings.Contains(event.detail, key.Fingerprint) || !strings.Contains(event.detail, key.Type) {
+183: 				t.Fatalf("auto-trust log detail = %q", event.detail)
+184: 			}
+185: 		}
+186: 	}
+187: 	if count != 1 {
+188: 		t.Fatalf("auto-trust events = %d, want 1", count)
+189: 	}
+190: 	if log := string(appendConnectionLog(nil, session)); !strings.Contains(log, "Auto-trusted and saved new host key") || !strings.Contains(log, key.Fingerprint) {
+191: 		t.Fatalf("connection log omits the auto-trusted key:\n%s", log)
+192: 	}
+193: }
+194: 
+195: // An auto-trusted jump host key is named as the jump's in the connection log.
+196: func TestAnAutoTrustedJumpHostKeyIsNamedInTheLog(t *testing.T) {
+197: 	world, options := newWorld(t)
+198: 	state := newTestState(t, options)
+199: 	fake := connect(t, state, world)
+200: 	key := testHostKey
+201: 	key.AutoTrusted = true
+202: 	fake.set(func(s *sshconn.Status) {
+203: 		s.Phase = sshconn.PhaseAuthenticating
+204: 		s.HostKey = key
+205: 		s.EndpointRole = sshconn.EndpointProxyJump
+206: 		s.Endpoint = sshconn.Endpoint{Host: "bastion.example", Port: 2222, User: "ops"}
+207: 	})
+208: 	state.Wake()
+209: 	for _, event := range state.sessions[0].connectionStory {
+210: 		if event.kind == connectionEventHostKeyAutoTrusted {
+211: 			if !strings.Contains(event.detail, "jump ops@bastion.example:2222") {
+212: 				t.Fatalf("jump auto-trust detail = %q", event.detail)
+213: 			}
+214: 			return
+215: 		}
+216: 	}
+217: 	t.Fatal("the jump host's auto-trusted key was not logged")
+218: }
+219: 
+
+=== motty/internal/workbench/connection_test.go:473–549 ===
+473: 	conns   []*fakeConn
+474: 	onDial  func(call int)
+475: }
+476: 
+477: // sampleHosts are the hosts most tests act on. The application starts empty,
+478: // so tests save them into the state file the way an earlier run would have.
+479: var sampleHosts = []savedHost{
+480: 	{Label: "Production", Group: "Servers", Address: "prod.example.com", User: "deploy", Port: 22},
+481: 	{Label: "Staging", Group: "Servers", Address: "staging.example.com", User: "deploy", Port: 22},
+482: 	{Label: "Router", Group: "Network", Address: "<private-range upstream fixture address omitted>", User: "admin", Port: 22},
+483: }
+484: 
+485: func newWorld(t testing.TB) (*world, Options) {
+486: 	t.Helper()
+487: 	known := &world{}
+488: 	dir := testProfileDir(t)
+489: 	options := Options{
+490: 		KnownHostsPath: filepath.Join(dir, "known_hosts"),
+491: 		StatePath:      filepath.Join(dir, "state.json"),
+492: 		Keystore:       &memKeys{},
+493: 
+494: 		PreferredLanguages:    func() []string { return nil },
+495: 		SystemAppearance:      func() app.Appearance { return app.AppearanceUnknown },
+496: 		WatchSystemAppearance: func(func()) func() { return func() {} },
+497: 		WatchNetworkChanges:   func(func(linkwatch.Change)) func() { return func() {} },
+498: 		SetNativeAppearance:   func(app.Appearance) {},
+499: 		SetSensitiveClipboardText: func(string) (func() (bool, error), error) {
+500: 			return func() (bool, error) { return false, nil }, nil
+501: 		},
+502: 		SensitiveClipboard: func() bool { return true },
+503: 		Dial: func(config sshconn.Config) Connection {
+504: 			fake := &fakeConn{}
+505: 			if known.onDial != nil {
+506: 				known.onDial(len(known.configs) + 1)
+507: 			}
+508: 			known.configs = append(known.configs, config)
+509: 			known.conns = append(known.conns, fake)
+510: 			return fake
+511: 		},
+512: 	}
+513: 	if err := saveState(options.StatePath, savedState{Hosts: sampleHosts}); err != nil {
+514: 		t.Fatal(err)
+515: 	}
+516: 	return known, options
+517: }
+518: 
+519: func testOptions(t testing.TB) Options {
+520: 	_, options := newWorld(t)
+521: 	return options
+522: }
+523: 
+524: var testHostKey = sshconn.HostKeyInfo{
+525: 	Address: "prod.example.com:22", Type: "ssh-ed25519",
+526: 	Fingerprint: "SHA256:abcdefghijklmnopqrstuvwxyz0123456789ABCDEFG", File: "/tmp/known_hosts",
+527: }
+528: 
+529: // openHost connects the selected saved host the way a user does: by
+530: // double-clicking its row.
+531: // openHost double-clicks the selected host, or the first one when nothing is
+532: // selected, as nothing is until the user picks a host.
+533: func openHost(state *State) {
+534: 	id := state.selectedHostID
+535: 	if id == 0 {
+536: 		id = state.hosts[0].ID
+537: 	}
+538: 	pointer(state, gfx.PointerEvent{Kind: gfx.PointerDown, Button: gfx.PointerButtonPrimary, ClickCount: 2, Target: hitHostList.At(int(id))})
+539: }
+540: 
+541: func connect(t testing.TB, state *State, world *world) *fakeConn {
+542: 	t.Helper()
+543: 	before := len(world.conns)
+544: 	openHost(state)
+545: 	if len(world.conns) != before+1 {
+546: 		t.Fatalf("opening the selected host dialed %d connections, want one more", len(world.conns)-before)
+547: 	}
+548: 	return world.conns[len(world.conns)-1]
+549: }
+
+=== motty/internal/workbench/checkbox_label_click_test.go:15–31 ===
+15: func openWorkbenchHeadless(t *testing.T, state *State) *headless.Session {
+16: 	t.Helper()
+17: 	var invalidator app.Invalidator
+18: 	view, err := headless.Open(state.WindowConfig(app.Config{
+19: 		Title: "Motty", Width: 1400, Height: 900, Tree: Tree(),
+20: 		Paint: state.Paint, OnKey: state.Key, OnPointer: state.Pointer, OnScroll: state.Scroll, OnResize: state.Resize,
+21: 		TextInput: windowTextInput(state), Invalidator: &invalidator,
+22: 	}), nil, headless.Options{Scale: 1})
+23: 	if err != nil {
+24: 		t.Fatal(err)
+25: 	}
+26: 	t.Cleanup(view.Close)
+27: 	if err := view.Rest(); err != nil {
+28: 		t.Fatal(err)
+29: 	}
+30: 	return view
+31: }
+
+=== motty/internal/workbench/settings.go:280–293 ===
+280: // proportions of it, so they follow without a size of their own. The terminal
+281: // has a font size apart.
+282: const (
+283: 	interfaceTextSizeMin  = 11
+284: 	interfaceTextSizeMax  = 18
+285: 	interfaceTextSizeStep = 1
+286: )
+287: 
+288: // interfaceTextSize is the body text size in logical pixels.
+289: type interfaceTextSize int
+290: 
+291: // interfaceTextSizeDefault is the framework's own body size: the window opens at
+292: // it, and the stepper's middle button returns to it.
+293: var interfaceTextSizeDefault = interfaceTextSize(gfx.DefaultMetrics().FontSizeM)
+
+=== motty/internal/i18n/english.go:2017–2020 ===
+2017: 	ConnDetailKnownHost:        "Matches the key saved in known_hosts",
+2018: 	ConnDetailAutoTrustedFmt:   "New host: auto-trusted and saved %s %s",
+2019: 	ConnDetailKeyAskFmt:        "%s %s · new to this app",
+2020: 	ConnDetailAgent:            "Trying your keys and ssh-agent",
+
+=== motty/internal/i18n/russian.go:5856–5859 ===
+5856: 	ConnDetailKnownHost:        "Совпадает с ключом, сохранённым в known_hosts",
+5857: 	ConnDetailAutoTrustedFmt:   "Новый хост: ключ %s %s автоматически принят и сохранён",
+5858: 	ConnDetailKeyAskFmt:        "%s %s · приложение впервые видит этот ключ",
+5859: 	ConnDetailAgent:            "Попытка входа с вашими ключами и через ssh-agent",
+
+=== motty/internal/i18n/chinese.go:2017–2020 ===
+2017: 	ConnDetailKnownHost:        "与 known_hosts 中保存的密钥一致",
+2018: 	ConnDetailAutoTrustedFmt:   "首次连接：已自动信任并保存 %s %s",
+2019: 	ConnDetailKeyAskFmt:        "%s %s（首次连接）",
+2020: 	ConnDetailAgent:            "正在尝试你的密钥与 ssh-agent",
+
+=== motty/internal/i18n/traditional.go:2017–2020 ===
+2017: 	ConnDetailKnownHost:        "與 known_hosts 中儲存的金鑰一致",
+2018: 	ConnDetailAutoTrustedFmt:   "首次連線：已自動信任並儲存 %s %s",
+2019: 	ConnDetailKeyAskFmt:        "%s %s（首次連線）",
+2020: 	ConnDetailAgent:            "正在嘗試你的金鑰與 ssh-agent",
+
+=== viva/headless/session.go:97–100 ===
+97: func (session *Session) Driver() *app.Driver { return session.driver }
+98: 
+99: // Snapshot captures the current frame.
+100: func (session *Session) Snapshot() app.Snapshot { return session.driver.Snapshot() }

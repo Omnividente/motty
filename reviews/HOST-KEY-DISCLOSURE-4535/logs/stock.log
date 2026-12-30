@@ -1,0 +1,7 @@
+# Public extract from archived synthetic check; 5 selected lines of 8.
+# Source SHA-256: 931fcf2a4267d495c48e944ad7b20fe729ecce9ff2c79fceabd8f2907fe8b091. Not a new run.
+--- PASS: TestAHostAlreadyInKnownHostsIsSaidToMatch (0.06s)
+--- PASS: TestAnAutoTrustedHostKeyIsReportedAndLogged (0.03s)
+--- PASS: TestAnAutoTrustedJumpHostKeyIsNamedInTheLog (0.04s)
+PASS
+ok  	motty/internal/workbench	0.155s

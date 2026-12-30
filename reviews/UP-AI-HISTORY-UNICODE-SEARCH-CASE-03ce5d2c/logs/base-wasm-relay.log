@@ -1,0 +1,16 @@
+# Public extract from archived synthetic check; 14 selected lines of 102.
+# Source SHA-256: 8d3a0b846c32c3de47c48260b2318e05676089212c74ecf355521f7342a35443. Not a new run.
+        --- FAIL: TestHistoryUnicodeReviewWeb (0.79s)
+            --- PASS: TestHistoryUnicodeReviewWeb/exact-cyrillic (0.01s)
+            --- FAIL: TestHistoryUnicodeReviewWeb/lower-cyrillic (0.00s)
+            --- PASS: TestHistoryUnicodeReviewWeb/exact-yo (0.00s)
+            --- FAIL: TestHistoryUnicodeReviewWeb/lower-yo (0.00s)
+            --- PASS: TestHistoryUnicodeReviewWeb/exact-ascii (0.00s)
+            --- FAIL: TestHistoryUnicodeReviewWeb/after-filter-limit (0.00s)
+            --- PASS: TestHistoryUnicodeReviewWeb/cancel-and-reuse (0.00s)
+            --- PASS: TestHistoryUnicodeReviewWeb/data-unchanged (0.00s)
+            --- PASS: TestHistoryUnicodeReviewWeb/pre-cancel-no-wire (0.00s)
+        FAIL
+--- FAIL: TestHistoryUnicodeRelayWASM (0.97s)
+FAIL
+FAIL
