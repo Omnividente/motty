@@ -1,0 +1,100 @@
+package workbench
+
+import (
+	"errors"
+	"fmt"
+	"github.com/vivaui/viva/gfx"
+	"motty/internal/backup"
+	"motty/internal/i18n"
+	"slices"
+	"testing"
+	"time"
+)
+
+func TestProbeSaveUI(t *testing.T) {
+	for _, mode := range []string{"auto-on", "auto-off", "notes-on", "notes-on-retry"} {
+		for _, refuse := range []bool{true, false} {
+			t.Run(fmt.Sprintf("%s/refuse=%t", mode, refuse), func(t *testing.T) {
+				s := newTestState(t, testOptions(t))
+				s.setLanguage(i18n.English)
+				s.Click(hitSettings)
+				s.selectSettingsCategory(settingsBackup)
+				s.syncDelay = time.Hour
+				s.syncRetryBase = time.Hour
+				s.sync = syncState{url: "https://probe.invalid/", manual: mode == "auto-on"}
+				s.syncScope = newSyncScope([]syncCategory{syncCategoryNotes})
+				defer s.stopSyncTimer()
+				if err := s.saveWithResult(); err != nil {
+					t.Fatal(err)
+				}
+				s.stopSyncTimer()
+				if mode == "auto-off" || mode == "notes-on-retry" {
+					s.syncFailed(errors.New("probe-retry"))
+				} else {
+					s.syncFailed(backup.ErrWrongPassword)
+				}
+				initial := s.sync.timer
+				paint := func() *gfx.Canvas { var c gfx.Canvas; s.Paint(&c, gfx.Size{Width: 1400, Height: 3000}); return &c }
+				row := func() string {
+					s.selectSettingsTab(settingsTabBackupSync)
+					c := paint()
+					_, run := s.syncTexts()
+					for _, txt := range c.Texts() {
+						if txt.Value == run {
+							return txt.Value
+						}
+					}
+					t.Fatalf("row not painted: %q", run)
+					return ""
+				}
+				control := func() gfx.Hit {
+					id := hitSyncAuto
+					if mode == "notes-on" || mode == "notes-on-retry" {
+						s.selectSettingsTab(settingsTabBackupScope)
+						id = hitSyncCategories.At(slices.Index(syncCategories[:], syncCategoryNotes))
+					} else {
+						s.selectSettingsTab(settingsTabBackupSync)
+					}
+					h, ok := hitByID(paint(), id)
+					if !ok || h.Disabled || h.Offscreen {
+						t.Fatalf("missing/disabled/offscreen: %v %v %v", ok, h.Disabled, h.Offscreen)
+					}
+					return h
+				}
+				log := func(stage string, h gfx.Hit, run string) {
+					saved, _, err := loadState(s.options.StatePath)
+					if err != nil || saved.Sync == nil {
+						t.Fatalf("store: %v sync=%v", err, saved.Sync)
+					}
+					timer := "none"
+					if s.sync.timer != nil {
+						timer = "new"
+						if s.sync.timer == initial {
+							timer = "original"
+						}
+					}
+					t.Logf("%s %q checked=%v live(auto,notes)=%v,%v store(auto,notes)=%v,%v retries=%d timer=%s row=%q status=%q", stage, h.Label, h.Checked, !s.sync.manual, s.syncScope.allows(syncCategoryNotes), !saved.Sync.Manual, newSyncScope(saved.SyncExcluded).allows(syncCategoryNotes), s.sync.retries, timer, run, s.status)
+				}
+				before := row()
+				h := control()
+				log("before", h, before)
+				if refuse {
+					s.pauseSave++
+				}
+				s.Click(h.ID)
+				after := control()
+				run := row()
+				log("after", after, run)
+				if refuse {
+					s.pauseSave--
+				}
+				if initial != nil {
+					t.Logf("original timer still active at teardown=%t", initial.Stop())
+				}
+				if s.sync.timer != nil && s.sync.timer != initial {
+					t.Logf("new timer active at teardown=%t", s.sync.timer.Stop())
+				}
+			})
+		}
+	}
+}

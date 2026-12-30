@@ -1,0 +1,66 @@
+package workbench
+
+import (
+	"fmt"
+	"github.com/vivaui/viva/app"
+	"github.com/vivaui/viva/gfx"
+	"github.com/vivaui/viva/headless"
+	"motty/internal/i18n"
+	"os"
+	"testing"
+)
+
+func TestProbeSyncActionBounds(t *testing.T) {
+	w, o := newWorld(t)
+	s := newTestState(t, o)
+	s.sync = syncState{url: "https://example.invalid/data", manual: true}
+	s.Click(hitSettings)
+	s.selectSettingsCategory(settingsBackup)
+	s.selectSettingsTab(settingsTabBackupSync)
+	must := func(err error) {
+		t.Helper()
+		if err != nil {
+			t.Fatal(err)
+		}
+	}
+	defer s.setInterfaceTextSize(s.interfaceTextSize)
+	ui, err := headless.Open(s.WindowConfig(app.Config{Title: "Cloud sync", Width: 1400, Height: 900, Tree: Tree(), Paint: s.Paint, OnPointer: s.Pointer, OnKey: s.Key, OnScroll: s.Scroll}), nil, headless.Options{Scale: 1})
+	must(err)
+	defer ui.Close()
+	for _, lang := range []i18n.Language{i18n.Russian, i18n.English, i18n.Chinese, i18n.TraditionalChinese} {
+		s.setLanguage(lang)
+		for _, dims := range [][3]int{{1400, 900, 18}, {820, 580, 14}, {820, 580, 18}, {720, 465, 18}} {
+			s.setInterfaceTextSize(interfaceTextSize(dims[2]))
+			must(ui.Resize(dims[0], dims[1]))
+			must(ui.Frame())
+			must(ui.Rest())
+			must(ui.Frame())
+			must(ui.Scroll(gfx.ScrollEvent{X: 560, Y: 310, DeltaY: 1400, Precise: true}))
+			must(ui.Frame())
+			must(ui.Rest())
+			must(ui.Frame())
+			frame := ui.Snapshot()
+			n := 0
+			for _, h := range frame.Hits {
+				if (h.ID != hitSyncRestore && h.ID != hitSyncNow) || h.IsLabel || h.Bounds.Width <= 0 {
+					continue
+				}
+				n++
+				in := rectContains(gfx.Rect{Width: float32(dims[0]), Height: float32(dims[1])}, h.Bounds)
+				seen := false
+				for _, x := range frame.Texts {
+					if x.Value == h.Label && rectsOverlap(x.Bounds, h.Bounds) && (!x.HasClip || rectContains(x.ClipOf, x.Bounds)) && x.Bounds.X+x.Bounds.Width <= float32(dims[0]) {
+						seen = true
+					}
+				}
+				t.Logf("lang=%s w=%d size=%v label=%q x=%.1f right=%.1f hitInside=%t fullText=%t", lang, dims[0], s.interfaceTextSize, h.Label, h.Bounds.X, h.Bounds.X+h.Bounds.Width, in, seen)
+			}
+			if n != 2 || s.sync.working || len(w.configs) != 0 {
+				t.Errorf("unexpected control count %d or operation", n)
+			}
+			if lang == i18n.Russian {
+				must(ui.Screenshot(fmt.Sprintf("%s/controls-%s-%d-%d.png", os.Getenv("SHOTS"), lang, dims[0], dims[2])))
+			}
+		}
+	}
+}

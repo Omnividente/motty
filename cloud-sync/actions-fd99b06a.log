@@ -1,0 +1,36 @@
+=== RUN   TestProbeSyncActionBounds
+    zz_review_button_test.go:56: lang=ru w=1400 size=18 label="Синхронизировать сейчас" x=856.5 right=1133.5 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=ru w=1400 size=18 label="Восстановить с сервера" x=1141.5 right=1398.2 hitInside=true fullText=false
+    zz_review_button_test.go:56: lang=ru w=820 size=14 label="Синхронизировать сейчас" x=393.6 right=615.3 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=ru w=820 size=14 label="Восстановить с сервера" x=623.3 right=819.0 hitInside=true fullText=false
+    zz_review_button_test.go:56: lang=ru w=820 size=18 label="Синхронизировать сейчас" x=393.6 right=670.6 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=ru w=820 size=18 label="Восстановить с сервера" x=678.6 right=819.0 hitInside=true fullText=false
+    zz_review_button_test.go:56: lang=ru w=720 size=18 label="Синхронизировать сейчас" x=384.0 right=661.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=ru w=720 size=18 label="Восстановить с сервера" x=669.0 right=719.0 hitInside=true fullText=false
+    zz_review_button_test.go:56: lang=en w=1400 size=18 label="Sync now" x=1003.5 right=1117.7 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=en w=1400 size=18 label="Restore remote" x=1125.7 right=1292.5 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=en w=820 size=14 label="Sync now" x=562.0 right=657.1 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=en w=820 size=14 label="Restore remote" x=665.1 right=801.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=en w=820 size=18 label="Sync now" x=512.0 right=626.2 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=en w=820 size=18 label="Restore remote" x=634.2 right=801.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=en w=720 size=18 label="Sync now" x=412.0 right=526.2 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=en w=720 size=18 label="Restore remote" x=534.2 right=701.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-CN w=1400 size=18 label="立即同步" x=1061.5 right=1161.5 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-CN w=1400 size=18 label="从远端恢复" x=1169.5 right=1287.5 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-CN w=820 size=14 label="立即同步" x=611.0 right=695.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-CN w=820 size=14 label="从远端恢复" x=703.0 right=801.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-CN w=820 size=18 label="立即同步" x=575.0 right=675.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-CN w=820 size=18 label="从远端恢复" x=683.0 right=801.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-CN w=720 size=18 label="立即同步" x=475.0 right=575.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-CN w=720 size=18 label="从远端恢复" x=583.0 right=701.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-TW w=1400 size=18 label="立即同步" x=1061.5 right=1161.5 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-TW w=1400 size=18 label="從遠端恢復" x=1169.5 right=1287.5 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-TW w=820 size=14 label="立即同步" x=611.0 right=695.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-TW w=820 size=14 label="從遠端恢復" x=703.0 right=801.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-TW w=820 size=18 label="立即同步" x=575.0 right=675.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-TW w=820 size=18 label="從遠端恢復" x=683.0 right=801.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-TW w=720 size=18 label="立即同步" x=475.0 right=575.0 hitInside=true fullText=true
+    zz_review_button_test.go:56: lang=zh-TW w=720 size=18 label="從遠端恢復" x=583.0 right=701.0 hitInside=true fullText=true
+--- PASS: TestProbeSyncActionBounds (8.45s)
+PASS
+ok  	motty/internal/workbench	8.471s

@@ -1,0 +1,43 @@
+=== RUN   TestProbeSaveUI
+=== RUN   TestProbeSaveUI/auto-on/refuse=true
+    save_probe_test.go:41: before "Sync automatically" checked=false live(auto,notes)=false,false store(auto,notes)=false,false retries=0 timer=none row="The last operation failed: Wrong password, or the file was changed." status="Sync failed: Wrong password, or the file was changed."
+    save_probe_test.go:41: after "Sync automatically" checked=true live(auto,notes)=true,false store(auto,notes)=false,false retries=0 timer=new row="Not synced yet" status="Sync failed: Wrong password, or the file was changed."
+    save_probe_test.go:49: new timer active at teardown=true
+=== RUN   TestProbeSaveUI/auto-on/refuse=false
+    save_probe_test.go:41: before "Sync automatically" checked=false live(auto,notes)=false,false store(auto,notes)=false,false retries=0 timer=none row="The last operation failed: Wrong password, or the file was changed." status="Sync failed: Wrong password, or the file was changed."
+    save_probe_test.go:41: after "Sync automatically" checked=true live(auto,notes)=true,false store(auto,notes)=true,false retries=0 timer=new row="Not synced yet" status="Sync failed: Wrong password, or the file was changed."
+    save_probe_test.go:49: new timer active at teardown=true
+=== RUN   TestProbeSaveUI/auto-off/refuse=true
+    save_probe_test.go:41: before "Sync automatically" checked=true live(auto,notes)=true,false store(auto,notes)=true,false retries=1 timer=original row="The last operation failed: probe-retry" status="Sync failed: probe-retry"
+    save_probe_test.go:41: after "Sync automatically" checked=false live(auto,notes)=false,false store(auto,notes)=true,false retries=0 timer=none row="Not synced yet" status="Sync failed: probe-retry"
+    save_probe_test.go:48: original timer still active at teardown=false
+=== RUN   TestProbeSaveUI/auto-off/refuse=false
+    save_probe_test.go:41: before "Sync automatically" checked=true live(auto,notes)=true,false store(auto,notes)=true,false retries=1 timer=original row="The last operation failed: probe-retry" status="Sync failed: probe-retry"
+    save_probe_test.go:41: after "Sync automatically" checked=false live(auto,notes)=false,false store(auto,notes)=false,false retries=0 timer=none row="Not synced yet" status="Sync failed: probe-retry"
+    save_probe_test.go:48: original timer still active at teardown=false
+=== RUN   TestProbeSaveUI/notes-on/refuse=true
+    save_probe_test.go:41: before "Notes" checked=false live(auto,notes)=true,false store(auto,notes)=true,false retries=0 timer=none row="The last operation failed: Wrong password, or the file was changed." status="Sync failed: Wrong password, or the file was changed."
+    save_probe_test.go:41: after "Notes" checked=false live(auto,notes)=true,false store(auto,notes)=true,false retries=0 timer=none row="Not synced yet" status="Sync failed: Wrong password, or the file was changed."
+=== RUN   TestProbeSaveUI/notes-on/refuse=false
+    save_probe_test.go:41: before "Notes" checked=false live(auto,notes)=true,false store(auto,notes)=true,false retries=0 timer=none row="The last operation failed: Wrong password, or the file was changed." status="Sync failed: Wrong password, or the file was changed."
+    save_probe_test.go:41: after "Notes" checked=true live(auto,notes)=true,true store(auto,notes)=true,true retries=0 timer=new row="Not synced yet" status="Sync failed: Wrong password, or the file was changed."
+    save_probe_test.go:49: new timer active at teardown=true
+=== RUN   TestProbeSaveUI/notes-on-retry/refuse=true
+    save_probe_test.go:41: before "Notes" checked=false live(auto,notes)=true,false store(auto,notes)=true,false retries=1 timer=original row="The last operation failed: probe-retry" status="Sync failed: probe-retry"
+    save_probe_test.go:41: after "Notes" checked=false live(auto,notes)=true,false store(auto,notes)=true,false retries=0 timer=original row="Not synced yet" status="Sync failed: probe-retry"
+    save_probe_test.go:48: original timer still active at teardown=true
+=== RUN   TestProbeSaveUI/notes-on-retry/refuse=false
+    save_probe_test.go:41: before "Notes" checked=false live(auto,notes)=true,false store(auto,notes)=true,false retries=1 timer=original row="The last operation failed: probe-retry" status="Sync failed: probe-retry"
+    save_probe_test.go:41: after "Notes" checked=true live(auto,notes)=true,true store(auto,notes)=true,true retries=0 timer=original row="Not synced yet" status="Sync failed: probe-retry"
+    save_probe_test.go:48: original timer still active at teardown=true
+--- PASS: TestProbeSaveUI (0.92s)
+    --- PASS: TestProbeSaveUI/auto-on/refuse=true (0.13s)
+    --- PASS: TestProbeSaveUI/auto-on/refuse=false (0.11s)
+    --- PASS: TestProbeSaveUI/auto-off/refuse=true (0.10s)
+    --- PASS: TestProbeSaveUI/auto-off/refuse=false (0.11s)
+    --- PASS: TestProbeSaveUI/notes-on/refuse=true (0.11s)
+    --- PASS: TestProbeSaveUI/notes-on/refuse=false (0.13s)
+    --- PASS: TestProbeSaveUI/notes-on-retry/refuse=true (0.11s)
+    --- PASS: TestProbeSaveUI/notes-on-retry/refuse=false (0.12s)
+PASS
+ok  	motty/internal/workbench	0.944s
