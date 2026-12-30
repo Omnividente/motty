@@ -1,0 +1,213 @@
+diff --git a/internal/workbench/ai_settings_regression_test.go b/internal/workbench/ai_settings_regression_test.go
+index 818e2e9..d120033 100644
+--- a/internal/workbench/ai_settings_regression_test.go
++++ b/internal/workbench/ai_settings_regression_test.go
+@@ -245,7 +245,8 @@ func TestAISettingsSaveFailureKeepsWorkers(t *testing.T) {
+ 	term := &terminal{outputLog: terminalOutputLog{auto: writer, active: true}}
+ 	s.sessions = append(s.sessions, Session{term: term})
+ 	s.sync.url = "https://example.invalid/sync"
+-	s.sync.err, s.sync.retries, s.sync.runText = "previous error", 2, "previous status"
++	previous := syncFailure{literal: "previous error"}
++	s.sync.err, s.sync.retries, s.sync.runText = previous, 2, "previous status"
+ 	s.sync.timer = time.NewTimer(time.Hour)
+ 	timer := s.sync.timer
+ 	defer s.stopSyncTimer()
+@@ -276,7 +277,7 @@ func TestAISettingsSaveFailureKeepsWorkers(t *testing.T) {
+ 		t.Fatal("missing sync setting")
+ 	}
+ 	commit, err = preparePreference(s, row, false, t.Context())
+-	if err != nil || commit() || s.sync.manual || s.sync.timer != timer || s.sync.err != "previous error" || s.sync.retries != 2 || s.sync.runText != "previous status" {
++	if err != nil || commit() || s.sync.manual || s.sync.timer != timer || s.sync.err != previous || s.sync.retries != 2 || s.sync.runText != "previous status" {
+ 		t.Fatalf("failed save changed sync state: %v", err)
+ 	}
+ }
+diff --git a/internal/workbench/ai_settings_roundtrip_test.go b/internal/workbench/ai_settings_roundtrip_test.go
+index bbc6187..9a454df 100644
+--- a/internal/workbench/ai_settings_roundtrip_test.go
++++ b/internal/workbench/ai_settings_roundtrip_test.go
+@@ -586,9 +586,11 @@ func TestAISettingsNativePaths(t *testing.T) {
+ 		if message := s.form.run(s, &s.form); message != "" {
+ 			t.Fatal(message)
+ 		}
+-		pumpUntil(t, s, "local WebDAV check", func() bool { return s.status == s.messages.Tools.SyncTestOK || s.sync.err != "" })
++		pumpUntil(t, s, "local WebDAV check", func() bool {
++			return s.status == s.messages.Tools.SyncTestOK || s.sync.err.text(&s.messages.Tools) != ""
++		})
+ 		if s.status != s.messages.Tools.SyncTestOK {
+-			t.Fatalf("local WebDAV check failed: %s", s.sync.err)
++			t.Fatalf("local WebDAV check failed: %s", s.sync.err.text(&s.messages.Tools))
+ 		}
+ 		if err := s.reloadSettings(); err != nil || s.sync.url != server.URL || s.sync.user != "test-user" || s.sync.path != "motty-test" {
+ 			t.Fatalf("WebDAV configuration did not persist: %v", err)
+diff --git a/internal/workbench/ai_settings_write.go b/internal/workbench/ai_settings_write.go
+index 15b1831..a64b841 100644
+--- a/internal/workbench/ai_settings_write.go
++++ b/internal/workbench/ai_settings_write.go
+@@ -450,7 +450,7 @@ func preparePreference(s *State, row aiPreference, value any, ctx context.Contex
+ 				s.sync.manual = before
+ 				return false
+ 			}
+-			s.sync.err, s.sync.retries, s.sync.runText = "", 0, ""
++			s.sync.err, s.sync.retries, s.sync.runText = syncFailure{}, 0, ""
+ 			if on {
+ 				s.scheduleSync()
+ 			} else {
+diff --git a/internal/workbench/backup_ui.go b/internal/workbench/backup_ui.go
+index 5c699f3..624bc09 100644
+--- a/internal/workbench/backup_ui.go
++++ b/internal/workbench/backup_ui.go
+@@ -83,6 +83,20 @@ type savedSync struct {
+ 	AllowInsecureHTTP bool `json:"allow_insecure_http,omitempty"`
+ }
+ 
++// syncFailure retains the provenance of a newer-backup restore failure. An
++// unrelated service diagnostic can have the same words and must stay literal.
++type syncFailure struct {
++	literal     string
++	newerBackup bool
++}
++
++func (failure syncFailure) text(m *i18n.ToolsMessages) string {
++	if failure.newerBackup {
++		return m.BackupErrTooNew
++	}
++	return failure.literal
++}
++
+ // syncState is the cloud service and what is known of the file on it.
+ type syncState struct {
+ 	id       string
+@@ -108,8 +122,8 @@ type syncState struct {
+ 	working bool
+ 	// manual is set when syncing only happens when the user asks for it.
+ 	manual bool
+-	// err is why the last sync did not go through, in words, or "".
+-	err string
++	// err is why the last sync did not go through; the zero value is clear.
++	err syncFailure
+ 	// again is set when something changed while a sync was running.
+ 	again bool
+ 	// retries counts failed syncs in a row, which sets how long the next retry
+@@ -735,7 +749,7 @@ func (state *State) syncLogin(retry func(), quiet bool) (store cloudsync.Store,
+ 	opened := state.secrets.vault
+ 	fail := func(text string) (cloudsync.Store, string, bool) {
+ 		if quiet {
+-			state.sync.err, state.sync.runText = text, ""
++			state.sync.err, state.sync.runText = syncFailure{literal: text}, ""
+ 		} else {
+ 			state.status = text
+ 		}
+@@ -766,7 +780,7 @@ func (state *State) syncLogin(retry func(), quiet bool) (store cloudsync.Store,
+ 			// A background sync must not show an unlock prompt. It runs when
+ 			// the user unlocks the store for something else.
+ 			state.sync.waitingForVault = true
+-			state.sync.err, state.sync.runText = "", ""
++			state.sync.err, state.sync.runText = syncFailure{}, ""
+ 			return nil, "", false
+ 		case err != nil && !errors.Is(err, vault.ErrUnavailable):
+ 			return fail(fmt.Sprintf(m.SyncFailedFmt, state.vaultErrorText(err)))
+@@ -807,8 +821,9 @@ func (state *State) syncLogin(retry func(), quiet bool) (store cloudsync.Store,
+ // later, one that needs the user (a wrong password) is not.
+ func (state *State) syncFailed(err error) {
+ 	state.sync.working = false
+-	state.sync.err = state.backupErrorText(err)
+-	state.status = fmt.Sprintf(state.messages.Tools.SyncFailedFmt, state.sync.err)
++	reason := state.backupErrorText(err)
++	state.sync.err = syncFailure{literal: reason}
++	state.status = fmt.Sprintf(state.messages.Tools.SyncFailedFmt, reason)
+ 	state.sync.retryTag = ""
+ 	state.sync.runText = ""
+ 	if state.sync.manual || !syncRetryable(err) {
+@@ -1091,7 +1106,7 @@ func (state *State) finishSyncRestore(epoch uint32, remote backup.Document, tag
+ 	again := state.sync.again
+ 	state.sync.again = false
+ 	fail := func(message string) {
+-		state.sync.err = message
++		state.sync.err = syncFailure{literal: message}
+ 		state.status = fmt.Sprintf(state.messages.Tools.SyncFailedFmt, message)
+ 		if again {
+ 			state.scheduleSync() // something changed here while the restore ran
+@@ -1125,12 +1140,16 @@ func (state *State) finishSyncRestore(epoch uint32, remote backup.Document, tag
+ 		state.sync.holdBack = false
+ 	}
+ 	if err != nil {
+-		state.sync.err = state.backupErrorText(err)
+-		state.status = state.sync.err
++		if errors.Is(err, backup.ErrTooNew) {
++			state.sync.err = syncFailure{newerBackup: true}
++		} else {
++			state.sync.err = syncFailure{literal: state.backupErrorText(err)}
++		}
++		state.status = state.sync.err.text(&state.messages.Tools)
+ 		return
+ 	}
+ 	state.sync.etag, state.sync.last = tag, state.options.WallNow()
+-	state.sync.err, state.sync.retries = "", 0
++	state.sync.err, state.sync.retries = syncFailure{}, 0
+ 	state.save()
+ 	state.status = fmt.Sprintf(state.messages.Tools.BackupRestoredFmt, len(state.hosts))
+ }
+@@ -1166,7 +1185,7 @@ func (state *State) clickBackupSettings(id gfx.ID) bool {
+ 	case hitSyncAuto:
+ 		if state.sync.configured() {
+ 			state.sync.manual = !state.sync.manual
+-			state.sync.err, state.sync.retries, state.sync.runText = "", 0, ""
++			state.sync.err, state.sync.retries, state.sync.runText = syncFailure{}, 0, ""
+ 			if state.sync.manual {
+ 				state.stopSyncTimer()
+ 			}
+@@ -1194,7 +1213,7 @@ func (state *State) clickBackupSettings(id gfx.ID) bool {
+ func (state *State) toggleSyncCategory(category syncCategory) bool {
+ 	state.syncScope = state.syncScope.toggled(category)
+ 	if state.syncScope.allows(category) {
+-		state.sync.err, state.sync.retries, state.sync.runText = "", 0, ""
++		state.sync.err, state.sync.retries, state.sync.runText = syncFailure{}, 0, ""
+ 	}
+ 	if !state.saveResult() {
+ 		state.syncScope = state.syncScope.toggled(category)
+@@ -1227,8 +1246,8 @@ func (state *State) syncTexts() (row, run string) {
+ 	}
+ 	if view.runText == "" || !view.runFor.Equal(view.last) {
+ 		view.runFor = view.last
+-		if view.err != "" {
+-			view.runText = fmt.Sprintf(m.SyncRunFailedFmt, view.err)
++		if reason := view.err.text(&m); reason != "" {
++			view.runText = fmt.Sprintf(m.SyncRunFailedFmt, reason)
+ 		} else if view.last.IsZero() {
+ 			view.runText = m.SyncRunNever
+ 		} else {
+diff --git a/internal/workbench/sync_engine.go b/internal/workbench/sync_engine.go
+index 5e10b1d..536d7f4 100644
+--- a/internal/workbench/sync_engine.go
++++ b/internal/workbench/sync_engine.go
+@@ -62,7 +62,7 @@ func (state *State) runSync(quiet bool) {
+ 	if !ok {
+ 		return
+ 	}
+-	state.sync.working, state.sync.err, state.sync.runText = true, "", ""
++	state.sync.working, state.sync.err, state.sync.runText = true, syncFailure{}, ""
+ 	state.sync.retryTag = ""
+ 	if !quiet {
+ 		state.status = state.messages.Tools.SyncWorking
+@@ -190,7 +190,7 @@ func (state *State) syncMerge(store cloudsync.Store, password string, attempt in
+ }
+ 
+ func (state *State) syncDone(tag, created string) {
+-	state.sync.working, state.sync.err, state.sync.retries = false, "", 0
++	state.sync.working, state.sync.err, state.sync.retries = false, syncFailure{}, 0
+ 	state.sync.etag, state.sync.last = tag, state.options.WallNow()
+ 	state.sync.retryTag = ""
+ 	state.sync.runText = ""
+diff --git a/internal/workbench/sync_targets_test.go b/internal/workbench/sync_targets_test.go
+index d35c3ea..3479a99 100644
+--- a/internal/workbench/sync_targets_test.go
++++ b/internal/workbench/sync_targets_test.go
+@@ -91,7 +91,7 @@ func TestSwitchSyncTargetsKeepsLoginsAndBackupPasswords(t *testing.T) {
+ 		state.Click(hitSyncNow)
+ 		waitFor(t, state, func() bool { return !state.sync.working })
+ 		if state.sync.etag != tag || state.status != state.messages.Tools.SyncDone {
+-			t.Fatalf("sync failed: %s (%s)", state.status, state.sync.err)
++			t.Fatalf("sync failed: %s (%s)", state.status, state.sync.err.text(&state.messages.Tools))
+ 		}
+ 		select {
+ 		case data := <-uploads:
