@@ -1,0 +1,5 @@
+    zz_review_quickconnect_isolated_test.go:57: selected RDP; synthetic direct dial began and returned context.Canceled after Close; no actual socket
+--- PASS: TestReviewQuickConnectIsolatedCancellation (0.10s)
+    --- PASS: TestReviewQuickConnectIsolatedCancellation/selected_RDP (0.10s)
+PASS
+ok  	motty/internal/workbench	1.149s

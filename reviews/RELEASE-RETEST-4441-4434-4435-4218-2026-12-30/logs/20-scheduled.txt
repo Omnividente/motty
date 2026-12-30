@@ -1,0 +1,12 @@
+--- PASS: TestDownloadsAndAListingOpenBesideEachOther (0.01s)
+    --- PASS: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.01s)
+--- PASS: TestDownloadsAndAListingOpenBesideEachOther (0.01s)
+    --- PASS: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.01s)
+--- PASS: TestDownloadsAndAListingOpenBesideEachOther (0.01s)
+    --- PASS: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.01s)
+--- PASS: TestDownloadsAndAListingOpenBesideEachOther (0.01s)
+    --- PASS: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.01s)
+--- PASS: TestDownloadsAndAListingOpenBesideEachOther (0.01s)
+    --- PASS: TestDownloadsAndAListingOpenBesideEachOther/the_server_allows_one_channel_at_a_time (0.01s)
+PASS
+ok  	motty/internal/sftpclient	0.046s

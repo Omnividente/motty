@@ -1,0 +1,4 @@
+--- PASS: TestSearchEscaping (0.00s)
+--- PASS: TestConversationsUnicodeSearch (0.01s)
+PASS
+ok  	motty/internal/ai/store	0.014s

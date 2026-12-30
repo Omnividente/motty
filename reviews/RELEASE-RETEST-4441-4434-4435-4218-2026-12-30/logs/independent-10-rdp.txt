@@ -1,0 +1,16 @@
+--- PASS: TestCloseBeforeConnectSkipsDial (0.00s)
+--- PASS: TestCloseDuringDial (0.00s)
+    --- PASS: TestCloseDuringDial/late_socket (0.00s)
+    --- PASS: TestCloseDuringDial/simultaneous_completion (0.00s)
+--- PASS: TestCloseInterruptsHandshake (0.02s)
+    --- PASS: TestCloseInterruptsHandshake/X.224_Negotiation (0.00s)
+    --- PASS: TestCloseInterruptsHandshake/TLS_Handshake (0.02s)
+--- PASS: TestCloseStopsAutoReconnect (0.00s)
+--- PASS: TestEGFXSenderCannotFollowReconnect (0.06s)
+PASS
+ok  	motty/internal/rdpcore	1.097s
+--- PASS: TestOpenCancellation (0.00s)
+    --- PASS: TestOpenCancellation/before_dial (0.00s)
+    --- PASS: TestOpenCancellation/pending_dial (0.00s)
+PASS
+ok  	motty/internal/desktop/rdp	1.021s

@@ -1,0 +1,13 @@
+--- PASS: TestInitialDownloadStagesShareOneReplacement (0.02s)
+    --- PASS: TestInitialDownloadStagesShareOneReplacement/reading (0.01s)
+    --- PASS: TestInitialDownloadStagesShareOneReplacement/metadata (0.01s)
+    --- PASS: TestInitialDownloadStagesShareOneReplacement/open (0.00s)
+--- PASS: TestInitialRecoveryGetsNoSecondReplacement (0.00s)
+    --- PASS: TestInitialRecoveryGetsNoSecondReplacement/metadata (0.00s)
+    --- PASS: TestInitialRecoveryGetsNoSecondReplacement/open (0.00s)
+--- PASS: TestInitialRecoveryRequiresLiveSSH (0.00s)
+--- PASS: TestCanceledInitialOpenDoesNotReplaceTheSubsystem (0.00s)
+--- PASS: TestInitialOpenRecoveryChecksThePlannedFile (0.00s)
+--- PASS: TestDirectoryDownloadDoesNotReplaceALostSubsystem (0.00s)
+PASS
+ok  	motty/internal/sftpclient	0.026s

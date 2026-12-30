@@ -1,0 +1,8 @@
+# Исходники и изменения тестов
+
+- Основная программа: [Motty](https://github.com/t8y2/motty) и соответствующий её выпуску [Viva](https://github.com/vivaui/viva). В этом пакете нет файлов реализации приложения. Авторские уведомления Motty: [LICENSE](LICENSE), [NOTICE](NOTICE).
+- [Тестовый diff для очерёдности](https://github.com/Omnividente/motty/blob/5a9114c9ee87b806cb267c019a26c5fad082bbe8/checks-4432/sftp/schedule.patch) скопирован без изменений. Это не патч клиента. При тестировании меняется исключительно порядок постановки операций в штатном тесте.
+- [Матрица истории](https://github.com/Omnividente/motty/blob/5fccc61eb8c401a21dc93c90cfb4595e3490351d/findings/UP-AI-HISTORY-UNICODE-SEARCH-CASE/evidence/zz_history_case_parity_test.go) скопирована без изменений. Оперирует подставными данными, настоящей временной SQLite и нативной headless-отрисовкой.
+- [Тест встроенной панели SFTP](https://github.com/Omnividente/motty/blob/5fccc61eb8c401a21dc93c90cfb4595e3490351d/findings/UP-SFTP-ITEM-COUNT-LOCALE/evidence/sftp_items_locale_observation_test.go) адаптирован: выполняются только два встроенных режима; обе отрисовки должны показывать правильный язык сразу, а выделение сохраняться до отдельного Refresh.
+- Изолированная проверка Quick Connect основана на selected-RDP сценарии [тега v0.5.10](https://github.com/t8y2/motty/blob/v0.5.10/internal/workbench/connect_picker_quick_test.go). В тесте оставлен только RDP, адрес заменён на зарезервированный домен .invalid, прямой транспорт заменён на управляемый callback. Это дополнительный контроль, не побитовый повтор исходной проверки из обсуждения.
+- Штатные исправления в #4443 (4evour), #4440 (DeanCen), #4439 и #4230 (Omnividente) не переиздавались и не менялись.

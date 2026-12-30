@@ -1,0 +1,5 @@
+--- PASS: TestEGFXPendingAckOnReusedChannel (0.07s)
+--- PASS: TestEGFXPendingAckOnReusedChannel (0.03s)
+--- PASS: TestEGFXPendingAckOnReusedChannel (0.01s)
+PASS
+ok  	motty/internal/rdpcore	1.128s
