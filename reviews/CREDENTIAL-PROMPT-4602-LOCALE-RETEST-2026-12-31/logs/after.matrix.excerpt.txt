@@ -1,0 +1,316 @@
+=== RUN   TestReview4602LanguageMatrix
+=== RUN   TestReview4602LanguageMatrix/Telnet/en-to-ru/1400x900-px14
+    zz_review_4602_rerun_test.go:265: before switch protocol=Telnet locale=en expected-description="Sign in to Telnet prompt-review.invalid:23. These credentials will only be used for this connection." expected-warning="Telnet is not encrypted: what you type, passwords included, crosses the network in the clear." stored-description="Sign in to Telnet prompt-review.invalid:23. These credentials will only be used for this connection.\nTelnet is not encrypted: what you type, passwords included, crosses the network in the clear." visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="User" actual-user-label="User" password-label="Password" footer="Cancel"/"Connect"
+    zz_review_4602_rerun_test.go:271: same prompt after switch protocol=Telnet locale=ru expected-description="Вход на Telnet prompt-review.invalid:23. Эти учётные данные используются только для текущего подключения." expected-warning="Telnet не использует шифрование: всё, что вы вводите, включая пароли, передаётся по сети открытым текстом." stored-description="Вход на Telnet prompt-review.invalid:23. Эти учётные данные используются только для текущего подключения.\nTelnet не использует шифрование: всё, что вы вводите, включая пароли, передаётся по сети открытым текстом." visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="Пользователь" actual-user-label="Пользователь" password-label="Пароль" footer="Отмена"/"Подключиться"
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/en-to-zh-CN/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/en-to-zh-TW/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/ru-to-en/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/ru-to-zh-CN/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/ru-to-zh-TW/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/zh-CN-to-en/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/zh-CN-to-ru/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/zh-CN-to-zh-TW/1400x900-px14
+    zz_review_4602_rerun_test.go:265: before switch protocol=Telnet locale=zh-CN expected-description="Telnet prompt-review.invalid:23。凭据仅用于本次连接，不会保存。" expected-warning="Telnet 不加密：你输入的内容（包括密码）会以明文经过网络。" stored-description="Telnet prompt-review.invalid:23。凭据仅用于本次连接，不会保存。\nTelnet 不加密：你输入的内容（包括密码）会以明文经过网络。" visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="用户" actual-user-label="用户" password-label="密码" footer="取消"/"连接"
+    zz_review_4602_rerun_test.go:271: same prompt after switch protocol=Telnet locale=zh-TW expected-description="Telnet prompt-review.invalid:23。憑證僅用於本次連線，不會儲存。" expected-warning="Telnet 不加密：你輸入的內容（包括密碼）會以明文經過網路。" stored-description="Telnet prompt-review.invalid:23。憑證僅用於本次連線，不會儲存。\nTelnet 不加密：你輸入的內容（包括密碼）會以明文經過網路。" visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="使用者" actual-user-label="使用者" password-label="密碼" footer="取消"/"連線"
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/zh-TW-to-en/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/zh-TW-to-ru/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/zh-TW-to-zh-CN/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/en-to-ru/1400x900-px14
+    zz_review_4602_rerun_test.go:265: before switch protocol=FTP locale=en expected-description="Sign in to FTP prompt-review.invalid:21. These credentials will only be used for this connection." expected-warning="Usernames, passwords and files will be sent in cleartext." stored-description="Sign in to FTP prompt-review.invalid:21. These credentials will only be used for this connection.\nUsernames, passwords and files will be sent in cleartext." visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="User" actual-user-label="User" password-label="Password" footer="Cancel"/"Connect"
+    zz_review_4602_rerun_test.go:271: same prompt after switch protocol=FTP locale=ru expected-description="Вход на FTP prompt-review.invalid:21. Эти учётные данные используются только для текущего подключения." expected-warning="Имена пользователей, пароли и файлы будут передаваться открытым текстом." stored-description="Вход на FTP prompt-review.invalid:21. Эти учётные данные используются только для текущего подключения.\nИмена пользователей, пароли и файлы будут передаваться открытым текстом." visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="Пользователь" actual-user-label="Пользователь" password-label="Пароль" footer="Отмена"/"Подключиться"
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/en-to-zh-CN/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/en-to-zh-TW/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/ru-to-en/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/ru-to-zh-CN/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/ru-to-zh-TW/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/zh-CN-to-en/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/zh-CN-to-ru/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/zh-CN-to-zh-TW/1400x900-px14
+    zz_review_4602_rerun_test.go:265: before switch protocol=FTP locale=zh-CN expected-description="FTP prompt-review.invalid:21。凭据仅用于本次连接，不会保存。" expected-warning="用户名、密码和文件将以明文传输。" stored-description="FTP prompt-review.invalid:21。凭据仅用于本次连接，不会保存。\n用户名、密码和文件将以明文传输。" visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="用户" actual-user-label="用户" password-label="密码" footer="取消"/"连接"
+    zz_review_4602_rerun_test.go:271: same prompt after switch protocol=FTP locale=zh-TW expected-description="FTP prompt-review.invalid:21。憑證僅用於本次連線，不會儲存。" expected-warning="使用者名稱、密碼和檔案將以明文傳輸。" stored-description="FTP prompt-review.invalid:21。憑證僅用於本次連線，不會儲存。\n使用者名稱、密碼和檔案將以明文傳輸。" visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="使用者" actual-user-label="使用者" password-label="密碼" footer="取消"/"連線"
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/zh-TW-to-en/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/zh-TW-to-ru/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/zh-TW-to-zh-CN/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/en-to-ru/1400x900-px14
+    zz_review_4602_rerun_test.go:265: before switch protocol=FTPS locale=en expected-description="Sign in to FTPS prompt-review.invalid:21. These credentials will only be used for this connection." expected-warning="" stored-description="Sign in to FTPS prompt-review.invalid:21. These credentials will only be used for this connection." visible-desc=true visible-full-warning=false previous-desc=false previous-warning=false current-user-label="User" actual-user-label="User" password-label="Password" footer="Cancel"/"Connect"
+    zz_review_4602_rerun_test.go:271: same prompt after switch protocol=FTPS locale=ru expected-description="Вход на FTPS prompt-review.invalid:21. Эти учётные данные используются только для текущего подключения." expected-warning="" stored-description="Вход на FTPS prompt-review.invalid:21. Эти учётные данные используются только для текущего подключения." visible-desc=true visible-full-warning=false previous-desc=false previous-warning=false current-user-label="Пользователь" actual-user-label="Пользователь" password-label="Пароль" footer="Отмена"/"Подключиться"
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/en-to-zh-CN/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/en-to-zh-TW/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/ru-to-en/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/ru-to-zh-CN/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/ru-to-zh-TW/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/zh-CN-to-en/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/zh-CN-to-ru/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/zh-CN-to-zh-TW/1400x900-px14
+    zz_review_4602_rerun_test.go:265: before switch protocol=FTPS locale=zh-CN expected-description="FTPS prompt-review.invalid:21。凭据仅用于本次连接，不会保存。" expected-warning="" stored-description="FTPS prompt-review.invalid:21。凭据仅用于本次连接，不会保存。" visible-desc=true visible-full-warning=false previous-desc=false previous-warning=false current-user-label="用户" actual-user-label="用户" password-label="密码" footer="取消"/"连接"
+    zz_review_4602_rerun_test.go:271: same prompt after switch protocol=FTPS locale=zh-TW expected-description="FTPS prompt-review.invalid:21。憑證僅用於本次連線，不會儲存。" expected-warning="" stored-description="FTPS prompt-review.invalid:21。憑證僅用於本次連線，不會儲存。" visible-desc=true visible-full-warning=false previous-desc=false previous-warning=false current-user-label="使用者" actual-user-label="使用者" password-label="密碼" footer="取消"/"連線"
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/zh-TW-to-en/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/zh-TW-to-ru/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/zh-TW-to-zh-CN/1400x900-px14
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/en-to-ru/820x580-px18
+    zz_review_4602_rerun_test.go:265: before switch protocol=Telnet locale=en expected-description="Sign in to Telnet prompt-review.invalid:23. These credentials will only be used for this connection." expected-warning="Telnet is not encrypted: what you type, passwords included, crosses the network in the clear." stored-description="Sign in to Telnet prompt-review.invalid:23. These credentials will only be used for this connection.\nTelnet is not encrypted: what you type, passwords included, crosses the network in the clear." visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="User" actual-user-label="User" password-label="Password" footer="Cancel"/"Connect"
+    zz_review_4602_rerun_test.go:271: same prompt after switch protocol=Telnet locale=ru expected-description="Вход на Telnet prompt-review.invalid:23. Эти учётные данные используются только для текущего подключения." expected-warning="Telnet не использует шифрование: всё, что вы вводите, включая пароли, передаётся по сети открытым текстом." stored-description="Вход на Telnet prompt-review.invalid:23. Эти учётные данные используются только для текущего подключения.\nTelnet не использует шифрование: всё, что вы вводите, включая пароли, передаётся по сети открытым текстом." visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="Пользователь" actual-user-label="Пользователь" password-label="Пароль" footer="Отмена"/"Подключиться"
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/en-to-zh-CN/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/en-to-zh-TW/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/ru-to-en/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/ru-to-zh-CN/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/ru-to-zh-TW/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/zh-CN-to-en/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/zh-CN-to-ru/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/zh-CN-to-zh-TW/820x580-px18
+    zz_review_4602_rerun_test.go:265: before switch protocol=Telnet locale=zh-CN expected-description="Telnet prompt-review.invalid:23。凭据仅用于本次连接，不会保存。" expected-warning="Telnet 不加密：你输入的内容（包括密码）会以明文经过网络。" stored-description="Telnet prompt-review.invalid:23。凭据仅用于本次连接，不会保存。\nTelnet 不加密：你输入的内容（包括密码）会以明文经过网络。" visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="用户" actual-user-label="用户" password-label="密码" footer="取消"/"连接"
+    zz_review_4602_rerun_test.go:271: same prompt after switch protocol=Telnet locale=zh-TW expected-description="Telnet prompt-review.invalid:23。憑證僅用於本次連線，不會儲存。" expected-warning="Telnet 不加密：你輸入的內容（包括密碼）會以明文經過網路。" stored-description="Telnet prompt-review.invalid:23。憑證僅用於本次連線，不會儲存。\nTelnet 不加密：你輸入的內容（包括密碼）會以明文經過網路。" visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="使用者" actual-user-label="使用者" password-label="密碼" footer="取消"/"連線"
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/zh-TW-to-en/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/zh-TW-to-ru/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/Telnet/zh-TW-to-zh-CN/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/en-to-ru/820x580-px18
+    zz_review_4602_rerun_test.go:265: before switch protocol=FTP locale=en expected-description="Sign in to FTP prompt-review.invalid:21. These credentials will only be used for this connection." expected-warning="Usernames, passwords and files will be sent in cleartext." stored-description="Sign in to FTP prompt-review.invalid:21. These credentials will only be used for this connection.\nUsernames, passwords and files will be sent in cleartext." visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="User" actual-user-label="User" password-label="Password" footer="Cancel"/"Connect"
+    zz_review_4602_rerun_test.go:271: same prompt after switch protocol=FTP locale=ru expected-description="Вход на FTP prompt-review.invalid:21. Эти учётные данные используются только для текущего подключения." expected-warning="Имена пользователей, пароли и файлы будут передаваться открытым текстом." stored-description="Вход на FTP prompt-review.invalid:21. Эти учётные данные используются только для текущего подключения.\nИмена пользователей, пароли и файлы будут передаваться открытым текстом." visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="Пользователь" actual-user-label="Пользователь" password-label="Пароль" footer="Отмена"/"Подключиться"
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/en-to-zh-CN/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/en-to-zh-TW/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/ru-to-en/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/ru-to-zh-CN/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/ru-to-zh-TW/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/zh-CN-to-en/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/zh-CN-to-ru/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/zh-CN-to-zh-TW/820x580-px18
+    zz_review_4602_rerun_test.go:265: before switch protocol=FTP locale=zh-CN expected-description="FTP prompt-review.invalid:21。凭据仅用于本次连接，不会保存。" expected-warning="用户名、密码和文件将以明文传输。" stored-description="FTP prompt-review.invalid:21。凭据仅用于本次连接，不会保存。\n用户名、密码和文件将以明文传输。" visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="用户" actual-user-label="用户" password-label="密码" footer="取消"/"连接"
+    zz_review_4602_rerun_test.go:271: same prompt after switch protocol=FTP locale=zh-TW expected-description="FTP prompt-review.invalid:21。憑證僅用於本次連線，不會儲存。" expected-warning="使用者名稱、密碼和檔案將以明文傳輸。" stored-description="FTP prompt-review.invalid:21。憑證僅用於本次連線，不會儲存。\n使用者名稱、密碼和檔案將以明文傳輸。" visible-desc=true visible-full-warning=true previous-desc=false previous-warning=false current-user-label="使用者" actual-user-label="使用者" password-label="密碼" footer="取消"/"連線"
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/zh-TW-to-en/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/zh-TW-to-ru/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTP/zh-TW-to-zh-CN/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/en-to-ru/820x580-px18
+    zz_review_4602_rerun_test.go:265: before switch protocol=FTPS locale=en expected-description="Sign in to FTPS prompt-review.invalid:21. These credentials will only be used for this connection." expected-warning="" stored-description="Sign in to FTPS prompt-review.invalid:21. These credentials will only be used for this connection." visible-desc=true visible-full-warning=false previous-desc=false previous-warning=false current-user-label="User" actual-user-label="User" password-label="Password" footer="Cancel"/"Connect"
+    zz_review_4602_rerun_test.go:271: same prompt after switch protocol=FTPS locale=ru expected-description="Вход на FTPS prompt-review.invalid:21. Эти учётные данные используются только для текущего подключения." expected-warning="" stored-description="Вход на FTPS prompt-review.invalid:21. Эти учётные данные используются только для текущего подключения." visible-desc=true visible-full-warning=false previous-desc=false previous-warning=false current-user-label="Пользователь" actual-user-label="Пользователь" password-label="Пароль" footer="Отмена"/"Подключиться"
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/en-to-zh-CN/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/en-to-zh-TW/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/ru-to-en/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/ru-to-zh-CN/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/ru-to-zh-TW/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/zh-CN-to-en/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/zh-CN-to-ru/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/zh-CN-to-zh-TW/820x580-px18
+    zz_review_4602_rerun_test.go:265: before switch protocol=FTPS locale=zh-CN expected-description="FTPS prompt-review.invalid:21。凭据仅用于本次连接，不会保存。" expected-warning="" stored-description="FTPS prompt-review.invalid:21。凭据仅用于本次连接，不会保存。" visible-desc=true visible-full-warning=false previous-desc=false previous-warning=false current-user-label="用户" actual-user-label="用户" password-label="密码" footer="取消"/"连接"
+    zz_review_4602_rerun_test.go:271: same prompt after switch protocol=FTPS locale=zh-TW expected-description="FTPS prompt-review.invalid:21。憑證僅用於本次連線，不會儲存。" expected-warning="" stored-description="FTPS prompt-review.invalid:21。憑證僅用於本次連線，不會儲存。" visible-desc=true visible-full-warning=false previous-desc=false previous-warning=false current-user-label="使用者" actual-user-label="使用者" password-label="密碼" footer="取消"/"連線"
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/zh-TW-to-en/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/zh-TW-to-ru/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+=== RUN   TestReview4602LanguageMatrix/FTPS/zh-TW-to-zh-CN/820x580-px18
+    zz_review_4602_rerun_test.go:272: state preserved: session ID=1 phase=4 attempt=1 both editor/input pointers, both inert draft fields, username unmasked/password masked, focus={413 1} selections=[{2 7} {21 21}] carets=[7 21]; save/bind=false; stream/FTP/direct/SSH dials=0; vault count unchanged
+    zz_review_4602_rerun_test.go:281: actual Cancel dismissed without Connect or any guarded dial
+--- PASS: TestReview4602LanguageMatrix (14.82s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/en-to-ru/1400x900-px14 (0.18s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/en-to-zh-CN/1400x900-px14 (0.15s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/en-to-zh-TW/1400x900-px14 (0.12s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/ru-to-en/1400x900-px14 (0.13s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/ru-to-zh-CN/1400x900-px14 (0.15s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/ru-to-zh-TW/1400x900-px14 (0.17s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/zh-CN-to-en/1400x900-px14 (0.16s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/zh-CN-to-ru/1400x900-px14 (0.74s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/zh-CN-to-zh-TW/1400x900-px14 (0.21s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/zh-TW-to-en/1400x900-px14 (0.14s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/zh-TW-to-ru/1400x900-px14 (0.10s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/zh-TW-to-zh-CN/1400x900-px14 (0.11s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/en-to-ru/1400x900-px14 (0.13s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/en-to-zh-CN/1400x900-px14 (0.15s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/en-to-zh-TW/1400x900-px14 (0.14s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/ru-to-en/1400x900-px14 (0.15s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/ru-to-zh-CN/1400x900-px14 (0.14s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/ru-to-zh-TW/1400x900-px14 (0.20s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/zh-CN-to-en/1400x900-px14 (0.16s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/zh-CN-to-ru/1400x900-px14 (0.19s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/zh-CN-to-zh-TW/1400x900-px14 (0.65s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/zh-TW-to-en/1400x900-px14 (0.18s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/zh-TW-to-ru/1400x900-px14 (0.13s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/zh-TW-to-zh-CN/1400x900-px14 (0.13s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/en-to-ru/1400x900-px14 (0.14s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/en-to-zh-CN/1400x900-px14 (0.17s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/en-to-zh-TW/1400x900-px14 (0.14s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/ru-to-en/1400x900-px14 (0.13s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/ru-to-zh-CN/1400x900-px14 (0.16s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/ru-to-zh-TW/1400x900-px14 (0.13s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/zh-CN-to-en/1400x900-px14 (0.12s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/zh-CN-to-ru/1400x900-px14 (0.11s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/zh-CN-to-zh-TW/1400x900-px14 (0.15s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/zh-TW-to-en/1400x900-px14 (0.13s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/zh-TW-to-ru/1400x900-px14 (0.61s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/zh-TW-to-zh-CN/1400x900-px14 (0.14s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/en-to-ru/820x580-px18 (0.13s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/en-to-zh-CN/820x580-px18 (0.14s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/en-to-zh-TW/820x580-px18 (0.12s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/ru-to-en/820x580-px18 (0.17s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/ru-to-zh-CN/820x580-px18 (0.15s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/ru-to-zh-TW/820x580-px18 (0.14s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/zh-CN-to-en/820x580-px18 (0.16s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/zh-CN-to-ru/820x580-px18 (0.18s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/zh-CN-to-zh-TW/820x580-px18 (0.20s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/zh-TW-to-en/820x580-px18 (0.18s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/zh-TW-to-ru/820x580-px18 (0.78s)
+    --- PASS: TestReview4602LanguageMatrix/Telnet/zh-TW-to-zh-CN/820x580-px18 (0.15s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/en-to-ru/820x580-px18 (0.16s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/en-to-zh-CN/820x580-px18 (0.16s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/en-to-zh-TW/820x580-px18 (0.14s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/ru-to-en/820x580-px18 (0.16s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/ru-to-zh-CN/820x580-px18 (0.15s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/ru-to-zh-TW/820x580-px18 (0.16s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/zh-CN-to-en/820x580-px18 (0.18s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/zh-CN-to-ru/820x580-px18 (0.16s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/zh-CN-to-zh-TW/820x580-px18 (0.14s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/zh-TW-to-en/820x580-px18 (0.15s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/zh-TW-to-ru/820x580-px18 (0.59s)
+    --- PASS: TestReview4602LanguageMatrix/FTP/zh-TW-to-zh-CN/820x580-px18 (0.17s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/en-to-ru/820x580-px18 (0.23s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/en-to-zh-CN/820x580-px18 (0.24s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/en-to-zh-TW/820x580-px18 (0.25s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/ru-to-en/820x580-px18 (0.25s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/ru-to-zh-CN/820x580-px18 (0.34s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/ru-to-zh-TW/820x580-px18 (0.26s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/zh-CN-to-en/820x580-px18 (0.18s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/zh-CN-to-ru/820x580-px18 (0.71s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/zh-CN-to-zh-TW/820x580-px18 (0.19s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/zh-TW-to-en/820x580-px18 (0.16s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/zh-TW-to-ru/820x580-px18 (0.20s)
+    --- PASS: TestReview4602LanguageMatrix/FTPS/zh-TW-to-zh-CN/820x580-px18 (0.20s)
+PASS
+ok  	motty/internal/workbench	14.865s
