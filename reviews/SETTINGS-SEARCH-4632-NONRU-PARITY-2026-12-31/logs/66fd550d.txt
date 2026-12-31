@@ -1,0 +1,83 @@
+=== RUN   TestReview4632HistoricalNonRU/en/px14
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=0 query="Group vertical tabs" target="Group tabs by server" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=0 query="Group tabs by server" target="Group tabs by server" count=1 target_index=0 chosen=0 actual="Group tabs by server" actual_category=1 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=old-first item=1 query="Sync now" target="Sync status" count=1 target_index=-1 chosen=0 actual="Trusted host keys" actual_category=6 actual_target=false located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=1 query="Sync status" target="Sync status" count=2 target_index=0 chosen=0 actual="Sync status" actual_category=3 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=2 query="Show SFTP panel by default" target="Open the file panel in new workspaces" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=2 query="Open the file panel in new workspaces" target="Open the file panel in new workspaces" count=1 target_index=0 chosen=0 actual="Open the file panel in new workspaces" actual_category=4 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=4 query="Observe" target="HTTP access level" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=4 query="HTTP access level" target="HTTP access level" count=2 target_index=0 chosen=0 actual="HTTP access level" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=old-first item=5 query="Ask" target="HTTP access level" count=10 target_index=-1 chosen=0 actual="Logo color" actual_category=1 actual_target=false located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=5 query="HTTP access level" target="HTTP access level" count=2 target_index=0 chosen=0 actual="HTTP access level" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:156: CONTEXT platform=desktop vertical_main=true horizontal_group_absent=true mcp_mode=1 service_enabled=false
+=== RUN   TestReview4632HistoricalNonRU/en/px18
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=0 query="Group vertical tabs" target="Group tabs by server" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=0 query="Group tabs by server" target="Group tabs by server" count=1 target_index=0 chosen=0 actual="Group tabs by server" actual_category=1 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=old-first item=1 query="Sync now" target="Sync status" count=1 target_index=-1 chosen=0 actual="Trusted host keys" actual_category=6 actual_target=false located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=1 query="Sync status" target="Sync status" count=2 target_index=0 chosen=0 actual="Sync status" actual_category=3 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=2 query="Show SFTP panel by default" target="Open the file panel in new workspaces" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=2 query="Open the file panel in new workspaces" target="Open the file panel in new workspaces" count=1 target_index=0 chosen=0 actual="Open the file panel in new workspaces" actual_category=4 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=4 query="Observe" target="HTTP access level" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=4 query="HTTP access level" target="HTTP access level" count=2 target_index=0 chosen=0 actual="HTTP access level" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=old-first item=5 query="Ask" target="HTTP access level" count=10 target_index=-1 chosen=0 actual="Logo color" actual_category=1 actual_target=false located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=5 query="HTTP access level" target="HTTP access level" count=2 target_index=0 chosen=0 actual="HTTP access level" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:156: CONTEXT platform=desktop vertical_main=true horizontal_group_absent=true mcp_mode=1 service_enabled=false
+=== RUN   TestReview4632HistoricalNonRU/zh-CN/px14
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=0 query="支持垂直聚合" target="按服务器分组" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=0 query="按服务器分组" target="按服务器分组" count=1 target_index=0 chosen=0 actual="按服务器分组" actual_category=1 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=1 query="立即同步" target="同步状态" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=1 query="同步状态" target="同步状态" count=1 target_index=0 chosen=0 actual="同步状态" actual_category=3 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=2 query="默认显示SFTP面板" target="新工作区默认展开文件面板" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=2 query="新工作区默认展开文件面板" target="新工作区默认展开文件面板" count=1 target_index=0 chosen=0 actual="新工作区默认展开文件面板" actual_category=4 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=3 query="本机传输目录" target="允许访问的本机目录及子目录" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=3 query="允许访问的本机目录及子目录" target="允许访问的本机目录及子目录" count=1 target_index=0 chosen=0 actual="允许访问的本机目录及子目录" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=4 query="观察" target="HTTP 访问级别" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=4 query="HTTP 访问级别" target="HTTP 访问级别" count=1 target_index=0 chosen=0 actual="HTTP 访问级别" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=old-first item=5 query="询问" target="HTTP 访问级别" count=3 target_index=-1 chosen=0 actual="未指定用户名时询问" actual_category=3 actual_target=false located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=5 query="HTTP 访问级别" target="HTTP 访问级别" count=1 target_index=0 chosen=0 actual="HTTP 访问级别" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:156: CONTEXT platform=desktop vertical_main=true horizontal_group_absent=true mcp_mode=1 service_enabled=false
+=== RUN   TestReview4632HistoricalNonRU/zh-CN/px18
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=0 query="支持垂直聚合" target="按服务器分组" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=0 query="按服务器分组" target="按服务器分组" count=1 target_index=0 chosen=0 actual="按服务器分组" actual_category=1 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=1 query="立即同步" target="同步状态" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=1 query="同步状态" target="同步状态" count=1 target_index=0 chosen=0 actual="同步状态" actual_category=3 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=2 query="默认显示SFTP面板" target="新工作区默认展开文件面板" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=2 query="新工作区默认展开文件面板" target="新工作区默认展开文件面板" count=1 target_index=0 chosen=0 actual="新工作区默认展开文件面板" actual_category=4 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=3 query="本机传输目录" target="允许访问的本机目录及子目录" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=3 query="允许访问的本机目录及子目录" target="允许访问的本机目录及子目录" count=1 target_index=0 chosen=0 actual="允许访问的本机目录及子目录" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=4 query="观察" target="HTTP 访问级别" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=4 query="HTTP 访问级别" target="HTTP 访问级别" count=1 target_index=0 chosen=0 actual="HTTP 访问级别" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=old-first item=5 query="询问" target="HTTP 访问级别" count=3 target_index=-1 chosen=0 actual="未指定用户名时询问" actual_category=3 actual_target=false located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=5 query="HTTP 访问级别" target="HTTP 访问级别" count=1 target_index=0 chosen=0 actual="HTTP 访问级别" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:156: CONTEXT platform=desktop vertical_main=true horizontal_group_absent=true mcp_mode=1 service_enabled=false
+=== RUN   TestReview4632HistoricalNonRU/zh-TW/px14
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=0 query="支援垂直聚合" target="按伺服器群組" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=0 query="按伺服器群組" target="按伺服器群組" count=1 target_index=0 chosen=0 actual="按伺服器群組" actual_category=1 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=1 query="立即同步" target="同步狀態" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=1 query="同步狀態" target="同步狀態" count=1 target_index=0 chosen=0 actual="同步狀態" actual_category=3 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=2 query="預設顯示SFTP面板" target="新工作區預設展開檔案面板" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=2 query="新工作區預設展開檔案面板" target="新工作區預設展開檔案面板" count=1 target_index=0 chosen=0 actual="新工作區預設展開檔案面板" actual_category=4 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=3 query="本機傳輸目錄" target="允許存取的本機目錄及子目錄" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=3 query="允許存取的本機目錄及子目錄" target="允許存取的本機目錄及子目錄" count=1 target_index=0 chosen=0 actual="允許存取的本機目錄及子目錄" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=4 query="觀察" target="HTTP 存取級別" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=4 query="HTTP 存取級別" target="HTTP 存取級別" count=1 target_index=0 chosen=0 actual="HTTP 存取級別" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=old-first item=5 query="詢問" target="HTTP 存取級別" count=3 target_index=-1 chosen=0 actual="未指定使用者名稱時詢問" actual_category=3 actual_target=false located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=5 query="HTTP 存取級別" target="HTTP 存取級別" count=1 target_index=0 chosen=0 actual="HTTP 存取級別" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:156: CONTEXT platform=desktop vertical_main=true horizontal_group_absent=true mcp_mode=1 service_enabled=false
+=== RUN   TestReview4632HistoricalNonRU/zh-TW/px18
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=0 query="支援垂直聚合" target="按伺服器群組" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=0 query="按伺服器群組" target="按伺服器群組" count=1 target_index=0 chosen=0 actual="按伺服器群組" actual_category=1 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=1 query="立即同步" target="同步狀態" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=1 query="同步狀態" target="同步狀態" count=1 target_index=0 chosen=0 actual="同步狀態" actual_category=3 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=2 query="預設顯示SFTP面板" target="新工作區預設展開檔案面板" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=2 query="新工作區預設展開檔案面板" target="新工作區預設展開檔案面板" count=1 target_index=0 chosen=0 actual="新工作區預設展開檔案面板" actual_category=4 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=3 query="本機傳輸目錄" target="允許存取的本機目錄及子目錄" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=3 query="允許存取的本機目錄及子目錄" target="允許存取的本機目錄及子目錄" count=1 target_index=0 chosen=0 actual="允許存取的本機目錄及子目錄" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:95: ROW kind=old-first item=4 query="觀察" target="HTTP 存取級別" count=0 target_index=-1 enter_handled=false actual=none actual_target=false
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=4 query="HTTP 存取級別" target="HTTP 存取級別" count=1 target_index=0 chosen=0 actual="HTTP 存取級別" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=old-first item=5 query="詢問" target="HTTP 存取級別" count=3 target_index=-1 chosen=0 actual="未指定使用者名稱時詢問" actual_category=3 actual_target=false located=true visible=true
+    zz_review_4632_nonru_test.go:130: ROW kind=current-first item=5 query="HTTP 存取級別" target="HTTP 存取級別" count=1 target_index=0 chosen=0 actual="HTTP 存取級別" actual_category=8 actual_target=true located=true visible=true
+    zz_review_4632_nonru_test.go:156: CONTEXT platform=desktop vertical_main=true horizontal_group_absent=true mcp_mode=1 service_enabled=false
+--- PASS: TestReview4632HistoricalNonRU (5.79s)
+PASS
+ok  	motty/internal/workbench	5.839s

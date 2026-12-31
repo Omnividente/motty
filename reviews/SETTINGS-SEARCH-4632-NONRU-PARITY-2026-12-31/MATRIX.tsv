@@ -1,0 +1,103 @@
+locale_size	item	query	motty	current_row	results	intended_index	first_enter	first_target	visible	selected_intended_enter
+en/px14	0	Group vertical tabs	122cf41f	Group vertical tabs	1	0	Group vertical tabs	true	true	n/a
+en/px14	0	Group vertical tabs	fd99b06a	Group tabs by server	0	-1	none	false	n/a	n/a
+en/px14	0	Group vertical tabs	66fd550d	Group tabs by server	0	-1	none	false	n/a	n/a
+en/px14	1	Sync now	122cf41f	Sync now	3	0	Sync now	true	true	n/a
+en/px14	1	Sync now	fd99b06a	Sync status	1	-1	Trusted host keys	false	true	n/a
+en/px14	1	Sync now	66fd550d	Sync status	1	-1	Trusted host keys	false	true	n/a
+en/px14	2	Show SFTP panel by default	122cf41f	Show SFTP panel by default	1	0	Show SFTP panel by default	true	true	n/a
+en/px14	2	Show SFTP panel by default	fd99b06a	Open the file panel in new workspaces	0	-1	none	false	n/a	n/a
+en/px14	2	Show SFTP panel by default	66fd550d	Open the file panel in new workspaces	0	-1	none	false	n/a	n/a
+en/px14	4	Observe	122cf41f	HTTP access level	1	0	HTTP access level	true	true	n/a
+en/px14	4	Observe	fd99b06a	HTTP access level	0	-1	none	false	n/a	n/a
+en/px14	4	Observe	66fd550d	HTTP access level	0	-1	none	false	n/a	n/a
+en/px14	5	Ask	122cf41f	HTTP access level	19	17	Keep windows on exit	false	true	HTTP access level
+en/px14	5	Ask	fd99b06a	HTTP access level	10	-1	Logo color	false	true	n/a
+en/px14	5	Ask	66fd550d	HTTP access level	10	-1	Logo color	false	true	n/a
+en/px18	0	Group vertical tabs	122cf41f	Group vertical tabs	1	0	Group vertical tabs	true	true	n/a
+en/px18	0	Group vertical tabs	fd99b06a	Group tabs by server	0	-1	none	false	n/a	n/a
+en/px18	0	Group vertical tabs	66fd550d	Group tabs by server	0	-1	none	false	n/a	n/a
+en/px18	1	Sync now	122cf41f	Sync now	3	0	Sync now	true	true	n/a
+en/px18	1	Sync now	fd99b06a	Sync status	1	-1	Trusted host keys	false	true	n/a
+en/px18	1	Sync now	66fd550d	Sync status	1	-1	Trusted host keys	false	true	n/a
+en/px18	2	Show SFTP panel by default	122cf41f	Show SFTP panel by default	1	0	Show SFTP panel by default	true	true	n/a
+en/px18	2	Show SFTP panel by default	fd99b06a	Open the file panel in new workspaces	0	-1	none	false	n/a	n/a
+en/px18	2	Show SFTP panel by default	66fd550d	Open the file panel in new workspaces	0	-1	none	false	n/a	n/a
+en/px18	4	Observe	122cf41f	HTTP access level	1	0	HTTP access level	true	true	n/a
+en/px18	4	Observe	fd99b06a	HTTP access level	0	-1	none	false	n/a	n/a
+en/px18	4	Observe	66fd550d	HTTP access level	0	-1	none	false	n/a	n/a
+en/px18	5	Ask	122cf41f	HTTP access level	19	17	Keep windows on exit	false	true	HTTP access level
+en/px18	5	Ask	fd99b06a	HTTP access level	10	-1	Logo color	false	true	n/a
+en/px18	5	Ask	66fd550d	HTTP access level	10	-1	Logo color	false	true	n/a
+zh-CN/px14	0	支持垂直聚合	122cf41f	支持垂直聚合	1	0	支持垂直聚合	true	true	n/a
+zh-CN/px14	0	支持垂直聚合	fd99b06a	按服务器分组	0	-1	none	false	n/a	n/a
+zh-CN/px14	0	支持垂直聚合	66fd550d	按服务器分组	0	-1	none	false	n/a	n/a
+zh-CN/px14	1	立即同步	122cf41f	立即同步	1	0	立即同步	true	true	n/a
+zh-CN/px14	1	立即同步	fd99b06a	同步状态	0	-1	none	false	n/a	n/a
+zh-CN/px14	1	立即同步	66fd550d	同步状态	0	-1	none	false	n/a	n/a
+zh-CN/px14	2	默认显示SFTP面板	122cf41f	默认显示SFTP面板	1	0	默认显示SFTP面板	true	true	n/a
+zh-CN/px14	2	默认显示SFTP面板	fd99b06a	新工作区默认展开文件面板	0	-1	none	false	n/a	n/a
+zh-CN/px14	2	默认显示SFTP面板	66fd550d	新工作区默认展开文件面板	0	-1	none	false	n/a	n/a
+zh-CN/px14	3	本机传输目录	122cf41f	本机传输目录	1	0	本机传输目录	true	true	n/a
+zh-CN/px14	3	本机传输目录	fd99b06a	允许访问的本机目录及子目录	0	-1	none	false	n/a	n/a
+zh-CN/px14	3	本机传输目录	66fd550d	允许访问的本机目录及子目录	0	-1	none	false	n/a	n/a
+zh-CN/px14	4	观察	122cf41f	HTTP 访问级别	1	0	HTTP 访问级别	true	true	n/a
+zh-CN/px14	4	观察	fd99b06a	HTTP 访问级别	0	-1	none	false	n/a	n/a
+zh-CN/px14	4	观察	66fd550d	HTTP 访问级别	0	-1	none	false	n/a	n/a
+zh-CN/px14	5	询问	122cf41f	HTTP 访问级别	6	5	首次连接时自动信任主机密钥	false	true	HTTP 访问级别
+zh-CN/px14	5	询问	fd99b06a	HTTP 访问级别	3	-1	未指定用户名时询问	false	true	n/a
+zh-CN/px14	5	询问	66fd550d	HTTP 访问级别	3	-1	未指定用户名时询问	false	true	n/a
+zh-CN/px18	0	支持垂直聚合	122cf41f	支持垂直聚合	1	0	支持垂直聚合	true	true	n/a
+zh-CN/px18	0	支持垂直聚合	fd99b06a	按服务器分组	0	-1	none	false	n/a	n/a
+zh-CN/px18	0	支持垂直聚合	66fd550d	按服务器分组	0	-1	none	false	n/a	n/a
+zh-CN/px18	1	立即同步	122cf41f	立即同步	1	0	立即同步	true	true	n/a
+zh-CN/px18	1	立即同步	fd99b06a	同步状态	0	-1	none	false	n/a	n/a
+zh-CN/px18	1	立即同步	66fd550d	同步状态	0	-1	none	false	n/a	n/a
+zh-CN/px18	2	默认显示SFTP面板	122cf41f	默认显示SFTP面板	1	0	默认显示SFTP面板	true	true	n/a
+zh-CN/px18	2	默认显示SFTP面板	fd99b06a	新工作区默认展开文件面板	0	-1	none	false	n/a	n/a
+zh-CN/px18	2	默认显示SFTP面板	66fd550d	新工作区默认展开文件面板	0	-1	none	false	n/a	n/a
+zh-CN/px18	3	本机传输目录	122cf41f	本机传输目录	1	0	本机传输目录	true	true	n/a
+zh-CN/px18	3	本机传输目录	fd99b06a	允许访问的本机目录及子目录	0	-1	none	false	n/a	n/a
+zh-CN/px18	3	本机传输目录	66fd550d	允许访问的本机目录及子目录	0	-1	none	false	n/a	n/a
+zh-CN/px18	4	观察	122cf41f	HTTP 访问级别	1	0	HTTP 访问级别	true	true	n/a
+zh-CN/px18	4	观察	fd99b06a	HTTP 访问级别	0	-1	none	false	n/a	n/a
+zh-CN/px18	4	观察	66fd550d	HTTP 访问级别	0	-1	none	false	n/a	n/a
+zh-CN/px18	5	询问	122cf41f	HTTP 访问级别	6	5	首次连接时自动信任主机密钥	false	true	HTTP 访问级别
+zh-CN/px18	5	询问	fd99b06a	HTTP 访问级别	3	-1	未指定用户名时询问	false	true	n/a
+zh-CN/px18	5	询问	66fd550d	HTTP 访问级别	3	-1	未指定用户名时询问	false	true	n/a
+zh-TW/px14	0	支援垂直聚合	122cf41f	支援垂直聚合	1	0	支援垂直聚合	true	true	n/a
+zh-TW/px14	0	支援垂直聚合	fd99b06a	按伺服器群組	0	-1	none	false	n/a	n/a
+zh-TW/px14	0	支援垂直聚合	66fd550d	按伺服器群組	0	-1	none	false	n/a	n/a
+zh-TW/px14	1	立即同步	122cf41f	立即同步	1	0	立即同步	true	true	n/a
+zh-TW/px14	1	立即同步	fd99b06a	同步狀態	0	-1	none	false	n/a	n/a
+zh-TW/px14	1	立即同步	66fd550d	同步狀態	0	-1	none	false	n/a	n/a
+zh-TW/px14	2	預設顯示SFTP面板	122cf41f	預設顯示SFTP面板	1	0	預設顯示SFTP面板	true	true	n/a
+zh-TW/px14	2	預設顯示SFTP面板	fd99b06a	新工作區預設展開檔案面板	0	-1	none	false	n/a	n/a
+zh-TW/px14	2	預設顯示SFTP面板	66fd550d	新工作區預設展開檔案面板	0	-1	none	false	n/a	n/a
+zh-TW/px14	3	本機傳輸目錄	122cf41f	本機傳輸目錄	1	0	本機傳輸目錄	true	true	n/a
+zh-TW/px14	3	本機傳輸目錄	fd99b06a	允許存取的本機目錄及子目錄	0	-1	none	false	n/a	n/a
+zh-TW/px14	3	本機傳輸目錄	66fd550d	允許存取的本機目錄及子目錄	0	-1	none	false	n/a	n/a
+zh-TW/px14	4	觀察	122cf41f	HTTP 存取級別	1	0	HTTP 存取級別	true	true	n/a
+zh-TW/px14	4	觀察	fd99b06a	HTTP 存取級別	0	-1	none	false	n/a	n/a
+zh-TW/px14	4	觀察	66fd550d	HTTP 存取級別	0	-1	none	false	n/a	n/a
+zh-TW/px14	5	詢問	122cf41f	HTTP 存取級別	6	5	首次連線時自動信任主機金鑰	false	true	HTTP 存取級別
+zh-TW/px14	5	詢問	fd99b06a	HTTP 存取級別	3	-1	未指定使用者名稱時詢問	false	true	n/a
+zh-TW/px14	5	詢問	66fd550d	HTTP 存取級別	3	-1	未指定使用者名稱時詢問	false	true	n/a
+zh-TW/px18	0	支援垂直聚合	122cf41f	支援垂直聚合	1	0	支援垂直聚合	true	true	n/a
+zh-TW/px18	0	支援垂直聚合	fd99b06a	按伺服器群組	0	-1	none	false	n/a	n/a
+zh-TW/px18	0	支援垂直聚合	66fd550d	按伺服器群組	0	-1	none	false	n/a	n/a
+zh-TW/px18	1	立即同步	122cf41f	立即同步	1	0	立即同步	true	true	n/a
+zh-TW/px18	1	立即同步	fd99b06a	同步狀態	0	-1	none	false	n/a	n/a
+zh-TW/px18	1	立即同步	66fd550d	同步狀態	0	-1	none	false	n/a	n/a
+zh-TW/px18	2	預設顯示SFTP面板	122cf41f	預設顯示SFTP面板	1	0	預設顯示SFTP面板	true	true	n/a
+zh-TW/px18	2	預設顯示SFTP面板	fd99b06a	新工作區預設展開檔案面板	0	-1	none	false	n/a	n/a
+zh-TW/px18	2	預設顯示SFTP面板	66fd550d	新工作區預設展開檔案面板	0	-1	none	false	n/a	n/a
+zh-TW/px18	3	本機傳輸目錄	122cf41f	本機傳輸目錄	1	0	本機傳輸目錄	true	true	n/a
+zh-TW/px18	3	本機傳輸目錄	fd99b06a	允許存取的本機目錄及子目錄	0	-1	none	false	n/a	n/a
+zh-TW/px18	3	本機傳輸目錄	66fd550d	允許存取的本機目錄及子目錄	0	-1	none	false	n/a	n/a
+zh-TW/px18	4	觀察	122cf41f	HTTP 存取級別	1	0	HTTP 存取級別	true	true	n/a
+zh-TW/px18	4	觀察	fd99b06a	HTTP 存取級別	0	-1	none	false	n/a	n/a
+zh-TW/px18	4	觀察	66fd550d	HTTP 存取級別	0	-1	none	false	n/a	n/a
+zh-TW/px18	5	詢問	122cf41f	HTTP 存取級別	6	5	首次連線時自動信任主機金鑰	false	true	HTTP 存取級別
+zh-TW/px18	5	詢問	fd99b06a	HTTP 存取級別	3	-1	未指定使用者名稱時詢問	false	true	n/a
+zh-TW/px18	5	詢問	66fd550d	HTTP 存取級別	3	-1	未指定使用者名稱時詢問	false	true	n/a
