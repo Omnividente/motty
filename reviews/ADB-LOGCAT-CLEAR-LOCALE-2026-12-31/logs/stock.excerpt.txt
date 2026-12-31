@@ -1,0 +1,11 @@
+--- PASS: TestParseLogcatThreadtime (0.00s)
+    --- PASS: TestParseLogcatThreadtime/standard_threadtime_line (0.00s)
+    --- PASS: TestParseLogcatThreadtime/year_prefix_and_microseconds_and_padded_tag (0.00s)
+    --- PASS: TestParseLogcatThreadtime/tag_with_colon_and_empty_message (0.00s)
+    --- PASS: TestParseLogcatThreadtime/assert_level_maps_to_fatal_and_banner_resets (0.00s)
+--- PASS: TestIsLogcatCriticalLine (0.00s)
+--- PASS: TestLogcatTagFilterSemantics (0.00s)
+--- PASS: TestADBLogcatRollingMatches (0.05s)
+--- PASS: TestADBLogcatRollingContinuations (0.02s)
+--- PASS: TestADBLogcatScrollEviction (0.01s)
+ok  	motty/internal/workbench	0.146s

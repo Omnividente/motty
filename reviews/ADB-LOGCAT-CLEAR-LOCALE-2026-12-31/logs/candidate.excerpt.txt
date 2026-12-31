@@ -1,0 +1,61 @@
+=== RUN   TestReviewLogcatClearLocale/1400x900-px14/en-to-ru
+    zz_review_logcat_clear_locale_test.go:200: stage=open locale=en title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=ru title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+    zz_review_logcat_clear_locale_test.go:216: stage=reopen locale=ru title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+    zz_review_logcat_clear_locale_test.go:222: two actual Cancels; capture unchanged: session, target, buffer, two entries, Error filter with one hidden entry; fake streams=1; device clear calls=0
+=== RUN   TestReviewLogcatClearLocale/1400x900-px14/en-to-zh-CN
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=zh-CN title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/1400x900-px14/en-to-zh-TW
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=zh-TW title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/1400x900-px14/ru-to-en
+    zz_review_logcat_clear_locale_test.go:200: stage=open locale=ru title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=en title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+    zz_review_logcat_clear_locale_test.go:216: stage=reopen locale=en title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+    zz_review_logcat_clear_locale_test.go:222: two actual Cancels; capture unchanged: session, target, buffer, two entries, Error filter with one hidden entry; fake streams=1; device clear calls=0
+=== RUN   TestReviewLogcatClearLocale/1400x900-px14/ru-to-zh-CN
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=zh-CN title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/1400x900-px14/ru-to-zh-TW
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=zh-TW title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/1400x900-px14/zh-CN-to-en
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=en title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/1400x900-px14/zh-CN-to-ru
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=ru title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/1400x900-px14/zh-CN-to-zh-TW
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=zh-TW title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/1400x900-px14/zh-TW-to-en
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=en title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/1400x900-px14/zh-TW-to-ru
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=ru title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/1400x900-px14/zh-TW-to-zh-CN
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=zh-CN title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/820x580-px18/en-to-ru
+    zz_review_logcat_clear_locale_test.go:200: stage=open locale=en title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=ru title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+    zz_review_logcat_clear_locale_test.go:216: stage=reopen locale=ru title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+    zz_review_logcat_clear_locale_test.go:222: two actual Cancels; capture unchanged: session, target, buffer, two entries, Error filter with one hidden entry; fake streams=1; device clear calls=0
+=== RUN   TestReviewLogcatClearLocale/820x580-px18/en-to-zh-CN
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=zh-CN title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/820x580-px18/en-to-zh-TW
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=zh-TW title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/820x580-px18/ru-to-en
+    zz_review_logcat_clear_locale_test.go:200: stage=open locale=ru title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=en title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+    zz_review_logcat_clear_locale_test.go:216: stage=reopen locale=en title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+    zz_review_logcat_clear_locale_test.go:222: two actual Cancels; capture unchanged: session, target, buffer, two entries, Error filter with one hidden entry; fake streams=1; device clear calls=0
+=== RUN   TestReviewLogcatClearLocale/820x580-px18/ru-to-zh-CN
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=zh-CN title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/820x580-px18/ru-to-zh-TW
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=zh-TW title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/820x580-px18/zh-CN-to-en
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=en title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/820x580-px18/zh-CN-to-ru
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=ru title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/820x580-px18/zh-CN-to-zh-TW
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=zh-TW title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/820x580-px18/zh-TW-to-en
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=en title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/820x580-px18/zh-TW-to-ru
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=ru title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+=== RUN   TestReviewLogcatClearLocale/820x580-px18/zh-TW-to-zh-CN
+    zz_review_logcat_clear_locale_test.go:209: stage=switch locale=zh-CN title=true full-warning=true submit=true cancel=true old-trio=false focused-cancel=true clear-calls=0
+--- PASS: TestReviewLogcatClearLocale (8.82s)

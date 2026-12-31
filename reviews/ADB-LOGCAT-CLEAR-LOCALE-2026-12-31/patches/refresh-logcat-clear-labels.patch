@@ -1,0 +1,34 @@
+diff --git a/internal/workbench/adb_logcat_ui.go b/internal/workbench/adb_logcat_ui.go
+index 04bc8ea..a4a7b58 100644
+--- a/internal/workbench/adb_logcat_ui.go
++++ b/internal/workbench/adb_logcat_ui.go
+@@ -250,13 +250,14 @@ func (state *State) askClearADBLogcat(session *Session, view *remoteLogView) {
+ 		return
+ 	}
+ 	sessionID, device, buffer := session.ID, session.host.Address, lc.buffer
+-	m := state.messages.RemoteLogs
+-	state.openForm(formDialog{
+-		title:       m.LogcatClear,
+-		description: fmt.Sprintf(m.LogcatClearDescriptionFmt, device, state.logcatBufferLabel(buffer)),
+-		submit:      m.LogcatClear,
+-		danger:      true,
+-		initial:     hitFormCancel,
++	form := state.openForm(formDialog{
++		refreshLabels: func(form *formDialog) {
++			m := state.messages.RemoteLogs
++			form.title, form.submit = m.LogcatClear, m.LogcatClear
++			form.description = fmt.Sprintf(m.LogcatClearDescriptionFmt, device, state.logcatBufferLabel(buffer))
++		},
++		danger:  true,
++		initial: hitFormCancel,
+ 		run: func(state *State, _ *formDialog) string {
+ 			current, ok := state.sessionByIDPointer(sessionID)
+ 			if ok && current.host.Address == device && current.remoteLogs == view && view.logcat == lc && lc.buffer == buffer {
+@@ -265,6 +266,7 @@ func (state *State) askClearADBLogcat(session *Session, view *remoteLogView) {
+ 			return ""
+ 		},
+ 	})
++	form.refreshLabels(form)
+ }
+ 
+ func (state *State) adbLogcatStatus(session *Session, view *remoteLogView) (status string, color gfx.Color, retry, shown bool) {
