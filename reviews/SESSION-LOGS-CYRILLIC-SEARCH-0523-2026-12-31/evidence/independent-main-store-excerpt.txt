@@ -1,0 +1,9 @@
+    review_search_test.go:95: case=host-exact rows=[B A] expected=[B A] list=2 reconcile=2 pageGuard=true favoriteGuard=true
+    review_search_test.go:95: case=host-lower rows=[] expected=[B A] list=0 reconcile=0 pageGuard=true favoriteGuard=true
+    review_search_test.go:95: case=yo-lower rows=[] expected=[A] list=0 reconcile=0 pageGuard=true favoriteGuard=true
+    review_search_test.go:95: case=address-lower rows=[] expected=[B] list=0 reconcile=0 pageGuard=true favoriteGuard=true
+    review_search_test.go:95: case=account-upper rows=[] expected=[C] list=0 reconcile=0 pageGuard=true favoriteGuard=true
+    review_search_test.go:95: case=ascii-lower rows=[C] expected=[C] list=1 reconcile=1 pageGuard=true favoriteGuard=true
+    review_search_test.go:95: case=literal-percent rows=[A] expected=[A] list=1 reconcile=1 pageGuard=true favoriteGuard=true
+    review_search_test.go:95: case=literal-underscore rows=[A] expected=[A] list=1 reconcile=1 pageGuard=true favoriteGuard=true
+    review_search_test.go:95: case=literal-backslash rows=[A] expected=[A] list=1 reconcile=1 pageGuard=true favoriteGuard=true

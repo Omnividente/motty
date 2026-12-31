@@ -1,0 +1,4 @@
+    review_search_ui_test.go:77: case=ru-host-exact typed="Сервер" rows=1 matched=1 total=2 paintedRow=true paintedNoMatches=false
+    review_search_ui_test.go:77: case=ru-host-lower typed="сервер" rows=0 matched=0 total=2 paintedRow=false paintedNoMatches=true
+    review_search_ui_test.go:77: case=ru-yo-lower typed="ёж" rows=0 matched=0 total=2 paintedRow=false paintedNoMatches=true
+    review_search_ui_test.go:77: case=ascii-lower typed="server" rows=1 matched=1 total=2 paintedRow=true paintedNoMatches=false
