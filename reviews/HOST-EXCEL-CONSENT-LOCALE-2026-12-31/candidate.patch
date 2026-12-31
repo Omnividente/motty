@@ -1,0 +1,59 @@
+diff --git a/internal/workbench/host_catalog_excel.go b/internal/workbench/host_catalog_excel.go
+index 05f300e..ab32c50 100644
+--- a/internal/workbench/host_catalog_excel.go
++++ b/internal/workbench/host_catalog_excel.go
+@@ -139,12 +139,12 @@ func (state *State) exportHostCatalogExcel() {
+ 	if state.appAccessBlocked() {
+ 		return
+ 	}
+-	m := state.messages
+-	state.openForm(formDialog{
+-		title:            m.ExportHostsExcel,
+-		submit:           m.ExportHosts,
+-		checkLabel:       m.HostCatalogExcelIncludePasswords,
+-		checkDescription: m.HostCatalogExcelPlaintextNote,
++	form := state.openForm(formDialog{
++		refreshLabels: func(form *formDialog) {
++			m := &state.messages
++			form.title, form.submit = m.ExportHostsExcel, m.ExportHosts
++			form.checkLabel, form.checkDescription = m.HostCatalogExcelIncludePasswords, m.HostCatalogExcelPlaintextNote
++		},
+ 		run: func(state *State, form *formDialog) string {
+ 			data, count, err := state.buildHostCatalogWorkbook(state.exportedHosts(), form.checked)
+ 			switch {
+@@ -158,6 +158,7 @@ func (state *State) exportHostCatalogExcel() {
+ 			return ""
+ 		},
+ 	})
++	form.refreshLabels(form)
+ }
+ 
+ // buildHostCatalogWorkbook renders hosts as the sheet. With includePasswords it
+@@ -425,11 +426,14 @@ func (state *State) importHostCatalogExcelData(data []byte) {
+ 	}
+ 	state.hostCatalogExcel = imported
+ 	if imported.passwords > 0 {
+-		state.openForm(formDialog{
+-			title:       m.Tools.ImportPasswordPreviewTitle,
+-			description: fmt.Sprintf(m.HostCatalogExcelPasswordsFmt, imported.passwords),
+-			submit:      m.Tools.ImportSavePasswords,
+-			backLabel:   m.Tools.ImportConnectionsOnly,
++		passwords := imported.passwords
++		form := state.openForm(formDialog{
++			refreshLabels: func(form *formDialog) {
++				m := &state.messages
++				form.title = m.Tools.ImportPasswordPreviewTitle
++				form.description = fmt.Sprintf(m.HostCatalogExcelPasswordsFmt, passwords)
++				form.submit, form.backLabel = m.Tools.ImportSavePasswords, m.Tools.ImportConnectionsOnly
++			},
+ 			cancel: func(state *State) {
+ 				state.hostCatalogExcel = hostCatalogExcelImport{}
+ 			},
+@@ -440,6 +444,7 @@ func (state *State) importHostCatalogExcelData(data []byte) {
+ 				return state.commitHostCatalogExcel(true)
+ 			},
+ 		})
++		form.refreshLabels(form)
+ 		return
+ 	}
+ 	state.commitHostCatalogExcel(false)

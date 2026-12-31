@@ -1,0 +1,5 @@
+test	stable	candidate
+TestHostCatalogExcelRejectsInvalidEncoding	PASS	PASS
+TestLanguageSwitchPropagatesToOpenAndNewWindows	PASS	PASS
+TestRussianHostSheetHeadersAcrossLanguages	PASS	PASS
+TestConsentHelpIconShowsDescriptionOnHover	PASS	PASS

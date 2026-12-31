@@ -1,0 +1,22 @@
+Selected exact lines from the retained original test transcript, prefixed with original line numbers.
+Only four of 48 case transitions shown here. Full matrix is derived in matrix.tsv.
+70: === RUN   TestReviewExcelLocale/export/820x580-px18/en-to-ru
+71:     zz_review_excel_locale_test.go:233: stage=open locale=en title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+72:     zz_review_excel_locale_test.go:247: stage=switch locale=ru title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=true pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+73:     zz_review_excel_locale_test.go:254: stage=reopen locale=ru title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+74:     zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection
+85: === RUN   TestReviewExcelLocale/export/820x580-px18/ru-to-en
+86:     zz_review_excel_locale_test.go:233: stage=open locale=ru title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+87:     zz_review_excel_locale_test.go:247: stage=switch locale=en title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=true pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+88:     zz_review_excel_locale_test.go:254: stage=reopen locale=en title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+89:     zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection
+190: === RUN   TestReviewExcelLocale/preview/820x580-px18/en-to-ru
+191:     zz_review_excel_locale_test.go:233: stage=open locale=en title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+192:     zz_review_excel_locale_test.go:247: stage=switch locale=ru title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+193:     zz_review_excel_locale_test.go:254: stage=reopen locale=ru title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+194:     zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection
+205: === RUN   TestReviewExcelLocale/preview/820x580-px18/ru-to-en
+206:     zz_review_excel_locale_test.go:233: stage=open locale=ru title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+207:     zz_review_excel_locale_test.go:247: stage=switch locale=en title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+208:     zz_review_excel_locale_test.go:254: stage=reopen locale=en title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+209:     zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection

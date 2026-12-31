@@ -1,0 +1,26 @@
+Selected exact lines from the retained original test transcript, prefixed with original line numbers.
+Only four of 48 case transitions shown here. Full matrix is derived in matrix.tsv.
+74: === RUN   TestReviewExcelLocale/export/820x580-px18/en-to-ru
+75:     zz_review_excel_locale_test.go:233: stage=open locale=en title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+76:     zz_review_excel_locale_test.go:247: stage=switch locale=ru title=false primary=false choice=false full-detail=false current-cancel=true all-prior=true checked=true pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+77:     zz_review_excel_locale_test.go:247: switch unexpected localized form labels
+78:     zz_review_excel_locale_test.go:254: stage=reopen locale=ru title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+79:     zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection
+92: === RUN   TestReviewExcelLocale/export/820x580-px18/ru-to-en
+93:     zz_review_excel_locale_test.go:233: stage=open locale=ru title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+94:     zz_review_excel_locale_test.go:247: stage=switch locale=en title=false primary=false choice=false full-detail=false current-cancel=true all-prior=true checked=true pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+95:     zz_review_excel_locale_test.go:247: switch unexpected localized form labels
+96:     zz_review_excel_locale_test.go:254: stage=reopen locale=en title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+97:     zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection
+218: === RUN   TestReviewExcelLocale/preview/820x580-px18/en-to-ru
+219:     zz_review_excel_locale_test.go:233: stage=open locale=en title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+220:     zz_review_excel_locale_test.go:247: stage=switch locale=ru title=false primary=false choice=false full-detail=false current-cancel=true all-prior=true checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+221:     zz_review_excel_locale_test.go:247: switch unexpected localized form labels
+222:     zz_review_excel_locale_test.go:254: stage=reopen locale=ru title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+223:     zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection
+236: === RUN   TestReviewExcelLocale/preview/820x580-px18/ru-to-en
+237:     zz_review_excel_locale_test.go:233: stage=open locale=ru title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+238:     zz_review_excel_locale_test.go:247: stage=switch locale=en title=false primary=false choice=false full-detail=false current-cancel=true all-prior=true checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+239:     zz_review_excel_locale_test.go:247: switch unexpected localized form labels
+240:     zz_review_excel_locale_test.go:254: stage=reopen locale=en title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+241:     zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection
