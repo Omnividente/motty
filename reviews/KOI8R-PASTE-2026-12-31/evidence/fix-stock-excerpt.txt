@@ -1,0 +1,4 @@
+--- PASS: TestEncodeInputKeepsControlSequences (0.00s)
+--- PASS: TestEncodeInputUTF8IsIdentity (0.00s)
+--- PASS: TestEncodeInputUnrepresentableRuneIsKept (0.00s)
+--- PASS: TestEncodeInputUnrepresentableRuneLeavesTheRestEncoded (0.00s)

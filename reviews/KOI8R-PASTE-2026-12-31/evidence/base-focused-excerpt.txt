@@ -1,0 +1,6 @@
+    terminal_koi8r_paste_test.go:29: case=mixed charset=KOI8-R controls=true got=1b5b3230307ed0bfd180d0b8d0b2d0b5d182f09f8e89d0bcd0b8d1801b5b3230317e0d want=1b5b3230307ed0d2c9d7c5d4f09f8e89cdc9d21b5b3230317e0d
+    terminal_koi8r_paste_test.go:29: case=pure charset=KOI8-R controls=true got=1b5b3230307ed0d2c9d7c5d4cdc9d21b5b3230317e0d want=1b5b3230307ed0d2c9d7c5d4cdc9d21b5b3230317e0d
+    terminal_koi8r_paste_test.go:29: case=identity charset=UTF-8 controls=true got=1b5b3230307ed0bfd180d0b8d0b2d0b5d182f09f8e89d0bcd0b8d1801b5b3230317e0d want=1b5b3230307ed0bfd180d0b8d0b2d0b5d182f09f8e89d0bcd0b8d1801b5b3230317e0d
+    --- FAIL: TestTerminalKOI8RPasteWitness/mixed (0.00s)
+    --- PASS: TestTerminalKOI8RPasteWitness/pure (0.00s)
+    --- PASS: TestTerminalKOI8RPasteWitness/identity (0.00s)
