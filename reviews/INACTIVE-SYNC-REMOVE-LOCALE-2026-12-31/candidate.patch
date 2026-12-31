@@ -1,0 +1,31 @@
+diff --git a/internal/workbench/sync_targets.go b/internal/workbench/sync_targets.go
+index 7abe990..c159640 100644
+--- a/internal/workbench/sync_targets.go
++++ b/internal/workbench/sync_targets.go
+@@ -262,9 +262,9 @@ func (state *State) openSyncTarget(target syncState) {
+ 
+ func (state *State) confirmRemoveSyncTarget(target syncState) {
+ 	m := state.messages.Tools
+-	state.openForm(formDialog{
+-		title: m.SyncRemoveServer, description: fmt.Sprintf(m.SyncRemoveServerFmt, target.location()),
+-		submit: m.SyncRemove, danger: true, initial: hitFormCancel,
++	location := target.location()
++	form := state.openForm(formDialog{
++		danger: true, initial: hitFormCancel,
+ 		run: func(state *State, _ *formDialog) string {
+ 			index := state.inactiveSyncIndex(target.id)
+ 			if index < 0 || !state.syncInactive[index].sameRevision(target) {
+@@ -281,6 +281,13 @@ func (state *State) confirmRemoveSyncTarget(target syncState) {
+ 			return ""
+ 		},
+ 	})
++	form.refreshLabels = func(f *formDialog) {
++		labels := state.messages.Tools
++		f.title = labels.SyncRemoveServer
++		f.description = fmt.Sprintf(labels.SyncRemoveServerFmt, location)
++		f.submit = labels.SyncRemove
++	}
++	form.refreshLabels(form)
+ }
+ 
+ var (

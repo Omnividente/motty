@@ -1,0 +1,10 @@
+=== RUN   TestReviewInactiveRemoveLocale/820x580-px18/en-to-ru
+    zz_review_inactive_remove_test.go:207: stage=switch locale=ru title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:220: two actual Cancel clicks; both synthetic markers and inactive target intact; no removal, HTTP, chooser or dial
+=== RUN   TestReviewInactiveRemoveLocale/820x580-px18/ru-to-en
+    zz_review_inactive_remove_test.go:207: stage=switch locale=en title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:220: two actual Cancel clicks; both synthetic markers and inactive target intact; no removal, HTTP, chooser or dial
+    --- PASS: TestReviewInactiveRemoveLocale/820x580-px18/en-to-ru (0.26s)
+    --- PASS: TestReviewInactiveRemoveLocale/820x580-px18/ru-to-en (0.22s)
+PASS
+ok  	motty/internal/workbench	0.517s

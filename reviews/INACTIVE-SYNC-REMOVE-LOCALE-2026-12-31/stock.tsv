@@ -1,0 +1,7 @@
+test	base	candidate
+TestSyncActionsStayReadableAcrossLocalesAndNarrowWidths	PASS	PASS
+TestLanguageSwitchPropagatesToOpenAndNewWindows	PASS	PASS
+TestFormOverDetailsTrapsFocusInItsOwnScope	PASS	PASS
+TestRepositorySyncFormOffersHTTPConsent	PASS	PASS
+TestRepositorySyncFormOffersHTTPConsent/GitLab	PASS	PASS
+TestRepositorySyncFormOffersHTTPConsent/Gitea	PASS	PASS

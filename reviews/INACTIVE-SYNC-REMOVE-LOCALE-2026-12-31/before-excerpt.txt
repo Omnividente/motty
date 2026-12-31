@@ -1,0 +1,39 @@
+--- PASS: TestSyncActionsStayReadableAcrossLocalesAndNarrowWidths (0.61s)
+--- PASS: TestLanguageSwitchPropagatesToOpenAndNewWindows (0.19s)
+--- PASS: TestFormOverDetailsTrapsFocusInItsOwnScope (0.08s)
+--- PASS: TestRepositorySyncFormOffersHTTPConsent (0.06s)
+    --- PASS: TestRepositorySyncFormOffersHTTPConsent/GitLab (0.03s)
+    --- PASS: TestRepositorySyncFormOffersHTTPConsent/Gitea (0.03s)
+=== RUN   TestReviewInactiveRemoveLocale/1400x900-px14/en-to-ru
+    zz_review_inactive_remove_test.go:200: stage=open locale=en title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:207: stage=switch locale=ru title=false full-warning=false remove=false cancel=true old-trio=true location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:207: switch unexpected displayed locale
+    zz_review_inactive_remove_test.go:214: stage=reopen locale=ru title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:220: two actual Cancel clicks; both synthetic markers and inactive target intact; no removal, HTTP, chooser or dial
+=== RUN   TestReviewInactiveRemoveLocale/1400x900-px14/ru-to-en
+    zz_review_inactive_remove_test.go:200: stage=open locale=ru title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:207: stage=switch locale=en title=false full-warning=false remove=false cancel=true old-trio=true location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:207: switch unexpected displayed locale
+    zz_review_inactive_remove_test.go:214: stage=reopen locale=en title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:220: two actual Cancel clicks; both synthetic markers and inactive target intact; no removal, HTTP, chooser or dial
+=== RUN   TestReviewInactiveRemoveLocale/820x580-px18/en-to-ru
+    zz_review_inactive_remove_test.go:200: stage=open locale=en title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:207: stage=switch locale=ru title=false full-warning=false remove=false cancel=true old-trio=true location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:207: switch unexpected displayed locale
+    zz_review_inactive_remove_test.go:214: stage=reopen locale=ru title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:220: two actual Cancel clicks; both synthetic markers and inactive target intact; no removal, HTTP, chooser or dial
+=== RUN   TestReviewInactiveRemoveLocale/820x580-px18/ru-to-en
+    zz_review_inactive_remove_test.go:200: stage=open locale=ru title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:207: stage=switch locale=en title=false full-warning=false remove=false cancel=true old-trio=true location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:207: switch unexpected displayed locale
+    zz_review_inactive_remove_test.go:214: stage=reopen locale=en title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:220: two actual Cancel clicks; both synthetic markers and inactive target intact; no removal, HTTP, chooser or dial
+=== RUN   TestReviewInactiveRemoveLocale/820x580-px18/zh-CN-to-zh-TW
+    zz_review_inactive_remove_test.go:200: stage=open locale=zh-CN title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:207: stage=switch locale=zh-TW title=false full-warning=false remove=true cancel=true old-trio=true location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:207: switch unexpected displayed locale
+    zz_review_inactive_remove_test.go:214: stage=reopen locale=zh-TW title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_review_inactive_remove_test.go:220: two actual Cancel clicks; both synthetic markers and inactive target intact; no removal, HTTP, chooser or dial
+--- FAIL: TestReviewInactiveRemoveLocale (6.28s)
+FAIL
+FAIL	motty/internal/workbench	7.473s
