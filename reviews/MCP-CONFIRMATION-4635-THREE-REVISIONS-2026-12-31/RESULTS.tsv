@@ -1,0 +1,4 @@
+revision	original_bytes	original_lines	original_sha256	exit	excerpt_lines	complete_first_frames	final_lines_reachable	independent_matrix_pass	stock_complete_subcases_pass	stock_minimum_height_pass
+base	7837	83	de7ce0fa8b1fd5efcca1183d644123035de7e005d47f12d3d0466d1613d6ed41	1	61	28	28	12	0	0
+historical	14105	162	1f8fde2aac19930fe6c808ed8f3afc552dfab344e55f429ddd474026752e8980	1	98	32	32	16	40	1
+final	14028	160	21b36a26f731abc414455ab8ad2e64ffd8430d6ea5cb3ba9dec2f0343dcd2f10	0	97	32	32	16	40	1

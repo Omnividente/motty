@@ -1,0 +1,61 @@
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=ru px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=en px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: before-switch final line not reachable
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=ru px=14 http=true completeFirstFrame=false wheelMoved=false completeFinalLine=false
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=en px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=ru px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=en px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: before-switch final line not reachable
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=ru px=18 http=true completeFirstFrame=false wheelMoved=false completeFinalLine=false
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=en px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-CN px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=ru px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-CN px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: after-switch final line not reachable
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=ru px=14 http=true completeFirstFrame=false wheelMoved=false completeFinalLine=false
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-CN px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=ru px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-CN px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: after-switch final line not reachable
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=ru px=18 http=true completeFirstFrame=false wheelMoved=false completeFinalLine=false
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-TW px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-CN px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-TW px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-CN px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-TW px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-CN px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-TW px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-CN px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=en px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-TW px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=en px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-TW px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=en px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-TW px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=en px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-TW px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+--- FAIL: TestReview4635Independent (2.03s)
+    --- PASS: TestReview4635Independent/en/14/httpfalse (0.10s)
+    --- FAIL: TestReview4635Independent/en/14/httptrue (0.08s)
+    --- PASS: TestReview4635Independent/en/18/httpfalse (0.09s)
+    --- FAIL: TestReview4635Independent/en/18/httptrue (0.10s)
+    --- PASS: TestReview4635Independent/ru/14/httpfalse (0.07s)
+    --- FAIL: TestReview4635Independent/ru/14/httptrue (0.09s)
+    --- PASS: TestReview4635Independent/ru/18/httpfalse (0.10s)
+    --- FAIL: TestReview4635Independent/ru/18/httptrue (0.12s)
+    --- PASS: TestReview4635Independent/zh-CN/14/httpfalse (0.08s)
+    --- PASS: TestReview4635Independent/zh-CN/14/httptrue (0.07s)
+    --- PASS: TestReview4635Independent/zh-CN/18/httpfalse (0.24s)
+    --- PASS: TestReview4635Independent/zh-CN/18/httptrue (0.10s)
+    --- PASS: TestReview4635Independent/zh-TW/14/httpfalse (0.08s)
+    --- PASS: TestReview4635Independent/zh-TW/14/httptrue (0.44s)
+    --- PASS: TestReview4635Independent/zh-TW/18/httpfalse (0.12s)
+    --- PASS: TestReview4635Independent/zh-TW/18/httptrue (0.12s)
+    zz_review_4635_modal_test.go:222: could not reach full final line
+    zz_review_4635_modal_test.go:248: keyboard=false steps=8 moved=false fullFinalLine=false topRestored=false cancel=true unchangedModes=true dials=0
+    zz_review_4635_modal_test.go:222: could not reach full final line
+    zz_review_4635_modal_test.go:248: keyboard=true steps=8 moved=false fullFinalLine=false topRestored=true cancel=true unchangedModes=true dials=0
+--- FAIL: TestReview4635Overflow (0.19s)
+    --- FAIL: TestReview4635Overflow/keyboardfalse (0.08s)
+    --- FAIL: TestReview4635Overflow/keyboardtrue (0.10s)
+FAIL	motty/internal/workbench	2.266s

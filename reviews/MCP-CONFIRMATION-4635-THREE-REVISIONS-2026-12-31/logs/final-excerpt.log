@@ -1,0 +1,97 @@
+--- PASS: TestMCPAllowAllConfirmationShowsCompleteText (4.32s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http/ru/14 (0.08s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http-with-notice/ru/14 (0.06s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio/ru/14 (0.08s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio-with-notice/ru/14 (0.05s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/cli-confirm/ru/14 (0.05s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http/ru/18 (0.04s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http-with-notice/ru/18 (0.04s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio/ru/18 (0.06s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio-with-notice/ru/18 (0.05s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/cli-confirm/ru/18 (0.06s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http/en/14 (0.06s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http-with-notice/en/14 (0.06s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio/en/14 (0.05s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio-with-notice/en/14 (0.08s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/cli-confirm/en/14 (0.05s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http/en/18 (0.06s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http-with-notice/en/18 (0.05s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio/en/18 (0.05s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio-with-notice/en/18 (0.08s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/cli-confirm/en/18 (0.09s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http/zh-CN/14 (0.06s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http-with-notice/zh-CN/14 (0.09s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio/zh-CN/14 (0.11s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio-with-notice/zh-CN/14 (0.10s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/cli-confirm/zh-CN/14 (0.13s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http/zh-CN/18 (0.19s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http-with-notice/zh-CN/18 (1.05s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio/zh-CN/18 (0.13s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio-with-notice/zh-CN/18 (0.18s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/cli-confirm/zh-CN/18 (0.13s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http/zh-TW/14 (0.12s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http-with-notice/zh-TW/14 (0.15s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio/zh-TW/14 (0.14s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio-with-notice/zh-TW/14 (0.07s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/cli-confirm/zh-TW/14 (0.13s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http/zh-TW/18 (0.07s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/http-with-notice/zh-TW/18 (0.05s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio/zh-TW/18 (0.06s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/stdio-with-notice/zh-TW/18 (0.08s)
+    --- PASS: TestMCPAllowAllConfirmationShowsCompleteText/cli-confirm/zh-TW/18 (0.07s)
+--- PASS: TestMCPAllowAllConfirmationScrollsAtMinimumHeight (0.10s)
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=ru px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=en px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=ru px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=en px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=ru px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=en px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=ru px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=en px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-CN px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=ru px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-CN px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=ru px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-CN px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=ru px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-CN px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=ru px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-TW px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-CN px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-TW px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-CN px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-TW px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-CN px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=zh-TW px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-CN px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=en px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-TW px=14 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=en px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-TW px=14 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=en px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-TW px=18 http=false completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:157: stage=before-switch locale=en px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+    zz_review_4635_modal_test.go:159: stage=after-switch locale=zh-TW px=18 http=true completeFirstFrame=true wheelMoved=false completeFinalLine=true
+--- PASS: TestReview4635Independent (4.59s)
+    --- PASS: TestReview4635Independent/en/14/httpfalse (0.90s)
+    --- PASS: TestReview4635Independent/en/14/httptrue (0.24s)
+    --- PASS: TestReview4635Independent/en/18/httpfalse (0.23s)
+    --- PASS: TestReview4635Independent/en/18/httptrue (0.20s)
+    --- PASS: TestReview4635Independent/ru/14/httpfalse (0.18s)
+    --- PASS: TestReview4635Independent/ru/14/httptrue (0.25s)
+    --- PASS: TestReview4635Independent/ru/18/httpfalse (0.29s)
+    --- PASS: TestReview4635Independent/ru/18/httptrue (0.22s)
+    --- PASS: TestReview4635Independent/zh-CN/14/httpfalse (0.18s)
+    --- PASS: TestReview4635Independent/zh-CN/14/httptrue (0.84s)
+    --- PASS: TestReview4635Independent/zh-CN/18/httpfalse (0.20s)
+    --- PASS: TestReview4635Independent/zh-CN/18/httptrue (0.21s)
+    --- PASS: TestReview4635Independent/zh-TW/14/httpfalse (0.18s)
+    --- PASS: TestReview4635Independent/zh-TW/14/httptrue (0.20s)
+    --- PASS: TestReview4635Independent/zh-TW/18/httpfalse (0.14s)
+    --- PASS: TestReview4635Independent/zh-TW/18/httptrue (0.13s)
+    zz_review_4635_modal_test.go:248: keyboard=false steps=1 moved=true fullFinalLine=true topRestored=false cancel=true unchangedModes=true dials=0
+    zz_review_4635_modal_test.go:248: keyboard=true steps=2 moved=true fullFinalLine=true topRestored=true cancel=true unchangedModes=true dials=0
+--- PASS: TestReview4635Overflow (0.33s)
+    --- PASS: TestReview4635Overflow/keyboardfalse (0.12s)
+    --- PASS: TestReview4635Overflow/keyboardtrue (0.21s)
+ok  	motty/internal/workbench	9.423s
