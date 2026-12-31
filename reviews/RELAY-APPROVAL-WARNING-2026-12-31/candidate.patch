@@ -1,0 +1,107 @@
+diff --git a/internal/workbench/proxy_paint.go b/internal/workbench/proxy_paint.go
+index 7c48123..86ff50a 100644
+--- a/internal/workbench/proxy_paint.go
++++ b/internal/workbench/proxy_paint.go
+@@ -491,15 +491,22 @@ func (state *State) declareProxyDialog() {
+ 		dialogTitle = messages.ProxyEditDialogTitle
+ 		submitLabel = messages.ProxyRouteSave
+ 	}
+-	bodyHeight := withError(state.proxyDialogBodyHeight(ui.PageTheme()), state.proxyDialogError)
+-	viewport := dialogViewport()
+-	height := dialogContentHeight(ui.Canvas(), *ui.PageTheme(), viewport, 500, messages.ProxyDescription, bodyHeight)
++	const width = float32(500)
++	theme, canvas, viewport := ui.PageTheme(), ui.Canvas(), dialogViewport()
++	warningHeight := float32(0)
++	if state.proxyEditor.viaShell && state.proxyEditor.relayUnconfirmed {
++		bodyWidth := dialogContentRect(canvas, *theme, viewport, width, messages.ProxyDescription, 0).Body.Width
++		lines := wrappedLines(canvas, messages.ProxyRelayUnconfirmedNote, theme.Metrics.FontSizeS, max(bodyWidth-20, 1))
++		warningHeight = float32(lines)*proxyRelayWarningLine(theme) + 4
++	}
++	bodyHeight := withError(state.proxyDialogBodyHeight(theme)+warningHeight, state.proxyDialogError)
++	layout := dialogContentRect(canvas, *theme, viewport, width, messages.ProxyDescription, bodyHeight)
+ 	// No scrim dismiss: a press beside the form must not discard its input.
+ 	dialog := ui.Dialog(ui.DialogSpec{
+-		Title: dialogTitle, Description: messages.ProxyDescription, Width: 500, Height: height, Layer: dialogLayer,
++		Title: dialogTitle, Description: messages.ProxyDescription, Width: width, Height: layout.Content.Height, Layer: dialogLayer,
+ 		Scope: dialogScope, CloseID: hitProxyDialogClose,
+ 	})
+-	dialog.Body(func() { state.declareProxyDialogBody() })
++	dialog.Body(func() { state.declareProxyDialogBody(warningHeight, layout.Body.Height) })
+ 	dialog.Footer(func() {
+ 		if state.proxyEditor.editing && state.proxyEditor.fromHostForm {
+ 			if dialogButton(messages.Tools.HostJumpClear, components.ButtonDanger, false).Clicked() {
+@@ -515,15 +522,50 @@ func (state *State) declareProxyDialog() {
+ 	})
+ }
+ 
+-// declareProxyDialogBody lays out the route dialog: the target and jump hosts,
+-// the shell-relay box and, when it is on, the relay command and its note.
+-func (state *State) declareProxyDialogBody() {
++// Keep the approval warning fully readable beside the footer. The fields
++// can scroll when the dialog is short; if even that space is too small, let
++// the reader scroll the whole body without moving the footer buttons.
++func (state *State) declareProxyDialogBody(warningHeight, available float32) {
++	if warningHeight == 0 {
++		state.declareProxyDialogFields(false)
++		return
++	}
++	if available < warningHeight+dialogRowHeight(ui.PageTheme()) {
++		ui.Scroll().Grow(1).MinHeight(0).FillWidth().Scrollbars().Children(func() {
++			ui.Column().FillWidth().Children(func() {
++				state.declareProxyDialogFields(true)
++				state.declareProxyRelayWarning()
++			})
++		})
++		return
++	}
++	ui.Column().Fill().Children(func() {
++		ui.Scroll().Grow(1).MinHeight(0).FillWidth().Scrollbars().Children(func() {
++			state.declareProxyDialogFields(true)
++		})
++		state.declareProxyRelayWarning()
++	})
++}
++
++func proxyRelayWarningLine(theme *base.Theme) float32 { return theme.Metrics.FontSizeS + 7 }
++
++func (state *State) declareProxyRelayWarning() {
++	ui.Paragraph(state.messages.ProxyRelayUnconfirmedNote, 0).FontSize(metrics.FontSizeS).
++		Color(state.pal.warning).LineHeight(proxyRelayWarningLine(ui.PageTheme())).Shrink(0).MarginSides(4, 10, 0, 10)
++}
++
++// declareProxyDialogFields lays out the target and jump hosts, the shell-relay
++// box and, when it is on, the relay field and its ordinary note.
++func (state *State) declareProxyDialogFields(scroll bool) {
+ 	editor, messages := &state.proxyEditor, state.messages
+ 	viaShell := editor.viaShell
+ 	b := &editor.dialogBody
+ 	*b = proxyDialogBody{}
+ 	rowHeight := dialogRowHeight(ui.PageTheme())
+-	column := ui.Column().Fill().PadSides(2, 4, 0, 4)
++	column := ui.Column().FillWidth().PadSides(2, 4, 0, 4)
++	if !scroll {
++		column.FillHeight()
++	}
+ 	column.Children(func() {
+ 		ui.FormField(&editor.targetRow, messages.ProxyFieldTarget).Height(rowHeight).Children(func() {
+ 			ui.Row().Fill().Items(ui.Center).Gap(8).Children(func() {
+@@ -565,9 +607,6 @@ func (state *State) declareProxyDialogBody() {
+ 				ui.TextField(&editor.relayText, messages.ProxyFieldRelay, messages.ProxyRelayPlaceholder, ui.WithID(hitProxyDialogRelay))
+ 			})
+ 			ui.Paragraph(state.proxyRelayNote(), 2).FontSize(metrics.FontSizeS).Color(state.pal.muted).MarginSides(0, 6, 0, 6)
+-			if editor.relayUnconfirmed {
+-				ui.Paragraph(messages.ProxyRelayUnconfirmedNote, 2).FontSize(metrics.FontSizeS).Color(state.pal.warning).MarginSides(0, 6, 0, 6)
+-			}
+ 		}
+ 		if state.proxyDialogError != "" {
+ 			ui.Text(state.proxyDialogError).FontSize(metrics.FontSizeS).Weight(gfx.WeightMedium).Color(state.pal.danger).MarginSides(6, 0, 0, 0)
+@@ -602,9 +641,6 @@ func (state *State) proxyDialogBodyHeight(theme *base.Theme) float32 {
+ 	height := 2*dialogRowHeight(theme) + dialogCheckRowHeight // two fields, then the checkbox
+ 	if state.proxyEditor.viaShell {
+ 		height += dialogRowHeight(theme) + 44 // the relay field, then a note of two lines
+-		if state.proxyEditor.relayUnconfirmed {
+-			height += 44 // pending approval warning
+-		}
+ 	}
+ 	return height
+ }

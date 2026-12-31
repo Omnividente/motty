@@ -1,0 +1,7 @@
+case	initial-full-warning	after-scroll-full-warning	initial-relay-visible	after-scroll-relay-visible	focused-relay	focused-cancel	focused-save	footer-visible	keyboard-cancel-and-state-guards
+en/1400x900-px14	true	true	true	true	true	true	true	true	true
+en/820x580-px18	true	true	true	true	true	true	true	true	true
+en/820x420-px18	true	true	false	true	true	true	true	true	true
+ru/1400x900-px14	true	true	true	true	true	true	true	true	true
+ru/820x580-px18	true	true	true	true	true	true	true	true	true
+ru/820x420-px18	true	true	false	true	true	true	true	true	true

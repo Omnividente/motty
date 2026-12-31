@@ -1,0 +1,24 @@
+=== RUN   TestReviewRelayWarningReachability/en/820x580-px18
+    zz_review_relay_reachability_test.go:170: reachability initial-full-warning=true after-scroll-full-warning=true initial-relay-visible=true after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+    zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+=== RUN   TestReviewRelayWarningReachability/en/820x420-px18
+    zz_review_relay_reachability_test.go:170: reachability initial-full-warning=true after-scroll-full-warning=true initial-relay-visible=false after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+    zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+=== RUN   TestReviewRelayWarningReachability/ru/820x580-px18
+    zz_review_relay_reachability_test.go:170: reachability initial-full-warning=true after-scroll-full-warning=true initial-relay-visible=true after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+    zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+=== RUN   TestReviewRelayWarningReachability/ru/820x420-px18
+    zz_review_relay_reachability_test.go:170: reachability initial-full-warning=true after-scroll-full-warning=true initial-relay-visible=false after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+    zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+    --- PASS: TestReviewRelayWarningReachability/en/820x580-px18 (0.24s)
+    --- PASS: TestReviewRelayWarningReachability/en/820x420-px18 (0.18s)
+    --- PASS: TestReviewRelayWarningReachability/ru/820x580-px18 (0.21s)
+    --- PASS: TestReviewRelayWarningReachability/ru/820x420-px18 (0.18s)
+=== RUN   TestReviewRelayApprovalWarningPaint/en/820x580-px18
+    zz_review_relay_warning_test.go:207: summary visible-lines=2 emitted-lines=2 full-visible=true full-emitted=true full-hit=false focusable-full-hit=false hover-full=false focus-full=false distinct-focuses=9
+    zz_review_relay_warning_test.go:216: guard cancelled=true committed-routes=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+=== RUN   TestReviewRelayApprovalWarningPaint/ru/820x580-px18
+    zz_review_relay_warning_test.go:207: summary visible-lines=3 emitted-lines=3 full-visible=true full-emitted=true full-hit=false focusable-full-hit=false hover-full=false focus-full=false distinct-focuses=9
+    zz_review_relay_warning_test.go:216: guard cancelled=true committed-routes=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+    --- PASS: TestReviewRelayApprovalWarningPaint/en/820x580-px18 (0.22s)
+    --- PASS: TestReviewRelayApprovalWarningPaint/ru/820x580-px18 (0.25s)

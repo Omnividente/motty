@@ -1,0 +1,41 @@
+Selected exact lines from retained private transcript (original line number prefixes). The complete raw original is not included.
+2: === RUN   TestReviewRelayWarningReachability/en/1400x900-px14
+3:     zz_review_relay_reachability_test.go:170: reachability initial-full-warning=true after-scroll-full-warning=true initial-relay-visible=true after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+4:     zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+5: === RUN   TestReviewRelayWarningReachability/en/820x580-px18
+6:     zz_review_relay_reachability_test.go:170: reachability initial-full-warning=true after-scroll-full-warning=true initial-relay-visible=true after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+7:     zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+8: === RUN   TestReviewRelayWarningReachability/en/820x420-px18
+9:     zz_review_relay_reachability_test.go:170: reachability initial-full-warning=true after-scroll-full-warning=true initial-relay-visible=false after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+10:     zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+11: === RUN   TestReviewRelayWarningReachability/ru/1400x900-px14
+12:     zz_review_relay_reachability_test.go:170: reachability initial-full-warning=true after-scroll-full-warning=true initial-relay-visible=true after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+13:     zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+14: === RUN   TestReviewRelayWarningReachability/ru/820x580-px18
+15:     zz_review_relay_reachability_test.go:170: reachability initial-full-warning=true after-scroll-full-warning=true initial-relay-visible=true after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+16:     zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+17: === RUN   TestReviewRelayWarningReachability/ru/820x420-px18
+18:     zz_review_relay_reachability_test.go:170: reachability initial-full-warning=true after-scroll-full-warning=true initial-relay-visible=false after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+19:     zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+28: === RUN   TestReviewRelayApprovalWarningPaint/en/1400x900-px14
+29:     zz_review_relay_warning_test.go:115: warning-line text="This relay command came from an imported host catalog and will run on the" bounds=484.0,573.0,432.0,19.0 fully-visible=true clipped=false
+30:     zz_review_relay_warning_test.go:115: warning-line text="jump host. Review and save to approve it." bounds=484.0,592.0,432.0,19.0 fully-visible=true clipped=false
+35:     zz_review_relay_warning_test.go:207: summary visible-lines=2 emitted-lines=2 full-visible=true full-emitted=true full-hit=false focusable-full-hit=false hover-full=false focus-full=false distinct-focuses=9
+36:     zz_review_relay_warning_test.go:216: guard cancelled=true committed-routes=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+37: === RUN   TestReviewRelayApprovalWarningPaint/en/820x580-px18
+38:     zz_review_relay_warning_test.go:115: warning-line text="This relay command came from an imported host catalog and" bounds=194.0,432.0,432.0,22.4 fully-visible=true clipped=false
+39:     zz_review_relay_warning_test.go:115: warning-line text="will run on the jump host. Review and save to approve it." bounds=194.0,455.0,432.0,22.4 fully-visible=true clipped=false
+44:     zz_review_relay_warning_test.go:207: summary visible-lines=2 emitted-lines=2 full-visible=true full-emitted=true full-hit=false focusable-full-hit=false hover-full=false focus-full=false distinct-focuses=9
+45:     zz_review_relay_warning_test.go:216: guard cancelled=true committed-routes=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+46: === RUN   TestReviewRelayApprovalWarningPaint/ru/1400x900-px14
+47:     zz_review_relay_warning_test.go:115: warning-line text="Эта команда ретрансляции импортирована из каталога хостов и будет" bounds=484.0,574.0,432.0,19.0 fully-visible=true clipped=false
+48:     zz_review_relay_warning_test.go:115: warning-line text="выполнена на промежуточном хосте. Проверьте и сохраните маршрут для" bounds=484.0,593.0,432.0,19.0 fully-visible=true clipped=false
+49:     zz_review_relay_warning_test.go:115: warning-line text="подтверждения." bounds=484.0,612.0,432.0,19.0 fully-visible=true clipped=false
+54:     zz_review_relay_warning_test.go:207: summary visible-lines=3 emitted-lines=3 full-visible=true full-emitted=true full-hit=false focusable-full-hit=false hover-full=false focus-full=false distinct-focuses=9
+55:     zz_review_relay_warning_test.go:216: guard cancelled=true committed-routes=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+56: === RUN   TestReviewRelayApprovalWarningPaint/ru/820x580-px18
+57:     zz_review_relay_warning_test.go:115: warning-line text="Эта команда ретрансляции импортирована из каталога" bounds=194.0,417.0,432.0,22.4 fully-visible=true clipped=false
+58:     zz_review_relay_warning_test.go:115: warning-line text="хостов и будет выполнена на промежуточном хосте." bounds=194.0,439.0,432.0,22.4 fully-visible=true clipped=false
+59:     zz_review_relay_warning_test.go:115: warning-line text="Проверьте и сохраните маршрут для подтверждения." bounds=194.0,462.0,432.0,22.4 fully-visible=true clipped=false
+64:     zz_review_relay_warning_test.go:207: summary visible-lines=3 emitted-lines=3 full-visible=true full-emitted=true full-hit=false focusable-full-hit=false hover-full=false focus-full=false distinct-focuses=9
+65:     zz_review_relay_warning_test.go:216: guard cancelled=true committed-routes=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true

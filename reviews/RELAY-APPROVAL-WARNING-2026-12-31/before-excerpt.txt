@@ -1,0 +1,21 @@
+Selected exact lines from retained private transcript (original line number prefixes). The complete raw original is not included.
+2: === RUN   TestReviewRelayApprovalWarningPaint/en/1400x900-px14
+3:     zz_review_relay_warning_test.go:115: warning-line text="This relay command came from an imported host catalog and will run on the" bounds=484.0,545.0,432.0,19.0 fully-visible=true clipped=false
+4:     zz_review_relay_warning_test.go:115: warning-line text="jump host. Review and save to approve it." bounds=484.0,564.0,432.0,19.0 fully-visible=true clipped=false
+9:     zz_review_relay_warning_test.go:207: summary visible-lines=2 emitted-lines=2 full-visible=true full-emitted=true full-hit=false focusable-full-hit=false hover-full=false focus-full=false distinct-focuses=9
+10:     zz_review_relay_warning_test.go:216: guard cancelled=true committed-routes=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+11: === RUN   TestReviewRelayApprovalWarningPaint/en/820x580-px18
+12:     zz_review_relay_warning_test.go:115: warning-line text="This relay command came from an imported host catalog and" bounds=194.0,433.0,432.0,22.4 fully-visible=true clipped=false
+13:     zz_review_relay_warning_test.go:115: warning-line text="will run on the jump host. Review and save to approve it." bounds=194.0,456.0,432.0,22.4 fully-visible=true clipped=false
+18:     zz_review_relay_warning_test.go:207: summary visible-lines=2 emitted-lines=2 full-visible=true full-emitted=true full-hit=false focusable-full-hit=false hover-full=false focus-full=false distinct-focuses=9
+19:     zz_review_relay_warning_test.go:216: guard cancelled=true committed-routes=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+20: === RUN   TestReviewRelayApprovalWarningPaint/ru/1400x900-px14
+21:     zz_review_relay_warning_test.go:115: warning-line text="Эта команда ретрансляции импортирована из каталога хостов и будет" bounds=484.0,575.0,432.0,19.0 fully-visible=true clipped=false
+22:     zz_review_relay_warning_test.go:115: warning-line text="выполнена на промежуточном хосте. Проверьте и сохраните маршрут дл…" bounds=484.0,594.0,432.0,19.0 fully-visible=true clipped=false
+27:     zz_review_relay_warning_test.go:207: summary visible-lines=2 emitted-lines=2 full-visible=false full-emitted=false full-hit=false focusable-full-hit=false hover-full=false focus-full=false distinct-focuses=9
+28:     zz_review_relay_warning_test.go:216: guard cancelled=true committed-routes=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+30: === RUN   TestReviewRelayApprovalWarningPaint/ru/820x580-px18
+31:     zz_review_relay_warning_test.go:115: warning-line text="Эта команда ретрансляции импортирована из каталога" bounds=194.0,449.0,432.0,22.4 fully-visible=true clipped=false
+32:     zz_review_relay_warning_test.go:115: warning-line text="хостов и будет выполнена на промежуточном хосте. Пр…" bounds=194.0,471.0,432.0,22.4 fully-visible=true clipped=false
+37:     zz_review_relay_warning_test.go:207: summary visible-lines=2 emitted-lines=2 full-visible=false full-emitted=false full-hit=false focusable-full-hit=false hover-full=false focus-full=false distinct-focuses=9
+38:     zz_review_relay_warning_test.go:216: guard cancelled=true committed-routes=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true

@@ -1,0 +1,5 @@
+case	before-visible-lines	before-emitted-lines	before-full-visible	before-full-emitted	before-full-hit	before-focusable-full-hit	before-hover-full	before-focus-full	before-distinct-focuses	after-visible-lines	after-emitted-lines	after-full-visible	after-full-emitted	after-full-hit	after-focusable-full-hit	after-hover-full	after-focus-full	after-distinct-focuses	cancel-and-state-guards-both
+en/1400x900-px14	2	2	true	true	false	false	false	false	9	2	2	true	true	false	false	false	false	9	true
+en/820x580-px18	2	2	true	true	false	false	false	false	9	2	2	true	true	false	false	false	false	9	true
+ru/1400x900-px14	2	2	false	false	false	false	false	false	9	3	3	true	true	false	false	false	false	9	true
+ru/820x580-px18	2	2	false	false	false	false	false	false	9	3	3	true	true	false	false	false	false	9	true
