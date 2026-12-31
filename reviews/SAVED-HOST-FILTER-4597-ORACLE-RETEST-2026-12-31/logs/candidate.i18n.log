@@ -1,0 +1,16 @@
+# Sanitized ordered excerpt of real source test: 15/30 lines. Original bytes 1457, SHA-256 73fe53ace7b45f0c44c27cea2a8d08a8f766f93ea36951b06b632c12ee153975; exit 0.
+--- PASS: TestAISettingsCatalogIsCompleteInBothLanguages (0.00s)
+--- PASS: TestEveryLanguageFillsEveryMessage (0.01s)
+--- PASS: TestTraditionalCatalogIsTranslated (0.01s)
+--- PASS: TestTraditionalCatalogHasNoSimplifiedCharacters (0.00s)
+--- PASS: TestChineseVariantFollowsScriptThenRegion (0.00s)
+--- PASS: TestChineseCatalogIsTranslated (0.00s)
+--- PASS: TestChineseCatalogsAvoidMiddleDotSeparator (0.00s)
+--- PASS: TestMenuGutterDateIsTranslated (0.00s)
+--- PASS: TestSessionLogUserClosedUsesNaturalChinese (0.00s)
+--- PASS: TestRussianCatalog (0.01s)
+--- PASS: TestRussianWebMCPWarnings (0.00s)
+--- PASS: TestRussianNavigationLabels (0.00s)
+--- PASS: TestToolsCatalogIsCompleteInBothLanguages (0.00s)
+--- PASS: TestDesktopCatalogIsCompleteInBothLanguages (0.00s)
+PASS
