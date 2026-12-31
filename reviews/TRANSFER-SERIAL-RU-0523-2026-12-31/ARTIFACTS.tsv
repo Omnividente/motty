@@ -1,0 +1,3 @@
+run	exit	raw_bytes	raw_lines	raw_sha256	excerpt	excerpt_lines	excerpt_sha256
+ui	0	7646	54	6b8d42ae8476ee74d3c53549aeefc7a2f893f860d1fe719adcb87dc5d371fb4d	evidence/ui-excerpt.txt	14	2590918e76b0a7be72994fe80d933be43f9d05841ddf69c1f10a6f2224ba2521
+stock	0	877	15	ff018bf7600a3f2f822e97ed9b41de20d01eeb3ec92d7029809b61edafaf2255	evidence/stock-excerpt.txt	4	a65a771d088b7fc7984849c426ec5a48f1cd92690e93e3ee20155e99a33f1716

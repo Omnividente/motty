@@ -1,0 +1,4 @@
+--- PASS: TestSerialReceiveNewlinePersistence (0.00s)
+--- PASS: TestTransferCenterPausedOverviewKeepsStartedProgress (0.02s)
+    --- PASS: TestTransferCenterPausedOverviewKeepsStartedProgress/known_total (0.01s)
+    --- PASS: TestTransferCenterPausedOverviewKeepsStartedProgress/unknown_total (0.01s)

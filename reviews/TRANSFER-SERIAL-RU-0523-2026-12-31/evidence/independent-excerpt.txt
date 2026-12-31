@@ -1,0 +1,14 @@
+    zz_review_transfer_serial_0523_test.go:117: stage=0 locale=en compact=true header="Transfers" row-paused-labels=3 aggregate-title-painted=false aggregate-percent-painted=false logical=33% (66 B / 200 B) entries=3 connections=0
+    zz_review_transfer_serial_0523_test.go:117: stage=1 locale=ru compact=true header="Передачи" row-paused-labels=3 aggregate-title-painted=false aggregate-percent-painted=false logical=33% (66 B / 200 B) entries=3 connections=0
+    zz_review_transfer_serial_0523_test.go:117: stage=0 locale=en compact=false header="Transfers" row-paused-labels=4 aggregate-title-painted=true aggregate-percent-painted=true logical=33% (66 B / 200 B) entries=3 connections=0
+    zz_review_transfer_serial_0523_test.go:117: stage=1 locale=ru compact=false header="Передачи" row-paused-labels=3 aggregate-title-painted=true aggregate-percent-painted=true logical=33% (66 B / 200 B) entries=3 connections=0
+    zz_review_transfer_serial_0523_test.go:117: stage=0 locale=ru compact=true header="Передачи" row-paused-labels=3 aggregate-title-painted=false aggregate-percent-painted=false logical=33% (66 B / 200 B) entries=3 connections=0
+    zz_review_transfer_serial_0523_test.go:117: stage=1 locale=en compact=true header="Transfers" row-paused-labels=3 aggregate-title-painted=false aggregate-percent-painted=false logical=33% (66 B / 200 B) entries=3 connections=0
+    zz_review_transfer_serial_0523_test.go:117: stage=0 locale=ru compact=false header="Передачи" row-paused-labels=3 aggregate-title-painted=true aggregate-percent-painted=true logical=33% (66 B / 200 B) entries=3 connections=0
+    zz_review_transfer_serial_0523_test.go:117: stage=1 locale=en compact=false header="Transfers" row-paused-labels=4 aggregate-title-painted=true aggregate-percent-painted=true logical=33% (66 B / 200 B) entries=3 connections=0
+--- PASS: TestHolidayTransferPausedLocale (0.49s)
+    zz_review_transfer_serial_0523_test.go:186: stage=0 locale=en send-label="Enter key sends" receive-label="Received line endings" selected="CRLF"/"VT" saved-host-id-preserved=true connections=0
+    zz_review_transfer_serial_0523_test.go:186: stage=1 locale=ru send-label="Что отправлять при нажатии Enter" receive-label="Переводы строк при приёме" selected="CRLF"/"VT" saved-host-id-preserved=true connections=0
+    zz_review_transfer_serial_0523_test.go:186: stage=0 locale=ru send-label="Что отправлять при нажатии Enter" receive-label="Переводы строк при приёме" selected="CR"/"LF → CRLF" saved-host-id-preserved=true connections=0
+    zz_review_transfer_serial_0523_test.go:186: stage=1 locale=en send-label="Enter key sends" receive-label="Received line endings" selected="CR"/"LF → CRLF" saved-host-id-preserved=true connections=0
+--- PASS: TestHolidaySerialFieldsLocale (0.92s)
