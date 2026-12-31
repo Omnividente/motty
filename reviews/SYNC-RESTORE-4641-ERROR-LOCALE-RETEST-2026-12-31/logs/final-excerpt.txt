@@ -1,0 +1,75 @@
+    zz_review_sync4641_test.go:211: case=partial keysOnly=false long=false initial=en current=en full-paint-fragments=2 reason-current=true literal-intact=true records-changed=1 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=false long=false initial=en current=ru full-paint-fragments=3 reason-current=true literal-intact=true records-changed=1 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=false long=false initial=ru current=ru full-paint-fragments=3 reason-current=true literal-intact=true records-changed=1 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=false long=false initial=ru current=en full-paint-fragments=2 reason-current=true literal-intact=true records-changed=1 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=false long=true initial=en current=en full-paint-fragments=8 reason-current=true literal-intact=true records-changed=1 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=false long=true initial=en current=ru full-paint-fragments=13 reason-current=true literal-intact=true records-changed=1 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=false long=true initial=ru current=ru full-paint-fragments=13 reason-current=true literal-intact=true records-changed=1 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=false long=true initial=ru current=en full-paint-fragments=8 reason-current=true literal-intact=true records-changed=1 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=true long=false initial=en current=en full-paint-fragments=2 reason-current=true literal-intact=true records-changed=0 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=true long=false initial=en current=ru full-paint-fragments=3 reason-current=true literal-intact=true records-changed=0 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=true long=false initial=ru current=ru full-paint-fragments=3 reason-current=true literal-intact=true records-changed=0 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=true long=false initial=ru current=en full-paint-fragments=2 reason-current=true literal-intact=true records-changed=0 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=true long=true initial=en current=en full-paint-fragments=8 reason-current=true literal-intact=true records-changed=0 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=true long=true initial=en current=ru full-paint-fragments=13 reason-current=true literal-intact=true records-changed=0 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=true long=true initial=ru current=ru full-paint-fragments=13 reason-current=true literal-intact=true records-changed=0 progress-intact=true net=0
+    zz_review_sync4641_test.go:211: case=partial keysOnly=true long=true initial=ru current=en full-paint-fragments=8 reason-current=true literal-intact=true records-changed=0 progress-intact=true net=0
+--- PASS: TestReview4641Partial (0.34s)
+    zz_review_sync4641_test.go:329: case=dav locale=en model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=dav locale=ru model-paint-fragments=3 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=dav locale=zh-CN model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=dav locale=zh-TW model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=dav locale=en model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=s3 locale=en model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=s3 locale=ru model-paint-fragments=3 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=s3 locale=zh-CN model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=s3 locale=zh-TW model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=s3 locale=en model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=gist locale=en model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=gist locale=ru model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=gist locale=zh-CN model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=gist locale=zh-TW model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=gist locale=en model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=repo locale=en model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=repo locale=ru model-paint-fragments=3 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=repo locale=zh-CN model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=repo locale=zh-TW model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=repo locale=en model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=vault-absent locale=en model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=vault-absent locale=ru model-paint-fragments=3 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=vault-absent locale=zh-CN model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=vault-absent locale=zh-TW model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=vault-absent locale=en model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=db-restore locale=en model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=db-restore locale=ru model-paint-fragments=3 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=db-restore locale=zh-CN model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=db-restore locale=zh-TW model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=db-restore locale=en model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=db-merge locale=en model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=db-merge locale=ru model-paint-fragments=3 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=db-merge locale=zh-CN model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=db-merge locale=zh-TW model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=db-merge locale=en model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=sessions locale=en model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=sessions locale=ru model-paint-fragments=3 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=sessions locale=zh-CN model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=sessions locale=zh-TW model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=sessions locale=en model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=versionless locale=en model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=versionless locale=ru model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=versionless locale=zh-CN model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=versionless locale=zh-TW model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=versionless locale=en model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=literal locale=en model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=literal locale=ru model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=literal locale=zh-CN model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=literal locale=zh-TW model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=literal locale=en model-paint-fragments=1 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=vault-partial locale=en model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=vault-partial locale=ru model-paint-fragments=5 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=vault-partial locale=zh-CN model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=vault-partial locale=zh-TW model-paint-fragments=2 reason-current=true progress-intact=true net=0
+    zz_review_sync4641_test.go:329: case=vault-partial locale=en model-paint-fragments=2 reason-current=true progress-intact=true net=0
+--- PASS: TestReview4641ErrorOrigins (1.34s)
+PASS
+ok  	motty/internal/workbench	1.714s
