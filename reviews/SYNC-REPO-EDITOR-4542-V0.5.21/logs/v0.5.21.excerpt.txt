@@ -1,0 +1,33 @@
+    zz_review_4542_test.go:125: observed tag=. 21 provider=Gitea locale=en blankStopsCopy=false blankStopped=false httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 21 provider=Gitea locale=ru blankStopsCopy=false blankStopped=false httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 21 provider=Gitea locale=zh-CN blankStopsCopy=true blankStopped=false httpAttempts=0
+    zz_review_4542_test.go:127: copy mismatch: blankStopsCopy=true actualStop=false
+    zz_review_4542_test.go:125: observed tag=. 21 provider=Gitea locale=zh-TW blankStopsCopy=true blankStopped=false httpAttempts=0
+    zz_review_4542_test.go:127: copy mismatch: blankStopsCopy=true actualStop=false
+    zz_review_4542_test.go:125: observed tag=. 21 provider=GitLab locale=en blankStopsCopy=false blankStopped=false httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 21 provider=GitLab locale=ru blankStopsCopy=false blankStopped=false httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 21 provider=GitLab locale=zh-CN blankStopsCopy=true blankStopped=false httpAttempts=0
+    zz_review_4542_test.go:127: copy mismatch: blankStopsCopy=true actualStop=false
+    zz_review_4542_test.go:125: observed tag=. 21 provider=GitLab locale=zh-TW blankStopsCopy=true blankStopped=false httpAttempts=0
+    zz_review_4542_test.go:127: copy mismatch: blankStopsCopy=true actualStop=false
+    zz_review_4542_test.go:125: observed tag=. 21 provider=CNB locale=en blankStopsCopy=false blankStopped=false httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 21 provider=CNB locale=ru blankStopsCopy=false blankStopped=false httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 21 provider=CNB locale=zh-CN blankStopsCopy=true blankStopped=false httpAttempts=0
+    zz_review_4542_test.go:127: copy mismatch: blankStopsCopy=true actualStop=false
+    zz_review_4542_test.go:125: observed tag=. 21 provider=CNB locale=zh-TW blankStopsCopy=true blankStopped=false httpAttempts=0
+    zz_review_4542_test.go:127: copy mismatch: blankStopsCopy=true actualStop=false
+--- FAIL: TestReview4542 (1.17s)
+    --- PASS: TestReview4542/Gitea/en (0.07s)
+    --- PASS: TestReview4542/Gitea/ru (0.06s)
+    --- FAIL: TestReview4542/Gitea/zh-CN (0.06s)
+    --- FAIL: TestReview4542/Gitea/zh-TW (0.07s)
+    --- PASS: TestReview4542/GitLab/en (0.09s)
+    --- PASS: TestReview4542/GitLab/ru (0.08s)
+    --- FAIL: TestReview4542/GitLab/zh-CN (0.08s)
+    --- FAIL: TestReview4542/GitLab/zh-TW (0.08s)
+    --- PASS: TestReview4542/CNB/en (0.07s)
+    --- PASS: TestReview4542/CNB/ru (0.08s)
+    --- FAIL: TestReview4542/CNB/zh-CN (0.09s)
+    --- FAIL: TestReview4542/CNB/zh-TW (0.32s)
+FAIL
+FAIL

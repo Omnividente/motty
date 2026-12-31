@@ -1,0 +1,20 @@
+--- PASS: TestRDPAllMonitorsFullscreenGivesTheServerEveryMonitor (0.09s)
+--- PASS: TestRDPFullscreenStaysOnOneMonitorUnlessAllMonitorsCanBeUsed (0.17s)
+    --- PASS: TestRDPFullscreenStaysOnOneMonitorUnlessAllMonitorsCanBeUsed/server_takes_one (0.05s)
+    --- PASS: TestRDPFullscreenStaysOnOneMonitorUnlessAllMonitorsCanBeUsed/channel_not_open (0.05s)
+    --- PASS: TestRDPFullscreenStaysOnOneMonitorUnlessAllMonitorsCanBeUsed/switch_off (0.07s)
+--- PASS: TestRDPAllMonitorsFallsBackWhenTheWindowCannotSpan (0.67s)
+--- PASS: TestRDPAllMonitorsSwitchExplainsWhenAndWhereItApplies (0.05s)
+--- PASS: TestRDPAutoFullscreenOptionRoundTrips (0.05s)
+--- PASS: TestRDPAutoFullscreenEntersWhenDesktopOpens (0.05s)
+--- PASS: TestRDPAutoFullscreenOffStaysWindowed (0.04s)
+--- PASS: TestRDPAutoFullscreenWaitsForDialog (0.04s)
+    zz_release_rdp_legacy_test.go:74: UI stage=before monitors=1 all=false server-count-help=true font=18
+    zz_release_rdp_legacy_test.go:81: UI stage=after monitors=1 all=true server-count-help=true font=18
+    zz_release_rdp_legacy_test.go:92: SAVED reopened=true all=true sessions=0 fakeDials=0
+    zz_release_rdp_legacy_test.go:74: UI stage=before monitors=2 all=false server-count-help=true font=18
+    zz_release_rdp_legacy_test.go:81: UI stage=after monitors=2 all=true server-count-help=true font=18
+    zz_release_rdp_legacy_test.go:92: SAVED reopened=true all=true sessions=0 fakeDials=0
+--- PASS: TestReleaseRDP20LegacyCheckboxHelp (0.77s)
+    --- PASS: TestReleaseRDP20LegacyCheckboxHelp/1-monitors (0.34s)
+    --- PASS: TestReleaseRDP20LegacyCheckboxHelp/2-monitors (0.43s)

@@ -1,0 +1,26 @@
+    zz_review_4542_test.go:125: observed tag=. 20 provider=Gitea locale=en blankStopsCopy=true blankStopped=true httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 20 provider=Gitea locale=ru blankStopsCopy=true blankStopped=true httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 20 provider=Gitea locale=zh-CN blankStopsCopy=true blankStopped=true httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 20 provider=Gitea locale=zh-TW blankStopsCopy=true blankStopped=true httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 20 provider=GitLab locale=en blankStopsCopy=true blankStopped=true httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 20 provider=GitLab locale=ru blankStopsCopy=true blankStopped=true httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 20 provider=GitLab locale=zh-CN blankStopsCopy=true blankStopped=true httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 20 provider=GitLab locale=zh-TW blankStopsCopy=true blankStopped=true httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 20 provider=CNB locale=en blankStopsCopy=true blankStopped=true httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 20 provider=CNB locale=ru blankStopsCopy=true blankStopped=true httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 20 provider=CNB locale=zh-CN blankStopsCopy=true blankStopped=true httpAttempts=0
+    zz_review_4542_test.go:125: observed tag=. 20 provider=CNB locale=zh-TW blankStopsCopy=true blankStopped=true httpAttempts=0
+--- PASS: TestReview4542 (0.65s)
+    --- PASS: TestReview4542/Gitea/en (0.07s)
+    --- PASS: TestReview4542/Gitea/ru (0.05s)
+    --- PASS: TestReview4542/Gitea/zh-CN (0.05s)
+    --- PASS: TestReview4542/Gitea/zh-TW (0.06s)
+    --- PASS: TestReview4542/GitLab/en (0.06s)
+    --- PASS: TestReview4542/GitLab/ru (0.07s)
+    --- PASS: TestReview4542/GitLab/zh-CN (0.05s)
+    --- PASS: TestReview4542/GitLab/zh-TW (0.04s)
+    --- PASS: TestReview4542/CNB/en (0.06s)
+    --- PASS: TestReview4542/CNB/ru (0.06s)
+    --- PASS: TestReview4542/CNB/zh-CN (0.05s)
+    --- PASS: TestReview4542/CNB/zh-TW (0.04s)
+PASS

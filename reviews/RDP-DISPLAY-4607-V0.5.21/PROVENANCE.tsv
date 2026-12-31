@@ -1,0 +1,4 @@
+run	exit	original_bytes	original_lines	original_sha256	excerpt_lines	excerpt
+v20.fixture-initial	1	215	4	ce2013b5ff272868d586057a870f37989b153c7d09dfc14337de87f53d506002	1	logs/v20.fixture-initial.excerpt.txt
+v20	0	2518	36	610a95628b725711088e321bc4e2bf8603cd6f894b9f6c3fa122d3cbdf759ed5	20	logs/v20.excerpt.txt
+v21	0	10403	88	e662684c610b23be6b225b0b6b058115fec85b8cc2bf0240d348cf382198675e	44	logs/v21.excerpt.txt

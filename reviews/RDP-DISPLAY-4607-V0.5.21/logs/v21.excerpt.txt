@@ -1,0 +1,44 @@
+--- PASS: TestRDPAllMonitorsFullscreenGivesTheServerEveryMonitor (0.09s)
+--- PASS: TestRDPFullscreenStaysOnOneMonitorUnlessAllMonitorsCanBeUsed (0.13s)
+    --- PASS: TestRDPFullscreenStaysOnOneMonitorUnlessAllMonitorsCanBeUsed/switch_off (0.04s)
+    --- PASS: TestRDPFullscreenStaysOnOneMonitorUnlessAllMonitorsCanBeUsed/server_takes_one (0.04s)
+    --- PASS: TestRDPFullscreenStaysOnOneMonitorUnlessAllMonitorsCanBeUsed/channel_not_open (0.05s)
+--- PASS: TestRDPAllMonitorsFallsBackWhenTheWindowCannotSpan (0.05s)
+--- PASS: TestRDPAllMonitorsSwitchExplainsWhenAndWhereItApplies (0.04s)
+--- PASS: TestRDPAutoFullscreenOptionRoundTrips (0.04s)
+--- PASS: TestRDPAutoFullscreenEntersWhenDesktopOpens (0.04s)
+--- PASS: TestRDPAutoFullscreenOffStaysWindowed (0.03s)
+--- PASS: TestRDPAutoFullscreenWaitsForDialog (0.03s)
+--- PASS: TestRDPFullscreenDisplaySurvivesSaveAndTargetsOneMonitor (0.05s)
+    zz_release_specific_monitor_test.go:96: EDITOR chosen=side persisted=true
+    zz_release_specific_monitor_test.go:102: EDITOR side-unplugged label=unavailable saved-id-preserved=true
+    zz_release_specific_monitor_test.go:114: EDITOR side-replugged label=restored selected-current=true persisted=true
+    zz_release_specific_monitor_test.go:118: END sessions=0 fakeDials=0
+--- PASS: TestReleaseRDP21SpecificMonitorRoundTrip (0.55s)
+    zz_release_specific_monitor_test.go:150: FRAME stage=auto x=-1600 y=0 width=1600 height=900 scale=1.00 fullscreen=true stored-id=side multimonitor-request=false
+    zz_release_specific_monitor_test.go:152: FRAME stage=exit x=0 y=0 width=1400 height=900 scale=1.00 fullscreen=false stored-id=side multimonitor-request=false
+    zz_release_specific_monitor_test.go:156: FRAME stage=missing x=0 y=0 width=1920 height=1080 scale=1.00 fullscreen=true stored-id=side multimonitor-request=false
+    zz_release_specific_monitor_test.go:161: FRAME stage=fallback-exit x=0 y=0 width=1400 height=900 scale=1.00 fullscreen=false stored-id=side multimonitor-request=false
+    zz_release_specific_monitor_test.go:165: FRAME stage=replug x=-1600 y=0 width=1600 height=900 scale=1.00 fullscreen=true stored-id=side multimonitor-request=false
+    zz_release_specific_monitor_test.go:167: FRAME stage=replug-exit x=0 y=0 width=1400 height=900 scale=1.00 fullscreen=false stored-id=side multimonitor-request=false
+--- PASS: TestReleaseRDP21IssueGeometryWithFallbackAndReturn (0.46s)
+    zz_review_rdp_display_editor_test.go:129: FORM before checkpoints=7 max=1085.00 stride=199.50 view={234 85 546 399} potential-or-visible-reason=true
+    zz_review_rdp_display_editor_test.go:208: LEGACY HELP rect={722.3379 276 16 16} onHover="В полноэкранном режиме сеанс занимает все мониторы. Сервер должен поддерживать такое количество мониторов. В macOS откройте «Системные настройки» › «Рабочий стол и Dock» и отключите «Мониторы с разными рабочими пространствами». "
+    zz_review_rdp_display_editor_test.go:303: END sessions=0 fakeDials=0 uiFont=18 monitors=1
+    zz_review_rdp_display_editor_test.go:129: FORM before checkpoints=7 max=1123.00 stride=199.50 view={234 85 546 399} potential-or-visible-reason=false
+    zz_review_rdp_display_editor_test.go:242: POPUP option="Текущий монитор" rect={242 308 518 32} hint=""
+    zz_review_rdp_display_editor_test.go:242: POPUP option="Все мониторы" rect={242 340 518 32} hint=""
+    zz_review_rdp_display_editor_test.go:242: POPUP option="Монитор 1 (1920 × 1080)" rect={242 372 518 32} hint=""
+    zz_review_rdp_display_editor_test.go:242: POPUP option="Монитор 2 (1280 × 1024)" rect={242 404 518 32} hint=""
+    zz_review_rdp_display_editor_test.go:277: FORM all-selected checkpoints=7 max=1123.00 stride=199.50 view={234 85 546 399} potential-or-visible-reason=false
+    zz_review_rdp_display_editor_test.go:298: SAVED reopened=true monitorID="" all=true
+    zz_review_rdp_display_editor_test.go:303: END sessions=0 fakeDials=0 uiFont=18 monitors=2
+    zz_review_rdp_display_editor_test.go:129: FORM before checkpoints=7 max=1123.00 stride=199.50 view={234 85 546 399} potential-or-visible-reason=false
+    zz_review_rdp_display_editor_test.go:242: POPUP option="Текущий монитор" rect={242 308 518 32} hint=""
+    zz_review_rdp_display_editor_test.go:242: POPUP option="Все мониторы" rect={242 340 518 32} hint=""
+    zz_review_rdp_display_editor_test.go:298: SAVED reopened=true monitorID="side" all=false
+    zz_review_rdp_display_editor_test.go:303: END sessions=0 fakeDials=0 uiFont=18 monitors=1
+--- PASS: TestReviewRDPDisplayEditor (2.34s)
+    --- PASS: TestReviewRDPDisplayEditor/single (0.96s)
+    --- PASS: TestReviewRDPDisplayEditor/dual (0.56s)
+    --- PASS: TestReviewRDPDisplayEditor/unplugged (0.82s)
