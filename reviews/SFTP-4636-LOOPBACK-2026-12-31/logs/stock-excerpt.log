@@ -1,0 +1,6 @@
+--- PASS: TestSFTPComposedStatusFollowsLanguageOnRepaint (0.15s)
+    --- PASS: TestSFTPComposedStatusFollowsLanguageOnRepaint/filter (0.11s)
+    --- PASS: TestSFTPComposedStatusFollowsLanguageOnRepaint/recursive_search (0.05s)
+--- PASS: TestSFTPPanelCountLocale (0.01s)
+--- PASS: TestSFTPPanelCountAfterSave (0.05s)
+ok  	motty/internal/workbench	0.258s

@@ -1,0 +1,33 @@
+=== RUN   TestReview4636LoopbackSummary/filter/en-to-ru
+    zz_review_4636_loopback_test.go:229: stage=initial-completed language=en actual="1 of 3 items" expect="1 of 3 items"
+    zz_review_4636_loopback_test.go:288: stage=immediate-completed language=ru actual="Элементов: 1 из 3" expect="Элементов: 1 из 3"
+    zz_review_4636_loopback_test.go:289: stage=completed-switch selected=0 same-query=true same-directory=true same-list=true same-search=true extra-SFTP-bytes=0 extra-subsystem=0 same-SSH=true
+    zz_review_4636_loopback_test.go:314: stage=selected-switch selected=1 same-query=true same-directory=true same-list=true same-search=true extra-SFTP-bytes=0 extra-subsystem=0 same-SSH=true
+    zz_review_4636_loopback_test.go:323: stage=reset-normal-count language=en actual="3 items" expect="3 items"
+    zz_review_4636_loopback_test.go:327: reset matched original three-row listing; no new SFTP request bytes or SSH connection
+=== RUN   TestReview4636LoopbackSummary/filter/ru-to-en
+    zz_review_4636_loopback_test.go:229: stage=initial-completed language=ru actual="Элементов: 1 из 3" expect="Элементов: 1 из 3"
+    zz_review_4636_loopback_test.go:288: stage=immediate-completed language=en actual="1 of 3 items" expect="1 of 3 items"
+    zz_review_4636_loopback_test.go:289: stage=completed-switch selected=0 same-query=true same-directory=true same-list=true same-search=true extra-SFTP-bytes=0 extra-subsystem=0 same-SSH=true
+    zz_review_4636_loopback_test.go:314: stage=selected-switch selected=1 same-query=true same-directory=true same-list=true same-search=true extra-SFTP-bytes=0 extra-subsystem=0 same-SSH=true
+    zz_review_4636_loopback_test.go:323: stage=reset-normal-count language=ru actual="Элементов: 3" expect="Элементов: 3"
+    zz_review_4636_loopback_test.go:327: reset matched original three-row listing; no new SFTP request bytes or SSH connection
+=== RUN   TestReview4636LoopbackSummary/recursive-search/en-to-ru
+    zz_review_4636_loopback_test.go:229: stage=initial-completed language=en actual="Matches 2 · read 5" expect="Matches 2 · read 5"
+    zz_review_4636_loopback_test.go:288: stage=immediate-completed language=ru actual="Совпадений: 2 · Всего прочитано: 5" expect="Совпадений: 2 · Всего прочитано: 5"
+    zz_review_4636_loopback_test.go:289: stage=completed-switch selected=0 same-query=true same-directory=true same-list=true same-search=true extra-SFTP-bytes=0 extra-subsystem=0 same-SSH=true
+    zz_review_4636_loopback_test.go:314: stage=selected-switch selected=1 same-query=true same-directory=true same-list=true same-search=true extra-SFTP-bytes=0 extra-subsystem=0 same-SSH=true
+    zz_review_4636_loopback_test.go:323: stage=reset-normal-count language=en actual="3 items" expect="3 items"
+    zz_review_4636_loopback_test.go:327: reset matched original three-row listing; no new SFTP request bytes or SSH connection
+=== RUN   TestReview4636LoopbackSummary/recursive-search/ru-to-en
+    zz_review_4636_loopback_test.go:229: stage=initial-completed language=ru actual="Совпадений: 2 · Всего прочитано: 5" expect="Совпадений: 2 · Всего прочитано: 5"
+    zz_review_4636_loopback_test.go:288: stage=immediate-completed language=en actual="Matches 2 · read 5" expect="Matches 2 · read 5"
+    zz_review_4636_loopback_test.go:289: stage=completed-switch selected=0 same-query=true same-directory=true same-list=true same-search=true extra-SFTP-bytes=0 extra-subsystem=0 same-SSH=true
+    zz_review_4636_loopback_test.go:314: stage=selected-switch selected=1 same-query=true same-directory=true same-list=true same-search=true extra-SFTP-bytes=0 extra-subsystem=0 same-SSH=true
+    zz_review_4636_loopback_test.go:323: stage=reset-normal-count language=ru actual="Элементов: 3" expect="Элементов: 3"
+    zz_review_4636_loopback_test.go:327: reset matched original three-row listing; no new SFTP request bytes or SSH connection
+    --- PASS: TestReview4636LoopbackSummary/filter/en-to-ru (0.40s)
+    --- PASS: TestReview4636LoopbackSummary/filter/ru-to-en (0.45s)
+    --- PASS: TestReview4636LoopbackSummary/recursive-search/en-to-ru (0.35s)
+    --- PASS: TestReview4636LoopbackSummary/recursive-search/ru-to-en (0.41s)
+ok  	motty/internal/workbench	1.664s
