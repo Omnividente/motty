@@ -1,0 +1,55 @@
+diff --git a/internal/workbench/remote_tools_batch.go b/internal/workbench/remote_tools_batch.go
+index 767f3fc..541c210 100644
+--- a/internal/workbench/remote_tools_batch.go
++++ b/internal/workbench/remote_tools_batch.go
+@@ -430,10 +430,16 @@ func (state *State) confirmRemoteRemoveContainer(container remotetools.Container
+ 	m := state.messages.Tools
+ 	back := func(state *State) { state.restoreRemoteToolsSurface() }
+ 	dlg := formDialog{
+-		title:       m.RemoteConfirmRemoveTitle,
+-		description: fmt.Sprintf(m.RemoteConfirmRemoveFmt, container.Name),
+-		submit:      m.RemoteRemove,
+-		danger:      true,
++		danger: true,
++		refreshLabels: func(form *formDialog) {
++			msg := state.messages.Tools
++			form.title = msg.RemoteConfirmRemoveTitle
++			form.description = fmt.Sprintf(msg.RemoteConfirmRemoveFmt, container.Name)
++			form.submit = msg.RemoteRemove
++			if container.Running() || container.Paused() {
++				form.checkLabel = msg.RemoteForceRemove
++			}
++		},
+ 		run: func(state *State, form *formDialog) string {
+ 			action := remotetools.Remove
+ 			if form.checked {
+@@ -447,10 +453,7 @@ func (state *State) confirmRemoteRemoveContainer(container remotetools.Container
+ 		},
+ 		cancel: back,
+ 	}
+-	if container.Running() || container.Paused() {
+-		dlg.checkLabel = m.RemoteForceRemove
+-		dlg.checked = false
+-	}
++	dlg.refreshLabels(&dlg)
+ 	state.openForm(dlg)
+ }
+ 
+diff --git a/internal/workbench/remote_tools_window_page.go b/internal/workbench/remote_tools_window_page.go
+index bb17b43..76f7962 100644
+--- a/internal/workbench/remote_tools_window_page.go
++++ b/internal/workbench/remote_tools_window_page.go
+@@ -60,9 +60,13 @@ func (w *remoteToolsWindow) windowPage() *ui.Page {
+ // syncWindow takes the owning workbench's presenters, since a tool window is a
+ // presentation of the same source and follows its language and appearance.
+ func (w *remoteToolsWindow) syncWindow() {
++	languageChanged := w.ui.language != w.owner.language
+ 	w.ui.language, w.ui.messages = w.owner.language, w.owner.messages
+ 	w.ui.appearance, w.ui.pal, w.ui.theme = w.owner.appearance, w.owner.pal, w.owner.theme
+ 	w.ui.shortcuts = w.owner.shortcuts
++	if languageChanged && w.ui.modal == modalForm && w.ui.form.refreshLabels != nil {
++		w.ui.form.refreshLabels(&w.ui.form)
++	}
+ }
+ 
+ // paint draws the window through its page.

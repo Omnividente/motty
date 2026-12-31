@@ -1,0 +1,77 @@
+=== RUN   TestReviewContainerRemoveLanguage/modal/running/en-to-ru/1400x900-px14
+    zz_review_container_remove_locale_test.go:222: stage=open locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=true checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=true checked=true old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:259: stage=reopen locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=true checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/modal/running/en-to-ru/820x580-px18
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=true checked=true old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/modal/running/ru-to-en/1400x900-px14
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=true checked=true old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/modal/running/ru-to-en/820x580-px18
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=true checked=true old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/modal/paused/en-to-ru/1400x900-px14
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=true checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/modal/paused/en-to-ru/820x580-px18
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=true checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/modal/paused/ru-to-en/1400x900-px14
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=true checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/modal/paused/ru-to-en/820x580-px18
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=true checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/modal/exited/en-to-ru/1400x900-px14
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/modal/exited/en-to-ru/820x580-px18
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/modal/exited/ru-to-en/1400x900-px14
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/modal/exited/ru-to-en/820x580-px18
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/detached/running/en-to-ru/1400x900-px14
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/detached/running/en-to-ru/820x580-px18
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/detached/running/ru-to-en/1400x900-px14
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/detached/running/ru-to-en/820x580-px18
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/detached/paused/en-to-ru/1400x900-px14
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/detached/paused/en-to-ru/820x580-px18
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/detached/paused/ru-to-en/1400x900-px14
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/detached/paused/ru-to-en/820x580-px18
+    zz_review_container_remove_locale_test.go:222: stage=open locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:259: stage=reopen locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/detached/exited/en-to-ru/1400x900-px14
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/detached/exited/en-to-ru/820x580-px18
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/detached/exited/ru-to-en/1400x900-px14
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+=== RUN   TestReviewContainerRemoveLanguage/detached/exited/ru-to-en/820x580-px18
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+--- PASS: TestReviewContainerRemoveLanguage (4.99s)
