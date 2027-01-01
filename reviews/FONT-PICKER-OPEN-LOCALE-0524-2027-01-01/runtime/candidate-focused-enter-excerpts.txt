@@ -1,0 +1,4 @@
+    font_picker_focus_test.go:76: FOCUS stage=after locale=ru rows=6 selected="Lab Mono D" keyboard="Lab Mono D"
+    font_picker_focus_test.go:99: ENTER locale=ru intended="Lab Mono D" actual="Lab Mono D" persisted="Lab Mono D"
+    font_picker_focus_test.go:76: FOCUS stage=after locale=en rows=8 selected="Lab Mono D" keyboard="Lab Mono D"
+    font_picker_focus_test.go:99: ENTER locale=en intended="Lab Mono D" actual="Lab Mono D" persisted="Lab Mono D"

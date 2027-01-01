@@ -1,0 +1,7 @@
+--- PASS: TestTerminalFontValidationReadsAllFamiliesWithoutMonoScan (0.03s)
+--- PASS: TestFallbackPickerOffersEveryInstalledFamily (0.05s)
+--- PASS: TestTheTerminalFontWeightsAreChosenAppliedAndKept (0.03s)
+--- PASS: TestTheBuiltInTerminalFaceOffersItsWeights (0.02s)
+--- PASS: TestABuiltInFaceWithoutReportedWeightsTakesThePlatformsOwn (0.00s)
+--- PASS: TestTheInterfaceFontWeightsAreChosenAndApplied (0.01s)
+--- PASS: TestLanguageSwitchPropagatesToOpenAndNewWindows (0.07s)

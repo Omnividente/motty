@@ -1,0 +1,188 @@
+diff --git a/internal/workbench/font_picker.go b/internal/workbench/font_picker.go
+index 8757ef9df84b3088bc2eff5313b6e3ad1c57a413..5a08def0cb0a62295b7352b4d263e968c6fcec11 100644
+--- a/internal/workbench/font_picker.go
++++ b/internal/workbench/font_picker.go
+@@ -148,13 +148,15 @@ type fontsUI struct {
+ 	// whichever it is open for.
+ 	kind fontPickerKind
+ 
+-	search   text.Editor
+-	raw      string // the search text the filter was built for
+-	entries  []fontEntry
+-	filtered []int32 // indices into entries
+-	selected int     // index into filtered
+-	scroll   float32 // pixel offset of the filtered list
+-	built    bool
++	search           text.Editor
++	raw              string        // the search text the filter was built for
++	listLang         i18n.Language // the built-in row labels used by the filter
++	entries          []fontEntry
++	filtered         []int32 // indices into entries
++	selected         int     // index into filtered
++	scroll           float32 // pixel offset of the filtered list
++	built            bool
++	inventoryChanged bool // a validation callback replaced a family list
+ 
+ 	// searchField is the picker's page text field over search, bound when first declared.
+ 	searchField ui.Field
+@@ -327,7 +329,7 @@ func (state *State) validateTerminalFont() {
+ 	family := state.fonts.family
+ 	state.listFonts(state.options.FontFamilies, func(s *State, families []string) {
+ 		s.fonts.all.installed = families
+-		s.fonts.built = false
++		s.fonts.inventoryChanged = true
+ 		if s.fonts.family != family {
+ 			return // the user chose another while the list was being read
+ 		}
+@@ -420,11 +422,21 @@ func (state *State) closeFontPickerPage() {
+ func (state *State) refreshFontPicker() {
+ 	fonts := &state.fonts
+ 	raw := fonts.search.String()
+-	if fonts.built && raw == fonts.raw {
++	sameQuery := fonts.built && raw == fonts.raw
++	if sameQuery && !fonts.inventoryChanged && (fonts.kind == pickFallbackFont || fonts.listLang == state.language) {
+ 		return
+ 	}
+-	first := !fonts.built
+-	fonts.built, fonts.raw = true, raw
++	// Changed language or refreshed family inventory can change the matches
++	// without any user input.
++	// Keep the highlighted face/family (not its translated label or row number).
++	var previous fontEntry
++	keep := sameQuery && fonts.selected >= 0 && fonts.selected < len(fonts.filtered)
++	if keep {
++		previous = fonts.entries[fonts.filtered[fonts.selected]]
++	}
++	preferInUse := !fonts.built || fonts.inventoryChanged
++	fonts.inventoryChanged = false
++	fonts.built, fonts.raw, fonts.listLang = true, raw, state.language
+ 	fonts.entries = fonts.entries[:0]
+ 	switch fonts.kind {
+ 	case pickTerminalFont:
+@@ -442,7 +454,7 @@ func (state *State) refreshFontPicker() {
+ 	}
+ 	query := strings.ToLower(strings.TrimSpace(raw))
+ 	fonts.filtered = fonts.filtered[:0]
+-	current := -1
++	current, retained := -1, -1
+ 	for index, entry := range fonts.entries {
+ 		if query != "" && !strings.Contains(strings.ToLower(entry.label), query) {
+ 			continue
+@@ -450,15 +462,46 @@ func (state *State) refreshFontPicker() {
+ 		if fonts.kind != pickFallbackFont && state.fontInUse(entry) {
+ 			current = len(fonts.filtered)
+ 		}
++		if keep && entry.family == previous.family && entry.face == previous.face {
++			retained = len(fonts.filtered)
++		}
+ 		fonts.filtered = append(fonts.filtered, int32(index))
+ 	}
++	if retained >= 0 {
++		// Keep its position in the viewport when translated rows entered or left.
++		delta := float32(retained-fonts.selected) * fontPickerRowStep
++		fonts.selected, fonts.scroll = retained, min(max(fonts.scroll+delta, 0), fonts.maxScroll())
++		return
++	}
+ 	fonts.selected, fonts.scroll = 0, 0
+-	if first && current >= 0 {
++	if preferInUse && current >= 0 {
+ 		fonts.selected = current
+ 		fonts.scroll = min(float32(max(current-fontPickerVisibleRows/2, 0))*fontPickerRowStep, fonts.maxScroll())
+ 	}
+ }
+ 
++// refreshFontPickerTarget keeps an already painted row's identity when a
++// language or inventory change shifts the filtered ordinals. The keyboard
++// focus may be on a different row from the highlight. A vanished row must not
++// turn Enter or a double click into confirmation of its former neighbour.
++func (state *State) refreshFontPickerTarget(target gfx.ID) gfx.ID {
++	fonts := &state.fonts
++	row, onRow := target.In(hitFontPickerItemList)
++	changed := fonts.inventoryChanged || (fonts.kind != pickFallbackFont && fonts.listLang != state.language)
++	if !changed || !onRow || !fonts.built || row < 0 || row >= len(fonts.filtered) || fonts.search.String() != fonts.raw {
++		state.refreshFontPicker()
++		return target
++	}
++	old := fonts.entries[fonts.filtered[row]]
++	state.refreshFontPicker()
++	for i, index := range fonts.filtered {
++		if entry := fonts.entries[index]; entry.face == old.face && entry.family == old.family {
++			return hitFontPickerItemList.At(i)
++		}
++	}
++	return hitFontPickerCancel
++}
++
+ // moveFontSelection moves the highlighted row and keeps it in view.
+ func (state *State) moveFontSelection(delta int) {
+ 	fonts := &state.fonts
+@@ -691,13 +734,18 @@ func (state *State) fontPickerKey(event gfx.KeyEvent) (gfx.EventResult, bool) {
+ 	case gfx.KeyEnter:
+ 		// Enter confirms from the search field and the list. On any other control, the
+ 		// Cancel and close buttons, it is that control's own activation.
+-		row, onRow := event.Target.In(hitFontPickerItemList)
++		_, onRow := event.Target.In(hitFontPickerItemList)
+ 		if event.Target != hitFontPickerSearch && !onRow && !event.Target.IsZero() {
+ 			return gfx.EventResult{}, false
+ 		}
+ 		if !event.Repeat {
+ 			if onRow {
+-				state.refreshFontPicker()
++				target := state.refreshFontPickerTarget(event.Target)
++				row, survives := target.In(hitFontPickerItemList)
++				if !survives {
++					state.cancelFontPicker()
++					return handled, true
++				}
+ 				state.selectFont(row)
+ 			}
+ 			state.confirmFont()
+@@ -716,8 +764,14 @@ func (state *State) confirmFontOnDoubleClick(canvas *gfx.Canvas) bool {
+ 	if !ok || event.Kind != gfx.PointerDown || event.Button != gfx.PointerButtonPrimary || event.ClickCount != 2 {
+ 		return false
+ 	}
+-	state.selectFont(index)
++	target := state.refreshFontPickerTarget(hitFontPickerItemList.At(index))
+ 	canvas.Consume()
++	row, survives := target.In(hitFontPickerItemList)
++	if !survives {
++		canvas.RequestFocusOnce(hitFontPickerCancel)
++		return false
++	}
++	state.selectFont(row)
+ 	if !state.canConfirmFont() {
+ 		return false
+ 	}
+@@ -729,13 +783,17 @@ func (state *State) confirmFontOnDoubleClick(canvas *gfx.Canvas) bool {
+ // search field, the list of families and the sample of the highlighted one. The
+ // search input's text is painted after the page, into the slot this declares.
+ func (state *State) declareFontPicker() {
+-	state.refreshFontPicker()
++	canvas := ui.Canvas()
+ 	// A double click on a row applies it. It is read while the page declares,
+ 	// before the rows do, so its press does not also click what is under the
+ 	// pointer once the picker is gone.
+-	if state.confirmFontOnDoubleClick(ui.Canvas()) {
++	if state.confirmFontOnDoubleClick(canvas) {
+ 		return
+ 	}
++	focused := canvas.Focused()
++	if next := state.refreshFontPickerTarget(focused); next != focused {
++		canvas.RequestFocusOnce(next)
++	}
+ 	m, fonts := state.messages.Tools, &state.fonts
+ 	title := m.FontPickerTitle
+ 	switch fonts.kind {
+diff --git a/internal/workbench/interface_font.go b/internal/workbench/interface_font.go
+index 2bb042d35a2877aed1036eb01f27d7b526777183..4597b2aca64180aadaa0888b6ffb3a328c50ae9b 100644
+--- a/internal/workbench/interface_font.go
++++ b/internal/workbench/interface_font.go
+@@ -184,7 +184,7 @@ func (state *State) validateInterfaceFont() {
+ 	}
+ 	state.listFonts(state.options.FontFamilies, func(s *State, families []string) {
+ 		s.uiFont.installed = families
+-		s.fonts.built = false
++		s.fonts.inventoryChanged = true
+ 		s.reconcileInterfaceFont()
+ 	})
+ }

@@ -1,0 +1,4 @@
+    zz_review_font_picker_focus_test.go:76: FOCUS stage=after locale=ru rows=6 selected="Lab Mono D" keyboard="Lab Mono F"
+    zz_review_font_picker_focus_test.go:99: ENTER locale=ru intended="Lab Mono D" actual="Lab Mono F" persisted="Lab Mono F"
+    zz_review_font_picker_focus_test.go:76: FOCUS stage=after locale=en rows=8 selected="Lab Mono D" keyboard="Lab Mono B"
+    zz_review_font_picker_focus_test.go:99: ENTER locale=en intended="Lab Mono D" actual="Lab Mono B" persisted="Lab Mono B"

@@ -1,0 +1,17 @@
+    font_picker_focus_test.go:99: ENTER locale=ru intended="Lab Mono D" actual="Lab Mono D" persisted="Lab Mono D"
+    font_picker_focus_test.go:99: ENTER locale=en intended="Lab Mono D" actual="Lab Mono D" persisted="Lab Mono D"
+    font_picker_focus_test.go:217: CONTROL mode=disappears focus_before="System Mono" focus_after="System Mono" highlight_before="<built-in>" highlight_after="<built-in>"
+    font_picker_independent_test.go:229: ROW stage=before-wake locale=ru rows=2/1 selected="System Mono" visible=true offset=32 scroll=0 query_ok=true weight_ok=true confirm_ok=true
+    font_picker_independent_test.go:229: ROW stage=before-wake locale=ru rows=16/14 selected="Mono Sample 09" visible=true offset=226 scroll=158 query_ok=true weight_ok=true confirm_ok=true
+    font_picker_independent_test.go:229: ROW stage=before-wake locale=ru rows=2/1 selected="Default" visible=true offset=32 scroll=0 query_ok=true weight_ok=true confirm_ok=true
+    font_picker_independent_test.go:229: ROW stage=before-wake locale=ru rows=0/1 selected="none" visible=true offset=0 scroll=0 query_ok=true weight_ok=true confirm_ok=false
+    font_picker_independent_test.go:229: ROW stage=before-wake locale=ru rows=14/14 selected="Mono Sample 09" visible=true offset=226 scroll=94 query_ok=true weight_ok=true confirm_ok=true
+    font_picker_independent_test.go:229: ROW stage=before-wake locale=ru rows=16/14 selected="Mono Sample 09" visible=true offset=226 scroll=158 query_ok=true weight_ok=true confirm_ok=true
+    font_picker_independent_test.go:232: ROW stage=after-validation locale=ru rows=14/14 selected="Mono Sample 00" visible=true offset=32 scroll=0 query_ok=true weight_ok=true confirm_ok=true
+    font_picker_independent_test.go:232: ROW stage=after-validation locale=en rows=16/16 selected="Mono Sample 00" visible=true offset=96 scroll=0 query_ok=true weight_ok=true confirm_ok=true
+    font_picker_independent_test.go:229: ROW stage=before-wake locale=ru rows=14/14 selected="Mono Sample 09" visible=true offset=226 scroll=94 query_ok=true weight_ok=true confirm_ok=true
+    font_picker_independent_test.go:232: ROW stage=after-validation locale=ru rows=14/14 selected="Mono Sample 00" visible=true offset=32 scroll=0 query_ok=true weight_ok=true confirm_ok=true
+    font_picker_independent_test.go:232: ROW stage=after-validation locale=en rows=14/14 selected="Mono Sample 00" visible=true offset=32 scroll=0 query_ok=true weight_ok=true confirm_ok=true
+    font_picker_independent_test.go:320: INVENTORY step=0 entries=[Lab A Lab Saved Lab Highlight] chosen="Lab Highlight" visible=true current="Lab Saved"
+    font_picker_independent_test.go:320: INVENTORY step=1 entries=[Lab Added Lab Highlight Lab Saved] chosen="Lab Saved" visible=true current="Lab Saved"
+    font_picker_independent_test.go:320: INVENTORY step=2 entries=[Lab Added Lab Saved] chosen="Lab Saved" visible=true current="Lab Saved"

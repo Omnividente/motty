@@ -1,0 +1,4 @@
+    font_picker_dispatch_test.go:78: DISPATCH input=enter survives=false old_label="System Mono" wanted="" saved="" closed=true
+    font_picker_dispatch_test.go:78: DISPATCH input=enter survives=true old_label="Lab Mono D" wanted="Lab Mono D" saved="Lab Mono D" closed=true
+    font_picker_dispatch_test.go:78: DISPATCH input=double-press survives=false old_label="System Mono" wanted="" saved="" closed=false
+    font_picker_dispatch_test.go:78: DISPATCH input=double-press survives=true old_label="Lab Mono D" wanted="Lab Mono D" saved="Lab Mono D" closed=true

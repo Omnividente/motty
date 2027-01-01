@@ -1,0 +1,3 @@
+    zz_review_font_picker_lost_focus_test.go:121: FOCUS-GUARD mode=disappearing-built-in before="built-in" after="cancel" matches=1 query_unchanged=true
+    zz_review_font_picker_lost_focus_test.go:121: FOCUS-GUARD mode=search-not-stolen before="search" after="search" matches=1 query_unchanged=true
+    zz_review_font_picker_lost_focus_test.go:121: FOCUS-GUARD mode=tab-independent-of-highlight before="Lab Mono B" after="Lab Mono B" matches=5 query_unchanged=true
