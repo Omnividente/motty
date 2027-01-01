@@ -1,0 +1,6 @@
+    sftp_items_locale_observation_test.go:173: immediate language=ru fresh-text="Элементов: 1" driver-text=["Элементов: 1"] column="Имя ↑" entries=1 selected=0 listID=1 navigationID=1 format="Элементов: %d"
+    sftp_items_locale_observation_test.go:208: real loopback SSH connections before/after language and refresh: 1/1
+    sftp_items_locale_observation_test.go:216: server temp root unchanged; no filesystem writes or ACL actions requested
+    sftp_items_locale_observation_test.go:173: immediate language=ru fresh-text="Элементов: 1" driver-text=["Элементов: 1"] column="Имя ↑" entries=1 selected=1 listID=1 navigationID=1 format="Элементов: %d"
+    sftp_items_locale_observation_test.go:208: real loopback SSH connections before/after language and refresh: 1/1
+    sftp_items_locale_observation_test.go:216: server temp root unchanged; no filesystem writes or ACL actions requested

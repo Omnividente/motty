@@ -1,0 +1,2 @@
+pair 1: cold index 0, residual 1; ready index 1, residual 0; DIFFER
+pair 3: cold index 0, residual 1; ready index 1, residual 0; DIFFER

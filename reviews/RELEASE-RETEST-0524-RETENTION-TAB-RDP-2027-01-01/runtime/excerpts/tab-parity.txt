@@ -1,0 +1,2 @@
+pair 1: cold index 1, residual 0; ready index 1, residual 0; MATCH
+pair 3: cold index 1, residual 0; ready index 1, residual 0; MATCH

@@ -1,0 +1,14 @@
+run	exit	top_level_passes	top_level_failures	nested_passes	nested_failures	actual_log_lines	published_lines
+base-disk	0	3	0	15	0	61	0
+base-keep	1	5	2	8	4	105	11
+base-parity	1	0	0	0	0	3	2
+base-tab	1	4	1	11	2	113	5
+keep-keep	0	7	0	12	0	97	9
+quick-rdp	0	1	0	1	0	6	1
+rdp	0	4	0	6	0	45	11
+sftp-ordered	0	5	0	5	0	22	5
+sftp-panel	0	3	0	2	0	25	6
+sftp-shared	0	6	0	5	0	24	3
+tab-disk	0	3	0	15	0	61	0
+tab-parity	0	0	0	0	0	3	2
+tab-tab	0	9	0	27	0	199	5

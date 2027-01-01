@@ -1,0 +1,12 @@
+viva: 4238 tracked files checked; all modes match; 0 deliberate tracked changes; 0 additional test sources.
+
+base: 4503 tracked files checked; all modes match; 1 deliberate tracked changes; 10 additional test sources.
+  internal/sftpclient/subsystem_test.go df6a4a5ce6e4c45ef4f27d38bb256415d9360779 -> 3dd0144314e99910f44e9b5a3f654da554aea5c4
+
+keep: 4503 tracked files checked; all modes match; 1 deliberate tracked changes; 5 additional test sources.
+  internal/workbench/settings_search.go def6723682d45e66dc02b041cc83cfaeb14bc183 -> 1756fabc2e65595e8660d57b738e60eea3cb485a
+
+tab: 4503 tracked files checked; all modes match; 2 deliberate tracked changes; 7 additional test sources.
+  internal/workbench/completion.go a641e8033a1087608c344150599a50b36044b5d4 -> 2095241696faee77af0876088fcae03e0b39b22a
+  internal/workbench/completion_path.go 83bf03f0bff585ad77f60a3f082d7ac39733f9e5 -> c8f137c8314a587482ffea2da61bd3af91b9f2a5
+

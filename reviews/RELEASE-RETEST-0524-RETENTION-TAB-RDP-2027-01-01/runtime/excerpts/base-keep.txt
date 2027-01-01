@@ -1,0 +1,11 @@
+    retain_public_independent_test.go:97: stage=clicked-stop expected=false menu=true row=false
+    retain_public_independent_test.go:97: stage=clicked-stop expected=false menu=true row=false
+    retain_public_independent_test.go:117: stage=configured-gist-to-S3 expected=true menu=false row=true
+    retain_public_independent_test.go:117: stage=configured-gist-to-S3 expected=true menu=false row=true
+    retain_public_independent_test.go:97: stage=clicked-stop expected=false menu=true row=false
+    retain_public_independent_test.go:97: stage=clicked-stop expected=false menu=true row=false
+    retain_public_independent_test.go:117: stage=configured-gist-to-S3 expected=true menu=false row=true
+    retain_public_independent_test.go:117: stage=configured-gist-to-S3 expected=true menu=false row=true
+    sync_keep_audit_test.go:307: unchanged query en: after WebDAV→off menu=true actual-row=false fresh-query=false; after local off→WebDAV menu=false fresh-query=true
+    sync_keep_audit_test.go:307: unchanged query ru: after WebDAV→off menu=true actual-row=false fresh-query=false; after local off→WebDAV menu=false fresh-query=true
+--- FAIL: TestKeepAuditLiveQuery (0.38s)

@@ -1,0 +1,5 @@
+--- PASS: TestIndependentTabSiblingEchoThenListing (0.04s)
+--- PASS: TestIndependentSiblingBatchScope (0.00s)
+    qa_sibling_timing_test.go:50: cold=false tabs=2 line="cd Проекты/Январь/" index=1 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=true tabs=2 line="cd Проекты/Январь/" index=1 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=true tabs=3 line="cd Проекты/Март/" index=0 pending=0 ordinary_cycle=true

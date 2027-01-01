@@ -1,0 +1,1 @@
+    zz_review_quickconnect_isolated_test.go:57: selected RDP; synthetic direct dial began and returned context.Canceled after Close; no actual socket

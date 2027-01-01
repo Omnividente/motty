@@ -1,0 +1,5 @@
+    qa_sibling_timing_test.go:50: cold=false tabs=2 line="cd Проекты/Январь/" index=1 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=true tabs=2 line="cd Проекты/Март/" index=0 pending=1 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=true tabs=3 line="cd Проекты/Март/" index=0 pending=2 ordinary_cycle=true
+    --- FAIL: TestQACyrillicSiblingTiming/cold_true_tabs_2 (0.06s)
+    --- FAIL: TestQACyrillicSiblingTiming/cold_true_tabs_3 (0.06s)
