@@ -1,0 +1,3 @@
+run	exit	raw_bytes	raw_sha256	original_lines	excerpt_lines
+base	1	24425	225ecc1fc9cf7ac8965d0da4138f7472563dc20503d827c6a09ebfe6db16eed4	185	19
+candidate	0	22504	bfcacb7b7d26efbf42222908a0cf6e6f3612450a9cf76f70b24d3ebccb1a2566	160	17

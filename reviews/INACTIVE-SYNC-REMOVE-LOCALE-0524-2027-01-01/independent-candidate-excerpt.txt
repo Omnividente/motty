@@ -1,0 +1,6 @@
+=== RUN   TestIndependentInactiveRemoveNonzeroTimeScope/820x580-px18/en-to-ru
+    zz_independent_remove_0524_test.go:220: stage=switch locale=ru title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_independent_remove_0524_test.go:233: two actual Cancel clicks; persisted and both loaded scopes exclude Notes, generation=1, inactive revision=7, ETag and nonzero time intact; both vault markers intact; no HTTP, chooser or dial
+=== RUN   TestIndependentInactiveRemoveNonzeroTimeScope/820x580-px18/ru-to-en
+    zz_independent_remove_0524_test.go:220: stage=switch locale=en title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    zz_independent_remove_0524_test.go:233: two actual Cancel clicks; persisted and both loaded scopes exclude Notes, generation=1, inactive revision=7, ETag and nonzero time intact; both vault markers intact; no HTTP, chooser or dial

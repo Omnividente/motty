@@ -1,5 +1,9 @@
 # Индекс материалов
 
+## v0.5.24: подтверждение удаления неактивного сервера синхронизации
+
+- [Наблюдения и обновлённый патч](reviews/INACTIVE-SYNC-REMOVE-LOCALE-0524-2027-01-01/README.md) · **READY_FOR_OMP**. [Независимый прогон](reviews/INACTIVE-SYNC-REMOVE-LOCALE-0524-2027-01-01/INDEPENDENT.md) сверяет язык предупреждения, исходную цель и настройки после отмены.
+
 ## v0.5.24: поиск, дополнение каталогов и контрольные проверки
 
 - [Проверки на точном теге](reviews/RELEASE-RETEST-0524-RETENTION-TAB-RDP-2027-01-01/README.md) · **READY_FOR_OMP**. [Тесты и ограничения](reviews/RELEASE-RETEST-0524-RETENTION-TAB-RDP-2027-01-01/runtime/README.md), [независимое повторение](reviews/RELEASE-RETEST-0524-RETENTION-TAB-RDP-2027-01-01/independent/README.md). Отдельно проверены подсказки захвата RDP; физический рабочий стол не использовался.
