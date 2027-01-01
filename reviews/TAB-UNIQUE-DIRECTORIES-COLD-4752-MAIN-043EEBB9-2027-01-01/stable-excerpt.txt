@@ -1,0 +1,13 @@
+--- PASS: TestTabReachesTheShellBesideItsSuggestion (0.05s)
+    qa_cold_directory_test.go:179: cold child lookup after confirmed parent echo timeout: line="cd Проекты/" loading=false candidates=1
+    --- FAIL: TestQAColdCyrillicCompletion/unique_queue_0 (2.04s)
+    --- FAIL: TestQAColdCyrillicCompletion/unique_queue_1 (2.08s)
+    --- FAIL: TestQAColdCyrillicCompletion/unique_queue_2 (2.06s)
+    --- FAIL: TestQAColdCyrillicCompletion/cold_siblings (2.07s)
+    --- PASS: TestQAColdCyrillicCompletion/cycle_disabled (0.04s)
+    qa_v0523_parent_test.go:11: stage=old-first line="cd Проекты/" raw_tab=0 submit=0
+    qa_v0523_parent_test.go:11: stage=old-second line="cd Проекты/" raw_tab=0 submit=0
+    qa_v0523_parent_test.go:11: stage=old-third line="cd Проекты/" raw_tab=0 submit=0
+    qa_v0523_parent_test.go:11: stage=old-fourth line="cd Проекты/" raw_tab=0 submit=0
+    qa_v0523_parent_test.go:16: actual ordered ReadDir=["/qa"]
+--- PASS: TestQAV0523ParentSticks (0.03s)

@@ -1,0 +1,75 @@
+diff --git a/internal/workbench/completion.go b/internal/workbench/completion.go
+index a641e8033a1087608c344150599a50b36044b5d4..2095241696faee77af0876088fcae03e0b39b22a 100644
+--- a/internal/workbench/completion.go
++++ b/internal/workbench/completion.go
+@@ -1300,7 +1300,7 @@ func (state *State) completionKey(event gfx.KeyEvent) (gfx.EventResult, bool) {
+ 			list.chainTabs++
+ 			return handled, true
+ 		}
+-		if !state.completionStep(session, step) {
++		if !state.completionStep(session, step, false) {
+ 			state.closeCompletionList()
+ 			return gfx.EventResult{}, false
+ 		}
+@@ -1502,7 +1502,7 @@ func (state *State) completionCycleEchoing(session *Session) bool {
+ // It reports whether the key stayed with the list. false means the session can
+ // no longer prove this line; the caller closes the list and lets Tab reach the
+ // shell, which is what Tab meant before the list opened.
+-func (state *State) completionStep(session *Session, delta int) bool {
++func (state *State) completionStep(session *Session, delta int, queued bool) bool {
+ 	if session == nil || session.term == nil {
+ 		return false
+ 	}
+@@ -1541,6 +1541,7 @@ func (state *State) completionStep(session *Session, delta int) bool {
+ 	if !ok || cmdhistory.Secret(line) {
+ 		return false
+ 	}
++	drainDirectories := queued && state.history.tabCycle && delta == 1 && list.chain && !list.cycle.active
+ 	if list.chain && !list.cycle.active {
+ 		if delta > 0 && (list.loading || len(list.candidates) == 0) {
+ 			return true
+@@ -1573,9 +1574,31 @@ func (state *State) completionStep(session *Session, delta int) bool {
+ 	if !ok {
+ 		return false
+ 	}
++	if drainDirectories {
++		index = list.coalesceDirectoryTabs(index, base)
++	}
+ 	return state.completionTypeRow(session, list, index, base, line)
+ }
+
++// coalesceDirectoryTabs selects the same sibling as the remaining forward
++// Tabs would select on the ready menu. With several plain directory rows
++// none can start another unique descent. Keep other kinds of lists unchanged.
++func (list *completionPopup) coalesceDirectoryTabs(index int, base string) int {
++	n := len(list.candidates)
++	if list.chainTabs <= 0 || n < 2 {
++		return index
++	}
++	for _, row := range list.candidates {
++		if row.Kind != completion.KindPath || row.ReplaceLine || row.SnippetSend ||
++			!strings.HasSuffix(row.Insert, "/") || !completionRowSafe(row) || len(base)+len(row.Insert) > cmdhistory.MaxCommand {
++			return index
++		}
++	}
++	index = (index + list.chainTabs%n) % n
++	list.chainTabs = 0
++	return index
++}
++
+ // completionFollowSelection keeps the prompt line aligned with the row the
+ // arrows moved to. A history row can start this cycle without Tab.
+ func (state *State) completionFollowSelection(session *Session, step int) bool {
+diff --git a/internal/workbench/completion_path.go b/internal/workbench/completion_path.go
+index 83bf03f0bff585ad77f60a3f082d7ac39733f9e5..c8f137c8314a587482ffea2da61bd3af91b9f2a5 100644
+--- a/internal/workbench/completion_path.go
++++ b/internal/workbench/completion_path.go
+@@ -396,7 +396,7 @@ func (state *State) pumpCompletionChain(session *Session) {
+ 	if state.completion.accepting || state.modal != modalNone || session.term.preedit.Composing {
+ 		return
+ 	}
+-	if !state.completionStep(session, 1) {
++	if !state.completionStep(session, 1, true) {
+ 		list.chain, list.chainTabs = false, 0
+ 		state.closeCompletionList()
+ 	}

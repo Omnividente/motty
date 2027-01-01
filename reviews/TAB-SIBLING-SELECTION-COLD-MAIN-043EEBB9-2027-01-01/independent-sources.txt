@@ -1,0 +1,8 @@
+Motty main under test: 043eebb9a7f280be66a8201835a46d7c9e7d552b; all 4,475 original Git blob bytes and file modes verified before adding the test fixtures.
+Viva from the CI workflow at that revision: 6a61d4d49743e54c1fdb3661f8f0f4f40a85cdf7; all 4,231 original Git blob bytes and file modes verified.
+The parent of 043eebb9 is #4752 fix 8871fcb9b072644b60b0a53a52e7c682f3674572. The following four Git blobs are identical in both revisions:
+a641e8033a1087608c344150599a50b36044b5d4  internal/workbench/completion.go
+a05afaccd51223241a6fb82ccdcb263cb5c96c1c  internal/workbench/completion_cycle_path_test.go
+83bf03f0bff585ad77f60a3f082d7ac39733f9e5  internal/workbench/completion_path.go
+ed4a7ff9d0b12fb56b5665fa5de4b8699d30da3d  internal/workbench/connection.go
+The v0.5.23 commit b49e1b1db90bb573614ca6dccaee7870c675b7a5 is an ancestor; 043eebb9 is eight commits ahead. This source run does not launch a release binary.

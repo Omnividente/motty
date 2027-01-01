@@ -1,0 +1,4 @@
+    qa_independent_guard_test.go:109: stage=held-parent-echo line="cd Проекты/" raw_tab=0 submit=0
+    qa_independent_guard_test.go:113: stage=two-keys-before-echo line="cd Проекты/" raw_tab=0 submit=0
+    qa_independent_guard_test.go:122: stage=echo-in-but-read-held line="cd Проекты/" raw_tab=0 submit=0
+    qa_independent_guard_test.go:131: stage=echo-and-read-settled line="cd Проекты/Январь/" raw_tab=0 submit=0

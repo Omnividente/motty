@@ -1,0 +1,18 @@
+--- PASS: TestTabCycleCompletesUniqueDirectoriesInSequence (0.06s)
+--- PASS: TestTabCycleQueuesUniqueDirectoriesWhileEchoIsPending (0.03s)
+--- PASS: TestTabReachesTheShellBesideItsSuggestion (0.03s)
+--- PASS: TestQAColdCyrillicCompletion (0.16s)
+    qa_independent_guards_test.go:43: stage=escape-settled line="cd Проекты/" raw_tab=0 submit=0
+    qa_independent_guards_test.go:43: stage=type-settled line="cd Проекты/Н" raw_tab=0 submit=0
+    qa_independent_guards_test.go:43: stage=empty-settled line="cd Проекты/" raw_tab=0 submit=0
+--- PASS: TestIndependentTabColdGuards (0.09s)
+--- PASS: TestIndependentTabColdWrap (0.19s)
+--- PASS: TestQACoalescingScope (0.00s)
+    qa_sibling_timing_test.go:50: cold=false tabs=1 line="cd Проекты/Март/" index=0 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=false tabs=2 line="cd Проекты/Январь/" index=1 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=false tabs=3 line="cd Проекты/Март/" index=0 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=true tabs=1 line="cd Проекты/Март/" index=0 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=true tabs=2 line="cd Проекты/Январь/" index=1 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=true tabs=3 line="cd Проекты/Март/" index=0 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:86: stage=reverse-2 line="cd Проекты/Март/" raw_tab=0 submit=0
+--- PASS: TestQACyrillicSiblingTiming (0.35s)

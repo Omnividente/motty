@@ -1,0 +1,8 @@
+    qa_independent_disk_test.go:237: REVIEW unique: child ReadDir gated after echo; held=2; shell line="cd /qa/Проекты/"
+    qa_independent_disk_test.go:245: REVIEW unique: second ReadDir gated; held=1; shell line="cd /qa/Проекты/Черновики\\ 2027/"
+    qa_independent_disk_test.go:272: REVIEW unique: final shell line="cd /qa/Проекты/Черновики\\ 2027/Итоги/"; raw Tab=0; raw Enter=0; wire UTF-8=valid
+    qa_independent_disk_test.go:237: REVIEW siblings: child ReadDir gated after echo; held=1; shell line="cd /qa/Проекты/"
+    qa_independent_disk_test.go:272: REVIEW siblings: final shell line="cd /qa/Проекты/Черновики\\ 2027/"; raw Tab=0; raw Enter=0; wire UTF-8=valid
+    qa_independent_disk_test.go:175: REVIEW off: raw Tab=1; shell line="cd /qa/Пр"; no submit
+    qa_independent_disk_test.go:219: REVIEW siblings_two_cold: two Tab key events after parent, inputs settled; shell line="cd /qa/Проекты/Архив/"; sibling index=0; residual=1; chain=false; raw Tab=0; raw Enter=0
+    qa_independent_disk_test.go:219: REVIEW siblings_two_ready: two Tab key events after parent, inputs settled; shell line="cd /qa/Проекты/Черновики\\ 2027/"; sibling index=1; residual=0; chain=false; raw Tab=0; raw Enter=0

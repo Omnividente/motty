@@ -1,0 +1,12 @@
+    qa_sibling_timing_test.go:50: cold=false tabs=1 line="cd Проекты/Март/" index=0 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=false tabs=2 line="cd Проекты/Январь/" index=1 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=false tabs=3 line="cd Проекты/Март/" index=0 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=true tabs=1 line="cd Проекты/Март/" index=0 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=true tabs=2 line="cd Проекты/Март/" index=0 pending=1 ordinary_cycle=true
+    qa_sibling_timing_test.go:52: settled line="cd Проекты/Март/" tabs=0 submit=0; want line="cd Проекты/Январь/" tabs=0 submit=0
+    qa_sibling_timing_test.go:50: cold=true tabs=3 line="cd Проекты/Март/" index=0 pending=2 ordinary_cycle=true
+    qa_sibling_timing_test.go:54: settled index/pending=0/2 want 0/0
+    qa_sibling_timing_test.go:72: stage=cancelled line="cd Проекты/" raw_tab=0 submit=0
+    qa_sibling_timing_test.go:86: stage=reverse-2 line="cd Проекты/Март/" raw_tab=0 submit=0
+    --- FAIL: TestQACyrillicSiblingTiming/cold_true_tabs_2 (0.05s)
+    --- FAIL: TestQACyrillicSiblingTiming/cold_true_tabs_3 (0.05s)

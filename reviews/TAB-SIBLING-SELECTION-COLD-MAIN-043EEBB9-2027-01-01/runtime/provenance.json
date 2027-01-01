@@ -1,0 +1,57 @@
+{
+  "fix_commit": "8871fcb9b072644b60b0a53a52e7c682f3674572",
+  "fix_blobs_identical_to_tested_main": {
+    "internal/workbench/completion.go": "a641e8033a1087608c344150599a50b36044b5d4",
+    "internal/workbench/completion_cycle_path_test.go": "a05afaccd51223241a6fb82ccdcb263cb5c96c1c",
+    "internal/workbench/completion_path.go": "83bf03f0bff585ad77f60a3f082d7ac39733f9e5",
+    "internal/workbench/connection.go": "ed4a7ff9d0b12fb56b5665fa5de4b8699d30da3d"
+  },
+  "comparison": "Verified archive PAX SHA and extracted member bytes; separately verified every tracked Git blob and mode; no extra files except the disclosed test overlay. No signature check.",
+  "sources": [
+    {
+      "role": "candidate/motty",
+      "commit": "043eebb9a7f280be66a8201835a46d7c9e7d552b",
+      "source": "main snapshot",
+      "codeload_sha256": "82797faf11cc93362695d7ec0ab2881c281af8845670fa9b4b7ff3dfbcdb5b5d",
+      "archive_members_compared": 4475,
+      "tracked_git_blobs_and_modes_verified": 4475
+    },
+    {
+      "role": "candidate/viva",
+      "commit": "6a61d4d49743e54c1fdb3661f8f0f4f40a85cdf7",
+      "source": "main tests.yml VIVA_REF",
+      "codeload_sha256": "cd76dd3dd7d7f85c3e876e5d567957ca65424797f676bf2a3ab0804012d33654",
+      "archive_members_compared": 4231,
+      "tracked_git_blobs_and_modes_verified": 4231
+    }
+  ],
+  "local_candidate": {
+    "patch_sha256": "49943903a150e02b37b00c3d6aaf243e046ccf99cb98215cf0ef4b1c378ad660",
+    "blob_pairs": {
+      "internal/workbench/completion.go": [
+        "a641e8033a1087608c344150599a50b36044b5d4",
+        "2095241696faee77af0876088fcae03e0b39b22a"
+      ],
+      "internal/workbench/completion_path.go": [
+        "83bf03f0bff585ad77f60a3f082d7ac39733f9e5",
+        "c8f137c8314a587482ffea2da61bd3af91b9f2a5"
+      ]
+    },
+    "insertions": 26,
+    "deletions": 3,
+    "checks": [
+      "git apply --check on original",
+      "git apply --reverse --check on exact replacement bytes",
+      "original tracked files unchanged"
+    ]
+  },
+  "runtime": {
+    "original_exit": 1,
+    "candidate_exit": 0,
+    "original_timing_subcases": "6/8 passed",
+    "candidate_timing_subcases": "8/8 passed",
+    "candidate_total_top_level": 8,
+    "candidate_nested_subcases": 31,
+    "endpoints": "synthetic, no external server"
+  }
+}

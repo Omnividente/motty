@@ -1,0 +1,14 @@
+    qa_cold_directory_test.go:189: stage=result-without-key line="cd Проекты/" raw_tab=0 submit=0
+    qa_cold_directory_test.go:200: stage=no-extra-key line="cd Проекты/Черновики\\ 2027/" raw_tab=0 submit=0
+    qa_cold_directory_test.go:195: stage=first-result line="cd Проекты/Черновики\\ 2027/" raw_tab=0 submit=0
+    qa_cold_directory_test.go:206: stage=second-result line="cd Проекты/Черновики\\ 2027/Итоги/" raw_tab=0 submit=0
+    qa_cold_directory_test.go:210: actual ordered ReadDir=["/qa" "/qa/Проекты" "/qa/Проекты/Черновики 2027" "/qa/Проекты/Черновики 2027/Итоги"]
+    qa_cold_directory_test.go:221: stage=first-sibling line="cd Проекты/Март/" raw_tab=0 submit=0
+    qa_cold_directory_test.go:226: stage=second-sibling line="cd Проекты/Январь/" raw_tab=0 submit=0
+    qa_cold_directory_test.go:228: stage=sibling-wrap line="cd Проекты/Март/" raw_tab=0 submit=0
+    qa_cold_directory_test.go:238: stage=cycle-off line="cd Пр" raw_tab=1 submit=0
+    --- PASS: TestQAColdCyrillicCompletion/unique_queue_0 (0.06s)
+    --- PASS: TestQAColdCyrillicCompletion/unique_queue_1 (0.04s)
+    --- PASS: TestQAColdCyrillicCompletion/unique_queue_2 (0.04s)
+    --- PASS: TestQAColdCyrillicCompletion/cold_siblings (0.03s)
+    --- PASS: TestQAColdCyrillicCompletion/cycle_disabled (0.03s)
