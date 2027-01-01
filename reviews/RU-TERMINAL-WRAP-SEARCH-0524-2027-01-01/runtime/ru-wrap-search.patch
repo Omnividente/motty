@@ -1,0 +1,17 @@
+diff --git a/internal/workbench/settings_search.go b/internal/workbench/settings_search.go
+index def6723682d45e66dc02b041cc83cfaeb14bc183..32c732574c5a364de87b1173177671875393589e 100644
+--- a/internal/workbench/settings_search.go
++++ b/internal/workbench/settings_search.go
+@@ -586,7 +586,11 @@ func (state *State) eachSettingsEntryWithAI(settings *aiSettings, add func(setti
+ 	rowSearch(settingsTerminal, m.SettingsTerminalScrollback, "", "回滚行数 回捲行數 scrollback 历史输出 歷史輸出")
+ 	row(settingsTerminal, m.ScrollbackUnlimited, m.ScrollbackUnlimitedDescription)
+ 	rowSearch(settingsTerminal, m.SettingsTerminalScrollbarSize, "", "终端滚动条宽度 終端機捲軸寬度")
+-	rowSearch(settingsTerminal, tools.MenuWordWrap, "", "Shift+滚轮 Shift+滾輪 horizontal scroll")
++	wrapSearch := "Shift+滚轮 Shift+滾輪 horizontal scroll"
++	if state.language == i18n.Russian {
++		wrapSearch += " горизонтальная прокрутка Shift+колесо"
++	}
++	rowSearch(settingsTerminal, tools.MenuWordWrap, "", wrapSearch)
+ 	row(settingsTerminal, tools.TerminalBottomRows, "")
+ 	row(settingsTerminal, tools.TerminalKeepMargins, tools.TerminalKeepMarginsDescription)
+ 	rowSearch(settingsTerminal, m.SettingsSixelCompatMode, "", "Sixel relay")

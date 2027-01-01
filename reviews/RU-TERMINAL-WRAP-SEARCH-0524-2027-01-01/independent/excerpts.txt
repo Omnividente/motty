@@ -1,0 +1,50 @@
+[base: selected lines in original order]
+horizontal_search_independent_test.go:57: INDEX en normalized=01afd2c153258f58ebe9a8d9aabf3bb9641e2a1b2875c8d093c55de75cb7169b wrapRows=1
+horizontal_search_independent_test.go:57: INDEX ru normalized=445f13dd2ead148496f89342863570e23782b50ada8362dbc3f0e093eb896f19 wrapRows=1
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"Переносить длинные строки","Count":2,"Wrap":1,"Width":-1,"OtherOrder":"84acbcac1046cf127ac52cf3c7abf021595d103277fb116c246fbbdca03908ae","Opened":"9:0:0:\"Переносить длинные строки\":\"Переносить длинные строки\""}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"Ширина полосы прокрутки","Count":1,"Wrap":-1,"Width":0,"OtherOrder":"f6122d596ecf261d584e464db6bb9192a0ad3d5d3a52e9124f796c1837f0eac7","Opened":"2:1:0:\"Ширина полосы прокрутки\":\"Ширина полосы прокрутки\""}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"ГОРИЗОНТАЛЬНАЯ    ПРОКРУТКА","Count":0,"Wrap":-1,"Width":-1,"OtherOrder":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","Opened":"none"}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"  коЛесО   Shift ","Count":0,"Wrap":-1,"Width":-1,"OtherOrder":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","Opened":"none"}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"SHIFT+КОЛЕСО","Count":0,"Wrap":-1,"Width":-1,"OtherOrder":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","Opened":"none"}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"horizontal scroll","Count":1,"Wrap":0,"Width":-1,"OtherOrder":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","Opened":"2:1:0:\"Переносить длинные строки\":\"Переносить длинные строки\""}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"Ширина полосы прокрутки","Count":1,"Wrap":-1,"Width":0,"OtherOrder":"f6122d596ecf261d584e464db6bb9192a0ad3d5d3a52e9124f796c1837f0eac7","Opened":"2:1:0:\"Ширина полосы прокрутки\":\"Ширина полосы прокрутки\""}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"прокрут","Count":5,"Wrap":-1,"Width":3,"OtherOrder":"f45ab3b509bda7186efe8c493fdce1089c13fccdde94fb151c5ed123581039ea","Opened":"2:1:0:\"Компоновка и прокрутка\":\"Компоновка и прокрутка\""}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"колесо","Count":0,"Wrap":-1,"Width":-1,"OtherOrder":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","Opened":"none"}
+horizontal_search_independent_test.go:57: INDEX zh-CN normalized=276f5adb168ce91d3c476d83df4534853aa52e58f01457957c7701a670f4a6f4 wrapRows=1
+horizontal_search_independent_test.go:57: INDEX zh-TW normalized=0ac18208ff6a74a94a276dbb9906a1473c0b6cc6c364d4482347555063f46106 wrapRows=1
+--- PASS: TestIndependentWordWrapResultOrder (2.12s)
+PASS
+ok  	motty/internal/workbench	2.155s
+
+[candidate: selected lines in original order]
+horizontal_search_independent_test.go:57: INDEX en normalized=01afd2c153258f58ebe9a8d9aabf3bb9641e2a1b2875c8d093c55de75cb7169b wrapRows=1
+horizontal_search_independent_test.go:57: INDEX ru normalized=445f13dd2ead148496f89342863570e23782b50ada8362dbc3f0e093eb896f19 wrapRows=1
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"Переносить длинные строки","Count":2,"Wrap":1,"Width":-1,"OtherOrder":"84acbcac1046cf127ac52cf3c7abf021595d103277fb116c246fbbdca03908ae","Opened":"9:0:0:\"Переносить длинные строки\":\"Переносить длинные строки\""}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"Ширина полосы прокрутки","Count":1,"Wrap":-1,"Width":0,"OtherOrder":"f6122d596ecf261d584e464db6bb9192a0ad3d5d3a52e9124f796c1837f0eac7","Opened":"2:1:0:\"Ширина полосы прокрутки\":\"Ширина полосы прокрутки\""}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"ГОРИЗОНТАЛЬНАЯ    ПРОКРУТКА","Count":1,"Wrap":0,"Width":-1,"OtherOrder":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","Opened":"2:1:0:\"Переносить длинные строки\":\"Переносить длинные строки\""}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"  коЛесО   Shift ","Count":1,"Wrap":0,"Width":-1,"OtherOrder":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","Opened":"2:1:0:\"Переносить длинные строки\":\"Переносить длинные строки\""}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"SHIFT+КОЛЕСО","Count":1,"Wrap":0,"Width":-1,"OtherOrder":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","Opened":"2:1:0:\"Переносить длинные строки\":\"Переносить длинные строки\""}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"horizontal scroll","Count":1,"Wrap":0,"Width":-1,"OtherOrder":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","Opened":"2:1:0:\"Переносить длинные строки\":\"Переносить длинные строки\""}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"Ширина полосы прокрутки","Count":1,"Wrap":-1,"Width":0,"OtherOrder":"f6122d596ecf261d584e464db6bb9192a0ad3d5d3a52e9124f796c1837f0eac7","Opened":"2:1:0:\"Ширина полосы прокрутки\":\"Ширина полосы прокрутки\""}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"прокрут","Count":6,"Wrap":4,"Width":3,"OtherOrder":"f45ab3b509bda7186efe8c493fdce1089c13fccdde94fb151c5ed123581039ea","Opened":"2:1:0:\"Компоновка и прокрутка\":\"Компоновка и прокрутка\""}
+horizontal_search_independent_test.go:106: CHECK {"Lang":"ru","Query":"колесо","Count":1,"Wrap":0,"Width":-1,"OtherOrder":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","Opened":"2:1:0:\"Переносить длинные строки\":\"Переносить длинные строки\""}
+horizontal_search_independent_test.go:57: INDEX zh-CN normalized=276f5adb168ce91d3c476d83df4534853aa52e58f01457957c7701a670f4a6f4 wrapRows=1
+horizontal_search_independent_test.go:57: INDEX zh-TW normalized=0ac18208ff6a74a94a276dbb9906a1473c0b6cc6c364d4482347555063f46106 wrapRows=1
+--- PASS: TestIndependentWordWrapResultOrder (1.99s)
+PASS
+ok  	motty/internal/workbench	2.010s
+
+[comparison: complete output]
+Unchanged normalized catalogues: 4
+new RU task queries first and unique: 3
+non-Russian observations unchanged: 45
+non-target ordered vectors unchanged: 60
+other Russian observations unchanged: 10
+shorter RU substring queries also add this row: 2
+'Переносить длинные строки': count 2 -> 2, Display wrap rank 2 -> 2 (0 = absent)
+'Ширина полосы прокрутки': count 1 -> 1, Display wrap rank 0 -> 0 (0 = absent)
+'ГОРИЗОНТАЛЬНАЯ    ПРОКРУТКА': count 0 -> 1, Display wrap rank 0 -> 1 (0 = absent)
+'  коЛесО   Shift ': count 0 -> 1, Display wrap rank 0 -> 1 (0 = absent)
+'SHIFT+КОЛЕСО': count 0 -> 1, Display wrap rank 0 -> 1 (0 = absent)
+'прокрут': count 5 -> 6, Display wrap rank 0 -> 5 (0 = absent)
+'колесо': count 0 -> 1, Display wrap rank 0 -> 1 (0 = absent)

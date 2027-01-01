@@ -1,0 +1,109 @@
+zz_review_wrap_search_test.go:155: ROW locale=ru px=14 case=title query="Переносить длинные строки" count=2 wrap=1 width=-1 chosen=0 category="Сочетания клавиш" open="Переносить длинные строки" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=ru px=14 case=title query="Переносить длинные строки" count=2 wrap=1 width=-1 chosen=1 category="Терминал" open="Переносить длинные строки" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=ru px=14 case=width-title query="Ширина полосы прокрутки" count=1 wrap=-1 width=0 chosen=0 category="Терминал" open="Ширина полосы прокрутки" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=ru px=14 case=en-alias query="horizontal scroll" count=1 wrap=0 width=-1 chosen=0 category="Терминал" open="Переносить длинные строки" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=ru px=14 case=cn-alias query="Shift+滚轮" count=1 wrap=0 width=-1 chosen=0 category="Терминал" open="Переносить длинные строки" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=ru px=14 case=tw-alias query="Shift+滾輪" count=1 wrap=0 width=-1 chosen=0 category="Терминал" open="Переносить длинные строки" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:124: ROW locale=ru px=14 case=unrelated query="zz-motty-unrelated-wheel" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=ru px=14 case=mixed-width query="Shift+колесо ширина" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=ru px=14 case=ru-scroll query="горизонтальная прокрутка" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:161: Russian task phrase did not open wrap on Enter: count=0 wrap=-1
+zz_review_wrap_search_test.go:124: ROW locale=ru px=14 case=ru-wheel query="Shift колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:161: Russian task phrase did not open wrap on Enter: count=0 wrap=-1
+zz_review_wrap_search_test.go:124: ROW locale=ru px=14 case=ru-wheel-chord query="Shift+колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:161: Russian task phrase did not open wrap on Enter: count=0 wrap=-1
+zz_review_wrap_search_test.go:155: ROW locale=ru px=14 case=width-natural query="ширина полосы прокрутки" count=1 wrap=-1 width=0 chosen=0 category="Терминал" open="Ширина полосы прокрутки" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=ru px=14 case=scroll-single query="прокрутка" count=1 wrap=-1 width=-1 chosen=0 category="Терминал" open="Компоновка и прокрутка" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:124: ROW locale=ru px=14 case=wheel-single query="колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:191: GUARD locale=ru px=14 wrap_off=false width=thin sessions=0 fake_dials=0 persisted_unchanged=true
+zz_review_wrap_search_test.go:155: ROW locale=ru px=18 case=title query="Переносить длинные строки" count=2 wrap=1 width=-1 chosen=0 category="Сочетания клавиш" open="Переносить длинные строки" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=ru px=18 case=title query="Переносить длинные строки" count=2 wrap=1 width=-1 chosen=1 category="Терминал" open="Переносить длинные строки" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=ru px=18 case=width-title query="Ширина полосы прокрутки" count=1 wrap=-1 width=0 chosen=0 category="Терминал" open="Ширина полосы прокрутки" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=ru px=18 case=en-alias query="horizontal scroll" count=1 wrap=0 width=-1 chosen=0 category="Терминал" open="Переносить длинные строки" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=ru px=18 case=cn-alias query="Shift+滚轮" count=1 wrap=0 width=-1 chosen=0 category="Терминал" open="Переносить длинные строки" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=ru px=18 case=tw-alias query="Shift+滾輪" count=1 wrap=0 width=-1 chosen=0 category="Терминал" open="Переносить длинные строки" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:124: ROW locale=ru px=18 case=unrelated query="zz-motty-unrelated-wheel" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=ru px=18 case=mixed-width query="Shift+колесо ширина" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=ru px=18 case=ru-scroll query="горизонтальная прокрутка" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:161: Russian task phrase did not open wrap on Enter: count=0 wrap=-1
+zz_review_wrap_search_test.go:124: ROW locale=ru px=18 case=ru-wheel query="Shift колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:161: Russian task phrase did not open wrap on Enter: count=0 wrap=-1
+zz_review_wrap_search_test.go:124: ROW locale=ru px=18 case=ru-wheel-chord query="Shift+колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:161: Russian task phrase did not open wrap on Enter: count=0 wrap=-1
+zz_review_wrap_search_test.go:155: ROW locale=ru px=18 case=width-natural query="ширина полосы прокрутки" count=1 wrap=-1 width=0 chosen=0 category="Терминал" open="Ширина полосы прокрутки" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=ru px=18 case=scroll-single query="прокрутка" count=1 wrap=-1 width=-1 chosen=0 category="Терминал" open="Компоновка и прокрутка" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:124: ROW locale=ru px=18 case=wheel-single query="колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:191: GUARD locale=ru px=18 wrap_off=true width=thin sessions=0 fake_dials=0 persisted_unchanged=true
+zz_review_wrap_search_test.go:155: ROW locale=en px=14 case=title query="Wrap long lines" count=2 wrap=1 width=-1 chosen=0 category="Keyboard shortcuts" open="Wrap long lines" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=en px=14 case=title query="Wrap long lines" count=2 wrap=1 width=-1 chosen=1 category="Terminal" open="Wrap long lines" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=en px=14 case=width-title query="Scrollbar width" count=1 wrap=-1 width=0 chosen=0 category="Terminal" open="Scrollbar width" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=en px=14 case=en-alias query="horizontal scroll" count=1 wrap=0 width=-1 chosen=0 category="Terminal" open="Wrap long lines" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=en px=14 case=cn-alias query="Shift+滚轮" count=1 wrap=0 width=-1 chosen=0 category="Terminal" open="Wrap long lines" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=en px=14 case=tw-alias query="Shift+滾輪" count=1 wrap=0 width=-1 chosen=0 category="Terminal" open="Wrap long lines" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:124: ROW locale=en px=14 case=unrelated query="zz-motty-unrelated-wheel" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=en px=14 case=mixed-width query="Shift+колесо ширина" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=en px=14 case=ru-scroll query="горизонтальная прокрутка" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=en px=14 case=ru-wheel query="Shift колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=en px=14 case=ru-wheel-chord query="Shift+колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:191: GUARD locale=en px=14 wrap_off=false width=thin sessions=0 fake_dials=0 persisted_unchanged=true
+zz_review_wrap_search_test.go:155: ROW locale=en px=18 case=title query="Wrap long lines" count=2 wrap=1 width=-1 chosen=0 category="Keyboard shortcuts" open="Wrap long lines" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=en px=18 case=title query="Wrap long lines" count=2 wrap=1 width=-1 chosen=1 category="Terminal" open="Wrap long lines" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=en px=18 case=width-title query="Scrollbar width" count=1 wrap=-1 width=0 chosen=0 category="Terminal" open="Scrollbar width" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=en px=18 case=en-alias query="horizontal scroll" count=1 wrap=0 width=-1 chosen=0 category="Terminal" open="Wrap long lines" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=en px=18 case=cn-alias query="Shift+滚轮" count=1 wrap=0 width=-1 chosen=0 category="Terminal" open="Wrap long lines" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=en px=18 case=tw-alias query="Shift+滾輪" count=1 wrap=0 width=-1 chosen=0 category="Terminal" open="Wrap long lines" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:124: ROW locale=en px=18 case=unrelated query="zz-motty-unrelated-wheel" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=en px=18 case=mixed-width query="Shift+колесо ширина" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=en px=18 case=ru-scroll query="горизонтальная прокрутка" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=en px=18 case=ru-wheel query="Shift колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=en px=18 case=ru-wheel-chord query="Shift+колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:191: GUARD locale=en px=18 wrap_off=true width=thin sessions=0 fake_dials=0 persisted_unchanged=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-CN px=14 case=title query="自动换行" count=2 wrap=1 width=-1 chosen=0 category="键盘快捷键" open="自动换行" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=zh-CN px=14 case=title query="自动换行" count=2 wrap=1 width=-1 chosen=1 category="终端" open="自动换行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-CN px=14 case=width-title query="滚动条宽度" count=1 wrap=-1 width=0 chosen=0 category="终端" open="滚动条宽度" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=zh-CN px=14 case=en-alias query="horizontal scroll" count=1 wrap=0 width=-1 chosen=0 category="终端" open="自动换行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-CN px=14 case=cn-alias query="Shift+滚轮" count=1 wrap=0 width=-1 chosen=0 category="终端" open="自动换行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-CN px=14 case=tw-alias query="Shift+滾輪" count=1 wrap=0 width=-1 chosen=0 category="终端" open="自动换行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:124: ROW locale=zh-CN px=14 case=unrelated query="zz-motty-unrelated-wheel" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-CN px=14 case=mixed-width query="Shift+колесо ширина" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-CN px=14 case=ru-scroll query="горизонтальная прокрутка" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-CN px=14 case=ru-wheel query="Shift колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-CN px=14 case=ru-wheel-chord query="Shift+колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:191: GUARD locale=zh-CN px=14 wrap_off=false width=thin sessions=0 fake_dials=0 persisted_unchanged=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-CN px=18 case=title query="自动换行" count=2 wrap=1 width=-1 chosen=0 category="键盘快捷键" open="自动换行" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=zh-CN px=18 case=title query="自动换行" count=2 wrap=1 width=-1 chosen=1 category="终端" open="自动换行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-CN px=18 case=width-title query="滚动条宽度" count=1 wrap=-1 width=0 chosen=0 category="终端" open="滚动条宽度" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=zh-CN px=18 case=en-alias query="horizontal scroll" count=1 wrap=0 width=-1 chosen=0 category="终端" open="自动换行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-CN px=18 case=cn-alias query="Shift+滚轮" count=1 wrap=0 width=-1 chosen=0 category="终端" open="自动换行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-CN px=18 case=tw-alias query="Shift+滾輪" count=1 wrap=0 width=-1 chosen=0 category="终端" open="自动换行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:124: ROW locale=zh-CN px=18 case=unrelated query="zz-motty-unrelated-wheel" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-CN px=18 case=mixed-width query="Shift+колесо ширина" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-CN px=18 case=ru-scroll query="горизонтальная прокрутка" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-CN px=18 case=ru-wheel query="Shift колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-CN px=18 case=ru-wheel-chord query="Shift+колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:191: GUARD locale=zh-CN px=18 wrap_off=true width=thin sessions=0 fake_dials=0 persisted_unchanged=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-TW px=14 case=title query="自動換行" count=2 wrap=1 width=-1 chosen=0 category="鍵盤快速鍵" open="自動換行" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=zh-TW px=14 case=title query="自動換行" count=2 wrap=1 width=-1 chosen=1 category="終端機" open="自動換行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-TW px=14 case=width-title query="捲軸寬度" count=1 wrap=-1 width=0 chosen=0 category="終端機" open="捲軸寬度" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=zh-TW px=14 case=en-alias query="horizontal scroll" count=1 wrap=0 width=-1 chosen=0 category="終端機" open="自動換行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-TW px=14 case=cn-alias query="Shift+滚轮" count=1 wrap=0 width=-1 chosen=0 category="終端機" open="自動換行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-TW px=14 case=tw-alias query="Shift+滾輪" count=1 wrap=0 width=-1 chosen=0 category="終端機" open="自動換行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:124: ROW locale=zh-TW px=14 case=unrelated query="zz-motty-unrelated-wheel" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-TW px=14 case=mixed-width query="Shift+колесо ширина" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-TW px=14 case=ru-scroll query="горизонтальная прокрутка" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-TW px=14 case=ru-wheel query="Shift колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-TW px=14 case=ru-wheel-chord query="Shift+колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:191: GUARD locale=zh-TW px=14 wrap_off=false width=thin sessions=0 fake_dials=0 persisted_unchanged=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-TW px=18 case=title query="自動換行" count=2 wrap=1 width=-1 chosen=0 category="鍵盤快速鍵" open="自動換行" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=zh-TW px=18 case=title query="自動換行" count=2 wrap=1 width=-1 chosen=1 category="終端機" open="自動換行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-TW px=18 case=width-title query="捲軸寬度" count=1 wrap=-1 width=0 chosen=0 category="終端機" open="捲軸寬度" visible=true label_painted=true wrap_switch=false
+zz_review_wrap_search_test.go:155: ROW locale=zh-TW px=18 case=en-alias query="horizontal scroll" count=1 wrap=0 width=-1 chosen=0 category="終端機" open="自動換行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-TW px=18 case=cn-alias query="Shift+滚轮" count=1 wrap=0 width=-1 chosen=0 category="終端機" open="自動換行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:155: ROW locale=zh-TW px=18 case=tw-alias query="Shift+滾輪" count=1 wrap=0 width=-1 chosen=0 category="終端機" open="自動換行" visible=true label_painted=true wrap_switch=true
+zz_review_wrap_search_test.go:124: ROW locale=zh-TW px=18 case=unrelated query="zz-motty-unrelated-wheel" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-TW px=18 case=mixed-width query="Shift+колесо ширина" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-TW px=18 case=ru-scroll query="горизонтальная прокрутка" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-TW px=18 case=ru-wheel query="Shift колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:124: ROW locale=zh-TW px=18 case=ru-wheel-chord query="Shift+колесо" count=0 wrap=-1 width=-1 open=none
+zz_review_wrap_search_test.go:191: GUARD locale=zh-TW px=18 wrap_off=true width=thin sessions=0 fake_dials=0 persisted_unchanged=true
+FAIL	motty/internal/workbench	2.447s
