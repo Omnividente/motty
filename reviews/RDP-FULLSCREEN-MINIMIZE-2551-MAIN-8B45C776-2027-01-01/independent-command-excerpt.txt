@@ -1,0 +1,2 @@
+--- PASS: TestSupportsFullscreenMinimize (0.00s)
+--- PASS: TestMainWindowKeepsItsMinimumAndIgnoresAMinimizedFrame (0.06s)

@@ -1,0 +1,6 @@
+--- PASS: TestDesktopFullscreenMinimizeLayout (0.06s)
+--- PASS: TestDesktopFullscreenMinimizeAndRestore (0.04s)
+--- PASS: TestDesktopFullscreenMinimizeClosesDockMenu (0.03s)
+--- PASS: TestDesktopFullscreenMinimizeFocusKeepsBarShown (0.03s)
+--- PASS: TestDesktopFullscreenMinimizeFailure (0.02s)
+--- PASS: TestRDPFullscreenDisplaySurvivesSaveAndTargetsOneMonitor (0.03s)

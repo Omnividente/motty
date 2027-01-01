@@ -1,0 +1,5 @@
+Motty 8b45c77618221322ac526837b56c6138925d946d
+Git tree 75083b58471d02b34aba3b93e4285c1740a99b46, 4475 original blobs and modes verified locally.
+Viva 6a61d4d49743e54c1fdb3661f8f0f4f40a85cdf7 (tests.yml VIVA_REF)
+Git tree ca038237794c8a3c8fa35a40cbed996cdd558f70, 4231 original blobs and modes verified locally.
+Linux amd64, Go 1.26.12, synthetic GUI driver and in-memory RDP test transport.

@@ -1,0 +1,8 @@
+    qa_independent_delay_test.go:156: REQUEST mode=capturing callback=1 minimized=false remote-key-events=2
+    qa_independent_delay_test.go:182: RESTORE mode=capturing original-session=true target=qa-left frame=-1536,+120 1536x864 fresh-shift-events=2 dials=1
+    qa_independent_delay_test.go:188: EXIT mode=capturing original-window=+64,+32 1400x900
+    qa_independent_delay_test.go:156: REQUEST mode=released callback=1 minimized=false remote-key-events=0
+    qa_independent_delay_test.go:182: RESTORE mode=released original-session=true target=qa-left frame=-1536,+120 1536x864 fresh-shift-events=0 dials=1
+    qa_independent_delay_test.go:188: EXIT mode=released original-window=+64,+32 1400x900
+    qa_independent_delay_test.go:111: UNSUPPORTED action absent; selected frame and session unchanged
+    qa_independent_delay_test.go:153: REFUSED request=1; not minimized; Ctrl down/up; original session and secondary frame; Russian error title

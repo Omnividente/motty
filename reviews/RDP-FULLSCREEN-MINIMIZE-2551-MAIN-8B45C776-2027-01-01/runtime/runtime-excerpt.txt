@@ -1,0 +1,12 @@
+    qa_monitor_minimize_test.go:80: stage=entered session=1 sameTransport=true display=side frame=(-1600,0 1600x900) fullscreen=true minimized=false extraDials=0
+    qa_monitor_minimize_test.go:117: action label="Свернуть" accessibility=true markerRevealed=true capturing=true
+    qa_monitor_minimize_test.go:119: stage=minimized session=1 sameTransport=true display=side frame=(-1600,0 1600x900) fullscreen=true minimized=true extraDials=0
+    qa_monitor_minimize_test.go:128: stage=restored session=1 sameTransport=true display=side frame=(-1600,0 1600x900) fullscreen=true minimized=false extraDials=0
+    qa_monitor_minimize_test.go:139: restored focusPicture=true capture=true remoteKeyEvents=2 held=0 markerUnchanged=true
+    qa_monitor_minimize_test.go:141: stage=exit session=1 sameTransport=true display=side frame=(0,0 1400x900) fullscreen=false minimized=false extraDials=0
+    qa_monitor_minimize_test.go:80: stage=entered session=1 sameTransport=true display=side frame=(-1600,0 1600x900) fullscreen=true minimized=false extraDials=0
+    qa_monitor_minimize_test.go:117: action label="Свернуть" accessibility=true markerRevealed=true capturing=false
+    qa_monitor_minimize_test.go:119: stage=minimized session=1 sameTransport=true display=side frame=(-1600,0 1600x900) fullscreen=true minimized=true extraDials=0
+    qa_monitor_minimize_test.go:128: stage=restored session=1 sameTransport=true display=side frame=(-1600,0 1600x900) fullscreen=true minimized=false extraDials=0
+    qa_monitor_minimize_test.go:139: restored focusPicture=false capture=false remoteKeyEvents=0 held=0 markerUnchanged=true
+    qa_monitor_minimize_test.go:141: stage=exit session=1 sameTransport=true display=side frame=(0,0 1400x900) fullscreen=false minimized=false extraDials=0
