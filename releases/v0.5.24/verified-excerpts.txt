@@ -1,0 +1,19 @@
+go-modules.txt (selected lines, original order)
+bins/motty: go1.26.12
+	build	vcs.revision=eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9
+	build	vcs.modified=false
+bins/motty.exe: go1.26.12
+	build	vcs.revision=eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9
+	build	vcs.modified=false
+
+package-verifier.txt (selected lines, original order)
+Manifest and GitHub asset metadata: 21/21
+Recommends: libxcb-cursor0, libvulkan1
+RPM 1049: libxcb.so.1()(64bit), libcairo.so.2()(64bit), libgtk-3.so.0()(64bit), libfontconfig.so.1()(64bit), libpango-1.0.so.0()(64bit), libpangocairo-1.0.so.0()(64bit), libgobject-2.0.so.0()(64bit)
+RPM 5046: libxcb-cursor.so.0()(64bit), libvulkan.so.1()(64bit)
+
+i18n-tests.txt (selected lines, original order)
+--- PASS: TestEveryLanguageFillsEveryMessage (0.01s)
+--- PASS: TestRussianCatalog (0.01s)
+--- PASS: TestDesktopCatalogIsCompleteInBothLanguages (0.00s)
+ok  	motty/internal/i18n	0.027s

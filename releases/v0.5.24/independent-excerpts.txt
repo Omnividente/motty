@@ -1,0 +1,10 @@
+actual-replay.log (selected lines, original order)
+Manifest and GitHub asset metadata: 21/21
+linux: go1.26.12, amd64, motty v0.5.24, revision eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9, modified=false
+windows: go1.26.12, amd64, motty v0.5.24, revision eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9, modified=false
+Recommends: libxcb-cursor0, libvulkan1
+
+catalog-replay.log (selected lines, original order)
+--- PASS: TestEveryLanguageFillsEveryMessage (0.01s)
+--- PASS: TestRussianCatalog (0.01s)
+ok  	motty/internal/i18n	0.024s

@@ -1,0 +1,10 @@
+handoff_packet	path	patch_preimage_prefix	patch_postimage_prefix	v0.5.24_blob	forward_check	reverse_check
+ADB-LOGCAT-CLEAR-LOCALE-2026-12-31	internal/workbench/adb_logcat_ui.go	04bc8ea	a4a7b58	04bc8eae4512754598ec354979b9e77e3c271a2a	0	1
+CONTAINER-REMOVE-LOCALE-2026-12-31	internal/workbench/remote_tools_batch.go	767f3fc	541c210	767f3fc533d75df7a00d95cab02183fd10791f64	0	1
+CONTAINER-REMOVE-LOCALE-2026-12-31	internal/workbench/remote_tools_window_page.go	bb17b43	76f7962	bb17b43839efc94ceba9fcee0543a3e01f2cf0ba	0	1
+HOST-EXCEL-CONSENT-LOCALE-2026-12-31	internal/workbench/host_catalog_excel.go	05f300e	ab32c50	05f300e6568d89712621ba4ce50efcf905fa2fb5	0	1
+INACTIVE-SYNC-REMOVE-LOCALE-2026-12-31	internal/workbench/sync_targets.go	7abe990	c159640	4f204823ed9c71a6db2db9f4dcf821b57daa5404	1	1
+RELAY-APPROVAL-WARNING-2026-12-31	internal/workbench/proxy_paint.go	7c48123	86ff50a	7c481235c5d53ea6df4cb41f7bd3e13902d1f6fc	0	1
+SYNC-KEEP-SEARCH-MAIN-1FA71F-2027-01-01	internal/workbench/settings_search.go	e512f4d	952542d	def6723682d45e66dc02b041cc83cfaeb14bc183	0	1
+TAB-SIBLING-SELECTION-COLD-MAIN-043EEBB9-2027-01-01	internal/workbench/completion.go	a641e8033a1087608c344150599a50b36044b5d4	2095241696faee77af0876088fcae03e0b39b22a	a641e8033a1087608c344150599a50b36044b5d4	0	1
+TAB-SIBLING-SELECTION-COLD-MAIN-043EEBB9-2027-01-01	internal/workbench/completion_path.go	83bf03f0bff585ad77f60a3f082d7ac39733f9e5	c8f137c8314a587482ffea2da61bd3af91b9f2a5	83bf03f0bff585ad77f60a3f082d7ac39733f9e5	0	1

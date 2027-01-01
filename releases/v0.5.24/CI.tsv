@@ -1,0 +1,16 @@
+workflow	run_id	attempt	event	head_sha	job	job_id	conclusion	completed_at_utc
+Packages	53139106650	1	workflow_dispatch	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Publish Homebrew and Scoop	164552566805	success	2027-01-01T12:34:32Z
+Release	53137543429	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Release draft ready	164547718947	success	2027-01-01T12:20:13Z
+Release	53137543429	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Pin viva	164547719260	success	2027-01-01T12:20:06Z
+Release	53137543429	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Linux	164547785861	success	2027-01-01T12:24:31Z
+Release	53137543429	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	macOS	164547785890	success	2027-01-01T12:28:39Z
+Release	53137543429	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Windows / Windows	164547786018	success	2027-01-01T12:27:33Z
+Release	53137543429	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Checksums	164550643447	success	2027-01-01T12:29:13Z
+Release	53137543429	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Publish	164550833520	success	2027-01-01T12:34:20Z
+Release	53137543429	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Copy the release to CNB	164552603734	success	2027-01-01T12:35:13Z
+Release	53137543429	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Web image / Web image (linux/arm64)	164552603738	success	2027-01-01T12:38:21Z
+Release	53137543429	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Web image / Web image (linux/amd64)	164552603758	success	2027-01-01T12:38:54Z
+Release	53137543429	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Web image / Web image manifest	164554206412	success	2027-01-01T12:39:17Z
+Go tests	53137536775	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Go tests (Linux)	164547700067	success	2027-01-01T12:25:21Z
+Go tests	53137536775	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Go tests (Windows)	164547700304	success	2027-01-01T12:25:07Z
+Go tests	53137536775	1	push	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9	Format and vet	164547700367	success	2027-01-01T12:21:22Z

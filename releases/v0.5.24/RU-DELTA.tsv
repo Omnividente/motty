@@ -1,0 +1,43 @@
+key	RU_delta	english	russian	format_verbs_en	format_verbs_ru
+SyncErrAccountChanged	added	The sync account changed in another session. Reload before syncing.	Учётная запись синхронизации изменена в другой сессии. Перезагрузите окно перед синхронизацией.	-	-
+SyncKeep	added	Old backups kept	Количество хранимых старых копий	-	-
+SyncKeepDescription	added	Copies beyond this count are deleted after the next upload.	Копии сверх этого количества удаляются после следующей загрузки.	-	-
+SyncScopeOutboundProxy	added	Outbound proxy	Прокси для исходящих подключений	-	-
+SyncScopeOutboundProxyDescription	added	Global outbound proxy and its saved password. Per-host proxies stay with Hosts.	Глобальный прокси для исходящих подключений и его сохранённый пароль. Прокси отдельных хостов синхронизируются с хостами.	-	-
+FieldVNCUser	changed	VNC system user	Системный пользователь VNC	-	-
+VNCUserHint	changed	Optional; unused by traditional VNC authentication	Необязательно. При стандартной аутентификации VNC не используется	-	-
+VNCSystemUser	changed	System user (may be empty)	Системный пользователь (можно оставить пустым)	-	-
+VNCSystemPassword	added	System account password	Пароль системной учётной записи	-	-
+VNCPassword	added	Traditional VNC password	Стандартный пароль VNC	-	-
+VNCLoginDescriptionFmt	added	VNC service at %s	Служба VNC по адресу %s	%s	%s
+VNCNegotiationHint	added	Security is negotiated automatically, preferring full-session encryption. Use the traditional VNC password or the system account password for the server's authentication mode.	Режим защиты выбирается автоматически. Предпочтение отдаётся шифрованию всего сеанса. В зависимости от способа аутентификации на сервере укажите стандартный пароль VNC или пароль системной учётной записи.	-	-
+VNCTunnelCredentialsHint	added	The SSH user signs in to the tunnel. VNC credentials are requested separately when needed.	Пользователь SSH используется для входа в туннель. При необходимости данные для входа в VNC запрашиваются отдельно.	-	-
+VNCUnsupportedSecurityFmt	added	The server offers unsupported VNC security modes: %s.	Сервер предлагает неподдерживаемые режимы защиты VNC: %s.	%s	%s
+VNCUnsupportedVeNCryptFmt	added	The server offers unsupported VeNCrypt modes: %s. Configure an X.509 mode on the server.	Сервер предлагает неподдерживаемые режимы VeNCrypt: %s. Настройте на сервере режим X.509.	%s	%s
+VNCAuthOnlyPermissionFmt	added	The server offers authentication-only encryption: %s. Allow an encrypted login with an unencrypted desktop in the VNC host settings to connect.	Сервер предлагает шифрование только при входе: %s. Чтобы подключиться, в настройках узла VNC разрешите зашифрованный вход без шифрования рабочего стола.	%s	%s
+SecurityDetails	added	VNC security details	Защита VNC	-	-
+SecurityMode	added	Security mode	Режим защиты	-	-
+SecurityAuthentication	added	Authentication	Аутентификация	-	-
+SecurityCipher	added	Cipher	Алгоритм шифрования	-	-
+SecurityTLSVersion	added	TLS version	Версия TLS	-	-
+SecurityOffered	added	Server security types	Режимы защиты сервера	-	-
+SecuritySubtypes	added	Received VeNCrypt modes	Полученные режимы VeNCrypt	-	-
+SecurityEndpoint	added	VNC endpoint	Адрес VNC	-	-
+SecurityIdentity	added	Server fingerprint	Отпечаток сервера	-	-
+SecurityProtection	added	VNC protection	Защита соединения VNC	-	-
+SecurityAuthNone	added	No credentials	Без учётных данных	-	-
+SecurityAuthOnly	added	Encrypted login; unencrypted desktop	Вход зашифрован, рабочий стол не зашифрован	-	-
+SecurityCredentialsOnly	added	Only login credentials encrypted, desktop unencrypted	Зашифрованы только учётные данные, рабочий стол не зашифрован	-	-
+SecurityNotReported	added	Not reported	Нет данных	-	-
+SecurityCopy	added	Copy details	Копировать сведения	-	-
+SecurityCopied	added	VNC security details copied.	Сведения о защите VNC скопированы.	-	-
+AllowVNCAuthOnly	added	Allow encrypted login with an unencrypted desktop	Разрешить зашифрованный вход без шифрования рабочего стола	-	-
+VNCCertNewFmt	added	VNC server %s presented a new TLS certificate. Verify its fingerprint before trusting it.	Сервер VNC %s предъявил новый сертификат TLS. Проверьте отпечаток сертификата, прежде чем доверять ему.	%s	%s
+VNCCertChangedFmt	added	WARNING: the server identity of %s does not match the saved record (previously %s). The connection was stopped.	ВНИМАНИЕ: данные сервера %s не совпадают с сохранёнными (ранее: %s). Подключение прервано.	%s,%s	%s,%s
+VNCKeyChangedFmt	changed	WARNING: the server identity of %s does not match the saved record (previously %s). The connection was stopped.	ВНИМАНИЕ: данные сервера %s не совпадают с сохранёнными (ранее: %s). Подключение прервано.	%s,%s	%s,%s
+StripCaptured	changed	Press %s to release the keyboard from the desktop	Клавиатура на сервере · %s — вернуть в Motty	%s	%s
+StripReleased	changed	Press %s to send keyboard input to the desktop	Клавиатура в Motty · %s — передать серверу	%s	%s
+X11ForceClosePrompt	added	This window has not closed yet.	Окно ещё не закрылось.	-	-
+X11ForceCloseAction	added	Force close	Закрыть принудительно	-	-
+X11ForceCloseWait	added	Keep waiting	Ждать	-	-
+VaultConflict	added	The saved passwords changed in another session. Reload before saving.	Сохранённые пароли были изменены в другом сеансе. Перезагрузите приложение перед сохранением.	-	-
