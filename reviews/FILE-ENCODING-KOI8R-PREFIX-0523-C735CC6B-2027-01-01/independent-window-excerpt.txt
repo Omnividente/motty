@@ -1,0 +1,3 @@
+    independent_window_test.go:49: WINDOW case=tail-only inputBytes=43375 sampleBytes=2415 usedHead=false sampleHigh=2001 first8192High=2001 highest=KOI8-R:46 next=ISO-8859-7:14
+    independent_window_test.go:49: WINDOW case=last-inside inputBytes=43375 sampleBytes=32768 usedHead=true sampleHigh=1 first8192High=0 highest=ISO-8859-1:98 next=Big5:10
+    independent_window_test.go:49: WINDOW case=first-outside inputBytes=43375 sampleBytes=2506 usedHead=false sampleHigh=2002 first8192High=2002 highest=KOI8-R:45 next=ISO-8859-7:14

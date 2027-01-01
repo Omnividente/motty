@@ -1,0 +1,4 @@
+    qa_prefix_editor_test.go:54: case=koi-long initial=chooser ready=false editable=false footer="Не удалось надёжно определить кодировку. Для просмотра и редактирования выберите исходную кодировку файла."
+    qa_prefix_editor_test.go:96: case=koi-long manual=KOI8-R source=KOI8-R exactUnicode=true clean=true tempSaveAsBytes=41340 identical=true chooserCalls=1
+    qa_prefix_editor_test.go:67: case=koi-before-boundary initial=ISO-8859-1 exactUnicode=false dirty=false menu="Открыть в другой кодировке"
+    qa_prefix_editor_test.go:96: case=koi-before-boundary manual=KOI8-R source=KOI8-R exactUnicode=true clean=true tempSaveAsBytes=41341 identical=true chooserCalls=1

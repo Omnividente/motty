@@ -1,0 +1,13 @@
+    independent_prefix_test.go:70: ROW case=short-auto first=0 state=chooser encoding=none unicode=NA bytes=NA breaks=NA
+    independent_prefix_test.go:70: ROW case=long-neutral-auto first=40960 state=chooser encoding=none unicode=NA bytes=NA breaks=NA
+    independent_prefix_test.go:70: ROW case=long-natural-auto first=40960 state=chooser encoding=none unicode=NA bytes=NA breaks=NA
+    independent_prefix_test.go:87: ROW case=long-natural-host first=40960 state=decoded encoding=KOI8-R unicode=true bytes=true breaks=true
+    independent_prefix_test.go:87: ROW case=long-natural-explicit-latin first=40960 state=decoded encoding=ISO-8859-1 unicode=false bytes=true breaks=true
+    independent_prefix_test.go:87: ROW case=ascii-auto first=-1 state=decoded encoding=UTF-8 unicode=true bytes=true breaks=true
+    independent_prefix_test.go:87: ROW case=utf8-host first=40960 state=decoded encoding=UTF-8 unicode=true bytes=true breaks=true
+    independent_prefix_test.go:70: ROW case=neutral-first-32767 first=32767 state=chooser encoding=none unicode=NA bytes=NA breaks=NA
+    independent_prefix_test.go:70: ROW case=neutral-first-32768 first=32768 state=chooser encoding=none unicode=NA bytes=NA breaks=NA
+    independent_prefix_test.go:70: ROW case=neutral-first-32769 first=32769 state=chooser encoding=none unicode=NA bytes=NA breaks=NA
+    independent_prefix_test.go:87: ROW case=natural-first-32767 first=32767 state=decoded encoding=ISO-8859-1 unicode=false bytes=true breaks=true
+    independent_prefix_test.go:70: ROW case=natural-first-32768 first=32768 state=chooser encoding=none unicode=NA bytes=NA breaks=NA
+    independent_prefix_test.go:70: ROW case=natural-first-32769 first=32769 state=chooser encoding=none unicode=NA bytes=NA breaks=NA

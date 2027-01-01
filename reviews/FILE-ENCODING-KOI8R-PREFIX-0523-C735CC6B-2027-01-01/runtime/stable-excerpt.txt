@@ -1,0 +1,11 @@
+    qa_prefix_test.go:61: case=ascii preferred="" bytes=40960 high=-1 result=decoded selected=UTF-8 unicode=true expectedEncoding=true noOpBytes=true breaks=true(crlf=0,lf=1171)
+    qa_prefix_test.go:61: case=utf8-long preferred="" bytes=41653 high=40960 result=decoded selected=UTF-8 unicode=true expectedEncoding=true noOpBytes=true breaks=true(crlf=2,lf=1173)
+    qa_prefix_test.go:40: case=koi-short preferred="" bytes=6 high=0 result=chooser selected=- unicode=NA expectedEncoding=NA noOpBytes=NA breaks=NA
+    qa_prefix_test.go:40: case=koi-paragraph preferred="" bytes=380 high=0 result=chooser selected=- unicode=NA expectedEncoding=NA noOpBytes=NA breaks=NA
+    qa_prefix_test.go:61: case=koi-long preferred="" bytes=41340 high=40960 result=decoded selected=ISO-8859-1 unicode=false expectedEncoding=false noOpBytes=true breaks=true(crlf=2,lf=1173)
+    qa_prefix_test.go:61: case=koi-before-boundary preferred="" bytes=41341 high=32767 result=decoded selected=ISO-8859-1 unicode=false expectedEncoding=false noOpBytes=true breaks=true(crlf=2,lf=1173)
+    qa_prefix_test.go:61: case=koi-at-boundary preferred="" bytes=41341 high=32768 result=decoded selected=ISO-8859-1 unicode=false expectedEncoding=false noOpBytes=true breaks=true(crlf=2,lf=1173)
+    qa_prefix_test.go:61: case=koi-long-host-koi preferred="KOI8-R" bytes=41340 high=40960 result=decoded selected=KOI8-R unicode=true expectedEncoding=true noOpBytes=true breaks=true(crlf=2,lf=1173)
+    qa_prefix_test.go:61: case=koi-before-host-koi preferred="KOI8-R" bytes=41341 high=32767 result=decoded selected=KOI8-R unicode=true expectedEncoding=true noOpBytes=true breaks=true(crlf=2,lf=1173)
+    qa_prefix_test.go:61: case=koi-long-host-utf8 preferred="UTF-8" bytes=41340 high=40960 result=decoded selected=ISO-8859-1 unicode=false expectedEncoding=false noOpBytes=true breaks=true(crlf=2,lf=1173)
+    qa_prefix_test.go:61: case=koi-long-host-latin1 preferred="ISO-8859-1" bytes=41340 high=40960 result=decoded selected=ISO-8859-1 unicode=false expectedEncoding=false noOpBytes=true breaks=true(crlf=2,lf=1173)

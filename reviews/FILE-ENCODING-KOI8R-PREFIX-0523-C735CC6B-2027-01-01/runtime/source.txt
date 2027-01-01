@@ -1,0 +1,10 @@
+stable-filecontent+module b49e1b1db90bb573614ca6dccaee7870c675b7a5 git-blob-and-mode 8/8
+main c735cc6b835e44935d26e2a08cdffa44d39889ac git-blob-and-mode 4475/4475
+main-ci-viva 6a61d4d49743e54c1fdb3661f8f0f4f40a85cdf7 git-blob-and-mode 4231/4231
+stable go 1.26.12
+stable github.com/saintfish/chardet v0.0.0-20230101081208-5e3ef4b5456d
+stable golang.org/x/text v0.45.0
+main go 1.26.12
+main github.com/saintfish/chardet v0.0.0-20230101081208-5e3ef4b5456d
+main golang.org/x/text v0.45.0
+go version go1.26.12 linux/amd64
