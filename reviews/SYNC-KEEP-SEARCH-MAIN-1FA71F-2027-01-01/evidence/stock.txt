@@ -1,0 +1,5 @@
+=== RUN   TestSyncKeepRowShowsOnlyForServicesThatKeepVersions
+--- PASS: TestSyncKeepRowShowsOnlyForServicesThatKeepVersions (0.07s)
+=== RUN   TestSyncKeepCountStaysWithinBounds
+--- PASS: TestSyncKeepCountStaysWithinBounds (0.01s)
+ok  	motty/internal/workbench	0.137s

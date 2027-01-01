@@ -1,0 +1,18 @@
+observed 2027-01-01T04:14:40Z
+1fa71f843ed5d01ea5ca86db0c53c42812fd6ddf
+3a7fe80a197127fbc467f5ed6d461655493014ec
+Closes #4742
+2c663a1498620cb34576bd0314051a7ed33546da
+b49e1b1db90bb573614ca6dccaee7870c675b7a5
+0	6
+39:	versionKeep = 10
+165:				_ = pruner.PruneVersions(pruneCtx, versionKeep)
+40:	versionKeep    = 10
+182:				_ = pruner.PruneVersions(pruneCtx, keep)
+36:  VIVA_REF: a36caca69d63d45e313c151d7f67bde621eabfbf
+a36caca69d63d45e313c151d7f67bde621eabfbf
+go version go1.26.12 linux/amd64
+1fa71f843ed5d01ea5ca86db0c53c42812fd6ddf	refs/heads/main
+v0.5.23 2026-12-31T16:59:49Z
+Built against vivaui/viva `17f0f53ab392ad91c7a7043bb2585eea51f290d0`.
+4742 closed [Feature] 建议将 WebDAV/S3 备份保留数量改为可配置设置项，默认仍为 10 2027-01-01T03:00:03Z

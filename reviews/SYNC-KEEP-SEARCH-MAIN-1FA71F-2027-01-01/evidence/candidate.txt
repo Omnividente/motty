@@ -1,0 +1,35 @@
+--- PASS: TestSyncKeepRowShowsOnlyForServicesThatKeepVersions (0.10s)
+--- PASS: TestSettingsSearchKeepsTheChosenResultWhenTheRowsChange (0.15s)
+    sync_keep_audit_test.go:139: display en 820x580 font=18 title="Old backups kept" warning="Copies beyond this count are deleted after the next upload." warningLines=3 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:168: display ru 820x580 font=18 title="Количество хранимых старых копий" warning="Копии сверх этого количества удаляются после следующей загрузки." warningLines=4 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:139: display ru 820x580 font=18 title="Количество хранимых старых копий" warning="Копии сверх этого количества удаляются после следующей загрузки." warningLines=4 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:168: display en 820x580 font=18 title="Old backups kept" warning="Copies beyond this count are deleted after the next upload." warningLines=3 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:139: display en 820x580 font=18 title="Old backups kept" warning="Copies beyond this count are deleted after the next upload." warningLines=3 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:168: display ru 820x580 font=18 title="Количество хранимых старых копий" warning="Копии сверх этого количества удаляются после следующей загрузки." warningLines=4 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:139: display ru 820x580 font=18 title="Количество хранимых старых копий" warning="Копии сверх этого количества удаляются после следующей загрузки." warningLines=4 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:168: display en 820x580 font=18 title="Old backups kept" warning="Copies beyond this count are deleted after the next upload." warningLines=3 controls=3 nonoverlap=true
+--- PASS: TestKeepAuditSecondWindow (1.01s)
+    sync_keep_audit_test.go:231: fresh en none painted=false search=false
+    sync_keep_audit_test.go:231: fresh en incomplete-S3 painted=false search=false
+    sync_keep_audit_test.go:231: fresh en WebDAV painted=true search=true
+    sync_keep_audit_test.go:231: fresh en S3 painted=true search=true
+    sync_keep_audit_test.go:231: fresh en GitHub-Gist painted=false search=false
+    sync_keep_audit_test.go:231: fresh en Gitee painted=false search=false
+    sync_keep_audit_test.go:231: fresh en Gitea painted=false search=false
+    sync_keep_audit_test.go:231: fresh en GitLab painted=false search=false
+    sync_keep_audit_test.go:231: fresh en CNB painted=false search=false
+    sync_keep_audit_test.go:231: fresh ru none painted=false search=false
+    sync_keep_audit_test.go:231: fresh ru incomplete-S3 painted=false search=false
+    sync_keep_audit_test.go:231: fresh ru WebDAV painted=true search=true
+    sync_keep_audit_test.go:231: fresh ru S3 painted=true search=true
+    sync_keep_audit_test.go:231: fresh ru GitHub-Gist painted=false search=false
+    sync_keep_audit_test.go:231: fresh ru Gitee painted=false search=false
+    sync_keep_audit_test.go:231: fresh ru Gitea painted=false search=false
+    sync_keep_audit_test.go:231: fresh ru GitLab painted=false search=false
+    sync_keep_audit_test.go:231: fresh ru CNB painted=false search=false
+--- PASS: TestKeepAuditFreshVisibility (0.35s)
+    sync_keep_audit_test.go:307: unchanged query en: after WebDAV→off menu=false actual-row=false fresh-query=false; after local off→WebDAV menu=true fresh-query=true
+    sync_keep_audit_test.go:307: unchanged query ru: after WebDAV→off menu=false actual-row=false fresh-query=false; after local off→WebDAV menu=true fresh-query=true
+--- PASS: TestKeepAuditLiveQuery (0.83s)
+--- PASS: TestSyncKeepCountStaysWithinBounds (0.02s)
+ok  	motty/internal/workbench	2.531s

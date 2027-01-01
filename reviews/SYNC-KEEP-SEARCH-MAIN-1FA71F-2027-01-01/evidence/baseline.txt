@@ -1,0 +1,24 @@
+    sync_keep_audit_test.go:139: display en 1400x900 font=14 title="Old backups kept" warning="Copies beyond this count are deleted after the next upload." warningLines=1 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:168: display ru 1400x900 font=14 title="Количество хранимых старых копий" warning="Копии сверх этого количества удаляются после следующей загрузки." warningLines=1 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:185: second-window en→ru exact-title Enter; stored=11 draft=73 selection=1:2 preserved; Escape=11 target/revision/ETag/time unchanged; no sync timer or fake dial
+    sync_keep_audit_test.go:139: display ru 1400x900 font=14 title="Количество хранимых старых копий" warning="Копии сверх этого количества удаляются после следующей загрузки." warningLines=1 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:168: display en 1400x900 font=14 title="Old backups kept" warning="Copies beyond this count are deleted after the next upload." warningLines=1 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:185: second-window ru→en exact-title Enter; stored=11 draft=73 selection=1:2 preserved; Escape=11 target/revision/ETag/time unchanged; no sync timer or fake dial
+    sync_keep_audit_test.go:185: second-window en→ru exact-title Enter; stored=11 draft=73 selection=1:2 preserved; Escape=11 target/revision/ETag/time unchanged; no sync timer or fake dial
+    sync_keep_audit_test.go:185: second-window ru→en exact-title Enter; stored=11 draft=73 selection=1:2 preserved; Escape=11 target/revision/ETag/time unchanged; no sync timer or fake dial
+    sync_keep_audit_test.go:139: display en 1400x900 font=14 title="Old backups kept" warning="Copies beyond this count are deleted after the next upload." warningLines=1 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:168: display ru 1400x900 font=14 title="Количество хранимых старых копий" warning="Копии сверх этого количества удаляются после следующей загрузки." warningLines=1 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:185: second-window en→ru exact-title Enter; stored=11 draft=73 selection=1:2 preserved; Escape=11 target/revision/ETag/time unchanged; no sync timer or fake dial
+    sync_keep_audit_test.go:139: display ru 1400x900 font=14 title="Количество хранимых старых копий" warning="Копии сверх этого количества удаляются после следующей загрузки." warningLines=1 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:168: display en 1400x900 font=14 title="Old backups kept" warning="Copies beyond this count are deleted after the next upload." warningLines=1 controls=3 nonoverlap=true
+    sync_keep_audit_test.go:185: second-window ru→en exact-title Enter; stored=11 draft=73 selection=1:2 preserved; Escape=11 target/revision/ETag/time unchanged; no sync timer or fake dial
+    sync_keep_audit_test.go:185: second-window en→ru exact-title Enter; stored=11 draft=73 selection=1:2 preserved; Escape=11 target/revision/ETag/time unchanged; no sync timer or fake dial
+    sync_keep_audit_test.go:185: second-window ru→en exact-title Enter; stored=11 draft=73 selection=1:2 preserved; Escape=11 target/revision/ETag/time unchanged; no sync timer or fake dial
+--- PASS: TestKeepAuditSecondWindow (1.00s)
+--- PASS: TestKeepAuditFreshVisibility (0.61s)
+    sync_keep_audit_test.go:307: unchanged query en: after WebDAV→off menu=true actual-row=false fresh-query=false; after local off→WebDAV menu=false fresh-query=true
+    sync_keep_audit_test.go:309: persistent search and visible state disagree or side effect
+    sync_keep_audit_test.go:307: unchanged query ru: after WebDAV→off menu=true actual-row=false fresh-query=false; after local off→WebDAV menu=false fresh-query=true
+    sync_keep_audit_test.go:309: persistent search and visible state disagree or side effect
+--- FAIL: TestKeepAuditLiveQuery (0.36s)
+FAIL	motty/internal/workbench	2.017s

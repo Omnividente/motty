@@ -1,0 +1,21 @@
+diff --git a/internal/workbench/settings_search.go b/internal/workbench/settings_search.go
+index e512f4d..952542d 100644
+--- a/internal/workbench/settings_search.go
++++ b/internal/workbench/settings_search.go
+@@ -221,6 +221,8 @@ type settingsIndexShape struct {
+ 	x11Devices string
+ 	// mcpVia is the way in the MCP page shows, whose rows differ.
+ 	mcpVia mcpVia
++	// syncKeepRow is visible only with a configured version-copy service.
++	syncKeepRow bool
+ 	// The shortcuts are found by their keys too: a key the user rebinds is
+ 	// found under its new keys.
+ 	shortcutKeys [shortcutActionCount]string
+@@ -261,6 +263,7 @@ func (state *State) settingsIndexShape() settingsIndexShape {
+ 		x11Remote:    state.x11RemoteMode,
+ 		x11Devices:   strings.Join(state.x11AllowedHosts, ", "),
+ 		mcpVia:       state.ai.cfg.mcpVia,
++		syncKeepRow:  state.sync.configured() && state.sync.keepsVersions(),
+ 	}
+ 	if shape.routeLoaded {
+ 		p := state.routeSettingsPolicy()

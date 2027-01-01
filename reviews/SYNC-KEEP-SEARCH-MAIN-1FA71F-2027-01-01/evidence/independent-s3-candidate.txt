@@ -1,0 +1,17 @@
+=== RUN   TestRetentionSearchIndependentS3/ru
+    retain_public_independent_test.go:87: stage=S3 expected=true menu=true row=true
+    retain_public_independent_test.go:97: stage=clicked-stop expected=false menu=false row=false
+    retain_public_independent_test.go:107: stage=configured-gist expected=false menu=false row=false
+    retain_public_independent_test.go:110: stage=fresh-gist-control expected=false menu=false row=false
+    retain_public_independent_test.go:117: stage=configured-gist-to-S3 expected=true menu=true row=true
+    retain_public_independent_test.go:120: stage=fresh-S3-control expected=true menu=true row=true
+    retain_public_independent_test.go:124: controls count=10 active=S3 inactive=Gist manual=true HTTP-dials=0 fake-SSH-dials=0
+=== RUN   TestRetentionSearchIndependentS3/en
+    retain_public_independent_test.go:87: stage=S3 expected=true menu=true row=true
+    retain_public_independent_test.go:97: stage=clicked-stop expected=false menu=false row=false
+    retain_public_independent_test.go:107: stage=configured-gist expected=false menu=false row=false
+    retain_public_independent_test.go:110: stage=fresh-gist-control expected=false menu=false row=false
+    retain_public_independent_test.go:117: stage=configured-gist-to-S3 expected=true menu=true row=true
+    retain_public_independent_test.go:120: stage=fresh-S3-control expected=true menu=true row=true
+    retain_public_independent_test.go:124: controls count=10 active=S3 inactive=Gist manual=true HTTP-dials=0 fake-SSH-dials=0
+--- PASS: TestRetentionSearchIndependentS3 (0.35s)
