@@ -1,0 +1,3 @@
+    shared_retention_stable_test.go:8: step=v0.5.23 operations=read,archive,write,prune:10 versions=32->10 main-written=true main-readable=true device-records-in-main=0 sync=ok
+--- PASS: TestSharedRetentionLegacyFixedTen (0.02s)
+ok  	motty/internal/workbench	0.054s

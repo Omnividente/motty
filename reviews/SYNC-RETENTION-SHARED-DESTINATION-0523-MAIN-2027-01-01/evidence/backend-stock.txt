@@ -1,0 +1,4 @@
+--- PASS: TestPruneVersionsKeepsNewestCopies (0.01s)
+ok  	motty/internal/webdav	0.011s
+--- PASS: TestPruneVersionsKeepsNewestCopies (0.01s)
+ok  	motty/internal/s3	0.010s

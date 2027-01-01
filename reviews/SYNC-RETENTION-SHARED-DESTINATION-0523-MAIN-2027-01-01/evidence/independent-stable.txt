@@ -1,0 +1,6 @@
+    retention_independent_test.go:150: backend=WebDAV older=32->30->30(refused)->10->10 controls=3/3 denied-error=true sockets=0
+    retention_independent_test.go:150: backend=S3 older=32->30->30(refused)->10->10 controls=3/3 denied-error=true sockets=0
+--- PASS: TestIndependentSharedRetentionBackends (0.00s)
+    --- PASS: TestIndependentSharedRetentionBackends/WebDAV (0.00s)
+    --- PASS: TestIndependentSharedRetentionBackends/S3 (0.00s)
+PASS

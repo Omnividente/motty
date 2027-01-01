@@ -1,0 +1,21 @@
+revision=stable
+b49e1b1db90bb573614ca6dccaee7870c675b7a5
+HEAD:.github/workflows/tests.yml:36:  VIVA_REF: a36caca69d63d45e313c151d7f67bde621eabfbf
+HEAD:internal/workbench/sync_engine.go:39:	versionKeep = 10
+HEAD:internal/workbench/sync_engine.go:165:				_ = pruner.PruneVersions(pruneCtx, versionKeep)
+revision=main
+1fa71f843ed5d01ea5ca86db0c53c42812fd6ddf
+HEAD:.github/workflows/tests.yml:36:  VIVA_REF: a36caca69d63d45e313c151d7f67bde621eabfbf
+HEAD:internal/workbench/sync_engine.go:40:	versionKeep    = 10
+HEAD:internal/workbench/sync_engine.go:41:	minVersionKeep = 1
+HEAD:internal/workbench/sync_engine.go:42:	maxVersionKeep = 100
+HEAD:internal/workbench/sync_engine.go:160:	keep := state.syncKeepCount()
+HEAD:internal/workbench/sync_engine.go:182:				_ = pruner.PruneVersions(pruneCtx, keep)
+HEAD:internal/workbench/persist_records.go:428:	"sync_keep_versions": true,
+HEAD:internal/workbench/persist_records.go:703:		case deviceSettings[name]:
+HEAD:internal/workbench/sync_scope.go:200:		if record.Kind == kindDeviceSetting {
+HEAD:internal/workbench/sync_backends.go:207:	return view.kind == syncWebDAV || view.kind == syncS3
+HEAD:internal/i18n/english.go:3751:	SyncKeepDescription:                  "Copies beyond this count are deleted after the next upload.",
+HEAD:internal/i18n/russian.go:2612:		SyncKeepDescription:                       "Копии сверх этого количества удаляются после следующей загрузки.",
+HEAD:website/content/docs/data/backup-and-sync.mdx:26:default (adjustable in the sync settings, 1–100); older ones are deleted only after an
+HEAD:website/content/docs/data/backup-and-sync.mdx:27:upload succeeds. A GitHub Gist, Gitea and GitLab

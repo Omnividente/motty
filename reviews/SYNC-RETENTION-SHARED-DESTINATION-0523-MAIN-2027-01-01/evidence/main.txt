@@ -1,0 +1,13 @@
+--- PASS: TestSyncKeepRowShowsOnlyForServicesThatKeepVersions (0.06s)
+    shared_retention_main_test.go:33: step=A30 operations=read,archive,write,prune:30 versions=32->30 main-written=true main-readable=true device-records-in-main=0 sync=ok
+    shared_retention_main_test.go:38: step=B10 operations=read,archive,write,prune:10 versions=30->10 main-written=true main-readable=true device-records-in-main=0 sync=ok
+    shared_retention_main_test.go:44: step=A30-again operations=read,archive,write,prune:30 versions=10->11 main-written=true main-readable=true device-records-in-main=0 sync=ok
+    shared_retention_main_test.go:50: step=A-no-new-data operations=read versions=11->11 main-written=false main-readable=true device-records-in-main=0 sync=ok
+    shared_retention_main_test.go:52: step=B-write-fails operations=read,archive,write versions=11->12 main-written=false main-readable=true device-records-in-main=0 sync=write-error
+    shared_retention_main_test.go:56: step=B-prune-refuses operations=read,archive,write,prune:10 versions=12->12 main-written=true main-readable=true device-records-in-main=0 sync=ok
+    shared_retention_main_test.go:58: step=B-recovers operations=read,archive,write,prune:10 versions=12->10 main-written=true main-readable=true device-records-in-main=0 sync=ok
+    shared_retention_main_test.go:62: profiles=A:30,B:10 after all rounds; at least 20 older IDs remained absent after A uploaded again
+--- PASS: TestSharedRetentionTwoInstallations (0.08s)
+--- PASS: TestSyncPrunesVersionsWithTheConfiguredCount (0.03s)
+--- PASS: TestSyncKeepCountStaysWithinBounds (0.01s)
+ok  	motty/internal/workbench	0.207s
