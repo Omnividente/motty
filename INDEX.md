@@ -1,5 +1,9 @@
 # Индекс материалов
 
+## Windows 7: условие для русского README
+
+- [Предложение для основной ветки](reviews/RU-README-WIN7-OPT-IN-2027-01-01/README.md) · **READY_FOR_OMP**. [Сверка правил выпуска](reviews/RU-README-WIN7-OPT-IN-2027-01-01/INDEPENDENT.md): дополнительный архив не входит в v0.5.24.
+
 ## FTP: сохранение файла в кандидате #4783
 
 - [Материалы к PR #4783](reviews/FTP-COMPLETED-DOWNLOAD-4783-2027-01-01/README.md) · **READY_FOR_OMP**. [Основной прогон](reviews/FTP-COMPLETED-DOWNLOAD-4783-2027-01-01/runtime/README.md) и [независимые проверки](reviews/FTP-COMPLETED-DOWNLOAD-4783-2027-01-01/independent/README.md); это FTP, не прежнее расследование SFTP.
