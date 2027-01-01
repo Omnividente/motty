@@ -1,5 +1,9 @@
 # Индекс материалов
 
+## FTP: сохранение файла в кандидате #4783
+
+- [Материалы к PR #4783](reviews/FTP-COMPLETED-DOWNLOAD-4783-2027-01-01/README.md) · **READY_FOR_OMP**. [Основной прогон](reviews/FTP-COMPLETED-DOWNLOAD-4783-2027-01-01/runtime/README.md) и [независимые проверки](reviews/FTP-COMPLETED-DOWNLOAD-4783-2027-01-01/independent/README.md); это FTP, не прежнее расследование SFTP.
+
 ## v0.5.24: подтверждение удаления неактивного сервера синхронизации
 
 - [Наблюдения и обновлённый патч](reviews/INACTIVE-SYNC-REMOVE-LOCALE-0524-2027-01-01/README.md) · **READY_FOR_OMP**. [Независимый прогон](reviews/INACTIVE-SYNC-REMOVE-LOCALE-0524-2027-01-01/INDEPENDENT.md) сверяет язык предупреждения, исходную цель и настройки после отмены.

@@ -1,0 +1,9 @@
+--- PASS: TestPickedDownloadResumeKeepsDestinationCheck (0.00s)
+--- PASS: TestPickedDownloadSkipAfterRemoval (0.00s)
+--- PASS: TestPickedDownloadRejectsDirectory (0.00s)
+--- PASS: TestFTPBackendResumesADownload (0.00s)
+    zz_review_local_commit_test.go:125: case=create input_bytes=11 destination_conflict=false source_closes=1 close_checkpoint="prior state observed" final_bytes_correct=true entries=1
+    zz_review_local_commit_test.go:125: case=replace input_bytes=123500 destination_conflict=false source_closes=1 close_checkpoint="prior state observed" final_bytes_correct=true entries=1
+    zz_review_local_commit_test.go:125: case=replace-with-empty input_bytes=0 destination_conflict=false source_closes=1 close_checkpoint="prior state observed" final_bytes_correct=true entries=1
+    zz_review_local_commit_test.go:125: case=refuse-existing input_bytes=3 destination_conflict=true source_closes=0 close_checkpoint="not called" final_bytes_correct=true entries=1
+    zz_review_local_commit_test.go:125: case=changed-since-picker input_bytes=3 destination_conflict=true source_closes=0 close_checkpoint="not called" final_bytes_correct=true entries=1
