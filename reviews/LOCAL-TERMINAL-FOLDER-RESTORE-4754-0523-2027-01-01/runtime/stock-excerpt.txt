@@ -1,0 +1,7 @@
+--- PASS: TestInitialLocalRestorePublishesTextInputBeforeTheFirstWindowWake (0.08s)
+--- PASS: TestLocalTerminalRunsAShellOnThisComputerWithoutDialing (0.03s)
+--- PASS: TestLocalTerminalIsSavedAndRestoredAsLocalNotAsAHost (0.04s)
+--- PASS: TestLocalTerminalLaunchRunsCommandInItsShell (0.44s)
+--- PASS: TestLocalTerminalReconnectsWithANewShellAfterItEnds (0.04s)
+--- PASS: TestInitialLocalMuxRestoreIsAutomatic (0.03s)
+--- PASS: TestSettingsChoicesHaveRovingKeyboardFocus (0.33s)

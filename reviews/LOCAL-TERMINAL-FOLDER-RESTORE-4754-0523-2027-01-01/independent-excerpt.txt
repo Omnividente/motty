@@ -1,0 +1,27 @@
+    independent_local_folder_test.go:45: ROW restore=off folder=home tabs=2 prepared=2 per_tab=ok dials=0
+    independent_local_folder_test.go:45: ROW restore=off folder=remember tabs=2 prepared=2 per_tab=ok dials=0
+    independent_local_folder_test.go:45: ROW restore=current folder=home tabs=2 prepared=2 per_tab=ok dials=0
+    independent_local_folder_test.go:45: ROW restore=current folder=remember tabs=2 prepared=2 per_tab=ok dials=0
+    independent_local_folder_test.go:45: ROW restore=all-tabs folder=home tabs=2 prepared=2 per_tab=ok dials=0
+    independent_local_folder_test.go:45: ROW restore=all-tabs folder=remember tabs=2 prepared=2 per_tab=ok dials=0
+--- PASS: TestIndependent4754PerTab (0.11s)
+    independent_local_folder_test.go:73: ROW new=home-local selected=ok
+    independent_local_folder_test.go:73: ROW new=home-remote selected=ok
+    independent_local_folder_test.go:73: ROW new=last-local selected=ok
+    independent_local_folder_test.go:73: ROW new=last-remote selected=ok
+    independent_local_folder_test.go:73: ROW new=last-empty-active-local selected=ok
+    independent_local_folder_test.go:73: ROW new=last-no-active selected=ok
+    independent_local_folder_test.go:73: ROW new=last-no-history selected=ok
+--- PASS: TestIndependent4754New (0.00s)
+    independent_local_folder_test.go:97: ROW report=shell-prompt replacement=true
+    independent_local_folder_test.go:97: ROW report=unintegrated replacement=false
+    independent_local_folder_test.go:97: ROW report=program-running replacement=false
+    independent_local_folder_test.go:97: ROW report=panel-replay replacement=false
+--- PASS: TestIndependent4754Report (0.00s)
+    independent_local_folder_test.go:113: ROW local_path=directory home_default=false
+    independent_local_folder_test.go:113: ROW local_path=absent home_default=true
+    independent_local_folder_test.go:113: ROW local_path=file home_default=true
+    independent_local_folder_test.go:113: ROW local_path=unspecified home_default=true
+--- PASS: TestIndependent4754Fallback (0.00s)
+PASS
+ok  	motty/internal/workbench	0.141s

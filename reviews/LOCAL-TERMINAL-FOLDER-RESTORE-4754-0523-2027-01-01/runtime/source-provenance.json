@@ -1,0 +1,26 @@
+{
+  "release": "v0.5.23",
+  "release_id": 505606922,
+  "annotated_tag": "2c663a1498620cb34576bd0314051a7ed33546da",
+  "release_viva_source": "Official release body, not the CI pin",
+  "inputs": [
+    {
+      "project": "motty",
+      "commit": "b49e1b1db90bb573614ca6dccaee7870c675b7a5",
+      "tree": "eebc4f5433e834bbc6e98c00f4bfb791ec64807c",
+      "archive_sha256": "01552d46b4601fd2b12ae0c9da3da300adb1ed27b567d26c15b73f006e09a9ae",
+      "git_blobs_and_modes": 4470,
+      "untracked_overlay": [
+        "internal/workbench/qa_local_folder_test.go"
+      ]
+    },
+    {
+      "project": "viva",
+      "commit": "17f0f53ab392ad91c7a7043bb2585eea51f290d0",
+      "tree": "247f83030319dfc1e41c26b4e8c8adc1259c2433",
+      "archive_sha256": "5992859abc3fa66e4bcd238dadc1aacdfe62ce4de75af2f227a25785b5cb0ccd",
+      "git_blobs_and_modes": 4233,
+      "untracked_overlay": []
+    }
+  ]
+}

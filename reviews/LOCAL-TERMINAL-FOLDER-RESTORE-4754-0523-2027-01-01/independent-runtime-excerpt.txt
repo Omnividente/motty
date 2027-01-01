@@ -1,0 +1,6 @@
+    qa_local_folder_test.go:116: QA4754 lifecycle network_policy=off folder=last trusted_prompt=yes stored_per_tab=yes pwd=saved shell_pid_changed=yes marker_unset=yes fake_dials=0
+    qa_local_folder_test.go:116: QA4754 lifecycle network_policy=current folder=missing trusted_prompt=yes stored_per_tab=yes pwd=home shell_pid_changed=yes marker_unset=yes fake_dials=0
+--- PASS: TestQA4754LocalShell (0.20s)
+    qa_local_folder_test.go:161: QA4754 settings lang=RU exact_title_first=yes located_terminal_row=yes both_choices=yes persisted_last_then_home=yes
+--- PASS: TestQA4754LocalSetting (0.12s)
+PASS
