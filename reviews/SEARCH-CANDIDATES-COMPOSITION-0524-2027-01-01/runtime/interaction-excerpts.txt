@@ -1,0 +1,11 @@
+    zz_review_composition_test.go:93: guard locale=ru query="горизонтальная прокрутка" wrap_off=false scrollbar=thin count=10 final=WebDAV sessions=0 fake_dials=0
+    zz_review_composition_test.go:93: guard locale=ru query="Shift колесо" wrap_off=true scrollbar=thin count=10 final=WebDAV sessions=0 fake_dials=0
+    zz_review_composition_test.go:62: stage=WebDAV locale=ru query="Shift+колесо" search_count=1 first_wrap=true backup_row=true
+    zz_review_composition_test.go:69: stage=S3 locale=ru query="Shift+колесо" search_count=1 first_wrap=true backup_row=true
+    zz_review_composition_test.go:71: stage=clicked-stop locale=ru query="Shift+колесо" search_count=1 first_wrap=true backup_row=false
+    zz_review_composition_test.go:75: stage=back-WebDAV locale=ru query="Shift+колесо" search_count=1 first_wrap=true backup_row=true
+    zz_review_composition_test.go:93: guard locale=ru query="Shift+колесо" wrap_off=false scrollbar=thin count=10 final=WebDAV sessions=0 fake_dials=0
+    zz_review_composition_test.go:93: guard locale=en query="горизонтальная прокрутка" wrap_off=false scrollbar=thin count=10 final=WebDAV sessions=0 fake_dials=0
+    zz_review_composition_test.go:93: guard locale=en query="Shift колесо" wrap_off=true scrollbar=thin count=10 final=WebDAV sessions=0 fake_dials=0
+    zz_review_composition_test.go:93: guard locale=en query="Shift+колесо" wrap_off=false scrollbar=thin count=10 final=WebDAV sessions=0 fake_dials=0
+--- PASS: TestCompositionWrapQueryWhileBackupChanges (0.50s)

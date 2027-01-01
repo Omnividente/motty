@@ -1,5 +1,9 @@
 # Индекс материалов
 
+## Два кандидата настроек поиска на v0.5.24
+
+- [Проверка совместимости](reviews/SEARCH-CANDIDATES-COMPOSITION-0524-2027-01-01/README.md) · **READY_FOR_OMP**. Исходные патчи остаются независимыми; [пять одновременных запросов](reviews/SEARCH-CANDIDATES-COMPOSITION-0524-2027-01-01/independent/README.md) проверены при смене сервиса.
+
 ## Чтение и перенос файла в обновлённом PR #4783
 
 - [Сценарии на `a90c38d5`](reviews/FTP-HEALTHY-READ-SURFACES-4783-2027-01-01/README.md) · **READY_FOR_OMP**. Документы и ограниченные префиксы, полная локальная копия и [независимая проверка текстового адаптера](reviews/FTP-HEALTHY-READ-SURFACES-4783-2027-01-01/independent/README.md).

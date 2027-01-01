@@ -1,0 +1,33 @@
+    zz_combined_independent_test.go:125: title language=ru actual="Количество хранимых с…" full="Количество хранимых старых копий"
+    zz_combined_independent_test.go:149: stage=initial-webdav language=ru current=true rows=[1 1 1 1 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=to-s3 language=ru current=true rows=[1 1 1 1 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=stop language=ru current=false rows=[0 1 1 1 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=to-gist language=ru current=false rows=[0 1 1 1 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=to-webdav language=ru current=true rows=[1 1 1 1 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=return-s3 language=ru current=true rows=[1 1 1 1 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:187: enter language=ru retention=true width=true wrap=true persisted=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:125: title language=en actual="Old backups kept" full="Old backups kept"
+    zz_combined_independent_test.go:149: stage=initial-webdav language=en current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=to-s3 language=en current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=stop language=en current=false rows=[0 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=to-gist language=en current=false rows=[0 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=to-webdav language=en current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=return-s3 language=en current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:187: enter language=en retention=true width=true wrap=false persisted=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:125: title language=zh-CN actual="旧备份保留数量" full="旧备份保留数量"
+    zz_combined_independent_test.go:149: stage=initial-webdav language=zh-CN current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=to-s3 language=zh-CN current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=stop language=zh-CN current=false rows=[0 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=to-gist language=zh-CN current=false rows=[0 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=to-webdav language=zh-CN current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=return-s3 language=zh-CN current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:187: enter language=zh-CN retention=true width=true wrap=false persisted=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:125: title language=zh-TW actual="舊備份保留數量" full="舊備份保留數量"
+    zz_combined_independent_test.go:149: stage=initial-webdav language=zh-TW current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=to-s3 language=zh-TW current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=stop language=zh-TW current=false rows=[0 0 0 0 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=to-gist language=zh-TW current=false rows=[0 0 0 0 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=to-webdav language=zh-TW current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=return-s3 language=zh-TW current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:187: enter language=zh-TW retention=true width=true wrap=false persisted=17/true/thin HTTP=0 fake-SSH=0
+PASS
