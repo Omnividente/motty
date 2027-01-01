@@ -1,0 +1,6 @@
+QA independent engine=Pango-1.56.3 concrete-families=3
+QA independent lang=ru size=13 baseline-system=named=control:A Proof Control selected-Han=Z Proof Chosen other-runes=DejaVu Sans Mono unknown=0 reversed-order-changes-Latin=true selected-preview-primary-only=2/2
+QA independent lang=ru size=18 baseline-system=named=control:A Proof Control selected-Han=Z Proof Chosen other-runes=DejaVu Sans Mono unknown=0 reversed-order-changes-Latin=true selected-preview-primary-only=2/2
+QA independent lang=en size=13 baseline-system=named=control:A Proof Control selected-Han=Z Proof Chosen other-runes=DejaVu Sans Mono unknown=0 reversed-order-changes-Latin=true selected-preview-primary-only=2/2
+QA independent lang=en size=18 baseline-system=named=control:A Proof Control selected-Han=Z Proof Chosen other-runes=DejaVu Sans Mono unknown=0 reversed-order-changes-Latin=true selected-preview-primary-only=2/2
+QA independent Pango itemization checks passed: 16 mixed-line stacks, 4 counterfactual reversals, 8 real-catalog preview lines (including shared symbols).

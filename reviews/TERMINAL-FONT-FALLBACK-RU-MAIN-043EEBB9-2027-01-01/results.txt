@@ -1,0 +1,51 @@
+QA fixture primary=DejaVu Sans Mono Latin+Cyrillic=covered Han=absent fixed=true
+QA fixture candidate=A Proof Control Han=covered i/W=330/870 proportional=true
+QA fixture candidate=Z Proof Chosen Han=covered i/W=330/870 proportional=true
+=== RUN   TestFallbackPickerOffersEveryInstalledFamily
+--- PASS: TestFallbackPickerOffersEveryInstalledFamily (0.05s)
+PASS
+=== RUN   TestQAMixedPicker
+QA terminal mode=system stage=base visual="ABC Съешь ещё 漢字 | iIl1" runs=12 cell=7.827 size=13.0 baseline=12.000
+QA preview mode=system language=ru title="Запасной шрифт" current-sample-lines=2 Han=0 chosen-in-sample-face=true
+QA preview mode=system language=en title="Fallback font" current-sample-lines=2 Han=0 chosen-in-sample-face=true
+QA preview mode=system language=ru title="Запасной шрифт" current-sample-lines=2 Han=0 chosen-in-sample-face=true
+QA terminal mode=system stage=chosen visual="ABC Съешь ещё 漢字 | iIl1" runs=12 cell=7.827 size=13.0 baseline=12.000
+QA picker mode=system RU primary-fixed-only=true proportional-fallback-saved=true no-dial=true
+--- PASS: TestQAMixedPicker (0.08s)
+PASS
+=== RUN   TestQAMixedPicker
+QA terminal mode=system stage=reopen visual="ABC Съешь ещё 漢字 | iIl1" runs=12 cell=7.827 size=13.0 baseline=12.000
+QA profile mode=system fresh-process Russian=true after-primary-reopen fallback="Z Proof Chosen"
+--- PASS: TestQAMixedPicker (0.06s)
+PASS
+=== RUN   TestQAMixedPicker
+QA terminal mode=named stage=base visual="ABC Съешь ещё 漢字 | iIl1" runs=12 cell=7.827 size=13.0 baseline=12.000
+QA preview mode=named language=ru title="Запасной шрифт" current-sample-lines=2 Han=0 chosen-in-sample-face=true
+QA preview mode=named language=en title="Fallback font" current-sample-lines=2 Han=0 chosen-in-sample-face=true
+QA preview mode=named language=ru title="Запасной шрифт" current-sample-lines=2 Han=0 chosen-in-sample-face=true
+QA terminal mode=named stage=chosen visual="ABC Съешь ещё 漢字 | iIl1" runs=12 cell=7.827 size=13.0 baseline=12.000
+QA picker mode=named RU primary-fixed-only=true proportional-fallback-saved=true no-dial=true
+--- PASS: TestQAMixedPicker (0.08s)
+PASS
+=== RUN   TestQAMixedPicker
+QA terminal mode=named stage=reopen visual="ABC Съешь ещё 漢字 | iIl1" runs=12 cell=7.827 size=13.0 baseline=12.000
+QA profile mode=named fresh-process Russian=true after-primary-reopen fallback="Z Proof Chosen"
+--- PASS: TestQAMixedPicker (0.06s)
+PASS
+=== RUN   TestQAMixedGridRasters
+QA raster mode=system char=U+6F22 columns=14:16 base=control:b3c581ac8de507f0bf8fa6790e4e9df5b519b3ef7fa8b56c223a5b7839aef91e chosen=target:e1f1a0976ce67f3867bb7729bb5fd31b254ac34512f0d99ecc8e244df6175a5f
+QA raster mode=system char=U+5B57 columns=16:18 base=control:2b9b194a5190ffe77fc23e9b327baebf9d5cc666979650709c40d3ac1021f389 chosen=target:08c25cedc626ed007d42f07e0fb063e36ed02528618787a7761f479189d8b869
+QA raster mode=system native-cell=7.827x15.134 unchanged=true whole-grid=205x15 reloaded-pixels=identical outside-Han=identical before=527f5a99d9088cf3e04fa8f37a6e79a3da8b98e94f28b14aecd24f607cd110d5 after=2f78aa75028105d830055042d54ce4ac35e6d513e2d83a35f6786c09383f3cfb
+--- PASS: TestQAMixedGridRasters (0.03s)
+PASS
+=== RUN   TestQAMixedGridRasters
+QA raster mode=named char=U+6F22 columns=14:16 base=control:b3c581ac8de507f0bf8fa6790e4e9df5b519b3ef7fa8b56c223a5b7839aef91e chosen=target:e1f1a0976ce67f3867bb7729bb5fd31b254ac34512f0d99ecc8e244df6175a5f
+QA raster mode=named char=U+5B57 columns=16:18 base=control:2b9b194a5190ffe77fc23e9b327baebf9d5cc666979650709c40d3ac1021f389 chosen=target:08c25cedc626ed007d42f07e0fb063e36ed02528618787a7761f479189d8b869
+QA raster mode=named native-cell=7.827x15.134 unchanged=true whole-grid=205x15 reloaded-pixels=identical outside-Han=identical before=527f5a99d9088cf3e04fa8f37a6e79a3da8b98e94f28b14aecd24f607cd110d5 after=2f78aa75028105d830055042d54ce4ac35e6d513e2d83a35f6786c09383f3cfb
+--- PASS: TestQAMixedGridRasters (0.02s)
+PASS
+=== RUN   TestAFixedPitchFaceNamesItsFallbacksToPangoInOrderBeforeTheGenericFamily
+--- PASS: TestAFixedPitchFaceNamesItsFallbacksToPangoInOrderBeforeTheGenericFamily (0.01s)
+=== RUN   TestSystemMonoStackKeepsTheSystemCell
+--- PASS: TestSystemMonoStackKeepsTheSystemCell (0.01s)
+PASS

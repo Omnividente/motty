@@ -1,0 +1,20 @@
+QA terminal mode=system stage=base visual="ABC Съешь ещё 漢字 | iIl1" runs=12 cell=7.827 size=13.0 baseline=12.000
+QA preview mode=system language=ru title="Запасной шрифт" current-sample-lines=2 Han=0 chosen-in-sample-face=true
+QA preview mode=system language=en title="Fallback font" current-sample-lines=2 Han=0 chosen-in-sample-face=true
+QA preview mode=system language=ru title="Запасной шрифт" current-sample-lines=2 Han=0 chosen-in-sample-face=true
+QA terminal mode=system stage=chosen visual="ABC Съешь ещё 漢字 | iIl1" runs=12 cell=7.827 size=13.0 baseline=12.000
+QA picker mode=system RU primary-fixed-only=true proportional-fallback-saved=true no-dial=true
+PASS
+QA terminal mode=system stage=reopen visual="ABC Съешь ещё 漢字 | iIl1" runs=12 cell=7.827 size=13.0 baseline=12.000
+QA profile mode=system fresh-process Russian=true after-primary-reopen fallback="Z Proof Chosen"
+PASS
+QA terminal mode=named stage=base visual="ABC Съешь ещё 漢字 | iIl1" runs=12 cell=7.827 size=13.0 baseline=12.000
+QA preview mode=named language=ru title="Запасной шрифт" current-sample-lines=2 Han=0 chosen-in-sample-face=true
+QA preview mode=named language=en title="Fallback font" current-sample-lines=2 Han=0 chosen-in-sample-face=true
+QA preview mode=named language=ru title="Запасной шрифт" current-sample-lines=2 Han=0 chosen-in-sample-face=true
+QA terminal mode=named stage=chosen visual="ABC Съешь ещё 漢字 | iIl1" runs=12 cell=7.827 size=13.0 baseline=12.000
+QA picker mode=named RU primary-fixed-only=true proportional-fallback-saved=true no-dial=true
+PASS
+QA terminal mode=named stage=reopen visual="ABC Съешь ещё 漢字 | iIl1" runs=12 cell=7.827 size=13.0 baseline=12.000
+QA profile mode=named fresh-process Russian=true after-primary-reopen fallback="Z Proof Chosen"
+PASS
