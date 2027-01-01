@@ -1,0 +1,5 @@
+    zz_review_healthy_promise_test.go:157: case=ftp-unchanged advertised=49 delivered=49 stats=[49] data_closes_at_eof=1 final_data_closes=1 exact_copy=true source_intact=true
+    zz_review_healthy_promise_test.go:157: case=ftp-saved-shorter advertised=196 delivered=49 stats=[49 49] data_closes_at_eof=1 final_data_closes=1 exact_copy=true source_intact=true
+    zz_review_healthy_promise_test.go:157: case=ftp-empty advertised=0 delivered=0 stats=[0] data_closes_at_eof=1 final_data_closes=1 exact_copy=true source_intact=true
+    zz_review_healthy_promise_test.go:157: case=other-backend advertised=49 delivered=49 stats=[] data_closes_at_eof=0 final_data_closes=1 exact_copy=true source_intact=true
+--- PASS: TestReviewHealthyPromisedFile (0.00s)

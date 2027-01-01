@@ -1,5 +1,9 @@
 # Индекс материалов
 
+## Чтение и перенос файла в обновлённом PR #4783
+
+- [Сценарии на `a90c38d5`](reviews/FTP-HEALTHY-READ-SURFACES-4783-2027-01-01/README.md) · **READY_FOR_OMP**. Документы и ограниченные префиксы, полная локальная копия и [независимая проверка текстового адаптера](reviews/FTP-HEALTHY-READ-SURFACES-4783-2027-01-01/independent/README.md).
+
 ## Выбор шрифта: язык, поиск и фокус
 
 - [Воспроизведение и итоговый патч](reviews/FONT-PICKER-OPEN-LOCALE-0524-2027-01-01/README.md) · **READY_FOR_OMP**. [Независимые проверки](reviews/FONT-PICKER-OPEN-LOCALE-0524-2027-01-01/independent/README.md): видимые названия, выбор при обновлении списка и семейство, действительно сохранённое по Enter.

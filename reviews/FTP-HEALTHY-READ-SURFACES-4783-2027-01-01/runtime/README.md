@@ -1,0 +1,21 @@
+# Complete, deliberately bounded and genuinely resized files at PR #4783
+
+This is a candidate-source check of [PixelAlgorithm’s PR #4783 at `a90c38d5`](https://github.com/t8y2/motty/pull/4783/commits/a90c38d5a34cf779702e2572f854982d1f9180ec). The [earlier packet](https://github.com/Omnividente/motty/commit/89ce3dd51a21d2dfc8753117b72abc9c86f1ed43) concerns a different head (`291a7263`), not this change. Neither packet is evidence of an upstream merge or a release.
+
+I used the Linux/amd64 Go 1.26.12 toolchain and the PR source's declared CI framework revision `6db0e0fe750d7e4006015565744eee84a626dc0b`, not the framework selected for the v0.5.24 release. I checked every tracked Git blob and file mode (Motty 4,507; Viva 4,241). No production source changes. The runs use temporary regular files, truthful current metadata and in-process account adapters. Nothing opens a network socket or connects to an FTP service.
+
+## Document and bounded-read observations
+
+- The worker’s `OpenText` read an unchanged 44-byte Russian document and a document genuinely saved shorter (220 → 44 bytes). Both returned the complete text and matching revision hash. `OpenBinary` returned all 43,400 bytes of a synthetic binary. `OpenDocument` returned all 44 bytes after a 440-byte document was saved shorter. None of these tests opened a system editor or a desktop preview.
+- `ReadAll` returned the complete current 44 bytes after a 352-byte original was saved shorter. A prefix limit of six on a 24-byte file read seven bytes to distinguish a longer file, returned exactly six and marked the result truncated. At an exact 44-byte limit it returned all 44 bytes without marking it truncated. These are byte-level calls to the helper shared by the workbench, not an actual AI request.
+- The three resized fixtures performed an ordinary write to the real temporary file after metadata lookup but before opening it. Each post-read metadata lookup observed the true, newer size. Every document scenario left the expected contents on disk, opened one data handle and finished it exactly once.
+
+## Promised-file copy observations
+
+I built the production `remotePromises` list from the initial size of a real file and consumed its `Open` callback with `io.Copy` into a separate temporary file. The ordinary FTP-adapter case delivered the listed 49 bytes. A file genuinely saved between enumeration and opening was advertised as 196 bytes and delivered its complete current 49 bytes; both actual metadata reads during materialization returned 49. An empty file produced a legitimate empty copy. An independent non-FTP adapter returned all 49 bytes without any FTP metadata lookup. All four copies matched the current source, which the reader did not change. No backend opened until the promise was consumed.
+
+In the three FTP cases the underlying data file was closed exactly once by the time EOF was returned. The caller’s explicit final `Close` did not close the data file a second time. In the non-FTP control the data file was still open at EOF and closed exactly once on explicit `Close`. This measures the data handle, not the number of control-account operations. This is the actual workbench promise construction/reader code with an ordinary local consumer; it is **not** an OS drag gesture, native file manager or installed-client test.
+
+The neighboring stock listing/read and legacy-name promise tests also passed. All seven document cases passed again through the supplied overlay replay. `document-excerpts.txt` and `promise-excerpts.txt` are strict, ordered selections of actual output, not raw logs. `stock-document-excerpt.txt` and `stock-promise-excerpt.txt` come from separate stock test runs.
+
+To repeat with clean paired source trees and a populated Go 1.26.12 module cache, put the Viva checkout next to Motty as `../viva` and run `python3 replay.py /path/to/motty --go /path/to/go`. The command runs only the named tests using temporary test overlays and disables module downloads. No old PR head, installed binary, live service, protocol failure, broader UI workflow, native drop, or actual AI request was tested. The product change belongs to the upstream author; there is no product patch in this report.

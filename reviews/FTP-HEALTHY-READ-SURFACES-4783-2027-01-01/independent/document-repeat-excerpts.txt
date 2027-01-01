@@ -1,0 +1,8 @@
+    zz_review_healthy_document_test.go:167: case=text-unchanged stats=[44 44] read=44 returned=44 truncated=false source_intact=true data_closes=1
+    zz_review_healthy_document_test.go:167: case=text-saved-shorter stats=[220 220 44] read=44 returned=44 truncated=false source_intact=true data_closes=1
+    zz_review_healthy_document_test.go:167: case=binary-complete stats=[43400 43400] read=43400 returned=43400 truncated=false source_intact=true data_closes=1
+    zz_review_healthy_document_test.go:167: case=preview-document-saved-shorter stats=[440 440 44] read=44 returned=44 truncated=false source_intact=true data_closes=1
+    zz_review_healthy_document_test.go:167: case=readall-saved-shorter stats=[352 352 44] read=44 returned=44 truncated=false source_intact=true data_closes=1
+    zz_review_healthy_document_test.go:167: case=readall-intentional-prefix stats=[24 24] read=7 returned=6 truncated=true source_intact=true data_closes=1
+    zz_review_healthy_document_test.go:167: case=readall-at-exact-limit stats=[44 44] read=44 returned=44 truncated=false source_intact=true data_closes=1
+PASS

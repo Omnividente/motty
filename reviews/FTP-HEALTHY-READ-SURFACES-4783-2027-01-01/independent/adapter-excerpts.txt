@@ -1,0 +1,12 @@
+    healthy_text_adapter_test.go:139: case=exact-valid-unicode ftp=true file=4→4 returned-bytes=4 truncated=false real-stat-sizes=[4 4] stream-closes=1
+    healthy_text_adapter_test.go:139: case=cap-at-rune ftp=true file=4→4 returned-bytes=3 truncated=true real-stat-sizes=[4 4] stream-closes=1
+    healthy_text_adapter_test.go:139: case=cap-in-rune ftp=true file=4→4 returned-bytes=4 truncated=true real-stat-sizes=[4 4] stream-closes=1
+    healthy_text_adapter_test.go:139: case=stable-empty ftp=true file=0→0 returned-bytes=0 truncated=false real-stat-sizes=[0 0] stream-closes=1
+    healthy_text_adapter_test.go:139: case=rewritten-short ftp=true file=33→2 returned-bytes=2 truncated=false real-stat-sizes=[33 33 2] stream-closes=1
+    healthy_text_adapter_test.go:139: case=rewritten-empty ftp=true file=14→0 returned-bytes=0 truncated=false real-stat-sizes=[14 14 0] stream-closes=1
+    healthy_text_adapter_test.go:139: case=rewritten-longer ftp=true file=2→10 returned-bytes=2 truncated=true real-stat-sizes=[2 2] stream-closes=1
+    healthy_text_adapter_test.go:139: case=global-cap ftp=true file=65537→65537 returned-bytes=65536 truncated=true real-stat-sizes=[65537 65537] stream-closes=1
+    healthy_text_adapter_test.go:139: case=plain-exact ftp=false file=4→4 returned-bytes=4 truncated=false real-stat-sizes=[] stream-closes=1
+    healthy_text_adapter_test.go:139: case=plain-cap ftp=false file=4→4 returned-bytes=4 truncated=true real-stat-sizes=[] stream-closes=1
+    healthy_text_adapter_test.go:139: case=plain-empty ftp=false file=0→0 returned-bytes=0 truncated=false real-stat-sizes=[] stream-closes=1
+PASS
