@@ -1,0 +1,6 @@
+    zz_dashboard_hint_independent_test.go:49: header width=1536 action="Start monitoring" text_drawn=true
+    zz_dashboard_hint_independent_test.go:49: header width=1536 action="Запустить мониторинг" text_drawn=true
+    zz_dashboard_hint_independent_test.go:49: header width=800 action="Запустить мониторинг" text_drawn=false
+    zz_dashboard_hint_independent_test.go:88: editor page=0 hint="После создания панели нажмите «Запустить мониторинг», чтобы начать сбор данных." matches_visible_Russian_action=true
+    zz_dashboard_hint_independent_test.go:88: editor page=1 hint="После создания панели нажмите «Запустить мониторинг», чтобы начать сбор данных." matches_visible_Russian_action=true
+    zz_dashboard_hint_independent_test.go:93: EN matches; RU 2/2 match; cancelled; original target and note retained; 0 sources, sessions, wanted intervals or fake dials

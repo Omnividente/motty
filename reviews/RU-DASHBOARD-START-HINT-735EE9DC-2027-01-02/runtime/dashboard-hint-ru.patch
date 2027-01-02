@@ -1,0 +1,13 @@
+diff --git a/internal/i18n/russian.go b/internal/i18n/russian.go
+index 4c42d7edb3d18ef34b5138b10a363285a2bc3467..7adf4cc17336f220c7be4ddd3c6437593c0d8a52 100644
+--- a/internal/i18n/russian.go
++++ b/internal/i18n/russian.go
+@@ -465,7 +465,7 @@ var russianMessages = Messages{
+ 		Write:            "Запись",
+ 		Terminal:         "Открыть терминал",
+ 		Retry:            "Повторить",
+-		PickerHint:       "После создания панели нажмите «Начать мониторинг», чтобы начать сбор данных.",
++		PickerHint:       "После создания панели нажмите «Запустить мониторинг», чтобы начать сбор данных.",
+ 		ResizeColumn:     "Изменить ширину столбца хостов",
+ 	},
+ 	FileWindow: FileWindowMessages{

@@ -1,0 +1,11 @@
+    zz_dashboard_hint_test.go:81: hint="Use Start monitoring to begin collecting after creating a panel." action="Start monitoring" names_action=true reopened=true saved_targets=1 running=false sources=0 sessions=0 dials=0
+    zz_dashboard_hint_test.go:81: hint="Use Start monitoring to begin collecting after creating a panel." action="Start monitoring" names_action=true reopened=true saved_targets=1 running=false sources=0 sessions=0 dials=0
+    zz_dashboard_hint_test.go:81: hint="После создания панели нажмите «Начать мониторинг», чтобы начать сбор данных." action="Запустить мониторинг" names_action=false reopened=true saved_targets=1 running=false sources=0 sessions=0 dials=0
+    zz_dashboard_hint_test.go:83: painted hint does not name the painted Start control
+    zz_dashboard_hint_test.go:81: hint="После создания панели нажмите «Начать мониторинг», чтобы начать сбор данных." action="Запустить мониторинг" names_action=false reopened=true saved_targets=1 running=false sources=0 sessions=0 dials=0
+    zz_dashboard_hint_test.go:83: painted hint does not name the painted Start control
+    zz_dashboard_hint_test.go:81: hint="创建面板后，点击“开始监控”开始采集。" action="开始监控" names_action=true reopened=true saved_targets=1 running=false sources=0 sessions=0 dials=0
+    zz_dashboard_hint_test.go:81: hint="创建面板后，点击“开始监控”开始采集。" action="开始监控" names_action=true reopened=true saved_targets=1 running=false sources=0 sessions=0 dials=0
+    zz_dashboard_hint_test.go:81: hint="建立面板後，點擊「開始監控」開始收集。" action="開始監控" names_action=true reopened=true saved_targets=1 running=false sources=0 sessions=0 dials=0
+    zz_dashboard_hint_test.go:81: hint="建立面板後，點擊「開始監控」開始收集。" action="開始監控" names_action=true reopened=true saved_targets=1 running=false sources=0 sessions=0 dials=0
+--- FAIL: TestDashboardSetupNamesPaintedStart (0.14s)

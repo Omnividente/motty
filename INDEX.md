@@ -1,5 +1,9 @@
 # Индекс материалов
 
+## Русская подсказка запуска мониторинга в редакторе панели
+
+- [Надпись кнопки и одно исправленное слово](reviews/RU-DASHBOARD-START-HINT-735EE9DC-2027-01-02/README.md) · **READY_FOR_OMP**. [Сравнение с v0.5.25](reviews/RU-DASHBOARD-START-HINT-735EE9DC-2027-01-02/independent/SOURCE.md) отделяет изменение в main от текста стабильного релиза.
+
 ## Восемь прежних кандидатов на v0.5.25
 
 - [Сводка и восемь исходных заявок](reviews/RELEASE-RETEST-EIGHT-CANDIDATES-0525-2027-01-02/README.md) · **READY_FOR_OMP**. [Основная матрица](reviews/RELEASE-RETEST-EIGHT-CANDIDATES-0525-2027-01-02/runtime/README.md): 16/33 → 33/33. [Независимые проверки](reviews/RELEASE-RETEST-EIGHT-CANDIDATES-0525-2027-01-02/independent/README.md) отделяют отрисовку, выбор на Enter и фактическую очередь Tab.

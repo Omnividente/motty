@@ -1,0 +1,5 @@
+--- PASS: TestDashboardLocalHostIsEligibleAndNamed (0.01s)
+--- PASS: TestDashboardLocalHostControlsUseItemZero (0.01s)
+--- PASS: TestDashboardPickerOffersThisComputer (0.01s)
+--- PASS: TestDashboardHostAddressNamesThisComputer (0.01s)
+--- PASS: TestDashboardPanelKeepsThisComputer (0.00s)
