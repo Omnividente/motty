@@ -1,0 +1,5 @@
+locale	key	text	percent_signs	source_blob
+en	KeyPassphraseNotNeeded	This private key is not encrypted. Clear the passphrase to continue.	0	c5ea019908f0396c6267a3c5dded325310c392e2
+ru	KeyPassphraseNotNeeded	Этот закрытый ключ не зашифрован. Очистите поле парольной фразы, чтобы продолжить.	0	8da7c6987ac1309ea69b33361992ef01be1d07a8
+zh-CN	KeyPassphraseNotNeeded	此私钥未加密，请清空口令后继续。	0	75a947bbdf9fdd2cc7dbce47f95edb434fe1c82d
+zh-TW	KeyPassphraseNotNeeded	此私密金鑰未加密，請清空密碼後繼續。	0	c5c30c44abf6f2441f583f70272b15308425fcb9

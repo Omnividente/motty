@@ -1,0 +1,16 @@
+# Archive and source checks (selected output, original order)
+Manifest digests against released asset metadata: 22/22
+actual	SHA256SUMS	2120	6130520133db5b4a475168bc30716d099786e24790941bc9c1dada25735298fc
+actual	motty-0.5.25-windows-amd64-win7.zip	31456956	9c0e0795a9250dfa06629d7dff757ee493fb1a600adaeb804e2350da9e6fe4db
+Go build info	motty-0.5.25-linux-amd64.tar.gz	go1.26.12	path:motty/cmd/motty	mod:motty:v0.5.25:	build:GOARCH=amd64	build:GOOS=linux	build:vcs.revision=f9cbeb2668f10871d34e7237a098fb63d26ee16a	build:vcs.modified=false
+zip members	motty-0.5.25-windows-amd64-win7.zip	motty.exe | motty-data/README.txt
+Go build info	motty-0.5.25-windows-amd64-win7.zip	go1.26.12	path:motty/cmd/motty	mod:motty:v0.5.25:	build:GOARCH=amd64	build:GOOS=windows	build:vcs.revision=f9cbeb2668f10871d34e7237a098fb63d26ee16a	build:vcs.modified=false
+zip members	motty-0.5.25-windows-amd64.zip	motty.exe | motty-data/README.txt | conpty/LICENSE.txt | conpty/x64/arm64/OpenConsole.exe | conpty/x64/conpty.dll | conpty/x64/x64/OpenConsole.exe
+Go build info	motty-0.5.25-windows-amd64.zip	go1.26.12	path:motty/cmd/motty	mod:motty:v0.5.25:	build:GOARCH=amd64	build:GOOS=windows	build:vcs.revision=f9cbeb2668f10871d34e7237a098fb63d26ee16a	build:vcs.modified=false
+Distinct paths: eight holiday candidates 10 with separate historical Logcat 11
+
+# Catalog tests (selected output, original order)
+=== RUN   TestRussianCatalog
+--- PASS: TestRussianCatalog (0.01s)
+PASS
+ok  	motty/internal/i18n	0.021s

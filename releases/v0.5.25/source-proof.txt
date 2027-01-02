@@ -1,0 +1,40 @@
+source	tag_object	commit
+v0.5.24	ed0c39eb0d7fecf8f7f4caf867f6601b5d546725	eb0f2c2e6646eaa3188e3a43a61d561ee0b74ef9
+v0.5.25	1a7587a7d6d9a3e0bd903b931711288cefd51375	f9cbeb2668f10871d34e7237a098fb63d26ee16a
+origin/main at read	-	e3ca6e9d539daa90237e1dff4b4bb8cdd10bbf24
+
+Main-only, relative to v0.5.25:
+e3ca6e9d539daa90237e1dff4b4bb8cdd10bbf24 fix(ai): route indexless tool call deltas by call ID
+da0d4893f88da55bfbf18eb3897469786b9dc919 fix(mcp): accept SSE data lines beyond the reader buffer
+b9680acc5d36e69209be14089adc08bd0578fb04 fix(remotetools): preserve backslashes through fish login shells
+55b1152c68490935210ae4e93e81801518ac3169 fix(otp): preserve account labels for issuers containing colons
+0582bf8483238daa01d63165d86ab630a7f833b6 fix(snippetimport): preserve escaped newlines in legacy Xshell commands
+
+Standard binaries and Win7 ZIP: go version -m (selected original fields; binary paths shortened to basenames)
+linux.elf: go1.26.12
+	path	motty/cmd/motty
+	mod	motty	v0.5.25	
+	dep	github.com/vivaui/viva	v0.0.0
+	=>	../viva	(devel)	
+	build	GOARCH=amd64
+	build	GOOS=linux
+	build	vcs.revision=f9cbeb2668f10871d34e7237a098fb63d26ee16a
+	build	vcs.modified=false
+windows.pe: go1.26.12
+	path	motty/cmd/motty
+	mod	motty	v0.5.25	
+	dep	github.com/vivaui/viva	v0.0.0
+	=>	../viva	(devel)	
+	build	GOARCH=amd64
+	build	GOOS=windows
+	build	vcs.revision=f9cbeb2668f10871d34e7237a098fb63d26ee16a
+	build	vcs.modified=false
+win7.pe: go1.26.12
+	path	motty/cmd/motty
+	mod	motty	v0.5.25	
+	dep	github.com/vivaui/viva	v0.0.0
+	=>	../viva	(devel)	
+	build	GOARCH=amd64
+	build	GOOS=windows
+	build	vcs.revision=f9cbeb2668f10871d34e7237a098fb63d26ee16a
+	build	vcs.modified=false

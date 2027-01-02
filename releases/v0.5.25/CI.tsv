@@ -1,0 +1,16 @@
+workflow	run_id	branch_or_tag	head_sha	job	status	conclusion	run_link
+Go tests	53255920572	main	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Go tests (Windows)	completed	success	https://github.com/t8y2/motty/actions/runs/53255920572
+Go tests	53255920572	main	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Go tests (Linux)	completed	success	https://github.com/t8y2/motty/actions/runs/53255920572
+Go tests	53255920572	main	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Format and vet	completed	success	https://github.com/t8y2/motty/actions/runs/53255920572
+Release	53255927124	v0.5.25	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Release draft ready	completed	success	https://github.com/t8y2/motty/actions/runs/53255927124
+Release	53255927124	v0.5.25	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Pin viva	completed	success	https://github.com/t8y2/motty/actions/runs/53255927124
+Release	53255927124	v0.5.25	f9cbeb2668f10871d34e7237a098fb63d26ee16a	macOS	completed	success	https://github.com/t8y2/motty/actions/runs/53255927124
+Release	53255927124	v0.5.25	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Linux	completed	success	https://github.com/t8y2/motty/actions/runs/53255927124
+Release	53255927124	v0.5.25	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Windows / Windows	completed	success	https://github.com/t8y2/motty/actions/runs/53255927124
+Release	53255927124	v0.5.25	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Checksums	completed	success	https://github.com/t8y2/motty/actions/runs/53255927124
+Release	53255927124	v0.5.25	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Publish	completed	success	https://github.com/t8y2/motty/actions/runs/53255927124
+Release	53255927124	v0.5.25	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Copy the release to CNB	completed	success	https://github.com/t8y2/motty/actions/runs/53255927124
+Release	53255927124	v0.5.25	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Web image / Web image (linux/amd64)	completed	success	https://github.com/t8y2/motty/actions/runs/53255927124
+Release	53255927124	v0.5.25	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Web image / Web image (linux/arm64)	completed	success	https://github.com/t8y2/motty/actions/runs/53255927124
+Release	53255927124	v0.5.25	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Web image / Web image manifest	completed	success	https://github.com/t8y2/motty/actions/runs/53255927124
+Packages	53257638146	v0.5.25	f9cbeb2668f10871d34e7237a098fb63d26ee16a	Publish Homebrew and Scoop	completed	success	https://github.com/t8y2/motty/actions/runs/53257638146

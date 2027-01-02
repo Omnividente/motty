@@ -1,0 +1,26 @@
+Manifest and GitHub asset metadata: 22/22
+SHA256SUMS	2120	6130520133db5b4a475168bc30716d099786e24790941bc9c1dada25735298fc
+motty-0.5.25-linux-amd64.tar.gz	31273461	03198a34a75edc5649f822d1b7f2b0901c6de4cfa627a3ae4663984319c0178d
+motty-0.5.25-windows-amd64.zip	32753358	32499b570407d3a01004396ab314299c82780e1247eb7535a0b4b09d5def82e0
+motty_0.5.25_amd64.deb	31280664	e92e5123a843a967a8ec8f11f47a8561520be2307d1351c6698bec2e7a36d4f5
+motty-0.5.25-1.x86_64.rpm	31282062	1724e4301332ebf5a0154dbe000497b9802e87c0b8fc853cbb68c559e1129d15
+motty-0.5.25-windows-amd64-win7.zip	31456956	9c0e0795a9250dfa06629d7dff757ee493fb1a600adaeb804e2350da9e6fe4db
+SIGNATURES	10098	daf97b51665cccea1303308859b1049f106974a171104abe4b66bf0c20f0c902
+motty-0.5.25-linux-amd64.PKGBUILD	1628	aac49f5088101ff699e9499f5fa565bd16aa400422415672454a98d14bd090c2
+linux: go1.26.12, amd64, motty v0.5.25, revision f9cbeb2668f10871d34e7237a098fb63d26ee16a, modified=false
+Linux portable .desktop: MimeType=x-scheme-handler/ssh;x-scheme-handler/telnet;x-scheme-handler/sftp;x-scheme-handler/xshell;x-scheme-handler/xftp;x-scheme-handler/jms;
+windows: go1.26.12, amd64, motty v0.5.25, revision f9cbeb2668f10871d34e7237a098fb63d26ee16a, modified=false
+Standard Windows archive: motty.exe, motty-data/README.txt, conpty/LICENSE.txt, conpty/x64/arm64/OpenConsole.exe, conpty/x64/conpty.dll, conpty/x64/x64/OpenConsole.exe
+Win7 archive: motty.exe, motty-data/README.txt
+windows: go1.26.12, amd64, motty v0.5.25, revision f9cbeb2668f10871d34e7237a098fb63d26ee16a, modified=false
+Package: motty
+Version: 0.5.25
+Architecture: amd64
+Depends: libxcb1, libcairo2, libfontconfig1, libpango-1.0-0, libpangocairo-1.0-0, libglib2.0-0, libgtk-3-0t64 | libgtk-3-0
+Recommends: libxcb-cursor0, libvulkan1
+RPM 1000: motty
+RPM 1001: 0.5.25
+RPM 1002: 1
+RPM 1022: x86_64
+RPM 1049: libxcb.so.1()(64bit), libcairo.so.2()(64bit), libgtk-3.so.0()(64bit), libfontconfig.so.1()(64bit), libpango-1.0.so.0()(64bit), libpangocairo-1.0.so.0()(64bit), libgobject-2.0.so.0()(64bit)
+RPM 5046: libxcb-cursor.so.0()(64bit), libvulkan.so.1()(64bit)
