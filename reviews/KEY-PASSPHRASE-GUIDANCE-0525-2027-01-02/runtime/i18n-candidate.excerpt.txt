@@ -1,0 +1,7 @@
+--- PASS: TestTraditionalCatalogIsTranslated (0.00s)
+--- PASS: TestTraditionalCatalogHasNoSimplifiedCharacters (0.00s)
+--- PASS: TestChineseCatalogIsTranslated (0.00s)
+--- PASS: TestChineseCatalogsAvoidMiddleDotSeparator (0.00s)
+--- PASS: TestRussianCatalog (0.01s)
+PASS
+ok  	motty/internal/i18n	0.019s

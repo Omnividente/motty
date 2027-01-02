@@ -1,0 +1,17 @@
+    key_paste_copy_review_test.go:84: fixture=plain lang=en encrypted=false handle=false dialog=open records=0 identities=0 copy=neutral paintRows=1
+    key_paste_copy_review_test.go:84: fixture=stock-encrypted-handle lang=en encrypted=true handle=true dialog=open records=0 identities=0 copy=neutral paintRows=1
+    key_paste_copy_review_test.go:84: fixture=plain lang=ru encrypted=false handle=false dialog=open records=0 identities=0 copy=neutral paintRows=2
+    key_paste_copy_review_test.go:84: fixture=stock-encrypted-handle lang=ru encrypted=true handle=true dialog=open records=0 identities=0 copy=neutral paintRows=2
+    key_paste_copy_review_test.go:84: fixture=plain lang=zh-CN encrypted=false handle=false dialog=open records=0 identities=0 copy=neutral paintRows=1
+    key_paste_copy_review_test.go:84: fixture=stock-encrypted-handle lang=zh-CN encrypted=true handle=true dialog=open records=0 identities=0 copy=neutral paintRows=1
+    key_paste_copy_review_test.go:84: fixture=plain lang=zh-TW encrypted=false handle=false dialog=open records=0 identities=0 copy=neutral paintRows=1
+    key_paste_copy_review_test.go:84: fixture=stock-encrypted-handle lang=zh-TW encrypted=true handle=true dialog=open records=0 identities=0 copy=neutral paintRows=1
+--- PASS: TestReviewKeyPasteCopy (0.20s)
+    --- PASS: TestReviewKeyPasteCopy/en/plain (0.05s)
+    --- PASS: TestReviewKeyPasteCopy/en/stock-encrypted-handle (0.02s)
+    --- PASS: TestReviewKeyPasteCopy/ru/plain (0.02s)
+    --- PASS: TestReviewKeyPasteCopy/ru/stock-encrypted-handle (0.02s)
+    --- PASS: TestReviewKeyPasteCopy/zh-CN/plain (0.04s)
+    --- PASS: TestReviewKeyPasteCopy/zh-CN/stock-encrypted-handle (0.02s)
+    --- PASS: TestReviewKeyPasteCopy/zh-TW/plain (0.02s)
+    --- PASS: TestReviewKeyPasteCopy/zh-TW/stock-encrypted-handle (0.02s)

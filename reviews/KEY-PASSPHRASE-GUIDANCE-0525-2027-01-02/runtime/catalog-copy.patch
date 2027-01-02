@@ -1,0 +1,52 @@
+diff --git a/internal/i18n/chinese.go b/internal/i18n/chinese.go
+index 75a947bbdf9fdd2cc7dbce47f95edb434fe1c82d..77812b153840b9ef1426a1565549e9ab1fce5155 100644
+--- a/internal/i18n/chinese.go
++++ b/internal/i18n/chinese.go
+@@ -1498,7 +1498,7 @@ var ChineseMessages = Messages{
+ 	KeySavePassphraseFmt:        "保存 %s 的口令，之后连接时自动解锁。字段留空并保存会移除已保存的口令。",
+ 	KeySavePassphraseSubmit:     "保存",
+ 	KeyPassphraseWrong:          "口令错误。",
+-	KeyPassphraseNotNeeded:      "此私钥未加密，请清空口令后继续。",
++	KeyPassphraseNotNeeded:      "无法为此密钥保存口令。请清空口令字段后继续。",
+ 	KeyPassphraseSavedFmt:       "已保存 %s 的口令",
+ 	KeyPassphraseRemovedFmt:     "已移除 %s 保存的口令",
+ 	KeyPassphraseHostHint:       "加密密钥在连接时询问口令，可在「密钥链」页保存。",
+diff --git a/internal/i18n/english.go b/internal/i18n/english.go
+index c5ea019908f0396c6267a3c5dded325310c392e2..19dc5fdb042749c0be0f284ae3a12775aea3d91f 100644
+--- a/internal/i18n/english.go
++++ b/internal/i18n/english.go
+@@ -1498,7 +1498,7 @@ var EnglishMessages = Messages{
+ 	KeySavePassphraseFmt:        "Save the passphrase of %s so it unlocks by itself when connecting. Save with the field empty to remove a saved passphrase.",
+ 	KeySavePassphraseSubmit:     "Save",
+ 	KeyPassphraseWrong:          "Incorrect passphrase.",
+-	KeyPassphraseNotNeeded:      "This private key is not encrypted. Clear the passphrase to continue.",
++	KeyPassphraseNotNeeded:      "A passphrase cannot be saved for this key. Clear the passphrase field to continue.",
+ 	KeyPassphraseSavedFmt:       "Saved the passphrase of %s",
+ 	KeyPassphraseRemovedFmt:     "Removed the saved passphrase of %s",
+ 	KeyPassphraseHostHint:       "Encrypted keys ask for their passphrase when connecting. You can also save it under Keychain.",
+diff --git a/internal/i18n/russian.go b/internal/i18n/russian.go
+index 8da7c6987ac1309ea69b33361992ef01be1d07a8..8e683121cca6c3db04ba4c907be3824986832e42 100644
+--- a/internal/i18n/russian.go
++++ b/internal/i18n/russian.go
+@@ -5401,7 +5401,7 @@ var russianMessages = Messages{
+ 	KeySavePassphraseFmt:                  "Сохраните парольную фразу для %s, чтобы ключ автоматически разблокировался при подключении. Чтобы удалить сохранённую парольную фразу, оставьте поле пустым и нажмите «Сохранить».",
+ 	KeySavePassphraseSubmit:               "Сохранить",
+ 	KeyPassphraseWrong:                    "Неверная парольная фраза.",
+-	KeyPassphraseNotNeeded:                "Этот закрытый ключ не зашифрован. Очистите поле парольной фразы, чтобы продолжить.",
++	KeyPassphraseNotNeeded:                "Для этого ключа нельзя сохранить парольную фразу. Очистите поле парольной фразы, чтобы продолжить.",
+ 	KeyPassphraseSavedFmt:                 "Сохранена парольная фраза для %s",
+ 	KeyPassphraseRemovedFmt:               "Удалена сохранённая парольная фраза для %s",
+ 	KeyPassphraseHostHint:                 "При подключении с зашифрованным ключом запрашивается парольная фраза. Её также можно сохранить в разделе «Связка ключей».",
+diff --git a/internal/i18n/traditional.go b/internal/i18n/traditional.go
+index c5c30c44abf6f2441f583f70272b15308425fcb9..e332760b7562ba39c4ad0161d0c92fba30b12fc8 100644
+--- a/internal/i18n/traditional.go
++++ b/internal/i18n/traditional.go
+@@ -1498,7 +1498,7 @@ var TraditionalMessages = Messages{
+ 	KeySavePassphraseFmt:        "儲存 %s 的密碼，之後連線時自動解鎖。欄位留空並儲存會移除已儲存的密碼。",
+ 	KeySavePassphraseSubmit:     "儲存",
+ 	KeyPassphraseWrong:          "密碼錯誤。",
+-	KeyPassphraseNotNeeded:      "此私密金鑰未加密，請清空密碼後繼續。",
++	KeyPassphraseNotNeeded:      "無法為此金鑰儲存密碼。請清空密碼欄位後繼續。",
+ 	KeyPassphraseSavedFmt:       "已儲存 %s 的密碼",
+ 	KeyPassphraseRemovedFmt:     "已移除 %s 儲存的密碼",
+ 	KeyPassphraseHostHint:       "加密金鑰在連線時詢問密碼，可在「金鑰」頁儲存。",

@@ -1,0 +1,2 @@
+--- PASS: TestPasteKeyOpenSSH (0.70s)
+--- PASS: TestPasteKeyPassphraseNotNeeded (0.02s)

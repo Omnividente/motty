@@ -1,0 +1,16 @@
+    independent_guidance_test.go:74: GUIDANCE stage=stock locale=en label="Passphrase (optional)" message="This private key is not encrypted. Clear the passphrase to continue." visible_fragments=1 dialog=retained vault_records=0
+    independent_guidance_test.go:74: GUIDANCE stage=stock locale=ru label="Парольная фраза (необязательно)" message="Этот закрытый ключ не зашифрован. Очистите поле парольной фразы, чтобы продолжить." visible_fragments=2 dialog=retained vault_records=0
+    independent_guidance_test.go:74: GUIDANCE stage=stock locale=zh-CN label="口令（可选）" message="此私钥未加密，请清空口令后继续。" visible_fragments=1 dialog=retained vault_records=0
+    independent_guidance_test.go:74: GUIDANCE stage=stock locale=zh-TW label="密碼（可選）" message="此私密金鑰未加密，請清空密碼後繼續。" visible_fragments=1 dialog=retained vault_records=0
+--- PASS: TestIndependentPasteKeyGuidanceFrame (0.06s)
+--- PASS: TestPasteKeyEncryptedPEMAndPKCS8 (0.01s)
+--- PASS: TestPasteKeyPassphraseNotNeeded (0.01s)
+PASS
+    independent_guidance_test.go:74: GUIDANCE stage=candidate locale=en label="Passphrase (optional)" message="A passphrase cannot be saved for this key. Clear the passphrase field to continue." visible_fragments=1 dialog=retained vault_records=0
+    independent_guidance_test.go:74: GUIDANCE stage=candidate locale=ru label="Парольная фраза (необязательно)" message="Для этого ключа нельзя сохранить парольную фразу. Очистите поле парольной фразы, чтобы продолжить." visible_fragments=2 dialog=retained vault_records=0
+    independent_guidance_test.go:74: GUIDANCE stage=candidate locale=zh-CN label="口令（可选）" message="无法为此密钥保存口令。请清空口令字段后继续。" visible_fragments=1 dialog=retained vault_records=0
+    independent_guidance_test.go:74: GUIDANCE stage=candidate locale=zh-TW label="密碼（可選）" message="無法為此金鑰儲存密碼。請清空密碼欄位後繼續。" visible_fragments=1 dialog=retained vault_records=0
+--- PASS: TestIndependentPasteKeyGuidanceFrame (0.06s)
+--- PASS: TestPasteKeyEncryptedPEMAndPKCS8 (0.01s)
+--- PASS: TestPasteKeyPassphraseNotNeeded (0.01s)
+PASS
