@@ -1,0 +1,82 @@
+# baseline-container.log
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=false full-warning=false submit=false cancel=true box-model=false box-render=false visible-box=false checked=true old-box-painted=true old-trio=true commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=ru title=false full-warning=false submit=false cancel=true box-model=false box-render=true visible-box=false checked=false old-box-painted=false old-trio=true commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+FAIL
+
+# baseline-excel.log
+    zz_review_excel_locale_test.go:247: stage=switch locale=ru title=false primary=false choice=false full-detail=false current-cancel=true all-prior=true checked=true pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+    zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection
+    zz_review_excel_locale_test.go:247: stage=switch locale=ru title=false primary=false choice=false full-detail=false current-cancel=true all-prior=true checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+    zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection
+FAIL
+
+# baseline-sync.log
+    zz_review_inactive_remove_test.go:207: stage=switch locale=ru title=false full-warning=false remove=false cancel=true old-trio=true location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+FAIL
+
+# baseline-relay.log
+    zz_review_relay_warning_test.go:207: summary visible-lines=2 emitted-lines=2 full-visible=true full-emitted=true full-hit=false focusable-full-hit=false hover-full=false focus-full=false distinct-focuses=9
+    zz_review_relay_warning_test.go:216: guard cancelled=true committed-routes=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+    zz_review_relay_warning_test.go:207: summary visible-lines=2 emitted-lines=2 full-visible=false full-emitted=false full-hit=false focusable-full-hit=false hover-full=false focus-full=false distinct-focuses=9
+    zz_review_relay_warning_test.go:216: guard cancelled=true committed-routes=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+FAIL
+
+# baseline-retention.log
+    sync_keep_audit_test.go:307: unchanged query en: after WebDAV→off menu=true actual-row=false fresh-query=false; after local off→WebDAV menu=false fresh-query=true
+    sync_keep_audit_test.go:307: unchanged query ru: after WebDAV→off menu=true actual-row=false fresh-query=false; after local off→WebDAV menu=false fresh-query=true
+FAIL
+
+# baseline-tab.log
+    qa_sibling_timing_test.go:50: cold=false tabs=1 line="cd Проекты/Март/" index=0 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=false tabs=2 line="cd Проекты/Январь/" index=1 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=false tabs=3 line="cd Проекты/Март/" index=0 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=true tabs=1 line="cd Проекты/Март/" index=0 pending=0 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=true tabs=2 line="cd Проекты/Март/" index=0 pending=1 ordinary_cycle=true
+    qa_sibling_timing_test.go:50: cold=true tabs=3 line="cd Проекты/Март/" index=0 pending=2 ordinary_cycle=true
+    qa_sibling_timing_test.go:72: stage=cancelled line="cd Проекты/" raw_tab=0 submit=0
+    qa_sibling_timing_test.go:86: stage=reverse-1 line="cd Проекты/Январь/" raw_tab=0 submit=0
+    qa_sibling_timing_test.go:86: stage=reverse-2 line="cd Проекты/Март/" raw_tab=0 submit=0
+FAIL
+
+# baseline-font-rows.log
+    font_picker_locale_test.go:206: FRAME stage=switched locale=ru kind=terminal query="Classic Mono" rows=1 expected=0 current=false visible=["Classic Mono"] selected=0 scroll=0 disabled=false
+    font_picker_locale_test.go:242: GUARD kind=terminal mode=leaves lang=ru font_px=18 cancels=2 saved_fonts_unchanged=true sessions=0
+    font_picker_locale_test.go:206: FRAME stage=switched locale=ru kind=interface query="Default" rows=1 expected=0 current=false visible=["Default"] selected=0 scroll=0 disabled=false
+    font_picker_locale_test.go:242: GUARD kind=interface mode=leaves lang=ru font_px=18 cancels=2 saved_fonts_unchanged=true sessions=0
+    font_picker_locale_test.go:206: FRAME stage=switched locale=en kind=terminal query="Классический моноширинный" rows=1 expected=0 current=false visible=["Классический моноширинный"] selected=0 scroll=0 disabled=false
+    font_picker_locale_test.go:242: GUARD kind=terminal mode=leaves lang=en font_px=18 cancels=2 saved_fonts_unchanged=true sessions=0
+    font_picker_locale_test.go:206: FRAME stage=switched locale=en kind=interface query="По умолчанию" rows=1 expected=0 current=false visible=["По умолчанию"] selected=0 scroll=0 disabled=false
+    font_picker_locale_test.go:242: GUARD kind=interface mode=leaves lang=en font_px=18 cancels=2 saved_fonts_unchanged=true sessions=0
+FAIL
+
+# baseline-font-enter.log
+    font_picker_focus_test.go:76: FOCUS stage=after locale=ru rows=8 selected="Lab Mono D" keyboard="Lab Mono D"
+    font_picker_focus_test.go:99: ENTER locale=ru intended="Lab Mono D" actual="Lab Mono D" persisted="Lab Mono D"
+    font_picker_focus_test.go:76: FOCUS stage=after locale=en rows=6 selected="Lab Mono D" keyboard="Lab Mono D"
+    font_picker_focus_test.go:99: ENTER locale=en intended="Lab Mono D" actual="Lab Mono D" persisted="Lab Mono D"
+PASS
+
+# baseline-alias.log
+    zz_review_wrap_search_test.go:155: ROW locale=ru px=18 case=width-title query="Ширина полосы прокрутки" count=1 wrap=-1 width=0 chosen=0 category="Терминал" open="Ширина полосы прокрутки" visible=true label_painted=true wrap_switch=false
+    zz_review_wrap_search_test.go:124: ROW locale=ru px=18 case=unrelated query="zz-motty-unrelated-wheel" count=0 wrap=-1 width=-1 open=none
+    zz_review_wrap_search_test.go:124: ROW locale=ru px=18 case=ru-scroll query="горизонтальная прокрутка" count=0 wrap=-1 width=-1 open=none
+    zz_review_wrap_search_test.go:124: ROW locale=ru px=18 case=ru-wheel-chord query="Shift+колесо" count=0 wrap=-1 width=-1 open=none
+    zz_review_wrap_search_test.go:191: GUARD locale=ru px=18 wrap_off=true width=thin sessions=0 fake_dials=0 persisted_unchanged=true
+    zz_review_wrap_search_test.go:155: ROW locale=en px=18 case=width-title query="Scrollbar width" count=1 wrap=-1 width=0 chosen=0 category="Terminal" open="Scrollbar width" visible=true label_painted=true wrap_switch=false
+    zz_review_wrap_search_test.go:124: ROW locale=en px=18 case=unrelated query="zz-motty-unrelated-wheel" count=0 wrap=-1 width=-1 open=none
+    zz_review_wrap_search_test.go:124: ROW locale=en px=18 case=ru-scroll query="горизонтальная прокрутка" count=0 wrap=-1 width=-1 open=none
+    zz_review_wrap_search_test.go:124: ROW locale=en px=18 case=ru-wheel-chord query="Shift+колесо" count=0 wrap=-1 width=-1 open=none
+    zz_review_wrap_search_test.go:191: GUARD locale=en px=18 wrap_off=true width=thin sessions=0 fake_dials=0 persisted_unchanged=true
+FAIL
+
+# baseline-interaction.log
+    composition_test.go:62: WebDAV result count 0
+    composition_test.go:62: stage=WebDAV locale=en query="горизонтальная прокрутка" search_count=0 first_wrap=false backup_row=true
+    composition_test.go:69: stage=S3 locale=en query="горизонтальная прокрутка" search_count=0 first_wrap=false backup_row=true
+    composition_test.go:71: stage=clicked-stop locale=en query="горизонтальная прокрутка" search_count=0 first_wrap=false backup_row=false
+    composition_test.go:75: stage=back-WebDAV locale=en query="горизонтальная прокрутка" search_count=0 first_wrap=false backup_row=true
+    composition_test.go:93: guard locale=en query="горизонтальная прокрутка" wrap_off=false scrollbar=thin count=10 final=WebDAV sessions=0 fake_dials=0
+FAIL
+

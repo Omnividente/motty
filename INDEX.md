@@ -1,5 +1,9 @@
 # Индекс материалов
 
+## Восемь прежних кандидатов на v0.5.25
+
+- [Сводка и восемь исходных заявок](reviews/RELEASE-RETEST-EIGHT-CANDIDATES-0525-2027-01-02/README.md) · **READY_FOR_OMP**. [Основная матрица](reviews/RELEASE-RETEST-EIGHT-CANDIDATES-0525-2027-01-02/runtime/README.md): 16/33 → 33/33. [Независимые проверки](reviews/RELEASE-RETEST-EIGHT-CANDIDATES-0525-2027-01-02/independent/README.md) отделяют отрисовку, выбор на Enter и фактическую очередь Tab.
+
 ## Вставка ключа: подсказка для поля парольной фразы
 
 - [Воспроизведение и текстовый патч](reviews/KEY-PASSPHRASE-GUIDANCE-0525-2027-01-02/README.md) · **READY_FOR_OMP**. Тег v0.5.25, четыре локали; [независимая проверка](reviews/KEY-PASSPHRASE-GUIDANCE-0525-2027-01-02/independent/README.md) подписи поля, сообщения и неизменного отказа. Изменений алгоритма или формата хранения нет.

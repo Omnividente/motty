@@ -1,0 +1,97 @@
+Selected original lines in per-group run order. Temporary test settings and file/directory names are synthetic. Counts in results.tsv come from full exit records and named test results.
+
+## stock / search
+    zz_combined_independent_test.go:139: initial-webdav reader 1 painted=0 expected=true
+    zz_combined_independent_test.go:139: stop reader 0 painted=1 expected=false
+    zz_combined_independent_test.go:139: stop reader 0 painted=1 expected=false
+    zz_combined_independent_test.go:139: stop reader 0 painted=1 expected=false
+
+## stock / font
+    font_picker_focus_test.go:99: ENTER locale=ru intended="Lab Mono D" actual="Lab Mono D" persisted="Lab Mono D"
+    font_picker_focus_test.go:99: ENTER locale=en intended="Lab Mono D" actual="Lab Mono D" persisted="Lab Mono D"
+    font_picker_focus_test.go:217: CONTROL mode=tab-distinct focus_before="Lab Mono D" focus_after="Lab Mono D" highlight_before="Lab Mono C" highlight_after="Lab Mono C"
+    font_picker_focus_test.go:230: SUBMIT mode=tab-distinct selected_or_cancelled="Lab Mono D" saved="Lab Mono D" closed=true
+    font_picker_focus_test.go:217: CONTROL mode=search focus_before="search" focus_after="search" highlight_before="Lab Mono C" highlight_after="Lab Mono C"
+    font_picker_focus_test.go:230: SUBMIT mode=search selected_or_cancelled="Lab Mono C" saved="Lab Mono C" closed=true
+    font_picker_focus_test.go:217: CONTROL mode=disappears focus_before="System Mono" focus_after="System Mono" highlight_before="<built-in>" highlight_after="<built-in>"
+    font_picker_focus_test.go:230: SUBMIT mode=disappears selected_or_cancelled="" saved="" closed=true
+
+## stock / tab
+    independent_disk_test.go:219: REVIEW siblings_two_cold: two Tab key events after parent, inputs settled; shell line="cd /qa/Проекты/Архив/"; sibling index=0; residual=1; chain=false; raw Tab=0; raw Enter=0
+    independent_disk_test.go:219: REVIEW siblings_two_ready: two Tab key events after parent, inputs settled; shell line="cd /qa/Проекты/Черновики\\ 2027/"; sibling index=1; residual=0; chain=false; raw Tab=0; raw Enter=0
+
+## stock / relay
+    zz_review_relay_reachability_test.go:170: reachability initial-full-warning=false after-scroll-full-warning=false initial-relay-visible=true after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+    zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+    zz_review_relay_reachability_test.go:170: reachability initial-full-warning=false after-scroll-full-warning=false initial-relay-visible=true after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+    zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+
+## stock / inactive
+    independent_test.go:220: stage=switch locale=ru title=false full-warning=false remove=false cancel=true old-trio=true location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    independent_test.go:233: two actual Cancel clicks; persisted and both loaded scopes exclude Notes, generation=1, inactive revision=7, ETag and nonzero time intact; both vault markers intact; no HTTP, chooser or dial
+    independent_test.go:220: stage=switch locale=en title=false full-warning=false remove=false cancel=true old-trio=true location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    independent_test.go:233: two actual Cancel clicks; persisted and both loaded scopes exclude Notes, generation=1, inactive revision=7, ETag and nonzero time intact; both vault markers intact; no HTTP, chooser or dial
+
+## stock / excel
+    zz_review_excel_locale_test.go:247: stage=switch locale=en title=false primary=false choice=false full-detail=false current-cancel=true all-prior=true checked=true pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+    zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection
+    zz_review_excel_locale_test.go:247: stage=switch locale=en title=false primary=false choice=false full-detail=false current-cancel=true all-prior=true checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+    zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection
+
+## stock / container
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=false full-warning=false submit=false cancel=true box-model=false box-render=false visible-box=false checked=false old-box-painted=true old-trio=true commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=false full-warning=false submit=false cancel=true box-model=false box-render=true visible-box=false checked=false old-box-painted=false old-trio=true commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+
+## staged / search
+    zz_combined_independent_test.go:149: stage=stop language=ru current=false rows=[0 1 1 1 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=return-s3 language=ru current=true rows=[1 1 1 1 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:187: enter language=ru retention=true width=true wrap=true persisted=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=stop language=en current=false rows=[0 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=return-s3 language=en current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:187: enter language=en retention=true width=true wrap=false persisted=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=stop language=zh-CN current=false rows=[0 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=return-s3 language=zh-CN current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:187: enter language=zh-CN retention=true width=true wrap=false persisted=17/false/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=stop language=zh-TW current=false rows=[0 0 0 0 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:149: stage=return-s3 language=zh-TW current=true rows=[1 0 0 0 1] five-queries-unchanged=true saved=17/true/thin HTTP=0 fake-SSH=0
+    zz_combined_independent_test.go:187: enter language=zh-TW retention=true width=true wrap=false persisted=17/true/thin HTTP=0 fake-SSH=0
+
+## staged / font
+    font_picker_focus_test.go:99: ENTER locale=ru intended="Lab Mono D" actual="Lab Mono D" persisted="Lab Mono D"
+    font_picker_focus_test.go:99: ENTER locale=en intended="Lab Mono D" actual="Lab Mono D" persisted="Lab Mono D"
+    font_picker_focus_test.go:217: CONTROL mode=tab-distinct focus_before="Lab Mono D" focus_after="Lab Mono D" highlight_before="Lab Mono C" highlight_after="Lab Mono C"
+    font_picker_focus_test.go:230: SUBMIT mode=tab-distinct selected_or_cancelled="Lab Mono D" saved="Lab Mono D" closed=true
+    font_picker_focus_test.go:217: CONTROL mode=search focus_before="search" focus_after="search" highlight_before="Lab Mono C" highlight_after="Lab Mono C"
+    font_picker_focus_test.go:230: SUBMIT mode=search selected_or_cancelled="Lab Mono C" saved="Lab Mono C" closed=true
+    font_picker_focus_test.go:217: CONTROL mode=disappears focus_before="System Mono" focus_after="cancel" highlight_before="<built-in>" highlight_after="System Mono"
+    font_picker_focus_test.go:230: SUBMIT mode=disappears selected_or_cancelled="" saved="" closed=true
+
+## staged / tab
+    independent_disk_test.go:219: REVIEW siblings_two_cold: two Tab key events after parent, inputs settled; shell line="cd /qa/Проекты/Черновики\\ 2027/"; sibling index=1; residual=0; chain=false; raw Tab=0; raw Enter=0
+    independent_disk_test.go:219: REVIEW siblings_two_ready: two Tab key events after parent, inputs settled; shell line="cd /qa/Проекты/Черновики\\ 2027/"; sibling index=1; residual=0; chain=false; raw Tab=0; raw Enter=0
+
+## staged / relay
+    zz_review_relay_reachability_test.go:170: reachability initial-full-warning=true after-scroll-full-warning=true initial-relay-visible=false after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+    zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+    zz_review_relay_reachability_test.go:170: reachability initial-full-warning=true after-scroll-full-warning=true initial-relay-visible=false after-scroll-relay-visible=true focused-relay=true focused-cancel=true focused-save=true footer-visible=true
+    zz_review_relay_reachability_test.go:184: keyboard-cancel=true route-commits=0 fake-dials=0 save-calls=0 pick-calls=0 no-command=true
+
+## staged / inactive
+    independent_test.go:220: stage=switch locale=ru title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    independent_test.go:233: two actual Cancel clicks; persisted and both loaded scopes exclude Notes, generation=1, inactive revision=7, ETag and nonzero time intact; both vault markers intact; no HTTP, chooser or dial
+    independent_test.go:220: stage=switch locale=en title=true full-warning=true remove=true cancel=true old-trio=false location=true markers=2 inactive=1 http=0 fake-dials=0 choosers=0
+    independent_test.go:233: two actual Cancel clicks; persisted and both loaded scopes exclude Notes, generation=1, inactive revision=7, ETag and nonzero time intact; both vault markers intact; no HTTP, chooser or dial
+
+## staged / excel
+    zz_review_excel_locale_test.go:247: stage=switch locale=en title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=true pending-count=0 save-calls=0 pick-calls=0 fake-dials=0
+    zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection
+    zz_review_excel_locale_test.go:247: stage=switch locale=en title=true primary=true choice=true full-detail=true current-cancel=true all-prior=false checked=false pending-count=2 save-calls=0 pick-calls=0 fake-dials=0
+    zz_review_excel_locale_test.go:260: two actual Cancels; no host or selection changes, no committed import/export, no file chooser or connection
+
+## staged / container
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=true checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0
+    zz_review_container_remove_locale_test.go:241: stage=switch locale=en title=true full-warning=true submit=true cancel=true box-model=true box-render=true visible-box=false checked=false old-box-painted=false old-trio=false commands=0
+    zz_review_container_remove_locale_test.go:261: guards=PASS target-preserved=true source-session-preserved=true cancels=2 commands=0

@@ -1,0 +1,11 @@
+suite	regex
+container	^TestReviewContainerRemoveLanguage$/^(modal|detached)$/^running$/^en-to-ru$/^820x580-px18$
+excel	^TestReviewExcelLocale$/^(export|preview)$/^820x580-px18$/^en-to-ru$
+sync	^TestReviewInactiveRemoveLocale$/^820x580-px18$/^en-to-ru$
+relay	^TestReviewRelayApprovalWarningPaint$/^(en|ru)$/^820x580-px18$
+retention	^TestKeepAuditLiveQuery$/^(ru|en)$
+tab	^TestQACyrillicSiblingTiming$/^(cold_(true|false)_tabs_[123]|cancel_before_read|ready_backwards)$
+font-rows	^TestReviewFontPickerLocale$/^(en-ru|ru-en)$/^820$/^(interface|terminal)$/^leaves$
+font-enter	^TestIndependentFontPickerFocusedEnter$
+alias	^TestReviewRUWrapSearch$/^(ru|en)$/^820x580$/^(ru-scroll|ru-wheel-chord|width-title|unrelated)$
+interaction	^TestCompositionWrapQueryWhileBackupChanges$/^(ru|en)$/^0$

@@ -1,0 +1,17 @@
+variant	group	leaf-count	passed	failed	exit	failed-leaves
+stock	search	4	0	4	1	TestCombinedSearchReaderWindows/ru,TestCombinedSearchReaderWindows/en,TestCombinedSearchReaderWindows/zh-CN,TestCombinedSearchReaderWindows/zh-TW
+stock	font	5	4	1	1	TestIndependentFontPickerFocusControls/disappears
+stock	tab	5	5	0	0	-
+stock	relay	2	0	2	1	TestReviewRelayWarningReachability/en/820x420-px18,TestReviewRelayWarningReachability/ru/820x420-px18
+stock	inactive	2	0	2	1	TestIndependentInactiveRemoveNonzeroTimeScope/820x580-px18/en-to-ru,TestIndependentInactiveRemoveNonzeroTimeScope/820x580-px18/ru-to-en
+stock	excel	2	0	2	1	TestReviewExcelLocale/export/820x580-px18/ru-to-en,TestReviewExcelLocale/preview/820x580-px18/ru-to-en
+stock	container	2	0	2	1	TestReviewContainerRemoveLanguage/modal/paused/ru-to-en/820x580-px18,TestReviewContainerRemoveLanguage/detached/paused/ru-to-en/820x580-px18
+stock	scroll	9	9	0	0	-
+staged	search	4	4	0	0	-
+staged	font	5	5	0	0	-
+staged	tab	5	5	0	0	-
+staged	relay	2	2	0	0	-
+staged	inactive	2	2	0	0	-
+staged	excel	2	2	0	0	-
+staged	container	2	2	0	0	-
+staged	scroll	9	9	0	0	-

@@ -1,0 +1,8 @@
+search	^TestCombinedSearchReaderWindows$
+font	^TestIndependentFontPicker(FocusedEnter|FocusControls)$
+tab	^TestIndependentTabColdDisk$
+relay	^TestReviewRelayWarningReachability$/^(ru|en)$/^820x420-px18$
+inactive	^TestIndependentInactiveRemoveNonzeroTimeScope$
+excel	^TestReviewExcelLocale$/^(export|preview)$/^820x580-px18$/^ru-to-en$
+container	^TestReviewContainerRemoveLanguage$/^(modal|detached)$/^paused$/^ru-to-en$/^820x580-px18$
+scroll	^Test(PaintScrollbarBarTakesEdge|TerminalScrollbarsClaimWindowEdgeAcrossSizes)$
